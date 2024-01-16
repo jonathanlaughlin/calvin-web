@@ -1,0 +1,12 @@
+uuid: 6f14aa07-a3e2-47ec-a1ee-0e67c128db8a
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: EOGaOReMZB6Poa6DEq_NWBEteG469w8VnxqhZEOB68I
+id: node.provus_card
+label: Card
+targetEntityType: node
+cache: true

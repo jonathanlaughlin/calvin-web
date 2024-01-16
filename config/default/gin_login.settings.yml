@@ -1,0 +1,7 @@
+_core:
+  default_config_hash: WwPXlLD2B_ZNW5YtTQY8yddiPSBcIEv7ydygSJd-kjI
+logo:
+  use_default: false
+  path: themes/custom/provus_bootstrap/logo.png
+brand_image:
+  use_default: true

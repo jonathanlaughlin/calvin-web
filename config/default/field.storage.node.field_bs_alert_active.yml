@@ -1,0 +1,20 @@
+uuid: 60b073bf-812d-47c1-937f-f6fd1bea4818
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: 8u6-na32u-L-BmKMbzpL-y9k6CmZ37jA-kjI0Fqa5NE
+id: node.field_bs_alert_active
+field_name: field_bs_alert_active
+entity_type: node
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

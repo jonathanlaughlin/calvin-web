@@ -1,0 +1,21 @@
+uuid: dee923e9-cfb1-4a58-851b-67ef49fe1902
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - telephone
+_core:
+  default_config_hash: V-6xDdLUTbob4gXhFmaP_yPiBgoNJA7aZRayjzurMik
+id: node.field_provus_telephone
+field_name: field_provus_telephone
+entity_type: node
+type: telephone
+settings: {  }
+module: telephone
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

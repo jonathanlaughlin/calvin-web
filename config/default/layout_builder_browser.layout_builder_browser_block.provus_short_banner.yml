@@ -1,0 +1,13 @@
+uuid: 9645f182-2981-4b4e-a682-efa7e359d43b
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: KtJIsK1ddu3lTty9hmPaj_vu8_lkk-fP55BduS8bxyg
+id: provus_short_banner
+block_id: 'inline_block:provus_short_banner'
+category: provus_complex_content
+label: 'Short Banner'
+weight: -70
+image_path: /themes/custom/provus_bootstrap/images/components/banner.svg
+image_alt: ''

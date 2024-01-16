@@ -1,0 +1,12 @@
+uuid: 0e5b3257-af38-4b20-97c8-e4fed9b9447d
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: uJi26kG2uiQnnvK9y7GRNettLA7itoIIrjzP-XLMS1w
+id: node.provus_card_left
+label: 'Card Image Left'
+targetEntityType: node
+cache: true

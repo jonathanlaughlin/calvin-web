@@ -1,0 +1,22 @@
+uuid: 8d4952ab-95b5-4739-9e83-04f07c375f15
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - provus_bootstrap
+_core:
+  default_config_hash: CGi9uPZHGTfIsvQiDoMZLMao_HYrAsqB6JaEa9C1TWM
+id: provus_bootstrap_content
+theme: provus_bootstrap
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

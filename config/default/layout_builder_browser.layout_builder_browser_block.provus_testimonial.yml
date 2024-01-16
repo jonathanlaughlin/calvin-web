@@ -1,0 +1,13 @@
+uuid: 49c4362b-daae-4d66-b911-d615e057b2c6
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: CNwsEU5xBljqvsYEcFR4adCQrVrXnmb7UxahptkYWlk
+id: provus_testimonial
+block_id: 'inline_block:provus_testimonial'
+category: provus_complex_content
+label: Testimonial
+weight: -100
+image_path: /themes/custom/provus_bootstrap/images/components/testimonial.svg
+image_alt: ''

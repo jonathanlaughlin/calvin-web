@@ -1,0 +1,22 @@
+uuid: dc7c3c65-8bd7-4371-aeb5-750f060b470a
+langcode: en
+status: true
+dependencies:
+  theme:
+    - provus_bootstrap
+_core:
+  default_config_hash: TKdZS4_y06LlXjgMka1X_OvFrdSAG8gtxDJThkxOLl0
+id: provus_bootstrap_local_tasks
+theme: provus_bootstrap
+region: title
+weight: -40
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }

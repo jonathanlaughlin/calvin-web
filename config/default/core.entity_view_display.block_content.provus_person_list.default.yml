@@ -1,0 +1,34 @@
+uuid: e587c229-9faf-4581-ba68-936b2e677a81
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_person_list
+    - field.field.block_content.provus_person_list.field_provus_people
+    - field.field.block_content.provus_person_list.field_provus_title
+_core:
+  default_config_hash: TCZ_G5CuL08pR8E82r8H_qDZhetr8NzRzAcR8t4fiRc
+id: block_content.provus_person_list.default
+targetEntityType: block_content
+bundle: provus_person_list
+mode: default
+content:
+  field_provus_people:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: provus_card_tall
+      link: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_provus_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  search_api_excerpt: true

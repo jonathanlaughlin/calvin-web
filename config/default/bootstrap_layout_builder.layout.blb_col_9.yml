@@ -1,0 +1,9 @@
+uuid: 0bd36796-7fe5-4c9b-9aa5-a1874c192104
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: kih7eZ2j4giD51zNZ7gS6Ym7YMRX1reSlB1JiA0I34Y
+id: blb_col_9
+label: 'Bootstrap 9 Cols'
+number_of_columns: 9

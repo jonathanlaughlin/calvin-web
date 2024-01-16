@@ -1,0 +1,20 @@
+uuid: 76340ea7-12b7-4ff8-a22c-c8faff30656a
+langcode: en
+status: true
+dependencies:
+  theme:
+    - provus_bootstrap
+_core:
+  default_config_hash: XhRkxKHygqWTty7Yda25txG98URm9w7CZLH7THvIi6I
+id: provus_bootstrap_page_title
+theme: provus_bootstrap
+region: title
+weight: -50
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

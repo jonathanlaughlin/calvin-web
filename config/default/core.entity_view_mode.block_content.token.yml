@@ -1,0 +1,10 @@
+uuid: cb63f51e-505a-4006-b27d-d65d7df9c0b6
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+id: block_content.token
+label: Token
+targetEntityType: block_content
+cache: true

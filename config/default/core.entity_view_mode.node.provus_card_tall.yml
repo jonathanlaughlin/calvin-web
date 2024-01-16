@@ -1,0 +1,12 @@
+uuid: 62dc4bd0-92fd-4d80-a7ad-63fb07be14d5
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: WRn7_vGxgAXhKkWxEpv_2hzsKBUoTNzfILl6HLH332I
+id: node.provus_card_tall
+label: 'Card Tall'
+targetEntityType: node
+cache: true

@@ -1,0 +1,10 @@
+uuid: 0d2f08de-8bde-4ada-8b30-ed128eb86970
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: ywEZtt6Vfd7lnC4B1wHyhia2JBW9ktDd1_d-r9ACHr0
+id: provus_card
+label: Card
+revision: 0
+description: ''

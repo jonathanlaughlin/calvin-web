@@ -1,0 +1,13 @@
+uuid: 990e3bfb-70ad-44af-8ea1-2ef14f6ad1c3
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: FOpBfKyeSDd-pTD6TztI6VikBgnBCGBF-8eibJkxwU4
+id: provus_events_calendar
+block_id: fullcalendar_block
+category: provus_views
+label: 'Events Calendar'
+weight: 40
+image_path: ''
+image_alt: ''

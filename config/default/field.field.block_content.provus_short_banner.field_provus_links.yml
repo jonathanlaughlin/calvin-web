@@ -1,0 +1,25 @@
+uuid: cd32b72a-8a3d-4a7f-bb81-d6f894d120dd
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_short_banner
+    - field.storage.block_content.field_provus_links
+  module:
+    - link
+_core:
+  default_config_hash: Q02a359lrrIfmv-ekHkayaDvg7nxaocsRMcIKWbhLqI
+id: block_content.provus_short_banner.field_provus_links
+field_name: field_provus_links
+entity_type: block_content
+bundle: provus_short_banner
+label: Links
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

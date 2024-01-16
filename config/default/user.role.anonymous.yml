@@ -1,0 +1,22 @@
+uuid: 874aee94-7d8b-4c77-8268-0f2c25c792be
+langcode: en
+status: true
+dependencies:
+  module:
+    - bootstrap_site_alert
+    - exclude_node_title
+    - media
+    - search
+    - system
+_core:
+  default_config_hash: j5zLMOdJBqC0bMvSdth5UebkprJB8g_2FXHqhfpJzow
+id: anonymous
+label: 'Anonymous user'
+weight: 0
+is_admin: false
+permissions:
+  - 'access content'
+  - 'search content'
+  - 'use exclude node title'
+  - 'view bootstrap site alerts'
+  - 'view media'

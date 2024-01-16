@@ -1,0 +1,10 @@
+uuid: b505cd32-3825-445d-8080-bea88c0934e8
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: glnlPqUUjcZxRcOLv87HNEeAHZKr6obzdGDREgQOkus
+id: provus_large_banner
+label: 'Large Banner'
+revision: 0
+description: ''

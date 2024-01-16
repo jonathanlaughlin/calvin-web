@@ -1,0 +1,10 @@
+uuid: fe9c5ce3-ed03-4764-bab3-f1cb39616232
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: AZCTDWqBIYRPC1inFll12hu5MqWxD2qaWSNy7I7zpNg
+id: provus_group_automatic
+label: 'Group - Automatic'
+revision: 0
+description: ''

@@ -1,0 +1,30 @@
+uuid: f29661bd-256d-4db1-b346-a38bd9e609b9
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.provus_basic_search
+  module:
+    - system
+    - views
+  theme:
+    - bootstrap_sass
+_core:
+  default_config_hash: nXjLOPxKGVDZVuyqDbLm4Qevslx7LnwT9Qe23vqGD8s
+id: bootstrap_sass_exposedformprovus_basic_searchpage_1
+theme: bootstrap_sass
+region: sidebar_first
+weight: 0
+provider: null
+plugin: 'views_exposed_filter_block:provus_basic_search-page_1'
+settings:
+  id: 'views_exposed_filter_block:provus_basic_search-page_1'
+  label: ''
+  label_display: visible
+  provider: views
+  views_label: Search
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /search

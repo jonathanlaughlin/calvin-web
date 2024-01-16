@@ -1,0 +1,22 @@
+uuid: 9aa2c67b-1c89-4269-969e-d518f7c5f95c
+langcode: en
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - provus_bootstrap
+_core:
+  default_config_hash: o-xQ-1gun8LfDVNR8_KAV4xl0bSH-c0Kto6hQ6Ctclw
+id: provus_bootstrap_help
+theme: provus_bootstrap
+region: title
+weight: -30
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

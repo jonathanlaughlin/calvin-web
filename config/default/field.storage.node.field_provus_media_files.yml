@@ -1,0 +1,22 @@
+uuid: 90df6074-9648-4ce8-b7ec-e35c2f8d5de0
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+    - node
+_core:
+  default_config_hash: NVpeS0lWjIgDagwXztiXrfp3OUydbzZ2kMSO8Zaj4R0
+id: node.field_provus_media_files
+field_name: field_provus_media_files
+entity_type: node
+type: entity_reference
+settings:
+  target_type: media
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,13 @@
+uuid: 1604009a-4092-4547-b4f0-46e644be78ff
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 8XxHmme_C17X5d_yWC9ApVYVCPzbJ4eEC8EDjzxja8M
+id: provus_addtoany_share_buttons
+block_id: addtoany_block
+category: provus_system_blocks
+label: 'AddToAny Share Buttons'
+weight: null
+image_path: ''
+image_alt: ''

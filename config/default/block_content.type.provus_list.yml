@@ -1,0 +1,10 @@
+uuid: 30e34d8b-43bb-4755-b0c6-3c180ac48256
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: Sq1q1Wzz5lqMy7a5kVU3zA_ZleyjKwkZCGWK80-_Qjg
+id: provus_list
+label: List
+revision: 0
+description: ''

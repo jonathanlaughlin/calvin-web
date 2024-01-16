@@ -1,0 +1,19 @@
+uuid: 151821fd-79ba-4799-b694-4dcb6eac5ff7
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+_core:
+  default_config_hash: Yv77cbIj0J3jUZWW95lj4x1WAv5bveY7-NXSlKcbFic
+name: News
+type: provus_news
+description: ''
+help: ''
+new_revision: true
+preview_mode: 1
+display_submitted: false

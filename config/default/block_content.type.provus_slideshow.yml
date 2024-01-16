@@ -1,0 +1,10 @@
+uuid: 42e9adaf-0a67-4470-bdd5-c0f81af9f2f5
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: Ze-EddioCbJNbykGmhU_TT3eLMrvSoXykWDJXorIDGc
+id: provus_slideshow
+label: Slideshow
+revision: 0
+description: ''

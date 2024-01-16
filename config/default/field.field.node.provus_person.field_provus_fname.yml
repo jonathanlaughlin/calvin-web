@@ -1,0 +1,21 @@
+uuid: 286aa14d-d2f9-48dc-be6c-51d0b02ac78f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_provus_fname
+    - node.type.provus_person
+_core:
+  default_config_hash: raIl26kBGjLMXoRAvpwLnZyJqitA_tDw5WqOYI1nbmo
+id: node.provus_person.field_provus_fname
+field_name: field_provus_fname
+entity_type: node
+bundle: provus_person
+label: 'First Name'
+description: 'If using middle names or initials, include them in this field.'
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

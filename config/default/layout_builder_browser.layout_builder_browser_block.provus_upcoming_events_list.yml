@@ -1,0 +1,13 @@
+uuid: 7813d6bb-1265-4618-8a6b-2e1129b4a786
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: wGK5xwX7mAk5aK5lr7J5_k42CZdcCeiOBu2vZRZXnk4
+id: provus_upcoming_events_list
+block_id: 'views_block:provus_events-block_events_upcoming'
+category: provus_views
+label: 'Upcoming Events List'
+weight: 50
+image_path: ''
+image_alt: ''

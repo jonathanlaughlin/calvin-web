@@ -1,0 +1,13 @@
+uuid: 84e55424-3f88-4221-a381-d473762175ac
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: mfC7uc-1_je3TiLUsmDCpMqSjVIx6dEVCcc1L0MbHjk
+id: provus_cta
+block_id: 'inline_block:provus_cta'
+category: provus_complex_content
+label: CTA
+weight: -90
+image_path: /themes/custom/provus_bootstrap/images/components/cta.svg
+image_alt: ''

@@ -1,0 +1,33 @@
+uuid: 51d42812-9524-4b3b-b8f4-219903bc4a3b
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.provus-footer-menu-2
+  module:
+    - menu_block
+  theme:
+    - bootstrap_sass
+_core:
+  default_config_hash: webGenCAIcrihzfF6cFm9Ttxm_YTb0fgzdWEfPo-hS8
+id: bootstrap_sass_footermenu2
+theme: bootstrap_sass
+region: footer_third
+weight: 0
+provider: null
+plugin: 'menu_block:provus-footer-menu-2'
+settings:
+  id: 'menu_block:provus-footer-menu-2'
+  label: Resources
+  label_display: visible
+  provider: menu_block
+  follow: false
+  follow_parent: child
+  label_link: false
+  label_type: block
+  level: 1
+  depth: 0
+  expand_all_items: false
+  parent: 'provus-footer-menu-2:'
+  suggestion: provus_footer_menu_2
+visibility: {  }

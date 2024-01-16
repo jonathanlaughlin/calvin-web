@@ -1,0 +1,13 @@
+uuid: e6df9de1-bee5-4fc9-a265-df5ac50b5746
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: FRbE0u2w5qTaV-4WI46oVClfsShP345toK7Rrg9KafQ
+id: provus_faq_group
+block_id: 'inline_block:provus_faq_group'
+category: provus_grouped_content
+label: 'FAQ Group'
+weight: -98
+image_path: /themes/custom/provus_bootstrap/images/components/accordion.svg
+image_alt: ''

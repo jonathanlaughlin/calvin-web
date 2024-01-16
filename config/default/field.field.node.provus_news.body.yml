@@ -1,0 +1,26 @@
+uuid: 042a56cc-c1df-44a9-85ad-0e81dad23600
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.provus_news
+  module:
+    - text
+_core:
+  default_config_hash: WrfQ8cyRD_HuM5aF9J7w2MfGSeHraBlHCRxiO6r6oe8
+id: node.provus_news.body
+field_name: body
+entity_type: node
+bundle: provus_news
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

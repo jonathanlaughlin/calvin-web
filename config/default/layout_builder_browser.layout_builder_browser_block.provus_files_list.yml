@@ -1,0 +1,13 @@
+uuid: 4b8e8f2a-0dbc-4b56-b41e-29105b9bd076
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: gKqjgdl8iDXNLbwaxYMfb3G18MhNd033Je4uG1lA5NI
+id: provus_files_list
+block_id: 'inline_block:provus_files_list'
+category: provus_grouped_content
+label: 'Files List'
+weight: -99
+image_path: /themes/custom/provus_bootstrap/images/components/files-list.svg
+image_alt: ''

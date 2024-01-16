@@ -1,0 +1,10 @@
+uuid: dafdc98a-5d3e-44c5-af40-d5cce66e6966
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: W2awoBN3on1z1657wyPTLnCh2_JPozIpNfEsf25cGpM
+name: 'Category: Person'
+vid: provus_category_person
+description: ''
+weight: 0

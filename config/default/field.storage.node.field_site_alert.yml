@@ -1,0 +1,21 @@
+uuid: 3b213702-80d7-42ec-b11b-e4dddd68924f
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - text
+_core:
+  default_config_hash: dXR2317OvIoBu0vKX6PsPH4YVK-Xrt7awz9a4nIeySU
+id: node.field_site_alert
+field_name: field_site_alert
+entity_type: node
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,10 @@
+uuid: dc09e77b-51ef-4d9c-a891-1d52736a0cc7
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: UX91gX1dRLu-cMnPrBvfn3aEKdMCoda41WYZNfgwYWs
+id: provus_stat_item
+label: 'Stat Item'
+revision: 0
+description: ''

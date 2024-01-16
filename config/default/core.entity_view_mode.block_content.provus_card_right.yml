@@ -1,0 +1,12 @@
+uuid: ec337423-d6c8-4e24-9539-ec660767a84d
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+_core:
+  default_config_hash: xJW-KpUn4zOIQdRSiYUinORtEsjAWylJEsYy89yQikg
+id: block_content.provus_card_right
+label: 'Card Image Right'
+targetEntityType: block_content
+cache: true

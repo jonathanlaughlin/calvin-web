@@ -1,0 +1,10 @@
+uuid: 679c37f4-58d6-4330-b93b-2da705b46089
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: I6QslJrnaSjT6Wg4T1KRmtebhDJribTPkBE2bb9hS58
+id: mobile
+label: Mobile
+base_class: col
+weight: -8

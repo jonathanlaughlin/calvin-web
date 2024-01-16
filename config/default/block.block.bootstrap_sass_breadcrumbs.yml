@@ -1,0 +1,22 @@
+uuid: 86b21bfc-9d2c-49c8-933d-0e3f5f4428bb
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - bootstrap_sass
+_core:
+  default_config_hash: _zhFK3PdElIJleDFgeDSKUjQlEgqgl5liOG4AD1q318
+id: bootstrap_sass_breadcrumbs
+theme: bootstrap_sass
+region: breadcrumb
+weight: 0
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility: {  }

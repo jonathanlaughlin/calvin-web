@@ -1,0 +1,16 @@
+uuid: a90e774b-f53f-42f5-bde8-c254e8b778e0
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.content_writer
+  module:
+    - user
+_core:
+  default_config_hash: 03ilIjCsbl8WrZC_xIC3x9_Ix2vSgtiGqU3XZvbpu9k
+id: user_add_role_action.content_writer
+label: 'Add the Content Writer role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: content_writer

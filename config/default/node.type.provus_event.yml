@@ -1,0 +1,19 @@
+uuid: aed256f4-cccd-4aeb-bb3e-943ea9b4e002
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+_core:
+  default_config_hash: udUa4FaFbtLTGi6uYKOZf8o67RGCyB1eIGQhBaEmkEk
+name: Event
+type: provus_event
+description: ''
+help: ''
+new_revision: true
+preview_mode: 1
+display_submitted: false

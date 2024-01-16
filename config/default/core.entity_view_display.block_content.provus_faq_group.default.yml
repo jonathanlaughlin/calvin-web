@@ -1,0 +1,44 @@
+uuid: fd2217be-b7d7-4648-9561-15cdad2f5346
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_faq_group
+    - field.field.block_content.provus_faq_group.field_provus_body
+    - field.field.block_content.provus_faq_group.field_provus_items
+    - field.field.block_content.provus_faq_group.field_provus_title
+  module:
+    - text
+_core:
+  default_config_hash: Yifprbm1QS080xXHttKMEXGCLNRHP6OZ8eH-qDrBnYE
+id: block_content.provus_faq_group.default
+targetEntityType: block_content
+bundle: provus_faq_group
+mode: default
+content:
+  field_provus_body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_provus_items:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: true
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_provus_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  search_api_excerpt: true

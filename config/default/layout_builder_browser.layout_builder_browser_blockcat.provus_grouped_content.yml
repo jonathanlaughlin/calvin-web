@@ -1,0 +1,9 @@
+uuid: 308a787a-7907-4ab1-aae5-77896a0cae7f
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 0qqwBBHSXxwNX-kjcYsT-6W2zM6b7glB01kddxI9P64
+id: provus_grouped_content
+label: 'Grouped Content'
+weight: -8

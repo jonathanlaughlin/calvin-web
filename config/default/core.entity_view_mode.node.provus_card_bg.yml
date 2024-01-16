@@ -1,0 +1,12 @@
+uuid: c51ba287-1526-4d4d-9abc-9c1e0ab666df
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: uWiqGFHMzqHS8_1MpR3Se4qqDlWiQqY0_y3ZKCDUJE4
+id: node.provus_card_bg
+label: 'Card Image Background'
+targetEntityType: node
+cache: true

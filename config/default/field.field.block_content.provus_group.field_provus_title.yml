@@ -1,0 +1,21 @@
+uuid: 37d229b5-19f3-4363-b268-e0aa43142121
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_group
+    - field.storage.block_content.field_provus_title
+_core:
+  default_config_hash: sE8S3AYFE_Mat0HKHipHspRrYuWL5GkYm_pm2g3aFJM
+id: block_content.provus_group.field_provus_title
+field_name: field_provus_title
+entity_type: block_content
+bundle: provus_group
+label: Title
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,26 @@
+uuid: 20ada3af-4015-4442-8627-7e4cb911f86c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.provus_event
+  module:
+    - text
+_core:
+  default_config_hash: CL6rMZwcJFs62m3uxUScexaZY5uYqM9kehovpbXe5CE
+id: node.provus_event.body
+field_name: body
+entity_type: node
+bundle: provus_event
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

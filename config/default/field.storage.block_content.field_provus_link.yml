@@ -1,0 +1,21 @@
+uuid: d6caa03a-8ca9-4907-a477-a2576a2d0ff5
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+    - link
+_core:
+  default_config_hash: fQf9oAA2DotVf9yAfNPB2ybXH0dZJgQuS3NcPQ7KgnM
+id: block_content.field_provus_link
+field_name: field_provus_link
+entity_type: block_content
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

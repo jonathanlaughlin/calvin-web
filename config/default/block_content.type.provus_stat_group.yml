@@ -1,0 +1,10 @@
+uuid: 6d9fa232-e284-489d-8194-1a23b2f9347a
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: cNz8UVWydvESkqZxAkOEswS-xBmth1wxAYHvOW9HXGI
+id: provus_stat_group
+label: 'Stat Group'
+revision: 0
+description: ''
