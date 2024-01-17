@@ -55,6 +55,10 @@
 /web/web.config
 /web/themes/contrib
 /web/modules/contrib
+/web/libraries
+/web/.gitignore
+/web/sites/.gitignore
+/web/sites/default/.gitignore
 
 # Ignore vendor dependencies and scripts
 /vendor
