@@ -1,0 +1,31 @@
+uuid: 830c88e2-a8a6-461a-9230-68b454257af9
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_large_banner
+    - field.storage.block_content.field_provus_media_image
+    - media.type.image
+_core:
+  default_config_hash: hrV0jLwrPkFWPeXg2FdnoHuztVJqCc8PRq1-xqW7EdU
+id: block_content.provus_large_banner.field_provus_media_image
+field_name: field_provus_media_image
+entity_type: block_content
+bundle: provus_large_banner
+label: 'Media Image'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

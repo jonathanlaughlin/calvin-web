@@ -1,0 +1,13 @@
+uuid: 68e49a59-9482-4e7d-9788-77dc7d060f04
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: PTKJN9y9-je85A3-6CGQBegpip8p7VK8TNE4ki2MrKs
+id: provus_tabs
+block_id: 'inline_block:provus_tabs'
+category: provus_grouped_content
+label: Tabs
+weight: -97
+image_path: /themes/custom/provus_bootstrap/images/components/tabs.svg
+image_alt: ''

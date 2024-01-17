@@ -1,0 +1,19 @@
+uuid: 45c323a6-fdc0-4aa3-b77a-9c91d47149d9
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+_core:
+  default_config_hash: ODMlLuy8J6jT7k5pBs0Hph2krdNPcP7vciJ7AP9L4d0
+name: 'Bootstrap Site Alert'
+type: bootstrap_site_alert
+description: 'Used to create site alerts via Bootstrap.'
+help: ''
+new_revision: true
+preview_mode: 1
+display_submitted: true

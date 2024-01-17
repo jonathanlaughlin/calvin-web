@@ -1,0 +1,10 @@
+uuid: e3e5fa81-2583-466a-9b6b-ee7bbd6354e7
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: DalZ4NfLiqW6ZV26B8jICNN5FcYydW5BfqR4rSBLUSE
+id: provus_event_date
+label: 'Event date'
+locked: false
+pattern: 'F d, Y'

@@ -1,0 +1,9 @@
+uuid: e362e9f0-a305-428b-b67d-fd08e6119984
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: Pap_xur-Wcy7R5226PJ_-7UxDh2Nvgl2jtC1XYqBNrc
+id: provus_system_blocks
+label: 'System Blocks'
+weight: -6

@@ -1,0 +1,10 @@
+uuid: a00f7885-bfb4-45d2-9c84-70780ae0891c
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: '-fjFzTKSv_iy77tCvhmxgpQ9dL5PH0s3kergUNu-H24'
+id: provus_accordion
+label: Accordion
+revision: 0
+description: ''

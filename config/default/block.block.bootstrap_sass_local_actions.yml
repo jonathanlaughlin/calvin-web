@@ -1,0 +1,20 @@
+uuid: dd930825-65cf-44d2-8f22-bb28fa7e7838
+langcode: en
+status: true
+dependencies:
+  theme:
+    - bootstrap_sass
+_core:
+  default_config_hash: 4BnmbpAsN501Pi99pFJ6K8K4vesX7fH9qoALYnLkoL8
+id: bootstrap_sass_local_actions
+theme: bootstrap_sass
+region: top_header
+weight: -20
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

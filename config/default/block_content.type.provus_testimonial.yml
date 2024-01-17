@@ -1,0 +1,10 @@
+uuid: 3989e207-e4c7-4674-bd2d-dd5ccd494b65
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: H84aD0lkWJCW11_MB1rP1bbPwK3rvwzJHyt6Ts_naMY
+id: provus_testimonial
+label: Testimonial
+revision: 0
+description: ''

@@ -1,0 +1,22 @@
+uuid: eac9425e-8cff-4fca-8798-0a474d88020b
+langcode: en
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - bootstrap_sass
+_core:
+  default_config_hash: o-xQ-1gun8LfDVNR8_KAV4xl0bSH-c0Kto6hQ6Ctclw
+id: bootstrap_sass_help
+theme: bootstrap_sass
+region: top_header
+weight: -30
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

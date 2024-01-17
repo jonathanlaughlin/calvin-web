@@ -1,0 +1,79 @@
+uuid: e5f0c132-9925-477b-8c49-24b5a1c2f740
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.provus_blog
+    - node.type.provus_event
+    - node.type.provus_faq_page
+    - node.type.provus_landing_page
+    - node.type.provus_news
+    - node.type.provus_person
+    - workflows.workflow.basic
+  module:
+    - content_moderation
+    - media
+    - node
+    - system
+    - toastify
+    - tour
+_core:
+  default_config_hash: uoYqOwVsCP7vBg9SzZL7G7Ztc49-ofXcyWFabZ_GwKA
+id: content_approver
+label: 'Content Approver'
+weight: 4
+is_admin: null
+permissions:
+  - 'access content overview'
+  - 'access tour'
+  - 'administer media'
+  - 'administer nodes'
+  - 'create provus_blog content'
+  - 'create provus_event content'
+  - 'create provus_faq_page content'
+  - 'create provus_landing_page content'
+  - 'create provus_news content'
+  - 'create provus_person content'
+  - 'delete all revisions'
+  - 'delete any provus_blog content'
+  - 'delete any provus_event content'
+  - 'delete any provus_faq_page content'
+  - 'delete any provus_landing_page content'
+  - 'delete any provus_news content'
+  - 'delete any provus_person content'
+  - 'delete provus_blog revisions'
+  - 'delete provus_event revisions'
+  - 'delete provus_faq_page revisions'
+  - 'delete provus_landing_page revisions'
+  - 'delete provus_news revisions'
+  - 'delete provus_person revisions'
+  - 'edit any provus_blog content'
+  - 'edit any provus_event content'
+  - 'edit any provus_faq_page content'
+  - 'edit any provus_landing_page content'
+  - 'edit any provus_news content'
+  - 'edit any provus_person content'
+  - 'revert all revisions'
+  - 'revert provus_blog revisions'
+  - 'revert provus_event revisions'
+  - 'revert provus_faq_page revisions'
+  - 'revert provus_landing_page revisions'
+  - 'revert provus_news revisions'
+  - 'revert provus_person revisions'
+  - 'show toastify messages'
+  - 'use basic transition create_new_draft'
+  - 'use basic transition publish'
+  - 'use basic transition send_to_draft'
+  - 'use basic transition send_to_needs_review'
+  - 'use basic transition unpublish'
+  - 'view all revisions'
+  - 'view any unpublished content'
+  - 'view latest version'
+  - 'view own unpublished content'
+  - 'view provus_blog revisions'
+  - 'view provus_event revisions'
+  - 'view provus_faq_page revisions'
+  - 'view provus_landing_page revisions'
+  - 'view provus_news revisions'
+  - 'view provus_person revisions'
+  - 'view the administration theme'

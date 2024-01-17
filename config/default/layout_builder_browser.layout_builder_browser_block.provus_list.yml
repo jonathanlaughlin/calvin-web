@@ -1,0 +1,13 @@
+uuid: 5b58329d-1e67-418c-96d3-1958308e45de
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: gwxdY8qCemx_CVLfsTdqzHSZT7FVcMb--zK1VdH_Yf0
+id: provus_list
+block_id: 'inline_block:provus_list'
+category: provus_grouped_content
+label: List
+weight: -100
+image_path: /themes/custom/provus_bootstrap/images/components/list.svg
+image_alt: ''

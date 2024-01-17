@@ -1,0 +1,13 @@
+uuid: 16043e05-d0fd-4305-8b6a-e730112d61e4
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: m7YYDz_32AtjMvBVjsZ_y8TuAd2ajchv--6L0uq3k54
+id: provus_divider_line
+block_id: 'inline_block:provus_divider_line'
+category: provus_simple_content
+label: 'Divider Line'
+weight: -60
+image_path: /themes/custom/provus_bootstrap/images/components/divider.svg
+image_alt: ''

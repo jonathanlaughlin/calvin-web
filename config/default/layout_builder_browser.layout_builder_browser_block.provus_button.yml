@@ -1,0 +1,13 @@
+uuid: 09e3861c-c435-4dae-93dc-d35ed197fb85
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: A2RoT7NcTclTTZCpKrK2wfPhmQLxloYcDHNqc017ud4
+id: provus_button
+block_id: 'inline_block:provus_button'
+category: provus_simple_content
+label: Button
+weight: -90
+image_path: /themes/custom/provus_bootstrap/images/components/button.svg
+image_alt: ''

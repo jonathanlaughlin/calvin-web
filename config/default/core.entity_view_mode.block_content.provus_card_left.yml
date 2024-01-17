@@ -1,0 +1,12 @@
+uuid: 08810b21-1a69-4a0c-b1f1-d85545f575d9
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+_core:
+  default_config_hash: 8KQ4hQZRIOmw3pgrMkIbqNGmG3uXpBXEh5lUBIdnSpM
+id: block_content.provus_card_left
+label: 'Card Image Left'
+targetEntityType: block_content
+cache: true

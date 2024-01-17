@@ -1,0 +1,20 @@
+uuid: 593ba3a7-c9ce-4648-b7b1-63462405d452
+langcode: en
+status: true
+dependencies:
+  theme:
+    - provus_bootstrap
+_core:
+  default_config_hash: 4BnmbpAsN501Pi99pFJ6K8K4vesX7fH9qoALYnLkoL8
+id: provus_bootstrap_local_actions
+theme: provus_bootstrap
+region: title
+weight: -20
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

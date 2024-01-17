@@ -1,0 +1,22 @@
+uuid: 49e19767-02d6-4b12-9fd9-1ccb0c6eb6a2
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - taxonomy
+_core:
+  default_config_hash: AuantnzGjqYwL8q1kK6wzPs2wag8kWTtYSFMH_Sd8aw
+id: node.field_provus_tags
+field_name: field_provus_tags
+entity_type: node
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,13 @@
+uuid: d6c9effb-5c2f-4448-8cef-98b164da5bb8
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: zp8vqfakgJTbwqwx3SuwsgtBxgcbY2Wg7-LjdCUbgOw
+id: provus_heading
+block_id: 'inline_block:provus_heading'
+category: provus_simple_content
+label: Heading
+weight: -100
+image_path: /themes/custom/provus_bootstrap/images/components/heading.svg
+image_alt: ''

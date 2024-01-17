@@ -1,0 +1,10 @@
+uuid: 2171fec7-c320-491d-a462-294147d68d0f
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: mD8HwjKG8VeIajO6M3foW9uqouJqSDNRAfXpZ-Losqo
+id: provus_button
+label: Button
+revision: 0
+description: ''

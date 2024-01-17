@@ -1,0 +1,25 @@
+uuid: 5af0b8f6-9f7e-4669-ac58-7c09aedf0e1c
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - bootstrap_sass
+_core:
+  default_config_hash: uA4nZ8po-kdeWP3ZAIOKgjFH77y9byCPz4Hf4L1hbf0
+id: bootstrap_sass_sitebranding
+theme: bootstrap_sass
+region: footer_first
+weight: 0
+provider: null
+plugin: system_branding_block
+settings:
+  id: system_branding_block
+  label: 'Site branding'
+  label_display: '0'
+  provider: system
+  use_site_logo: true
+  use_site_name: false
+  use_site_slogan: false
+visibility: {  }

@@ -1,0 +1,10 @@
+uuid: 4d758faf-acef-4aec-b350-40127f69f68a
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: Iy9hkImv4hUqiq3fIdws0i1_93p52d0fWkbjxVoTtwE
+id: provus_tab_item
+label: 'Tab Item'
+revision: 0
+description: ''

@@ -1,0 +1,10 @@
+uuid: 69ec8255-4a35-4cd1-929d-addc6923572f
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: WZo0zIo4rcT3GUJOSQ93u3-K4fVr9TIx-4qoFV98x5k
+name: Tags
+vid: provus_tags
+description: ''
+weight: 0

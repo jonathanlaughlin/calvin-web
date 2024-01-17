@@ -1,0 +1,10 @@
+uuid: 514bf0f2-21b0-4725-a2c6-4e9ec3644e3e
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: tEzVdQfi-C9z2Y7c0LcjRgTrALjXZPZDOKi1-RP-Zpk
+id: provus_faq_item
+label: 'FAQ Item'
+revision: 0
+description: ''

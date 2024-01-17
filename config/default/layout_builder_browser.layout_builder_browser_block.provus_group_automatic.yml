@@ -1,0 +1,13 @@
+uuid: 65c11b8c-bb17-4bb5-aeda-d2ceab201641
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: b4cM_mmS1X3-l6nwgnESo7G0rQV6CKGo-bTNwkScWoI
+id: provus_group_automatic
+block_id: 'inline_block:provus_group_automatic'
+category: provus_grouped_content
+label: 'Group - Automatic'
+weight: -80
+image_path: /themes/custom/provus_bootstrap/images/components/group-auto.svg
+image_alt: ''

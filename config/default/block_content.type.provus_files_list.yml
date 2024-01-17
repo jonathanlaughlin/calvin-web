@@ -1,0 +1,10 @@
+uuid: df496845-c655-40c9-ac4d-edd1732f8d36
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: '-E9Hq7cmGXRAIYgBc25tFijkL9oLb6FCfV6sXhM06CA'
+id: provus_files_list
+label: 'Files List'
+revision: 0
+description: ''

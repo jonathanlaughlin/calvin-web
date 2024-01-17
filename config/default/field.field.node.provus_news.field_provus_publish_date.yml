@@ -1,0 +1,23 @@
+uuid: a886c5b0-906f-4bff-a6e4-a2c67b738083
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_provus_publish_date
+    - node.type.provus_news
+  module:
+    - datetime
+_core:
+  default_config_hash: z367OvjFgZKJigOx5tp10VoeeTJtvGH0zE5rU5jeMsw
+id: node.provus_news.field_provus_publish_date
+field_name: field_provus_publish_date
+entity_type: node
+bundle: provus_news
+label: 'Publish Date'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

@@ -42,13 +42,6 @@ sleep 120
   check_error "$?"
 
   echo "========================================="
-  echo "...Exporting config"
-  echo "========================================="
-  $TERMINUS_BIN drush -n $PANTHEON_SITE_ID.$1 cex -y
-  # if it fails - report the fail and
-  check_error "$?"
-
-  echo "========================================="
   echo "...Importing config"
   echo "========================================="
   $TERMINUS_BIN drush -n $PANTHEON_SITE_ID.$1 cim -y

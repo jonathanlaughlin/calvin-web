@@ -1,0 +1,22 @@
+uuid: 12264f95-75a2-4025-9ea2-8ae78800da14
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - bootstrap_sass
+_core:
+  default_config_hash: CGi9uPZHGTfIsvQiDoMZLMao_HYrAsqB6JaEa9C1TWM
+id: bootstrap_sass_content
+theme: bootstrap_sass
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

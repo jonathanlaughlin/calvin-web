@@ -1,0 +1,10 @@
+uuid: 7ddf11b3-3527-40c2-9c8f-92310143f72d
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: SJ_vzQdZaX2JA46nWscrBOhiHBb6dRfoWpRQUAuwwGw
+id: provus_cta
+label: CTA
+revision: 0
+description: ''

@@ -1,0 +1,22 @@
+uuid: d557c7fb-efb1-4ffe-9da1-d9e9e403bc34
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+    - node
+_core:
+  default_config_hash: rIjzqLmupeklOBePLC6OA7tS8UB4TWqTax_s4vcQiu0
+id: node.field_provus_faq_groups
+field_name: field_provus_faq_groups
+entity_type: node
+type: entity_reference
+settings:
+  target_type: block_content
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

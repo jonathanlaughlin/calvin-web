@@ -1,0 +1,23 @@
+uuid: 838ea803-475b-4f80-b2ea-30e8650d7fab
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_metatag
+    - node.type.provus_person
+  module:
+    - metatag
+_core:
+  default_config_hash: OSRfPNuwFIdx3lf96bNWCiJJOXSn1lKH7lZYLgaZzW8
+id: node.provus_person.field_metatag
+field_name: field_metatag
+entity_type: node
+bundle: provus_person
+label: Metatag
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

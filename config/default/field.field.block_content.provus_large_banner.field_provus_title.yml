@@ -1,0 +1,21 @@
+uuid: 4856f01b-e3da-4778-9412-2b32a88f465a
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_large_banner
+    - field.storage.block_content.field_provus_title
+_core:
+  default_config_hash: AM-qKntWCsgzCYcd7yMIOYUB9P-_SmRqPfQkLb0bX0c
+id: block_content.provus_large_banner.field_provus_title
+field_name: field_provus_title
+entity_type: block_content
+bundle: provus_large_banner
+label: Title
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

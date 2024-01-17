@@ -1,0 +1,22 @@
+uuid: ca071f9e-00ea-4f64-afed-3a819b9105e5
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - provus_bootstrap
+_core:
+  default_config_hash: w-T6UcXfvueyhmyTSzkKVnYwsyOdJYABI5mnHvGg8RM
+id: provus_bootstrap_messages
+theme: provus_bootstrap
+region: highlighted
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {  }

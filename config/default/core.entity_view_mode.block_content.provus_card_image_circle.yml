@@ -1,0 +1,12 @@
+uuid: a879b5c6-0c57-40ce-bbcc-ddec1be80af9
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+_core:
+  default_config_hash: 1ouEqP9Qi6TbZNFLk4q1qnsAWAVVaBNaclWhLUI8CkY
+id: block_content.provus_card_image_circle
+label: 'Card Image Circle'
+targetEntityType: block_content
+cache: true

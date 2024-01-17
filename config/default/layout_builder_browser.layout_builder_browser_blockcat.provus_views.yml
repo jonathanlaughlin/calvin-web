@@ -1,0 +1,9 @@
+uuid: cb0ba7de-4e4a-430b-843c-e2479501e209
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: uEti1u63diDpsmDpDM7oi-cqY2PDV7BaMKC7eDD572o
+id: provus_views
+label: 'Views (Pre-configured Lists)'
+weight: -7

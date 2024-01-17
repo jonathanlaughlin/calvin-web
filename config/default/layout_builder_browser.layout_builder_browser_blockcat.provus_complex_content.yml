@@ -1,0 +1,9 @@
+uuid: 2dbcd58a-4317-406d-8218-7f094d7dbbf2
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: z12DEQtS-V8TzklJWbMVeMVWPNLX5M5bGALeVCRPA2E
+id: provus_complex_content
+label: 'Complex Content'
+weight: -9

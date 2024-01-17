@@ -1,0 +1,21 @@
+uuid: 73766249-e54f-418b-82dc-572a6ae29b6b
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+_core:
+  default_config_hash: RWsMNXIKQfwgqJQVlP1jPtwqOsPNYWmO7M_1b_MZp-c
+id: block_content.field_provus_description
+field_name: field_provus_description
+entity_type: block_content
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

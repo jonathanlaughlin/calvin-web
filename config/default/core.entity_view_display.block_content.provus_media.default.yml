@@ -1,0 +1,24 @@
+uuid: c7d0c2bc-f475-463f-9185-a58174861d28
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_media
+    - field.field.block_content.provus_media.field_provus_media
+_core:
+  default_config_hash: VuxidtgQ4xyWVCXua5op0B3RcZpCijfvv4_ANTxIqaU
+id: block_content.provus_media.default
+targetEntityType: block_content
+bundle: provus_media
+mode: default
+content:
+  field_provus_media:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

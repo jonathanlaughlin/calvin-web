@@ -1,0 +1,10 @@
+uuid: 491e292a-d270-4855-83a8-4f7031d2d742
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: swr1liNwCb_k8hcr8V4nnTiqNZ73HgBMUoUcGcuDl5U
+id: provus_divider_line
+label: 'Divider Line'
+revision: 0
+description: ''

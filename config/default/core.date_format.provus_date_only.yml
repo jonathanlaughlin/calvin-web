@@ -1,0 +1,10 @@
+uuid: 33015e5e-bbb4-45c2-a3c8-6248a3baaaca
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: Kv1qQjYlQChVfsCo9gR2XMMkKbGozAXnSQfRK0Kv7N4
+id: provus_date_only
+label: 'Date only'
+locked: false
+pattern: d

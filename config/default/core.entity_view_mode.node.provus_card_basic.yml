@@ -1,0 +1,12 @@
+uuid: 9a906d5c-c603-4448-be2b-3aa21796b740
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: Iks7EvGFurWBxPMauFiL6KE_OBnsoqukPmPj0QQ5lf8
+id: node.provus_card_basic
+label: 'Card Basic'
+targetEntityType: node
+cache: true

@@ -1,0 +1,17 @@
+uuid: eb4d4b74-2beb-4f6b-8da5-9826c6dc970b
+langcode: en
+status: true
+dependencies:
+  module:
+    - search_api_db
+_core:
+  default_config_hash: D51TVfk978eRFpS3_Z1LccJJKxNOqLhagLzRkK0SIEg
+id: search_server
+name: 'Search server'
+description: ''
+backend: search_api_db
+backend_config:
+  database: 'default:default'
+  min_chars: 1
+  matching: partial
+  phrase: bigram

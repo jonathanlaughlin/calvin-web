@@ -1,0 +1,13 @@
+uuid: 27bb9e02-d57a-42e1-b681-85fe1d7ef272
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: caXaUi7fasQmVaBybbVgiskLKRz3kD-5bH2yY5ZsXg0
+id: provus_all_events_list
+block_id: 'views_block:provus_events-block_events_list'
+category: provus_views
+label: 'All Events List'
+weight: 30
+image_path: ''
+image_alt: ''

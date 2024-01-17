@@ -1,0 +1,10 @@
+uuid: 4d69461c-cb29-465b-93bc-9fdedaf2faf0
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: Ze0qc-Is_tE20ROGw1Wc5V7UPg7LmXxr9yCy0gC_m7M
+id: provus_short_banner
+label: 'Short Banner'
+revision: 0
+description: ''

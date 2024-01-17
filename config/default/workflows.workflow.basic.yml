@@ -1,0 +1,88 @@
+uuid: 2f02cdfc-1e7c-4f5e-b534-f74e9597f4f9
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.provus_blog
+    - node.type.provus_event
+    - node.type.provus_faq_page
+    - node.type.provus_landing_page
+    - node.type.provus_news
+    - node.type.provus_person
+  module:
+    - content_moderation
+_core:
+  default_config_hash: beJODcekNRGO5qicwsSPffaEG5YkIw1cW0XTZy1RAp0
+id: basic
+label: Basic
+type: content_moderation
+type_settings:
+  states:
+    draft:
+      label: Draft
+      weight: -2
+      published: false
+      default_revision: false
+    needs_review:
+      label: 'Needs Review'
+      weight: -1
+      published: false
+      default_revision: false
+    published:
+      label: Published
+      weight: 0
+      published: true
+      default_revision: true
+    unpublished:
+      label: Unpublished
+      weight: 1
+      published: false
+      default_revision: false
+  transitions:
+    create_new_draft:
+      label: 'Create New Draft'
+      from:
+        - draft
+      to: draft
+      weight: -3
+    publish:
+      label: Publish
+      from:
+        - draft
+        - needs_review
+        - published
+        - unpublished
+      to: published
+      weight: 0
+    send_to_draft:
+      label: 'Send to Draft'
+      from:
+        - needs_review
+        - published
+        - unpublished
+      to: draft
+      weight: -2
+    send_to_needs_review:
+      label: 'Send to Needs Review'
+      from:
+        - draft
+        - needs_review
+        - published
+        - unpublished
+      to: needs_review
+      weight: -1
+    unpublish:
+      label: Unpublish
+      from:
+        - published
+      to: unpublished
+      weight: 1
+  entity_types:
+    node:
+      - provus_blog
+      - provus_event
+      - provus_faq_page
+      - provus_landing_page
+      - provus_news
+      - provus_person
+  default_moderation_state: draft

@@ -1,0 +1,22 @@
+uuid: 4212bb3b-d9aa-4007-8509-4f83bcd4a347
+langcode: en
+status: true
+dependencies:
+  theme:
+    - bootstrap_sass
+_core:
+  default_config_hash: TKdZS4_y06LlXjgMka1X_OvFrdSAG8gtxDJThkxOLl0
+id: bootstrap_sass_local_tasks
+theme: bootstrap_sass
+region: top_header
+weight: -40
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }
