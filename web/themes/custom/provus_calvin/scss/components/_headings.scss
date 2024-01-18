@@ -5,7 +5,7 @@
 
 $color-heading: $text-primary;
 
-@mixin heading-xl($font-family: $font-heading, $font-size: $h1-font-size, $line-height: 5.5rem, $color: $color-heading, $color-link: inherit, $color-link-hover: inherit, $font-weight: 600, $margin: 0) {
+@mixin heading-xl($font-family: $font-heading, $font-size: $h1-font-size, $line-height: 3.75rem, $color: $color-heading, $color-link: inherit, $color-link-hover: inherit, $font-weight: 400, $margin: 0) {
   color: $color;
   font-family: $font-family;
   font-weight: $font-weight;
@@ -25,7 +25,7 @@ $color-heading: $text-primary;
   }
 }
 
-@mixin heading-large($font-family: $font-heading, $font-size: $h2-font-size, $line-height: 2.75rem, $color: $color-heading, $color-link: inherit, $color-link-hover: inherit, $font-weight: 500, $margin: 0) {
+@mixin heading-large($font-family: $font-heading, $font-size: $h2-font-size, $line-height: 2.875rem, $color: $color-heading, $color-link: inherit, $color-link-hover: inherit, $font-weight: 400, $margin: 0) {
   color: $color;
   font-family: $font-family;
   font-weight: $font-weight;
@@ -44,7 +44,7 @@ $color-heading: $text-primary;
   }
 }
 
-@mixin heading-medium($font-family: $font-heading, $font-size: $h3-font-size, $line-height: 2rem, $color: $color-heading, $color-link: inherit, $color-link-hover: inherit, $font-weight: 600, $margin: 0) {
+@mixin heading-medium($font-family: $font-heading, $font-size: $h3-font-size, $line-height: 2.375rem, $color: $color-heading, $color-link: inherit, $color-link-hover: inherit, $font-weight: 400, $margin: 0) {
   color: $color;
   font-family: $font-family;
   font-weight: $font-weight;
@@ -63,7 +63,7 @@ $color-heading: $text-primary;
   }
 }
 
-@mixin heading-small($font-family: $font-heading, $font-size: $h4-font-size, $line-height: 1.75rem, $color: $color-heading, $color-link: inherit, $color-link-hover: inherit, $font-weight: 500, $margin: 0) {
+@mixin heading-small($font-family: $font-heading-secondary, $font-size: $h4-font-size, $line-height: 1.938rem, $color: $color-heading, $color-link: inherit, $color-link-hover: inherit, $font-weight: 400, $margin: 0) {
   color: $color;
   font-family: $font-family;
   font-weight: $font-weight;
@@ -82,7 +82,27 @@ $color-heading: $text-primary;
   }
 }
 
-@mixin heading-xs($font-family: $font-heading, $font-size: $font-size-base, $line-height: 1.5rem, $color: $color-heading, $color-link: inherit, $color-link-hover: inherit, $font-weight: 600, $margin: 0) {
+@mixin heading-xs($font-family: $font-heading-secondary, $font-size: $h5-font-size, $line-height: 1.688rem, $color: $color-heading, $color-link: inherit, $color-link-hover: inherit, $font-weight: 600, $margin: 0) {
+  color: $color;
+  font-family: $font-family;
+  font-weight: $font-weight;
+  font-style: normal;
+  font-size: $font-size;
+  line-height: $line-height;
+  margin: $margin;
+  margin-bottom: $font-size;
+  width: auto;
+
+  &__link {
+    color: $color-link;
+
+    &:hover {
+      color: $color-link-hover;
+    }
+  }
+}
+
+@mixin heading-xxs($font-family: $font-heading-secondary, $font-size: $h6-font-size, $line-height: 1.625rem, $color: $color-heading, $color-link: inherit, $color-link-hover: inherit, $font-weight: 500, $margin: 0) {
   color: $color;
   font-family: $font-family;
   font-weight: $font-weight;
@@ -125,10 +145,13 @@ h4,
 }
 
 h5,
-h6,
-.h5,
-.h6 {
+.h5 {
   @include heading-xs;
+}
+
+h6,
+.h6 {
+  @include heading-xxs;
 }
 
 
