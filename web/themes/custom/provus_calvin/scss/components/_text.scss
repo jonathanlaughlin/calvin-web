@@ -1,17 +1,42 @@
 // Blockquote
 blockquote,
 .blockquote {
+  font-family: $font-body;
   font-style: normal;
-  border-left: solid 6px $color-border-color;
-  margin: 0;
-  padding-left: 25px;
-  padding-right: 25px;
+  margin: 0 0 rem-calc(22) 0;
   color: $text-primary;
-  font-size: 2rem;
-  font-weight: 300;
-  letter-spacing: 0.7px;
-  line-height: 3.25rem;
-  text-shadow: 0 0 20px 0 $white;
+  font-size: rem-calc(24);
+  font-weight: 400;
+  line-height: rem-calc(35);
+}
+
+main ul {
+  list-style: none;
+  padding-left: 0;
+
+  li {
+    position: relative;
+    padding-left: rem-calc(32);
+
+    &:before {
+      content: '';
+      position: absolute;
+      top: rem-calc(16);
+      left: rem-calc(16);
+      width: rem-calc(2);
+      height: rem-calc(2);
+      background-color: $black;
+    }
+  }
+}
+
+li {
+  font-family: $font-body-secondary;
+  font-size: rem-calc(16);
+  font-style: normal;
+  font-weight: 400;
+  color: $gray;
+  line-height: rem-calc(38);
 }
 
 // Muted colors
@@ -40,4 +65,17 @@ blockquote,
       text-decoration: underline;
     }
   }
+}
+
+span,
+p {
+  font-family: $font-body-secondary;
+  font-size: rem-calc(14);
+  line-height: rem-calc(21);
+  color: $gray;
+}
+
+b,
+strong {
+  color: $black;
 }
