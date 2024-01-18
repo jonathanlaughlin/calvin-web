@@ -1,0 +1,22 @@
+uuid: 0c8c04bf-7d52-437c-8539-3b084d9743db
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - provus_calvin
+_core:
+  default_config_hash: w-T6UcXfvueyhmyTSzkKVnYwsyOdJYABI5mnHvGg8RM
+id: provus_calvin_messages
+theme: provus_calvin
+region: highlighted
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {  }

@@ -22,7 +22,7 @@
 /web/sites/*/cache
 
 # Ignore node modules in theme.
-/web/themes/custom/flwright_provus/node_modules
+/web/themes/custom/provus_calvin/node_modules
 
 # Ignore drupal core (if not versioning drupal sources)
 /web/vendor

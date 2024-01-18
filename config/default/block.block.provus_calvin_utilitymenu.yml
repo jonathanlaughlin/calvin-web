@@ -1,0 +1,33 @@
+uuid: b1f66bc5-77c9-4b38-92d2-9cadedd21221
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.utility-menu
+  module:
+    - menu_block
+  theme:
+    - provus_calvin
+_core:
+  default_config_hash: Zysi4oDyiwJfT9bPGqZHNVMGhdg69sDczPNbsIIlXao
+id: provus_calvin_utilitymenu
+theme: provus_calvin
+region: top_header
+weight: 0
+provider: null
+plugin: 'menu_block:utility-menu'
+settings:
+  id: 'menu_block:utility-menu'
+  label: 'Utility Menu'
+  label_display: '0'
+  provider: menu_block
+  follow: false
+  follow_parent: child
+  label_link: false
+  label_type: block
+  level: 1
+  depth: 0
+  expand_all_items: false
+  parent: 'utility-menu:'
+  suggestion: utility_menu
+visibility: {  }

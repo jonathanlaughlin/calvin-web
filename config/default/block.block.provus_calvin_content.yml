@@ -1,0 +1,22 @@
+uuid: 60739fce-94d6-44c0-9035-e72fee3f0cf1
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - provus_calvin
+_core:
+  default_config_hash: CGi9uPZHGTfIsvQiDoMZLMao_HYrAsqB6JaEa9C1TWM
+id: provus_calvin_content
+theme: provus_calvin
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

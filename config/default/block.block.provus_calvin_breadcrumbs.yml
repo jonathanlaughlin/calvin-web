@@ -1,0 +1,22 @@
+uuid: 2d033354-ccea-4fd0-8b45-2adc1ebb9261
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - provus_calvin
+_core:
+  default_config_hash: _zhFK3PdElIJleDFgeDSKUjQlEgqgl5liOG4AD1q318
+id: provus_calvin_breadcrumbs
+theme: provus_calvin
+region: breadcrumb
+weight: 0
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility: {  }
