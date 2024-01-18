@@ -1,0 +1,33 @@
+uuid: 4db9ca6e-6705-4fe7-aedf-c26f3adb1d6a
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.provus-footer-menu-1
+  module:
+    - menu_block
+  theme:
+    - provus_calvin
+_core:
+  default_config_hash: 00Zh3pgY4xk1qe8qZEKrA-KXd63eMcB-UlX_Y77f51I
+id: provus_calvin_footermenu1
+theme: provus_calvin
+region: footer_second
+weight: 0
+provider: null
+plugin: 'menu_block:provus-footer-menu-1'
+settings:
+  id: 'menu_block:provus-footer-menu-1'
+  label: About
+  label_display: visible
+  provider: menu_block
+  follow: false
+  follow_parent: child
+  label_link: false
+  label_type: block
+  level: 1
+  depth: 0
+  expand_all_items: false
+  parent: 'provus-footer-menu-1:'
+  suggestion: provus_footer_menu_1
+visibility: {  }

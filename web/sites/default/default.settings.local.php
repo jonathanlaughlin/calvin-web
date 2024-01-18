@@ -11,3 +11,4 @@ $databases['default']['default'] = array (
   'namespace' => 'Drupal\\Core\\Database\\Driver\\mysql',
   'driver' => 'mysql',
 );
+$settings['hash_salt'] = "rnC1gfj0lQPX2BbMJ4VpJuFwD8KyEFK0wN7dKHcXC_8Vh6c6VRpFsROAx7pn8qfsEJc77vyfyQ";

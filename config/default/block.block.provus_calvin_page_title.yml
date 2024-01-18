@@ -1,0 +1,20 @@
+uuid: 1f1f61cd-9d68-4be6-bfea-ebe4aaef7122
+langcode: en
+status: true
+dependencies:
+  theme:
+    - provus_calvin
+_core:
+  default_config_hash: XhRkxKHygqWTty7Yda25txG98URm9w7CZLH7THvIi6I
+id: provus_calvin_page_title
+theme: provus_calvin
+region: title
+weight: -50
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

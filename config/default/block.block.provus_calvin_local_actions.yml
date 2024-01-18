@@ -1,0 +1,20 @@
+uuid: 55ce663d-6ce6-4b9e-8311-08c3f32c6d30
+langcode: en
+status: true
+dependencies:
+  theme:
+    - provus_calvin
+_core:
+  default_config_hash: 4BnmbpAsN501Pi99pFJ6K8K4vesX7fH9qoALYnLkoL8
+id: provus_calvin_local_actions
+theme: provus_calvin
+region: title
+weight: -20
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

@@ -116,4 +116,5 @@ theme:
   gin: 0
   bootstrap_sass: 0
   provus_bootstrap: 0
+  provus_calvin: 0
 profile: provus
