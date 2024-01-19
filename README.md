@@ -1,38 +1,23 @@
-# Composer-enabled Drupal template
-
-This is Pantheon's recommended starting point for forking new [Drupal](https://www.drupal.org/) upstreams
-that work with the Platform's Integrated Composer build process. It is also the
-Platform's standard Drupal 9 upstream.
-
-Unlike with earlier Pantheon upstreams, files such as Drupal Core that you are
-unlikely to adjust while building sites are not in the main branch of the
-repository. Instead, they are referenced as dependencies that are installed by
-Composer.
-
-For more information and detailed installation guides, please visit the
-Integrated Composer Pantheon documentation: https://pantheon.io/docs/integrated-composer
-
-## Contributing
-
-Contributions are welcome in the form of GitHub pull requests. However, the
-`pantheon-upstreams/drupal-composer-managed` repository is a mirror that does not
-directly accept pull requests.
-
-Instead, to propose a change, please fork [pantheon-systems/drupal-composer-managed](https://github.com/pantheon-systems/drupal-composer-managed)
-and submit a PR to that repository.
-
 ## Developer Setup
 1. [Install Docksal](https://docs.docksal.io/getting-started/setup/)
 2. Run
     ```
+    fin init
     fin start
+    fin composer install
     ```
+3. Go to browser and run : http://calvin-web.docksal.site/
+4. Follow default Provus install process
+5. Let the DB and other configurations be default
+6. Click on 'Enable all Provus extensions' and ignore 'Install demo content'
 
 ## Commands
 * Drush
    Use the command
     ```
     fin drush [command]
+    ex: fin drush uli
+    ex: fin drush cim
     ```
 
 ## Front-End Setup
