@@ -1,0 +1,18 @@
+provus_calvin.mobile:
+  label: mobile
+  mediaQuery: '(min-width: 375px)'
+  weight: 0
+  multipliers:
+    - 1x
+provus_calvin.tablet:
+  label: tablet
+  mediaQuery: '(min-width: 768px)'
+  weight: 1
+  multipliers:
+    - 1x
+provus_calvin.desktop:
+  label: desktop
+  mediaQuery: '(min-width: 1024px)'
+  weight: 2
+  multipliers:
+    - 1x
