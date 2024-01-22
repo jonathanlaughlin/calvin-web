@@ -1,0 +1,29 @@
+uuid: 4bb29bc7-92db-46ca-8aa3-dadb59b95019
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_large_banner
+    - field.storage.block_content.field_program
+    - taxonomy.vocabulary.program
+id: block_content.provus_large_banner.field_program
+field_name: field_program
+entity_type: block_content
+bundle: provus_large_banner
+label: Program
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      program: program
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

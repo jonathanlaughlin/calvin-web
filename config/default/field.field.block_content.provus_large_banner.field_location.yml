@@ -1,0 +1,29 @@
+uuid: 5f3d7e80-74f6-4168-931a-dfce46ad5f95
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_large_banner
+    - field.storage.block_content.field_location
+    - taxonomy.vocabulary.location
+id: block_content.provus_large_banner.field_location
+field_name: field_location
+entity_type: block_content
+bundle: provus_large_banner
+label: Location
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      location: location
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

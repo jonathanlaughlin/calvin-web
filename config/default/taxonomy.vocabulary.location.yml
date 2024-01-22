@@ -1,0 +1,8 @@
+uuid: 68ce7492-5a1d-43e8-938e-b5fcb483c9de
+langcode: en
+status: true
+dependencies: {  }
+name: Location
+vid: location
+description: ''
+weight: 0

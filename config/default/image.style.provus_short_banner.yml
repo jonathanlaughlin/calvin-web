@@ -1,0 +1,17 @@
+uuid: 9b21ad41-861f-4ba0-bb88-150ca13051d5
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: provus_short_banner
+label: 'Short Banner'
+effects:
+  d60a1142-6671-41a6-8a8f-a3e9fa21a8d0:
+    uuid: d60a1142-6671-41a6-8a8f-a3e9fa21a8d0
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 1440
+      height: 535
+      crop_type: focal_point
