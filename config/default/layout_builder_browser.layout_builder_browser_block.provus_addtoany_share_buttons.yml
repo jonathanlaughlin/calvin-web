@@ -8,6 +8,6 @@ id: provus_addtoany_share_buttons
 block_id: addtoany_block
 category: provus_system_blocks
 label: 'AddToAny Share Buttons'
-weight: null
 image_path: ''
 image_alt: ''
+weight: -100

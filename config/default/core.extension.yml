@@ -27,6 +27,7 @@ module:
   editor: 0
   exclude_node_title: 0
   field: 0
+  field_group: 0
   field_ui: 0
   file: 0
   filter: 0
@@ -53,6 +54,7 @@ module:
   layout_builder_restrictions: 0
   layout_discovery: 0
   link: 0
+  link_description: 0
   linkit: 0
   media: 0
   media_library: 0

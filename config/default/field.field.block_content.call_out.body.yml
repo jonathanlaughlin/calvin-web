@@ -1,0 +1,24 @@
+uuid: ac8a4e6e-879e-4c92-872c-a5e8b68745f5
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.call_out
+    - field.storage.block_content.body
+  module:
+    - text
+id: block_content.call_out.body
+field_name: body
+entity_type: block_content
+bundle: call_out
+label: 'Text Location'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

@@ -1,0 +1,11 @@
+uuid: b812aa18-472d-48d3-8fe4-8a515fb17ecb
+langcode: en
+status: true
+dependencies: {  }
+id: call_out
+block_id: 'inline_block:call_out'
+category: provus_complex_content
+label: Call-Out
+image_path: ''
+image_alt: ''
+weight: -100
