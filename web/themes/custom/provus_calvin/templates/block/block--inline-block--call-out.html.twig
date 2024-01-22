@@ -1,0 +1,28 @@
+<div {{ attributes.addClass(classes) }}>
+  {{ title_suffix }}
+  <div class="container call-out variant--{{ content.field_text_position.0['#markup'] }}">
+    {# Image wrapper #}
+    <div class="call-out__image">
+      <div class="image-overlay"></div>
+      {{ content.field_provus_media_image }}
+    </div>
+    {# Content wrapper #}
+    <div class="call-out__content">
+      <h2>{{ content.field_provus_title.0['#context'].value }}</h2>
+      <div class="call-out__content__description">{{ content.body }}</div>
+      {% for key, cta_link in content.field_cta_link_with_description['#items'] %}
+        <div class="call-out__content__ctas">
+          {# Check if CTA Link is available #}
+          {% set cta = content.field_cta_link_with_description[key] %}
+          {% if cta['#link']['#url'] is not empty %}
+            <a class="cta-link" href="{{ cta['#link']['#url'] }}">{{ cta['#link']['#title'] }}</a>
+          {% endif %}
+          {# Check if CTA Description is available #}
+          {% if cta['#description'] is not empty %}
+            <div class="call-out__content__ctas__description"><p>{{ cta['#description'] }}</p></div>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>

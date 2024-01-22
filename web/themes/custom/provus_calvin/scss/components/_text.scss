@@ -10,7 +10,7 @@ blockquote,
   line-height: rem-calc(35);
 }
 
-main ul:not(.nav) {
+main ul:not(.nav):not(.contextual-links) {
   list-style: none;
   padding-left: 0;
 
@@ -78,4 +78,10 @@ p {
 b,
 strong {
   color: $black;
+}
+
+.toastify,
+.glb-form-element,
+.ui-widget {
+  font-size: rem-calc(12) !important;
 }
