@@ -10,7 +10,7 @@ blockquote,
   line-height: rem-calc(35);
 }
 
-main ul {
+main ul:not(.nav) {
   list-style: none;
   padding-left: 0;
 

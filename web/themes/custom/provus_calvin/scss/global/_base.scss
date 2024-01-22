@@ -47,3 +47,8 @@ hr {
   margin: rem-calc(80 0);
   opacity: 1;
 }
+
+.container {
+  max-width: rem-calc(1220);
+  margin: auto;
+}

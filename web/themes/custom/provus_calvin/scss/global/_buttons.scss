@@ -51,6 +51,27 @@
   }
 }
 
+.cta-link {
+  font-weight: 500;
+  font-family: $font-body-secondary;
+  font-size: rem-calc(17);
+  text-decoration: underline;
+  display: inline-block;
+  position: relative;
+  padding-right: rem-calc(25);
+
+  &::after {
+    content: '';
+    position: absolute;
+    height: 11px;
+    width: 15px;
+    background-image: url('../images/arrow-right.svg');
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+}
+
 .btn-outline {
   &-primary {
     color: $primary;
