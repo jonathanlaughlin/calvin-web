@@ -1,0 +1,29 @@
+uuid: eaed0e11-0523-4a4a-984d-0d4e9ac01a71
+langcode: en
+status: true
+dependencies:
+  config:
+    - image.style.call_out_large_
+    - image.style.call_out_small_
+  theme:
+    - provus_calvin
+id: call_out
+label: Call-Out
+image_style_mappings:
+  -
+    image_mapping_type: image_style
+    image_mapping: call_out_large_
+    breakpoint_id: provus_calvin.large
+    multiplier: 1x
+  -
+    image_mapping_type: image_style
+    image_mapping: call_out_large_
+    breakpoint_id: provus_calvin.medium
+    multiplier: 1x
+  -
+    image_mapping_type: image_style
+    image_mapping: call_out_small_
+    breakpoint_id: provus_calvin.xs
+    multiplier: 1x
+breakpoint_group: provus_calvin
+fallback_image_style: '_original image_'

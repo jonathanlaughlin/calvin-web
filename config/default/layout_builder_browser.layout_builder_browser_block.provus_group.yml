@@ -8,6 +8,6 @@ id: provus_group
 block_id: 'inline_block:provus_group'
 category: provus_grouped_content
 label: Group
-weight: -90
 image_path: /themes/custom/provus_bootstrap/images/components/group.svg
 image_alt: ''
+weight: -90

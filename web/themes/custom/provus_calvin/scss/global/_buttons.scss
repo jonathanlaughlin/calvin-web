@@ -1,5 +1,5 @@
 // Button styles.
-.btn, .btn.form-control {
+.btn:not(.glb-button), .btn.form-control {
   border: rem-calc(2) solid transparent;
   padding: rem-calc(17), rem-calc(5);
   font-size: rem-calc(15);
@@ -95,7 +95,7 @@
   }
 }
 
-.icon-link {
+.icon-link:not(.glb-button) {
   visibility: collapse;
   width: rem-calc(20);
   height: rem-calc(25);

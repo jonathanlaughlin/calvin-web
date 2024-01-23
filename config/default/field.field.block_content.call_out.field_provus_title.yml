@@ -1,0 +1,19 @@
+uuid: 7b609ec3-6e5f-433d-b4cf-13ee497b6e75
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.call_out
+    - field.storage.block_content.field_provus_title
+id: block_content.call_out.field_provus_title
+field_name: field_provus_title
+entity_type: block_content
+bundle: call_out
+label: Title
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -108,6 +108,16 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 0
             additional: {  }
+          -
+            uuid: 0b68644a-fc8b-4d6a-b811-ec15b77cd30a
+            region: blb_region_col_1
+            configuration:
+              id: 'extra_field_block:node:provus_landing_page:content_moderation_control'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+            weight: 1
+            additional: {  }
         third_party_settings: {  }
   layout_builder_restrictions:
     allowed_block_categories: {  }
@@ -120,6 +130,7 @@ third_party_settings:
       denylisted_blocks: {  }
       allowlisted_blocks:
         'Custom block types':
+          - call_out
           - provus_accordion
           - provus_basic_text
           - provus_button
@@ -145,6 +156,7 @@ third_party_settings:
           - 'inline_block:provus_accordion'
           - 'inline_block:provus_basic_text'
           - 'inline_block:provus_button'
+          - 'inline_block:call_out'
           - 'inline_block:provus_card'
           - 'inline_block:provus_cta'
           - 'inline_block:provus_divider_line'
@@ -190,6 +202,11 @@ content:
     third_party_settings: {  }
     weight: 101
     region: content
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: blb_region_col_1
   field_metatag:
     type: metatag_empty_formatter
     label: above

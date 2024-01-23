@@ -1,0 +1,23 @@
+uuid: 2330ef3e-3067-4739-80fe-cda99c54fa73
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.call_out
+    - field.storage.block_content.field_cta_link_with_description
+  module:
+    - link_description
+id: block_content.call_out.field_cta_link_with_description
+field_name: field_cta_link_with_description
+entity_type: block_content
+bundle: call_out
+label: 'CTA Link with Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link_description

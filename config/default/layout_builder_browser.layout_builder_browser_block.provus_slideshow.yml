@@ -8,6 +8,6 @@ id: provus_slideshow
 block_id: 'inline_block:provus_slideshow'
 category: provus_grouped_content
 label: Slideshow
-weight: -60
 image_path: /themes/custom/provus_bootstrap/images/components/slideshow.svg
 image_alt: ''
+weight: -60

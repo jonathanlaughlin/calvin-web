@@ -1,0 +1,23 @@
+uuid: 147af8e0-fefd-4e94-beeb-f67ff8a0871b
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.call_out
+    - field.storage.block_content.field_text_position
+  module:
+    - options
+id: block_content.call_out.field_text_position
+field_name: field_text_position
+entity_type: block_content
+bundle: call_out
+label: 'Text Position'
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: left
+default_value_callback: ''
+settings: {  }
+field_type: list_string

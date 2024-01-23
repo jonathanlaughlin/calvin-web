@@ -1,0 +1,10 @@
+uuid: 43668eff-957d-4a75-ad7a-1c02a0301bb7
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.call_out
+label: Call-Out
+targetEntityType: media
+cache: true
