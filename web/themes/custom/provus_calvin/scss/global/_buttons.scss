@@ -1,13 +1,5 @@
 // Button styles.
-.btn:not(.glb-button), .btn.form-control {
-  border: rem-calc(2) solid transparent;
-  padding: rem-calc(17), rem-calc(5);
-  font-size: rem-calc(15);
-  line-height: rem-calc(16);
-  font-weight: 400;
-  text-decoration: none;
-  min-width: rem-calc(200);
-  border-radius: 0;
+.btn {
   &-primary {
     background: $button-primary;
     color: $black;
@@ -41,6 +33,18 @@
       border-color: $button-tertiary-hover;
     }
   }
+}
+
+.btn:not(.glb-button), .btn.form-control {
+  border: rem-calc(2) solid transparent;
+  padding: rem-calc(17), rem-calc(5);
+  font-size: rem-calc(15);
+  line-height: rem-calc(16);
+  font-weight: 400;
+  text-decoration: none;
+  min-width: rem-calc(200);
+  border-radius: 0;
+
   &.form-control {
     width: auto;
     display: inline-block;
