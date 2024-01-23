@@ -1,0 +1,10 @@
+uuid: 2afa9c66-18a2-4bc5-b447-ca464e7275eb
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.card
+label: Card
+targetEntityType: media
+cache: true

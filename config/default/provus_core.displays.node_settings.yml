@@ -27,11 +27,11 @@ displays:
       image:
         field: field_provus_media_image
         options:
-          type: media_thumbnail
+          type: entity_reference_entity_view
           label: hidden
           settings:
-            image_link: ''
-            image_style: provus_landscape_medium
+            view_mode: card
+            link: false
           third_party_settings: {  }
           weight: 0
           region: content

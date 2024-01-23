@@ -248,3 +248,41 @@
     }
   }
 }
+
+.provus-card {
+  .card-body {
+    padding-top: 0;
+
+    .card-title,
+    .card-title a,
+    .card-title a span{
+      font-family: $font-heading-secondary;
+      font-size: rem-calc(17);
+      line-height: rem-calc(27);
+      font-weight: 600;
+      color: $black;
+
+      @include media-breakpoint-up(lg) {
+        font-size: rem-calc(19);
+        line-height: rem-calc(28);
+      }
+    }
+
+    .card-text {
+      p, span {
+        font-family: $font-body-secondary;
+        font-size: rem-calc(16);
+        line-height: rem-calc(24);
+        color: $gray;
+      }
+    }
+    .field__item {
+      a {
+        font-family: $font-body-secondary;
+        font-size: rem-calc(16);
+        line-height: rem-calc(24);
+        color: $gray;
+      }
+    }
+  }  
+}
