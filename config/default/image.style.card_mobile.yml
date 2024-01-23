@@ -1,0 +1,17 @@
+uuid: 3988d23a-431f-45ce-a636-f09314ccb32b
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: card_mobile
+label: 'Card | Mobile'
+effects:
+  72d9e3cf-46f4-442e-bcf2-52be689c899c:
+    uuid: 72d9e3cf-46f4-442e-bcf2-52be689c899c
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 316
+      height: 237
+      crop_type: focal_point

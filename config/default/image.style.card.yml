@@ -1,0 +1,17 @@
+uuid: de6a64f8-b557-4bc3-be12-99aa455b1487
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: card
+label: 'Card | Desktop'
+effects:
+  5776d8c0-9cc7-4a67-b20f-3b04badb37ae:
+    uuid: 5776d8c0-9cc7-4a67-b20f-3b04badb37ae
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 385
+      height: 289
+      crop_type: focal_point
