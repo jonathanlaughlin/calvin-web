@@ -34,6 +34,7 @@
   'block',
   'block-' ~ configuration.provider|clean_class,
   'block-' ~ plugin_id|clean_class,
+  'container',
 ]
 %}
 {%  set rowclass = 'row row-cols-1 row-cols-md-' ~ group_number  %}
@@ -46,6 +47,9 @@
   {% block content %}
     {% if content.field_provus_title|render %}
       <h2 class="card-title">{{ content.field_provus_title }}</h2>
+    {% endif %}
+      {% if content.field_provus_body|render %}
+      <div class="card-description">{{ content.field_provus_body }}</div>
     {% endif %}
     <div{{ content_attributes.addClass(rowclass) }}>
       {% for block in blocks %}

@@ -26,13 +26,13 @@
         height: rem-calc(336);
       }
 
-			@include media-breakpoint-up(md) {
-				height: rem-calc(486);
-			}
+      @include media-breakpoint-up(md) {
+        height: rem-calc(486);
+      }
 
-			@include media-breakpoint-up(lg) {
-				height: rem-calc(686);
-			}
+      @include media-breakpoint-up(lg) {
+        height: rem-calc(686);
+      }
 		}
 	}
 
