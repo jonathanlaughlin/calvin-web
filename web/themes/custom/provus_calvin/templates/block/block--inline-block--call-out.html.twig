@@ -8,7 +8,7 @@
     </div>
     {# Content wrapper #}
     <div class="call-out__content">
-      <h2>{{ content.field_provus_title.0['#context'].value }}</h2>
+      <h2>{{ content.field_provus_title }}</h2>
       <div class="call-out__content__description">{{ content.body }}</div>
       {% for key, cta_link in content.field_cta_link_with_description['#items'] %}
         <div class="call-out__content__ctas">
