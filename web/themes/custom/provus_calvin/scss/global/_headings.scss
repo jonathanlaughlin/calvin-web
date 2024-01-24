@@ -63,7 +63,7 @@ $color-heading: $text-primary;
   }
 }
 
-@mixin heading-small($font-family: $font-heading-secondary, $font-size: $h4-font-size, $line-height: 1.938rem, $color: $color-heading, $color-link: inherit, $color-link-hover: inherit, $font-weight: 400, $margin: 0) {
+@mixin heading-small($font-family: $font-heading, $font-size: $h4-font-size, $line-height: 1.938rem, $color: $color-heading, $color-link: inherit, $color-link-hover: inherit, $font-weight: 400, $margin: 0) {
   color: $color;
   font-family: $font-family;
   font-weight: $font-weight;
@@ -120,6 +120,13 @@ $color-heading: $text-primary;
       color: $color-link-hover;
     }
   }
+}
+
+@mixin p-large($font-family: $font-heading-secondary) {
+  font-family: $font-family;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.5rem;
 }
 
 h1,

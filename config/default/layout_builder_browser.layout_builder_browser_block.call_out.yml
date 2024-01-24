@@ -6,6 +6,6 @@ id: call_out
 block_id: 'inline_block:call_out'
 category: provus_complex_content
 label: Call-Out
-image_path: ''
+image_path: /themes/custom/provus_calvin/images/components/card.svg
 image_alt: ''
 weight: -100

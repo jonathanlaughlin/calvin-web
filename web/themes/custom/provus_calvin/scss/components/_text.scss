@@ -1,15 +1,3 @@
-// Blockquote
-blockquote,
-.blockquote {
-  font-family: $font-body;
-  font-style: normal;
-  margin: 0 0 rem-calc(22) 0;
-  color: $text-primary;
-  font-size: rem-calc(24);
-  font-weight: 400;
-  line-height: rem-calc(35);
-}
-
 main ul:not(.nav):not(.contextual-links) {
   list-style: none;
   padding-left: 0;
@@ -84,4 +72,34 @@ strong {
 .glb-form-element,
 .ui-widget {
   font-size: rem-calc(12) !important;
+}
+
+blockquote,
+.blockquote {
+  position: relative;
+  padding-left: rem-calc(14);
+  border-top: rem-calc(2) solid $primary;
+  padding-top: rem-calc(26);
+  margin-bottom: rem-calc(22);
+
+  &:after {
+    content: '"';
+    font-family: $font-body;
+    font-size: rem-calc(24);
+    font-weight: 400;
+    line-height: rem-calc(35);
+    position: absolute;
+    left: 0;
+    top: rem-calc(26);
+  }
+
+  * {
+    font-family: $font-body;
+    font-style: normal;
+    margin: 0 0 rem-calc(22) 0;
+    color: $text-primary;
+    font-size: rem-calc(24);
+    font-weight: 400;
+    line-height: rem-calc(35);
+  }
 }

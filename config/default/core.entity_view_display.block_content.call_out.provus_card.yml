@@ -1,6 +1,6 @@
 uuid: 45ad7cfe-3402-45f7-9ee1-b84ab59390db
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - block_content.type.call_out
