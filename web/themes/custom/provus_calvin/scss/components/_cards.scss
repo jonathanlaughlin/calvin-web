@@ -44,7 +44,7 @@
 .block-provus-group-automatic {
   margin-bottom: rem-calc(60);
 
-  .card {
+  > .card {
     &-title {
       text-align: center;
       max-width: rem-calc(547);
@@ -314,7 +314,11 @@
 
 .provus-card {
   .card-body {
-    padding-top: 0;
+    padding: rem-calc(20 28 30 28);
+
+    @include media-breakpoint-up(md) {
+      padding: rem-calc(15 35 20 35);
+    }
 
     .card-title,
     .card-title a,
@@ -324,6 +328,7 @@
       line-height: rem-calc(27);
       font-weight: 600;
       color: $black;
+      margin-top: 0;
 
       @include media-breakpoint-up(lg) {
         font-size: rem-calc(19);
