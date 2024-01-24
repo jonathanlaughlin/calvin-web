@@ -22,6 +22,10 @@
 			height: rem-calc(236);
       margin-bottom: 0;
 
+      @media only screen and (min-width: 376px) and (max-width: 767px){
+        height: rem-calc(336);
+      }
+
 			@include media-breakpoint-up(md) {
 				height: rem-calc(486);
 			}
@@ -71,12 +75,8 @@
 
     &__ctas {
       .cta-link {
-        font-size: rem-calc(17);
         line-height: rem-calc(42);
-
-        @include media-breakpoint-up(lg) {
-          font-size: rem-calc(16);
-        }
+        color: $primary;
       }
 
       &__description {
@@ -96,6 +96,10 @@
         left: 0;
 
         @include media-breakpoint-up(lg) {
+          margin-left: 0;
+        }
+
+        @include media-breakpoint-up(xl) {
           margin-left: rem-calc(-50);
         }
       }
@@ -105,6 +109,10 @@
         right: 0;
 
         @include media-breakpoint-up(lg) {
+          margin-right: 0;
+        }
+
+        @include media-breakpoint-up(xl) {
           margin-right: rem-calc(-50);
         }
       }
