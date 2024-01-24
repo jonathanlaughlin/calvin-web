@@ -5,6 +5,7 @@ dependencies:
   config:
     - block_content.type.provus_group
     - field.field.block_content.provus_group.field_provus_block_items
+    - field.field.block_content.provus_group.field_provus_body
     - field.field.block_content.provus_group.field_provus_group_display
     - field.field.block_content.provus_group.field_provus_item_display
     - field.field.block_content.provus_group.field_provus_links
@@ -12,6 +13,7 @@ dependencies:
   module:
     - ala
     - options
+    - text
 _core:
   default_config_hash: XgMRf39CMsTmoCpp0im96oKMVfgy8BT9qRNqdjzn7sE
 id: block_content.provus_group.default
@@ -27,6 +29,13 @@ content:
       link: true
     third_party_settings: {  }
     weight: 2
+    region: content
+  field_provus_body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
     region: content
   field_provus_group_display:
     type: list_default
@@ -65,4 +74,5 @@ content:
     third_party_settings: {  }
     weight: 4
     region: content
-hidden: {  }
+hidden:
+  search_api_excerpt: true
