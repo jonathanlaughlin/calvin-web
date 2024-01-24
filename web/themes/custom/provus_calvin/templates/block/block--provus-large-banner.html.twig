@@ -61,12 +61,12 @@
         {% if content.field_provus_title %}
           <h1 class="large-banner-title">{{ content.field_provus_title }}</h1>
         {% endif %}
-        {% if content.field_program or content.field_location %}
+        {% if content.field_program|render or content.field_location|render %}
           <div class="large-banner-tags">
-            {% if content.field_program %}
+            {% if content.field_program|render %}
               <span class="program">{{ content.field_program[0]['#title'] }}</span>
             {% endif %}
-            {% if content.field_location %}
+            {% if content.field_location|render %}
               <span class="location">{{ content.field_location[0]['#title'] }}</span>
             {% endif %}
           </div>

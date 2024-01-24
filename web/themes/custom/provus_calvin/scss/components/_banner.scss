@@ -99,19 +99,28 @@
   &-inner {
     display: flex;
     justify-content: space-between;
-    padding-bottom: rem-calc(50);
     margin-bottom: 0;
     z-index: 100;
+    margin-bottom: rem-calc(45);
+    padding: rem-calc(0 25);
 
     @include media-breakpoint-up(lg) {
-      padding-bottom: rem-calc(70);
+      padding: 0;
+      margin-bottom: rem-calc(70);
     }
   }
 
    &-content {
     max-width: rem-calc(455);
+    .large-banner-eyebrow {
+      font-family: $font-body;
+      font-size: rem-calc(18);
+      line-height: rem-calc(23);
+      color: $white;
+      text-transform: uppercase;
+    }
 
-    h1 {
+    .large-banner-title {
       @include heading-large;
       font-size: rem-calc(32);
       line-height: rem-calc(40);
@@ -126,31 +135,70 @@
       }
     }
 
-    p {
-      color: $white;
-      font-size: rem-calc(16);
-      line-height: rem-calc(22);
-      margin-bottom: rem-calc(25);
+    .large-banner-tags {
+      margin-bottom: rem-calc(20);
+      margin-top: rem-calc(13);
 
-      @include media-breakpoint-up(lg) {
-        font-size: rem-calc(19);
-        line-height: rem-calc(25);
-        margin-bottom: rem-calc(35);
+      span {
+        font-family: $font-body-secondary;
+        font-size: rem-calc(12);
+        line-height: rem-calc(15);
+        color: $white;
+
+        &.location {
+          position: relative;
+          padding-left: rem-calc(5);
+          &::before {
+            color: $primary-hover;
+            content: '';
+            display: block;
+            height: .65em;
+            width: .65em;
+            background: currentColor;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: -.65em;
+            transform: translateY(-50%);
+          }
+        }
+
+        &:not(:first-child) {
+          margin-left: rem-calc(30);
+        }
       }
     }
 
-    .large-banner-links {
+    .large-banner-body {
+      p {
+        color: $white;
+        font-size: rem-calc(16);
+        line-height: rem-calc(22);
+        font-weight: 600;
+        margin-bottom: rem-calc(25);
+
+        @include media-breakpoint-up(lg) {
+          font-size: rem-calc(19);
+          line-height: rem-calc(25);
+          margin-bottom: rem-calc(35);
+        }
+      }
+    }
+
+    .large-banner-links{
       display: flex;
       gap: rem-calc(10);
       flex-wrap: wrap;
       max-width: rem-calc(500);
-    }
 
-    a {
-      max-width: rem-calc(190);
-      padding: rem-calc(15 16);
-      text-transform: uppercase;
+      a {
+        max-width: rem-calc(190);
+        padding: rem-calc(15 16);
+        text-transform: uppercase;
+        text-decoration: none;
+      }
     }
+    
   }
 
   &-badge {
@@ -168,60 +216,20 @@
 .component__large-banner--small {
   height: rem-calc(382);
 
-  &::before {
-    all: unset;
-  }
-
   @include media-breakpoint-up(lg) {
     height: rem-calc(535);
-  }
-
-  .large-banner-eyebrow {
-    font-family: $font-body;
-    font-size: rem-calc(18);
-    line-height: rem-calc(23);
-    color: $white;
-    text-transform: uppercase;
-  }
-
-  .large-banner-tags {
-    margin-bottom: rem-calc(20);
-    margin-top: rem-calc(13);
-
-    span {
-      font-family: $font-body-secondary;
-      font-size: rem-calc(12);
-      line-height: rem-calc(15);
-      color: $white;
-
-      &.location {
-        position: relative;
-        padding-left: rem-calc(5);
-        &::before {
-          color: $red;
-          content: '';
-          display: block;
-          height: .65em;
-          width: .65em;
-          background: currentColor;
-          border-radius: 50%;
-          position: absolute;
-          top: 50%;
-          left: -.65em;
-          transform: translateY(-50%);
-        }
-      }
-
-      &:not(:first-child) {
-        margin-left: rem-calc(30);
-      }
-    }
-  }
+  }  
 
   .large-banner-links {
     a {
       min-width: rem-calc(115);
       padding: rem-calc(15 8);
+      font-size: rem-calc(14);
+      line-height: rem-calc(14);
+
+      &:last-child {
+        margin-right: -10px;
+      }
     }
   }
 }
