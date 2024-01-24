@@ -1,9 +1,11 @@
 // Button styles.
 .btn {
+  font-family: $font-body;
+
   &-primary {
     background: $button-primary;
     color: $black;
-    border-color: $button-primary;
+    border: rem-calc(1) solid $button-primary;
     &:hover,
     &:focus {
       background: $button-primary-hover;
@@ -14,7 +16,7 @@
   &-secondary {
     background: $white;
     color: $black;
-    border-color: $black;
+    border: rem-calc(2) solid $black;
     &:hover,
     &:focus {
       background: $primary;
@@ -25,7 +27,7 @@
   &-tertiary {
     background: $primary;
     color: $white;
-    border-color: $primary;
+    border: rem-calc(1) solid $primary;
     &:hover,
     &:focus {
       background: $button-tertiary-hover;
@@ -36,7 +38,6 @@
 }
 
 .btn:not(.glb-button), .btn.form-control {
-  border: rem-calc(2) solid transparent;
   padding: rem-calc(17), rem-calc(5);
   font-size: rem-calc(15);
   line-height: rem-calc(16);
@@ -58,11 +59,14 @@
 .cta-link {
   font-weight: 500;
   font-family: $font-body-secondary;
-  font-size: rem-calc(17);
+  font-size: rem-calc(16);
+  line-height: rem-calc(26);
   text-decoration: underline;
   display: inline-block;
   position: relative;
   padding-right: rem-calc(25);
+  color: $primary;
+  transition: all 0.3s;
 
   &::after {
     content: '';
@@ -73,6 +77,11 @@
     right: 0;
     top: 50%;
     transform: translateY(-50%);
+  }
+
+  &:hover {
+    color: $primary-hover;
+    text-decoration: underline;
   }
 }
 
