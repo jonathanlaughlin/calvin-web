@@ -7,8 +7,8 @@ dependencies:
 name: provus_short_banner
 label: 'Short Banner'
 effects:
-  d60a1142-6671-41a6-8a8f-a3e9fa21a8d0:
-    uuid: d60a1142-6671-41a6-8a8f-a3e9fa21a8d0
+  2f3649fb-00e6-4c0e-8ed5-e4adfd52162d:
+    uuid: 2f3649fb-00e6-4c0e-8ed5-e4adfd52162d
     id: focal_point_scale_and_crop
     weight: 1
     data:

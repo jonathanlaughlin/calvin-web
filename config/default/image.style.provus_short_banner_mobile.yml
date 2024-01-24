@@ -1,0 +1,17 @@
+uuid: 5d4d0e3c-54e2-4e7f-8008-9a54a8ad486a
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: provus_short_banner_mobile
+label: 'Short Banner | Mobile'
+effects:
+  58750ec1-e5d2-49c0-8c3a-d9b88d451280:
+    uuid: 58750ec1-e5d2-49c0-8c3a-d9b88d451280
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 420
+      height: 365
+      crop_type: focal_point

@@ -67,7 +67,6 @@
   
   display: flex;
   align-items: end;
-  background-size: cover !important;
   position: relative;
   overflow: hidden;
 
@@ -75,43 +74,79 @@
     height: rem-calc(680);
   }
 
+  &-bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-size: cover !important;
+    z-index: 10;
+  }
+
+  &-bg--desktop {
+    display: none;
+    
+    @include media-breakpoint-up(lg) {
+      display: block;
+    }
+  }
+
+  &-bg--mobile {
+    display: block;
+
+    @include media-breakpoint-up(lg) {
+      display: none;
+    }
+  }
+
   &::before {
     content: "";
     position: absolute;
-    width: 2000px;
-    height: 1000px;
+    width: 100%;
+    height: 100%;
     background-color: rgba(0, 0, 0, 0.2);
-    z-index: 10;
+    z-index: 11;
 
     @include media-breakpoint-up(lg) {
-      transform: rotate(46deg);
-      left: -800px;
-      bottom: -500px;
-    }
-
-    @include media-breakpoint-up(xl) {
-      transform: rotate(35deg);
-      left: -500px;
-      bottom: -500px;
+      width: 100%;
+      height: 100%;
+      clip-path: polygon(0% 0%, 15% 0%, 85% 100%, 0% 100%);
     }
   }
 
   &-inner {
     display: flex;
     justify-content: space-between;
-    padding-bottom: rem-calc(50);
     margin-bottom: 0;
     z-index: 100;
+    margin-bottom: rem-calc(45);
+    padding: rem-calc(0 25);
+
+    @include media-breakpoint-up(md) {
+      max-width: 960px;
+    }
 
     @include media-breakpoint-up(lg) {
-      padding-bottom: rem-calc(70);
+      padding: 0;
+      padding-left: 35px;
+      margin-bottom: rem-calc(70);
+    }
+
+    @include media-breakpoint-up(xl) { //1440
+      max-width: 1330px;
     }
   }
 
    &-content {
     max-width: rem-calc(455);
+    .large-banner-eyebrow {
+      font-family: $font-body;
+      font-size: rem-calc(18);
+      line-height: rem-calc(23);
+      color: $white;
+      text-transform: uppercase;
+    }
 
-    h1 {
+    .large-banner-title {
       @include heading-large;
       font-size: rem-calc(32);
       line-height: rem-calc(40);
@@ -126,31 +161,74 @@
       }
     }
 
-    p {
-      color: $white;
-      font-size: rem-calc(16);
-      line-height: rem-calc(22);
-      margin-bottom: rem-calc(25);
+    .large-banner-tags {
+      margin-bottom: rem-calc(20);
+      margin-top: rem-calc(13);
 
-      @include media-breakpoint-up(lg) {
-        font-size: rem-calc(19);
-        line-height: rem-calc(25);
-        margin-bottom: rem-calc(35);
+      span {
+        font-family: $font-body-secondary;
+        font-size: rem-calc(12);
+        line-height: rem-calc(15);
+        color: $white;
+
+        &.location {
+          position: relative;
+          padding-left: rem-calc(5);
+          &::before {
+            color: $primary-hover;
+            content: '';
+            display: block;
+            height: .65em;
+            width: .65em;
+            background: currentColor;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: -.65em;
+            transform: translateY(-50%);
+          }
+        }
+
+        &:not(:first-child) {
+          margin-left: rem-calc(30);
+        }
       }
     }
 
-    .large-banner-links {
+    .large-banner-body {
+      p {
+        color: $white;
+        font-size: rem-calc(16);
+        line-height: rem-calc(22);
+        font-weight: 600;
+        margin-bottom: rem-calc(25);
+
+        @include media-breakpoint-up(lg) {
+          font-size: rem-calc(19);
+          line-height: rem-calc(25);
+          margin-bottom: rem-calc(35);
+        }
+      }
+    }
+
+    .large-banner-links{
       display: flex;
       gap: rem-calc(10);
       flex-wrap: wrap;
       max-width: rem-calc(500);
-    }
 
-    a {
-      max-width: rem-calc(190);
-      padding: rem-calc(15 16);
-      text-transform: uppercase;
+      a {
+        min-width: rem-calc(183);
+        padding: rem-calc(16 16);
+        text-transform: uppercase;
+        text-decoration: none;
+
+        @include media-breakpoint-up(lg) {
+          min-width: rem-calc(190);
+        }
+      }
     }
+    
   }
 
   &-badge {
@@ -158,6 +236,8 @@
     max-width: rem-calc(131);
     display: flex;
     align-items: end;
+    margin-right: -20px;
+    margin-bottom: -15px;
 
     img {
       width: 100%;
@@ -168,60 +248,24 @@
 .component__large-banner--small {
   height: rem-calc(382);
 
-  &::before {
-    all: unset;
-  }
-
   @include media-breakpoint-up(lg) {
     height: rem-calc(535);
-  }
-
-  .large-banner-eyebrow {
-    font-family: $font-body;
-    font-size: rem-calc(18);
-    line-height: rem-calc(23);
-    color: $white;
-    text-transform: uppercase;
-  }
-
-  .large-banner-tags {
-    margin-bottom: rem-calc(20);
-    margin-top: rem-calc(13);
-
-    span {
-      font-family: $font-body-secondary;
-      font-size: rem-calc(12);
-      line-height: rem-calc(15);
-      color: $white;
-
-      &.location {
-        position: relative;
-        padding-left: rem-calc(5);
-        &::before {
-          color: $red;
-          content: '';
-          display: block;
-          height: .65em;
-          width: .65em;
-          background: currentColor;
-          border-radius: 50%;
-          position: absolute;
-          top: 50%;
-          left: -.65em;
-          transform: translateY(-50%);
-        }
-      }
-
-      &:not(:first-child) {
-        margin-left: rem-calc(30);
-      }
-    }
-  }
+  }  
 
   .large-banner-links {
     a {
-      min-width: rem-calc(115);
-      padding: rem-calc(15 8);
+      min-width: rem-calc(100);
+      padding: rem-calc(12 8);
+      font-size: rem-calc(14);
+      line-height: rem-calc(14);
+
+      @include media-breakpoint-up(md) {
+        min-width: rem-calc(115);
+      }
+
+      &:last-child {
+        margin-right: -10px;
+      }
     }
   }
 }

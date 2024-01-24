@@ -31,6 +31,9 @@
 #}
 {%
   set classes = [
+    'block',
+    'block-' ~ configuration.provider|clean_class,
+    'block-' ~ plugin_id|clean_class,
     'component',
     'component__large-banner',
     'large-banner',
@@ -46,7 +49,11 @@
     ])
   %}
 {% endif %}
-<div{{ attributes.addClass(classes) }} style="background: url('{{ file_url(content.field_provus_media_image[0]['#media'].field_media_image.entity.uri.value | image_style(background_image_style)) }}') no-repeat center right;">
+<div{{ attributes.addClass(classes) }}>
+  {% if content.field_provus_media_image|render %}
+    <div class="component__large-banner-bg component__large-banner-bg--desktop" style="background: url('{{ file_url(content.field_provus_media_image[0]['#media'].field_media_image.entity.uri.value | image_style(background_image_style)) }}') no-repeat center right;"></div>
+    <div class="component__large-banner-bg component__large-banner-bg--mobile" style="background: url('{{ file_url(content.field_provus_media_image[0]['#media'].field_media_image.entity.uri.value | image_style(background_image_style ~ '_mobile')) }}') no-repeat center right;"></div>
+  {% endif %}
   {{ title_prefix }}
   {% if label %}
     <h2{{ title_attributes }}>{{ label }}</h2>
@@ -61,12 +68,12 @@
         {% if content.field_provus_title %}
           <h1 class="large-banner-title">{{ content.field_provus_title }}</h1>
         {% endif %}
-        {% if content.field_program or content.field_location %}
+        {% if content.field_program|render or content.field_location|render %}
           <div class="large-banner-tags">
-            {% if content.field_program %}
+            {% if content.field_program|render %}
               <span class="program">{{ content.field_program[0]['#title'] }}</span>
             {% endif %}
-            {% if content.field_location %}
+            {% if content.field_location|render %}
               <span class="location">{{ content.field_location[0]['#title'] }}</span>
             {% endif %}
           </div>
