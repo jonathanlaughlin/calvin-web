@@ -13,7 +13,6 @@ dependencies:
     - layout_builder
     - layout_builder_restrictions
     - link_description
-    - media
     - options
     - text
 third_party_settings:
@@ -52,13 +51,11 @@ content:
     weight: 5
     region: content
   field_provus_media_image:
-    type: media_thumbnail
+    type: entity_reference_entity_view
     label: hidden
     settings:
-      image_link: ''
-      image_style: ''
-      image_loading:
-        attribute: lazy
+      view_mode: call_out
+      link: false
     third_party_settings: {  }
     weight: 2
     region: content
@@ -71,7 +68,7 @@ content:
     weight: 0
     region: content
   field_text_position:
-    type: list_default
+    type: list_key
     label: above
     settings: {  }
     third_party_settings: {  }
