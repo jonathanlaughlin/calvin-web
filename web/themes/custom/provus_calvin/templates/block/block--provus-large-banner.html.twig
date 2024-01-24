@@ -50,8 +50,10 @@
   %}
 {% endif %}
 <div{{ attributes.addClass(classes) }}>
-  <div class="component__large-banner-bg component__large-banner-bg--desktop" style="background: url('{{ file_url(content.field_provus_media_image[0]['#media'].field_media_image.entity.uri.value | image_style(background_image_style)) }}') no-repeat center right;"></div>
-  <div class="component__large-banner-bg component__large-banner-bg--mobile" style="background: url('{{ file_url(content.field_provus_media_image[0]['#media'].field_media_image.entity.uri.value | image_style(background_image_style ~ '_mobile')) }}') no-repeat center right;"></div>
+  {% if content.field_provus_media_image|render %}
+    <div class="component__large-banner-bg component__large-banner-bg--desktop" style="background: url('{{ file_url(content.field_provus_media_image[0]['#media'].field_media_image.entity.uri.value | image_style(background_image_style)) }}') no-repeat center right;"></div>
+    <div class="component__large-banner-bg component__large-banner-bg--mobile" style="background: url('{{ file_url(content.field_provus_media_image[0]['#media'].field_media_image.entity.uri.value | image_style(background_image_style ~ '_mobile')) }}') no-repeat center right;"></div>
+  {% endif %}
   {{ title_prefix }}
   {% if label %}
     <h2{{ title_attributes }}>{{ label }}</h2>
