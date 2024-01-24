@@ -39,6 +39,47 @@
   padding: 1rem $card-spacing;
 }
 
+// Group block.
+.block-provus-group,
+.block-provus-group-automatic {
+  margin-bottom: rem-calc(60);
+
+  .card {
+    &-title {
+      text-align: center;
+      max-width: rem-calc(547);
+      margin: 0 auto rem-calc(11) auto;
+    }
+
+    &-description {
+      text-align: center;
+      max-width: rem-calc(661);
+      margin: 0 auto rem-calc(32) auto;
+
+      * {
+        font-size: rem-calc(14);
+        line-height: rem-calc(21);
+
+        @include media-breakpoint-up(md) {
+          font-size: rem-calc(16);
+          line-height: rem-calc(24);
+        }
+      }
+    }
+  }
+
+  .field--name-field-provus-links {
+    .field__item {
+      text-align: center;
+      margin-bottom: rem-calc(15);
+
+      a {
+        font-size: rem-calc(14);
+      }
+    }
+  }
+}
+
 // 4 Card featured
 .four-card-featured-group-wrapper {
   display: block;
@@ -88,17 +129,39 @@
 // Card bg.
 .card-wrapper.provus-card-bg {
   .card {
-    min-height: 240px;
-    border-radius: $card-border-radius;
+    min-height: rem-calc(214);
+    border-radius: 0;
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
+
+    &-body {
+      padding: 0;
+    }
+
+    &-title {
+      margin: 0;
+      text-align: left;
+      text-decoration: underline;
+
+      * {
+        @include heading-xs;
+        font-family: $font-body-secondary;
+        color: $white;
+        line-height: rem-calc(23);
+        margin: 0;
+      }
+    }
   }
+
   .card-img-overlay {
-    background: rgba(0, 0, 0, 0.5);
+    background: linear-gradient(11.6deg, $black 0%, rgba(0, 0, 0, 0.0001) 81.37%);
     color: $white;
     display: flex;
     align-items: flex-end;
+    padding: rem-calc(11) rem-calc(22);
+    background-size: 100%;
+    transition: all 0.3s;
 
     h2, h3, h4, h5, h6 {
       color: $white;
@@ -106,7 +169,7 @@
   }
   a:hover {
     .card-img-overlay {
-      background: rgba(41, 62, 122, 0.85);
+      background-size: 400%;
     }
   }
 }
@@ -284,5 +347,5 @@
         color: $gray;
       }
     }
-  }  
+  }
 }
