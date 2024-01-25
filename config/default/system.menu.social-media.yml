@@ -1,0 +1,8 @@
+uuid: 0dbbfc6e-36a9-4c51-819e-84c7954f3b9b
+langcode: en
+status: true
+dependencies: {  }
+id: social-media
+label: 'Social Media'
+description: ''
+locked: false
