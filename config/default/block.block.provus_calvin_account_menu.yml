@@ -1,6 +1,6 @@
 uuid: af96140c-7f20-491f-a3e9-6a6fa2772743
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - system.menu.account
@@ -13,7 +13,7 @@ _core:
 id: provus_calvin_account_menu
 theme: provus_calvin
 region: secondary_menu
-weight: 0
+weight: -8
 provider: null
 plugin: 'system_menu_block:account'
 settings:
