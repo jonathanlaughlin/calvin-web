@@ -1,0 +1,21 @@
+uuid: bf05e50f-ea55-4c87-9836-3d80bac6e2ce
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.menu_link_content.field_icon
+    - system.menu.social-media
+  module:
+    - fontawesome
+id: menu_link_content.social-media.field_icon
+field_name: field_icon
+entity_type: menu_link_content
+bundle: social-media
+label: Icon
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: fontawesome_icon

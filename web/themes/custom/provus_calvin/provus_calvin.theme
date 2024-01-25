@@ -66,3 +66,36 @@ function provus_calvin_preprocess_links(&$vars) {
     }
   }
 }
+
+/**
+ * Implements hook_preprocess_HOOK() for block templates.
+ */
+function provus_calvin_preprocess_block(&$variables) {
+  // Check if the block is the social-media menu.
+  if ($variables['base_plugin_id'] == 'menu_block' && $variables['derivative_plugin_id'] == 'social-media') {
+    // Load the menu and retrieve the menu links.
+    $menu_name = 'social-media';
+    $menu_tree = \Drupal::menuTree();
+    $parameters = $menu_tree->getCurrentRouteMenuTreeParameters($menu_name);
+    $tree = $menu_tree->load($menu_name, $parameters);
+    $manipulators = array(
+      array('callable' => 'menu.default_tree_manipulators:checkAccess'),
+      array('callable' => 'menu.default_tree_manipulators:generateIndexAndSort'),
+    );
+    $tree = $menu_tree->transform($tree, $manipulators);
+    $menu = $menu_tree->build($tree);
+
+    $variables['social_media_links'] = [];
+    foreach($menu['#items'] as $item) {
+      $entity = \Drupal::service('menu_item_extras.menu_link_tree_handler')
+        ->getMenuLinkItemEntity($item['original_link']);
+      $icon = $entity->field_icon->getValue();
+
+      $variables['social_media_links'][] = [
+        'title' => $item['title'],
+        'url' => $item['url']->toString(),
+        'icon_class' => isset($icon[0]) ? $icon[0]['icon_name'] : '',
+      ];
+    }
+  }
+}

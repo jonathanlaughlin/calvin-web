@@ -1,0 +1,17 @@
+uuid: 535c7ce6-ee54-4053-bc59-7bcd71120d52
+langcode: en
+status: true
+dependencies: {  }
+id: contact_information
+label: 'Contact Information'
+token: true
+context:
+  show_warning: true
+  group:
+    language: false
+  fallback:
+    language: ''
+menu:
+  path: ''
+  weight: 0
+  description: ''
