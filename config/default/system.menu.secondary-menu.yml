@@ -1,8 +1,8 @@
-uuid: 47b6e1d7-82ce-4cd1-a608-656ec4956795
+uuid: 4e0eda83-bd4b-45ac-9c24-aa98e3b014dc
 langcode: en
 status: true
 dependencies: {  }
-id: secon
+id: secondary-menu
 label: 'Secondary Menu'
 description: ''
 locked: false

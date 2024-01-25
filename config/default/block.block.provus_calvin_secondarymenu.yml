@@ -1,9 +1,9 @@
-uuid: 5cd56b0f-afd7-43e7-8392-e6a2478f2a7f
+uuid: 093c72b7-51bb-40a3-b931-74ff70a84143
 langcode: en
 status: true
 dependencies:
   config:
-    - system.menu.secon
+    - system.menu.secondary-menu
   module:
     - menu_block
   theme:
@@ -11,11 +11,11 @@ dependencies:
 id: provus_calvin_secondarymenu
 theme: provus_calvin
 region: secondary_menu
-weight: -9
+weight: 0
 provider: null
-plugin: 'menu_block:secon'
+plugin: 'menu_block:secondary-menu'
 settings:
-  id: 'menu_block:secon'
+  id: 'menu_block:secondary-menu'
   label: 'Secondary Menu'
   label_display: '0'
   provider: menu_block
@@ -26,6 +26,6 @@ settings:
   level: 1
   depth: 0
   expand_all_items: false
-  parent: 'secon:'
-  suggestion: secon
+  parent: 'secondary-menu:'
+  suggestion: secondary_menu
 visibility: {  }
