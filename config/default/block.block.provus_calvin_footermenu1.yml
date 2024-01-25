@@ -18,8 +18,8 @@ provider: null
 plugin: 'menu_block:provus-footer-menu-1'
 settings:
   id: 'menu_block:provus-footer-menu-1'
-  label: About
-  label_display: visible
+  label: 'Footer menu'
+  label_display: '0'
   provider: menu_block
   follow: false
   follow_parent: child
