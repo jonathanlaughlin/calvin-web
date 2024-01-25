@@ -1,0 +1,22 @@
+uuid: 5831ff85-5c43-473c-8323-65f5ce0ab76d
+langcode: en
+status: true
+dependencies:
+  module:
+    - config_pages
+  theme:
+    - provus_calvin
+id: provus_calvin_config_pages
+theme: provus_calvin
+region: footer_first
+weight: 0
+provider: null
+plugin: config_pages_block
+settings:
+  id: config_pages_block
+  label: 'ConfigPages Block'
+  label_display: '0'
+  provider: config_pages
+  config_page_type: contact_information
+  config_page_view_mode: full
+visibility: {  }

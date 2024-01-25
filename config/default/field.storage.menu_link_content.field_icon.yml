@@ -1,0 +1,19 @@
+uuid: fc99f35f-e9c3-4c7c-bdae-d26d52066d78
+langcode: en
+status: true
+dependencies:
+  module:
+    - fontawesome
+    - menu_link_content
+id: menu_link_content.field_icon
+field_name: field_icon
+entity_type: menu_link_content
+type: fontawesome_icon
+settings: {  }
+module: fontawesome
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false
