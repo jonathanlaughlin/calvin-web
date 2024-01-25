@@ -1,15 +1,23 @@
 <div class="contact-information-wrapper">
-  {{ content.field_map_image.0 }}
+  {% if content.field_map_image|render %}
+    {{ content.field_map_image.0 }}
+  {% endif %}
   <div class="info-wrapper">
     <h3>Get in touch</h3>
-    <div class="phone-number">
-      <i class="fa-solid fa-phone"></i><span>{{ content.field_phone_number.0 }}</span>
-    </div>
-    <div class="email">
-      <i class="fa-solid fa-envelope"></i><span>{{ content.field_email.0 }}</span>
-    </div>
-    <div class="address">
-      <i class="fa-solid fa-location-dot"></i><span>{{ content.field_location.0}}</span>
-    </div>
+    {% if content.field_phone_number|render %}
+      <div class="phone-number">
+        <i class="fa-solid fa-phone"></i><span>{{ content.field_phone_number.0 }}</span>
+      </div>
+    {% endif %}
+    {% if content.field_email|render %}
+      <div class="email">
+        <i class="fa-solid fa-envelope"></i><span>{{ content.field_email.0 }}</span>
+      </div>
+    {% endif %}
+    {% if content.field_location|render %}
+      <div class="address">
+        <i class="fa-solid fa-location-dot"></i><span>{{ content.field_location.0}}</span>
+      </div>
+    {% endif %}
   </div>
 </div>

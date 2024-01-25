@@ -1,5 +1,5 @@
 footer.site-footer {
-  background-color: #232323;
+  background-color: $background-black-lighter;
   padding: 0;
   color: $text-contrast;
   font-size: rem-calc(14);
@@ -19,7 +19,7 @@ footer.site-footer {
         display: flex;
         justify-content: center;
         padding: rem-calc(40 20);
-        border-bottom: 1px solid #979797;
+        border-bottom: 1px solid $footer-hr-color;
 
         @include media-breakpoint-up(lg) {
           border-bottom: none;
@@ -66,7 +66,7 @@ footer.site-footer {
       flex: 1 0 50%;
       .region-footer-second {
         padding: rem-calc(40 20);
-        border-bottom: 1px solid #979797;
+        border-bottom: 1px solid $footer-hr-color;
         margin: 0;
 
         @include media-breakpoint-up(lg) {
@@ -151,7 +151,7 @@ footer.site-footer {
     }
   }
   .site-footer__bottom {
-    background-color: #121212;
+    background-color: $background-black;
     padding: rem-calc(12 20);
 
     p {
