@@ -11,7 +11,7 @@ dependencies:
 id: provus_calvin_infomenu
 theme: provus_calvin
 region: top_info_menu
-weight: 0
+weight: -9
 provider: null
 plugin: 'menu_block:info-menu'
 settings:
