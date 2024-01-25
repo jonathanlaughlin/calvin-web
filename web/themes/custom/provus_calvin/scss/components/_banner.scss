@@ -64,7 +64,7 @@
 .component__large-banner {
   @include breakout;
   height: rem-calc(581);
-  
+
   display: flex;
   align-items: end;
   position: relative;
@@ -84,7 +84,7 @@
 
   &-bg--desktop {
     display: none;
-    
+
     @include media-breakpoint-up(lg) {
       display: block;
     }
@@ -117,7 +117,7 @@
     display: flex;
     justify-content: space-between;
     margin-bottom: 0;
-    z-index: 100;
+    z-index: 12;
     margin-bottom: rem-calc(45);
     padding: rem-calc(0 25);
 
@@ -150,7 +150,7 @@
       @include heading-large;
       font-size: rem-calc(32);
       line-height: rem-calc(40);
-      
+
       color: $white;
       margin-bottom: rem-calc(7);
 
@@ -228,7 +228,7 @@
         }
       }
     }
-    
+
   }
 
   &-badge {
@@ -250,7 +250,7 @@
 
   @include media-breakpoint-up(lg) {
     height: rem-calc(535);
-  }  
+  }
 
   .large-banner-links {
     a {

@@ -1,1 +1,9 @@
-<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'><path stroke='rgba(255,255,255, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/></svg>
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 73 46" width="73" height="46">
+	<title>mobile</title>
+	<defs>
+		<image  width="172" height="46" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKwAAAAuCAMAAACClwI5AAAAAXNSR0IB2cksfwAAAGZQTFRFAAAA////hyg4jSIyjCIyjSExjCExjCExjSMyjyAwiyQ0jCExjSIyjyAwjSIyjSIyjSExjCIyiyAwjCAwjCExjSIyiyAwiyIyiiU1jCExiyIyjCMwiyExjyAwjSAyjCMziiAwiyAwJn+ESAAAACJ0Uk5TAP8gcK/f/89gIEC/nxCPf++QQFCgr4CAMO9wULAwYFAwcPe2yAEAAAFySURBVHic7djbcoMgEAZg2gjEIK0aY7WnmPd/ybpgxjFZbGeEsJ3hv0rIBZ8b5MTYg/O0IY+2JmzCJmxKyr/I8y7jQgiZ7fPYlN9yUGJOQZqrX8Qyr7FF7uR8MnJeTp8k1eJaa1nVevyij41169gsNNpYTzMuN+NXRSS5UwCtXTS10PQWybOW7t7KWDW29QSHLfznBdpaRdCsJ4fC3tewhtKSe8fe0cLa0n546mPLtnCxRQRU7XgIX+PAG1aOKKwDGB6f1LAw/6M9OH9I2L9h+xWspIaFtRabor4orriNYzb4prgqwBSVIe3S8RBRo/EV7Ozx/fIYhQ1Os23EFrbIGbBjzAkKS3DXZbaDS602W9xLLNBqpFjW8WCODv0QT7SS6byo9t1Y1G53PZRT1UqBhajWHrrmlJehJ6zNm3KmtuP6S1rL9LFSkvPMXh9Q194macNd04fQBsOG0IbDWq3XPXhALGil17uOkFg2KL/3MluwPy7dFooLUqVZAAAAAElFTkSuQmCC"/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="-99" y="0"/>
+</svg>
