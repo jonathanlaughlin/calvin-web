@@ -45,17 +45,25 @@
   {% endif %}
   {{ title_suffix }}
   {% block content %}
-    <div class="stat-group-icon">
-      {{ content.field_provus_icon }}
-    </div>
-    <div class="stat-group-number">
-      {{ content.field_provus_title }}
-    </div>
-    <div class="stat-group-title">
-      <h4>{{ content.field_provus_sub_title }}</h4>
-    </div>
-    <div class="stat-group-text">
-      {{ content.field_provus_description }}
-    </div>
+    {% if content.field_provus_icon is not empty %}
+      <div class="stat-group-icon">
+        {{ content.field_provus_icon }}
+      </div>
+    {% endif %}
+    {% if content.field_provus_title is not empty %}
+      <div class="stat-group-number">
+        {{ content.field_provus_title }}
+      </div>
+    {% endif %}
+    {% if content.field_provus_sub_title is not empty %}
+      <div class="stat-group-title">
+        <h4>{{ content.field_provus_sub_title }}</h4>
+      </div>
+    {% endif %}
+    {% if content.field_provus_description is not empty %}
+      <div class="stat-group-text">
+        {{ content.field_provus_description }}
+      </div>
+    {% endif %}
   {% endblock %}
 </div>
