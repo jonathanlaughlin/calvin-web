@@ -1,36 +1,88 @@
 // Group styles.
-.block-provus-stat-group  {
+.block-provus-stat-group {
+  max-width: rem-calc(1220);
+  margin: auto;
+  padding: 0;
+
+  @include media-breakpoint-up(lg) {
+    padding: 0 rem-calc(25);
+  }
+
+  @include media-breakpoint-up(xl) {
+    padding: 0;
+  }
+
+  > .row {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  > .card {
+    &-title {
+      text-align: center;
+      max-width: rem-calc(547);
+      margin: 0 auto rem-calc(16) auto;
+    }
+  }
+
   .col {
-    text-align: center;
-    &:not(:last-child) .stat-group-item {
-      border-right: 1px solid $gray-lightest;
+    flex-grow: 1;
+    width: 100%;
+    flex: auto;
+    padding: 0 rem-calc(50);
+    margin-bottom: rem-calc(60);
+
+    @include media-breakpoint-up(md) {
+      width: 50%;
     }
-    &:nth-child(odd) .stat-group-item {
-      color: $primary;
+
+    @include media-breakpoint-up(lg) {
+      width: 33%;
     }
-    &:nth-child(even) .stat-group-item {
-      color: $primary-accent;
+
+    &:nth-child(3n-1) {
+      > div {
+        @include media-breakpoint-up(lg) {
+          margin: auto;
+        }
+      }
     }
-    .stat-group-item {
-      .stat-group-icon {
+
+    &:nth-child(3n) {
+      > div {
+        @include media-breakpoint-up(lg) {
+          margin-left: auto;
+        }
+      }
+    }
+
+    .stat-group {
+      &-item {
+        max-width: rem-calc(237);
+      }
+
+      &-icon {
         font-size: rem-calc(60);
         opacity: .75;
       }
-      .stat-group-text {
-        margin: 0 0 25px 0;
-        color: $gray-medium;
+
+      &-text {
+        font-family: $font-body-secondary;
+        font-size: rem-calc(14);
+        line-height: rem-calc(21);
+        color: $gray;
         font-weight: 400;
-        letter-spacing: 0;
-        font-size: rem-calc(20);
-        line-height: rem-calc(24);
+        color: $gray;
       }
-      .stat-group-number {
-        margin: 5px 0 2px 0;
-        font-size: rem-calc(45);
-        font-weight: 600;
-        line-height: normal;
-        @include media-breakpoint-up(lg) {
-          font-size: rem-calc(82);
+
+      &-number {
+        * {
+          color: $primary;
+          font-family: $font-heading;
+          font-size: rem-calc(48);
+          font-weight: 400;
+          line-height: rem-calc(50);
+          margin-bottom: rem-calc(16);
         }
       }
     }
