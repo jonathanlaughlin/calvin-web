@@ -1,0 +1,11 @@
+uuid: 24024cd5-62bd-40d9-a28d-34b4922d7cc6
+langcode: en
+status: true
+dependencies: {  }
+id: stats
+block_id: 'inline_block:provus_stat_group'
+category: provus_complex_content
+label: Stats
+image_path: /themes/custom/provus_calvin/images/components/group.svg
+image_alt: ''
+weight: -100
