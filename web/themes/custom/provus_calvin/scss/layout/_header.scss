@@ -1,221 +1,394 @@
-// Main header styles
-.navbar-brand {
-  img {
-    max-width: rem-calc(200);
-  }
-}
+body:not(.path-admin) {
+  // Main header styles
+  .navbar-brand {
+    img {
+      max-width: rem-calc(142);
 
-// Top nav provus styles
-#navbar-top {
-  background: $primary-accent;
-  padding: .5rem 1rem;
-  > .container {
-    justify-content: flex-end;
-  }
-  .nav-link {
-    color: $text-contrast;
-    font-size: rem-calc(14);
-    text-decoration: none;
-    &:hover,
-    &:focus {
-      color: $text-contrast;
-      text-decoration: underline;
+      @include media-breakpoint-up(lg) {
+        max-width: rem-calc(165);
+      }
     }
   }
-  .block-provus-button {
-    .field--name-field-provus-links {
-      display: flex;
-      gap: rem-calc(30);
-      a {
-        color: $white;
-        &:hover {
-          color: $primary;
+
+  .header {
+    position: relative;
+
+    a,
+    span {
+      font-family: $font-body-secondary;
+      font-size: rem-calc(13);
+      line-height: rem-calc(21);
+      font-weight: 500;
+      color: $white;
+    }
+
+    &__info {
+      position: relative;
+      display: none;
+
+      @include media-breakpoint-up(lg) {
+        display: flex;
+      }
+
+      &__content {
+        @include media-breakpoint-up(lg) {
+          display: none;
+          position: absolute;
+          z-index: 15;
+          background: $black;
+          left: 0;
+          top: rem-calc(35);
+          min-width: rem-calc(200);
+        }
+
+        .nav {
+          display: block;
+        }
+
+        &.expanded {
+          display: block;
+        }
+      }
+
+      &__select {
+        @include media-breakpoint-up(lg) {
+          text-decoration: none;
+          vertical-align: middle;
+          align-items: center;
+          display: inline-flex;
+          position: relative;
+          padding: rem-calc(6) rem-calc(32) rem-calc(6) rem-calc(16);
+          border: rem-calc(1) solid $white;
+          background: transparent;
+
+          &::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 0;
+            border-left: rem-calc(3) solid transparent;
+            border-right: rem-calc(3) solid transparent;
+            border-top: rem-calc(3) solid $button-primary;
+            top: 50%;
+            right: rem-calc(16);
+            transform: translateY(-50%);
+          }
+        }
+
+        &.expanded {
+          &::after {
+            border-top: 0;
+            border-bottom: rem-calc(3) solid $button-primary;
+          }
+        }
+      }
+
+      &--mobile {
+        display: block;
+
+        @include media-breakpoint-up(lg) {
+          display: none;
+        }
+
+        .nav-item {
+          .nav-link {
+            padding: 0;
+            font-size: rem-calc(13);
+            line-height: rem-calc(38);
+            font-weight: 400;
+            opacity: 0.7;
+          }
+        }
+
+        .header__info {
+          display: block;
+
+          &__content {
+            display: block;
+          }
+
+          &__select {
+            display: inline-block;
+            font-size: rem-calc(13);
+            line-height: rem-calc(21);
+            font-weight: 500;
+            margin-bottom: rem-calc(16);
+            text-decoration: none;
+            pointer-events: none;
+            cursor: auto;
+          }
         }
       }
     }
-  }
-}
 
-// Search collapse in header
-#searchCollapse {
-  right: rem-calc(35);
-  width: rem-calc(460);
-  top: rem-calc(-8);
-  background: transparent;
-  @include media-breakpoint-down(lg) {
-    width: rem-calc(300);
-  }
-}
-.navbar-form {
-  position: relative;
-  display: flex;
-  .nav-link {
-    color: $primary-accent;
-    position: relative;
-    z-index: 99;
-    width: rem-calc(50);
-    .fa-xmark {
+    &__secondary {
       display: none;
-    }
-    &[aria-expanded="true"] {
-      .fa-xmark {
-        display: inline-block;
+
+      @include media-breakpoint-up(lg) {
+        display: flex;
       }
-      .fa-magnifying-glass {
+
+      &--mobile {
+        display: flex;
+        flex-direction: column;
+
+        @include media-breakpoint-up(lg) {
+          display: none;
+        }
+
+        .secondary-title {
+          display: inline-block;
+          font-size: rem-calc(13);
+          line-height: rem-calc(21);
+          font-weight: 500;
+          margin-bottom: rem-calc(16);
+          text-decoration: none;
+          pointer-events: none;
+          cursor: auto;
+          color: white;
+          font-family: $font-heading-secondary;
+        }
+
+        .nav-item {
+          .nav-link {
+            padding: 0;
+            font-size: rem-calc(13);
+            line-height: rem-calc(38);
+            font-weight: 400;
+            opacity: 0.7;
+          }
+        }
+      }
+    }
+
+    &__primary {
+      nav {
+        padding: 0;
+      }
+
+      &-menu {
+        display: none;
+        margin-left: auto;
+
+        @include media-breakpoint-up(lg) {
+          display: block;
+        }
+      }
+    }
+
+    &__column-mobile {
+      display: flex;
+      padding: rem-calc(50) rem-calc(25);
+
+      > * {
+        width: 100%;
+      }
+    }
+
+    .burger-menu-title {
+      display: block;
+      background: $primary-darker;
+      padding: rem-calc(10) rem-calc(25);
+      text-align: center;
+      margin: 0;
+      color: $white;
+      font-family: $font-heading;
+      font-weight: 400;
+      font-size: rem-calc(15);
+      line-height: rem-calc(31);
+
+      @include media-breakpoint-up(lg) {
+        display: none;
+      }
+    }
+
+    .dropdown-toggle {
+      display: block;
+
+      @include media-breakpoint-up(lg) {
         display: none;
       }
     }
   }
-  @include media-breakpoint-down(lg) {
-    height: 40px;
-    a[aria-expanded="false"] {
-      width: 100%;
-      text-align: center;
-    }
-  }
-}
 
-// Provus Menu
-#navbar-main {
-  background: $white;
-  box-shadow: inset 0px -1.0369px 0px #E5E7EB;
-  padding: 0;
-  .navbar-nav {
-    @include media-breakpoint-down(lg) {
-      display: block;
+  // Top nav provus styles
+  #navbar-top {
+    background: $black;
+    padding: rem-calc(7) rem-calc(24);
+
+    @include media-breakpoint-up(lg) {
+      padding: rem-calc(6) rem-calc(62);
     }
-    li.nav-item {
-      @include media-breakpoint-down(lg) {
-        border-bottom: 1px solid $primary-accent;
-      }
-      a.nav-link {
-        padding: rem-calc(20 0);
-        @include media-breakpoint-down(lg) {
-          padding: rem-calc(15 0);
-          display: inline-block;
-        }
-      }
+
+    > .container {
+      justify-content: space-between;
+      max-width: rem-calc(1250);
     }
-    li.dropdown {
+    .nav-link {
+      color: $text-contrast;
+      font-size: rem-calc(14);
+      text-decoration: none;
       &:hover,
       &:focus {
-        ul {
-          @include media-breakpoint-up(lg) {
-            display: block;
-          }
-        }
+        color: $text-contrast;
+        text-decoration: underline;
       }
-      &.hovered {
-        ul {
-          @include media-breakpoint-up(lg) {
-            display: block;
-          }
-        }
-      }
-      a {
-        &:hover,
-        &:focus {
-          color: $primary-shade;
-        }
-        &.dropdown-toggle  {
-          display: none;
-          color: $primary;
-          @include media-breakpoint-down(lg) {
-            float: right;
-            display: block;
-            padding: rem-calc(14);
-          }
-        }
-        &.dropdown-toggle-main {
-          &::after {
-            display: inline-block;
-            margin-left: 0.255em;
-            vertical-align: 0.255em;
-            content: "";
-            border-top: 0.3em solid;
-            border-right: 0.3em solid transparent;
-            border-bottom: 0;
-            border-left: 0.3em solid transparent;
+    }
+    .block-provus-button {
+      .field--name-field-provus-links {
+        display: flex;
+        gap: rem-calc(30);
+        a {
+          color: $white;
+          &:hover {
             color: $primary;
-            @include media-breakpoint-down(lg) {
-              display: none;
-            }
-          }
-        }
-        .caret {
-          display: none;
-          @include media-breakpoint-down(lg) {
-            display: block;
           }
         }
       }
-      & > ul.dropdown-menu {
-        background: $white;
-        box-shadow: 0px 12px 12px -8px rgba(0, 0, 0, 0.08), 0px 4px 4px rgba(0, 0, 0, 0.04);
-        border-radius: rem-calc(0 0 8 8);
-        top: rem-calc(60);
-        column-gap: rem-calc(20);
-        break-inside: avoid-column;
-        padding: rem-calc(25);
-        min-width: rem-calc(250);
-        border-top: none;
-        @include media-breakpoint-down(lg) {
-          box-shadow: none;
-          border: none;
-          padding: 0;
-          margin-bottom: rem-calc(20);
+    }
+  }
+
+  // Search collapse in header
+  #searchCollapse {
+    right: rem-calc(35);
+    width: rem-calc(460);
+    top: rem-calc(-8);
+    background: transparent;
+    @include media-breakpoint-down(lg) {
+      width: rem-calc(300);
+    }
+  }
+  .navbar-form {
+    position: relative;
+    display: flex;
+    align-items: center;
+
+    .nav-link {
+      padding: 0;
+      color: $primary;
+      font-size: rem-calc(18);
+      display: flex;
+      align-items: center;
+
+      @include media-breakpoint-up(lg) {
+        color: $white;
+        position: relative;
+        z-index: 99;
+        width: rem-calc(137);
+        padding: rem-calc(11) rem-calc(11) rem-calc(11) rem-calc(19);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border: rem-calc(1) solid $white;
+        background: linear-gradient(0deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.1));
+      }
+
+      > *:not(.fa-magnifying-glass) {
+        display: none;
+
+        @include media-breakpoint-up(lg) {
+          display: block;
         }
-        ul.dropdown-menu {
-          min-width: 0;
+      }
+
+      span {
+        font-size: rem-calc(14);
+        line-height: rem-calc(17);
+        font-weight: 400;
+      }
+
+      .fa-xmark {
+        display: none;
+      }
+
+      &[aria-expanded="true"] {
+        .fa-xmark {
+          display: inline-block;
         }
-        & > li {
-          padding: 0;
-          border: none;
-          background: transparent;
-          color: inherit;
-          margin-bottom: rem-calc(15);
-          & > a {
-            font-weight: 500;
-            font-size: rem-calc(15);
-            line-height: rem-calc(20);
-            letter-spacing: normal;
-            display: flex;
-            align-items: center;
-            text-transform: none;
-            text-decoration: none;
-            white-space: normal;
-            color: $body-color;
-            display: block;
-            &:hover,
-            &:focus {
-              color: $primary-shade;
-              text-decoration: underline;
-            }
-            svg.ext {
-              display: none;
-            }
-          }
-          &:last-child {
-            margin-bottom: 0;
-          }
-          .dropdown-toggle {
-            font-weight: 700;
-            font-size: rem-calc(12);
-            line-height: rem-calc(12);
-            letter-spacing: 0.25em;
-            text-transform: uppercase;
-            color: $body-color;
-            text-decoration: none;
-            white-space: normal;
-            margin-bottom: rem-calc(20);
-            padding: 0 !important;
-            display: block;
-            &:hover,
-            &:focus {
-              color: $primary-shade;
-              text-decoration: underline;
-            }
-          }
+        .fa-magnifying-glass {
+          display: none;
+        }
+      }
+    }
+    @include media-breakpoint-down(lg) {
+      height: 40px;
+      a[aria-expanded="false"] {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  }
+
+  // Provus Menu
+  #navbar-main {
+    background: linear-gradient(180deg, $black 0%, rgba(0, 0, 0, 0.0001) 83.62%);
+    padding: 0;
+    position: absolute;
+    z-index: 13;
+    width: 100%;
+    left: 0;
+    top: initial;
+    height: rem-calc(110);
+    align-items: baseline;
+
+    @include media-breakpoint-up(lg) {
+      height: rem-calc(130);
+      align-items: center;
+    }
+
+    & > .container {
+      max-width: rem-calc(1250);
+      padding: rem-calc(5) rem-calc(23);
+      justify-content: flex-end;
+      margin: 0;
+
+      @include media-breakpoint-up(lg) {
+        height: rem-calc(130);
+        padding: 0;
+        justify-content: space-between;
+        margin: auto;
+      }
+
+      .region-header {
+        margin-right: auto;
+      }
+
+      &.burger-menu--expanded {
+        .navbar-form,
+        .region-header {
+          display: none;
+        }
+
+        .overlay {
+          position: fixed;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background: rgba(0, 0, 0, 0.4);
+          z-index: 102;
+        }
+      }
+    }
+  }
+
+  &.scrolled {
+    header {
+      position: fixed;
+      width: 100%;
+      z-index: 101;
+      left: 0;
+      top: 0;
+    }
+
+    #main {
+      margin-top: rem-calc(50);
+    }
+
+    #navbar-main {
+      > .container {
+        @include media-breakpoint-up(lg) {
+          height: rem-calc(100);
         }
       }
     }

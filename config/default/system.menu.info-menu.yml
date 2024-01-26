@@ -1,0 +1,8 @@
+uuid: e237fb6c-5883-4d60-b049-3e28beebd427
+langcode: en
+status: true
+dependencies: {  }
+id: info-menu
+label: 'Info Menu'
+description: ''
+locked: false
