@@ -1,0 +1,31 @@
+uuid: c8e8d32f-172f-4485-bb9d-384360df237a
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.info-menu
+  module:
+    - menu_block
+  theme:
+    - provus_calvin
+id: provus_calvin_infomenu
+theme: provus_calvin
+region: top_info_menu
+weight: -9
+provider: null
+plugin: 'menu_block:info-menu'
+settings:
+  id: 'menu_block:info-menu'
+  label: 'Info Menu'
+  label_display: '0'
+  provider: menu_block
+  follow: false
+  follow_parent: child
+  label_link: false
+  label_type: block
+  level: 1
+  depth: 0
+  expand_all_items: false
+  parent: 'info-menu:'
+  suggestion: info_menu
+visibility: {  }
