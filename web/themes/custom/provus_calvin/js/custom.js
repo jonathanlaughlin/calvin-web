@@ -37,13 +37,29 @@
         $('#searchCollapse .form-search').blur();
       });
 
+      // Navbar toggle.
+      $('.navbar-toggler').click(function () {
+        $(this).parent().toggleClass('burger-menu--expanded');
+      });
+
+      // Navbar Overlay click.
+      $('header .overlay').click(function () {
+        $('.navbar-toggler').click();
+      });
+
       // Menu hovered class.
       $("nav.menu--main ul.navbar-nav li.nav-item.dropdown a").focus(function(){
         $(this).parent().addClass('hovered');
       });
-      
+
       $("nav.menu--main ul.navbar-nav li a.nav-link:not('.dropdown-toggle-main')").focus(function(){
         $('nav.menu--main ul.navbar-nav li.hovered').removeClass('hovered');
+      });
+
+      // Info menu toggle.
+      $('.header__info__select').click(function() {
+        $(this).toggleClass('expanded');
+        $(this).siblings('.header__info__content').toggleClass('expanded');
       });
     }
   }

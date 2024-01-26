@@ -8,8 +8,8 @@ _core:
   default_config_hash: TKdZS4_y06LlXjgMka1X_OvFrdSAG8gtxDJThkxOLl0
 id: provus_calvin_local_tasks
 theme: provus_calvin
-region: title
-weight: -40
+region: alert_banner
+weight: -9
 provider: null
 plugin: local_tasks_block
 settings:

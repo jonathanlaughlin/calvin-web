@@ -1,0 +1,71 @@
+{% if page.secondary_menu or page.top_header or page.top_header_form or page.top_info_menu %}
+  <nav{{ navbar_top_attributes }}>
+  {% if container_navbar %}
+  <div class="container">
+  {% endif %}
+    <div class="header__secondary">
+      {{ page.top_info_menu }}
+      {{ page.secondary_menu }}
+    </div>
+    <div class="header__primary">
+      {{ page.top_header }}
+    </div>
+    {% if page.top_header_form %}
+      <div class="form-inline navbar-form ml-auto">
+        {{ page.top_header_form }}
+      </div>
+    {% endif %}
+  {% if container_navbar %}
+  </div>
+  {% endif %}
+  </nav>
+{% endif %}
+<nav{{ navbar_attributes }}>
+  {% if container_navbar %}
+  <div class="container">
+  {% endif %}
+    {{ page.header }}
+    {% if page.primary_menu or page.header_form %}
+      <div class="header__primary-menu">
+        {{ page.primary_menu }}
+      </div>
+      {% if page.header_form %}
+        <div class="form-inline navbar-form justify-content-end">
+          <div class="collapse position-absolute" id="searchCollapse">
+            {{ page.header_form }}
+          </div>
+          {% include '@provus_calvin/templates/layout/search-bar.html.twig' %}
+        </div>
+      {% endif %}
+      <button class="navbar-toggler collapsed" type="button" data-bs-toggle="{{ navbar_collapse_btn_data }}" data-bs-target="#CollapsingNavbar" aria-controls="CollapsingNavbar" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="{{ navbar_collapse_class }}" id="CollapsingNavbar">
+        <h2 class="burger-menu-title">Menu</h2>
+        {% if navbar_offcanvas %}
+          <div class="offcanvas-header">
+            <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+        {% endif %}
+        {{ page.primary_menu }}
+        <div class="header__column-mobile">
+          <div class="header__info--mobile">
+            {{ page.top_info_menu }}
+          </div>
+          <div class="header__secondary--mobile">
+            <div class="secondary-title">Helpful Links</div>
+            {{ page.secondary_menu }}
+          </div>
+        </div>
+        {% if navbar_offcanvas %}
+          </div>
+        {% endif %}
+      </div>
+      <div class="overlay"></div>
+    {% endif %}
+    {% if sidebar_collapse %}
+      <button class="navbar-toggler navbar-toggler-left collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#CollapsingLeft" aria-controls="CollapsingLeft" aria-expanded="false" aria-label="Toggle navigation"></button>
+    {% endif %}
+  {% if container_navbar %}
+  </div>
+  {% endif %}
+</nav>
