@@ -56,10 +56,43 @@ footer.site-footer {
               margin-right: rem-calc(5);
               margin-top: rem-calc(2);
             }
+
+            span {
+              color: $white;
+            }
+
+            &.address span {
+              max-width: rem-calc(200);
+            }
+
+            &.phone-number {
+              &__wrapper {
+                display: flex;
+                flex-direction: column;
+
+                @include media-breakpoint-up (md) {
+                  gap: 10px;
+                  flex-direction: row;
+
+                  span:not(:first-child) {
+                    border-left:1px solid #7C7C7C;
+                    padding-left: 10px;
+                  }
+                }
+
+                span {
+                  a,
+                  a:visited,
+                  a:hover,
+                  a:focus {
+                    color: $white;
+                  }
+                }
+              }
+            }
           }
         }
       }
-      
     }
 
     &-menu {
@@ -76,6 +109,7 @@ footer.site-footer {
         nav {
           max-width: rem-calc(552);
           margin: 0 auto;
+          padding: 0;
 
           @include media-breakpoint-up(lg) {
             max-width: none;
@@ -83,7 +117,7 @@ footer.site-footer {
 
           ul.nav {
             display: grid;
-            gap: rem-calc(24);
+            row-gap: rem-calc(24);
             grid-auto-flow: column;
             grid-template-columns: repeat(2, 1fr);
             grid-template-rows: repeat(9, auto);
@@ -160,10 +194,13 @@ footer.site-footer {
       font-weight: 300;
       margin: 0;
       text-align: center;
+      color: $white;
 
       @include media-breakpoint-up(lg) {
         text-align: left;
         margin-left: rem-calc(80);
+        font-size: rem-calc(13);
+      line-height: rem-calc(21);
       }
     }
   }

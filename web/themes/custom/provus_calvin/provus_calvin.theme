@@ -89,13 +89,14 @@ function provus_calvin_preprocess_block(&$variables) {
     foreach($menu['#items'] as $item) {
       $entity = \Drupal::service('menu_item_extras.menu_link_tree_handler')
         ->getMenuLinkItemEntity($item['original_link']);
-      $icon = $entity->field_icon->getValue();
-
-      $variables['social_media_links'][] = [
-        'title' => $item['title'],
-        'url' => $item['url']->toString(),
-        'icon_class' => isset($icon[0]) ? $icon[0]['icon_name'] : '',
-      ];
-    }
+      if ($entity->hasField('field_icon')) {
+        $icon = $entity->field_icon->getValue();
+        $variables['social_media_links'][] = [
+            'title' => $item['title'],
+            'url' => $item['url']->toString(),
+            'icon_class' => isset($icon[0]) ? $icon[0]['icon_name'] : '',
+          ];
+        }
+      }
   }
 }
