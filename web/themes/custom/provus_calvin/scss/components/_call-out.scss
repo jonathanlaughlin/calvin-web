@@ -75,8 +75,8 @@
 
     &__ctas {
       .cta-link {
+        font-size: rem-calc(17);
         line-height: rem-calc(42);
-        color: $primary;
       }
 
       &__description {
@@ -95,11 +95,11 @@
       #{$call-out}__content {
         left: 0;
 
-        @include media-breakpoint-up(lg) {
+        @media only screen and (min-width: 1200px) and (max-width: 1340px) {
           margin-left: 0;
         }
 
-        @include media-breakpoint-up(xl) {
+        @media only screen and (min-width: 1340px) {
           margin-left: rem-calc(-50);
         }
       }
