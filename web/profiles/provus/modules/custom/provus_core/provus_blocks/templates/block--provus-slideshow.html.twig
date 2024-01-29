@@ -34,16 +34,17 @@
     'block',
     'block-' ~ configuration.provider|clean_class,
     'block-' ~ plugin_id|clean_class,
-    'slideshow-with-items-container'
+    'slideshow-with-items-container',
+    'container'
   ]
 %}
 
-{{ attach_library('provus_bootstrap/slideshow') }}
+{{ attach_library('provus_calvin/slideshow') }}
 
 <div{{ attributes.addClass(classes) }}>
   {{ title_prefix }}
-  {% if label %}
-    <h2{{ title_attributes }}>{{ label }}</h2>
+  {% if content.field_provus_title|render %}
+    <h2 class="text-center">{{ content.field_provus_title }}</h2>
   {% endif %}
   {{ title_suffix }}
   {% block content %}
@@ -59,10 +60,16 @@
               </picture>
             </div>
             <div class="text-container">
-              <div class="container">
-                <div class="title">
-                  {{ item.field_provus_title.0 }}
-                </div>
+              <div class="slide-content-container">
+                {% if item.field_provus_sub_title|render %}
+                  <h4 class="slide-subtitle">{{ item.field_provus_sub_title }}</h4>
+                {% endif %}
+                {% if item.field_provus_title|render %}
+                  <div class="slide-title">{{ item.field_provus_title }}</div>
+                {% endif %}
+                {% if item.field_provus_body|render %}
+                  <div class="slide-body">{{ item.field_provus_body }}</div>
+                {% endif %}
                 {% if item.field_provus_url_slide_show_item.0 is not empty %}
                   <a href="{{ item.field_provus_url_slide_show_item[0]['#url'] }}" class="btn btn-primary">{{ item.field_provus_button_text.0 }}</a>
                 {% endif %}

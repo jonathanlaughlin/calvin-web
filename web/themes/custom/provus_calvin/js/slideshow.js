@@ -8,14 +8,23 @@
       $(this).slick({
         slidesToShow: 1,
         slidesToScroll: 1,
-        arrows: false,
+        arrows: true,
         dots: true,
         fade: false,
         speed: 1000,
         pauseOnHover: false,
         autoplay: sliderAutoplay == 'true' ? true : false,
         autoplaySpeed: sliderSpeed,
-        infinite: true
+        infinite: true,
+        responsive: [
+          {
+            breakpoint: 991,
+            settings: {
+              arrows: false,
+              centerMode: true
+            }
+          }
+        ]
       });
     });
 

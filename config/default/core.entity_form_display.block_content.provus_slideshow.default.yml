@@ -8,6 +8,7 @@ dependencies:
     - field.field.block_content.provus_slideshow.field_provus_slide_item
     - field.field.block_content.provus_slideshow.field_provus_slideshow_autoplay
     - field.field.block_content.provus_slideshow.field_provus_slideshow_speed
+    - field.field.block_content.provus_slideshow.field_provus_title
   module:
     - inline_entity_form
 _core:
@@ -19,7 +20,7 @@ mode: default
 content:
   field_provus_slide_item:
     type: inline_entity_form_complex
-    weight: 0
+    weight: 1
     region: content
     settings:
       form_mode: default
@@ -33,17 +34,26 @@ content:
       collapsible: false
       collapsed: false
       revision: false
+      removed_reference: optional
     third_party_settings: {  }
   field_provus_slideshow_autoplay:
     type: boolean_checkbox
-    weight: 27
+    weight: 3
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   field_provus_slideshow_speed:
     type: string_textfield
-    weight: 26
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_provus_title:
+    type: string_textfield
+    weight: 0
     region: content
     settings:
       size: 60
