@@ -1,0 +1,23 @@
+uuid: 0a5786c3-d824-4fb2-b510-b0f467cdc290
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_stat_group
+    - field.storage.block_content.field_provus_link
+  module:
+    - link
+id: block_content.provus_stat_group.field_provus_link
+field_name: field_provus_link
+entity_type: block_content
+bundle: provus_stat_group
+label: Link
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link
