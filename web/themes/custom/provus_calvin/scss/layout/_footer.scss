@@ -75,7 +75,7 @@ footer.site-footer {
                   flex-direction: row;
 
                   span:not(:first-child) {
-                    border-left:1px solid #7C7C7C;
+                    border-left:1px solid $gray-lighter;
                     padding-left: 10px;
                   }
                 }
