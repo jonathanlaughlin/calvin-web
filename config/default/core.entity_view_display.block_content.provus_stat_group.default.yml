@@ -4,8 +4,13 @@ status: true
 dependencies:
   config:
     - block_content.type.provus_stat_group
+    - field.field.block_content.provus_stat_group.field_provus_body
     - field.field.block_content.provus_stat_group.field_provus_items
+    - field.field.block_content.provus_stat_group.field_provus_link
     - field.field.block_content.provus_stat_group.field_provus_title
+  module:
+    - link
+    - text
 _core:
   default_config_hash: DPiV40P5lQ1afs77HAJQwcAVTloSBOpA0sFReJIlL0A
 id: block_content.provus_stat_group.default
@@ -13,6 +18,13 @@ targetEntityType: block_content
 bundle: provus_stat_group
 mode: default
 content:
+  field_provus_body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
   field_provus_items:
     type: entity_reference_entity_view
     label: hidden
@@ -22,6 +34,18 @@ content:
     third_party_settings: {  }
     weight: 1
     region: content
+  field_provus_link:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
   field_provus_title:
     type: string
     label: hidden
@@ -30,4 +54,5 @@ content:
     third_party_settings: {  }
     weight: 0
     region: content
-hidden: {  }
+hidden:
+  search_api_excerpt: true
