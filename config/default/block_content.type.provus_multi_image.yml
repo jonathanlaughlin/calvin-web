@@ -1,0 +1,8 @@
+uuid: aab170cb-5bf4-496c-9854-cfc9eecec732
+langcode: en
+status: true
+dependencies: {  }
+id: provus_multi_image
+label: Multi-image
+revision: 0
+description: ''

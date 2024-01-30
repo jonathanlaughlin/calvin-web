@@ -1,0 +1,57 @@
+uuid: d7abdc5a-c730-4528-8c6d-879b3596cc9c
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_multi_image
+    - field.field.block_content.provus_multi_image.field_display
+    - field.field.block_content.provus_multi_image.field_landscape_image
+    - field.field.block_content.provus_multi_image.field_portrait_image
+    - field.field.block_content.provus_multi_image.field_provus_link
+  module:
+    - link
+    - options
+id: block_content.provus_multi_image.default
+targetEntityType: block_content
+bundle: provus_multi_image
+mode: default
+content:
+  field_display:
+    type: list_key
+    label: visually_hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_landscape_image:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: multi_image_portrait_landscape_second
+      link: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_portrait_image:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: multi_image_portrait_landscape_first_image
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_provus_link:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  search_api_excerpt: true

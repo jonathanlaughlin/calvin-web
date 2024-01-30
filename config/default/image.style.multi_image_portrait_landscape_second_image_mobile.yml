@@ -1,0 +1,17 @@
+uuid: 278af05d-d0a9-4cd6-92ec-714650fa8978
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: multi_image_portrait_landscape_second_image_mobile
+label: 'Multi-image Portrait Landscape Second Image | Mobile'
+effects:
+  4de901c0-8653-4398-9479-be0c51118b54:
+    uuid: 4de901c0-8653-4398-9479-be0c51118b54
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 186
+      height: 139
+      crop_type: focal_point

@@ -1,0 +1,17 @@
+uuid: 9b46bbe7-5add-4035-a64e-4635ad43e888
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: multi_image_portrait_landscape_second_image_desktop
+label: 'Multi-image Portrait Landscape Second Image | Desktop'
+effects:
+  eb66806c-bb62-4131-9618-66711950cb69:
+    uuid: eb66806c-bb62-4131-9618-66711950cb69
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 310
+      height: 233
+      crop_type: focal_point

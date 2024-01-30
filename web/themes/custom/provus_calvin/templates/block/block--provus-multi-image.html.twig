@@ -1,0 +1,33 @@
+{%
+  set classes = [
+    'block',
+    'block-' ~ configuration.provider|clean_class,
+    'block-' ~ plugin_id|clean_class,
+    'component',
+    'component__multi-image',
+    'multi-image',
+    'component__multi-image--' ~ content.display
+  ]
+%}
+<div{{ attributes.addClass(classes) }}>
+  {{ title_prefix }}
+  {% if label %}
+    <h2{{ title_attributes }}>{{ label }}</h2>
+  {% endif %}
+  {{ title_suffix }}
+  {% block content %}
+  <div class="container multi-image variant--{{ content.display }}">
+    <div class="multi-image__first">
+      {{ content.first_image }}
+    </div>
+    <div class="multi-image__second">
+      {{ content.second_image }}
+      {% if content.field_provus_link|render %}
+      <div class="multi-image__second__link">
+        {{ content.field_provus_link.0 }}
+      </div>
+      {% endif %}
+    </div>
+  </div>
+  {% endblock %}
+</div>

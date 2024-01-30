@@ -131,6 +131,7 @@ third_party_settings:
       allowlisted_blocks:
         'Custom block types':
           - call_out
+          - provusmulti_image
           - provus_accordion
           - provus_basic_text
           - provus_button
@@ -168,6 +169,7 @@ third_party_settings:
           - 'inline_block:provus_large_banner'
           - 'inline_block:provus_list'
           - 'inline_block:provus_media'
+          - 'inline_block:provus_multi_image'
           - 'inline_block:provus_person_list'
           - 'inline_block:provus_photo_gallery'
           - 'inline_block:provus_short_banner'
