@@ -1,0 +1,10 @@
+uuid: 5e36d676-2380-42be-b436-8a973e29de4f
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.multi_image_portrait_landscape_first_image
+label: 'Multi-image Portrait Landscape First Image'
+targetEntityType: media
+cache: true

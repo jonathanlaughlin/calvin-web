@@ -1,0 +1,11 @@
+uuid: 546ac6b3-c40c-425f-a7da-b1da9c30f1f5
+langcode: en
+status: true
+dependencies: {  }
+id: multi_image
+block_id: 'inline_block:provus_multi_image'
+category: provus_grouped_content
+label: Multi-image
+image_path: /themes/custom/provus_calvin/images/components/images-solid.svg
+image_alt: ''
+weight: -100

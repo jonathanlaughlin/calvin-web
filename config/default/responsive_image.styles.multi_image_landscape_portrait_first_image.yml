@@ -1,0 +1,24 @@
+uuid: 1c0ed201-c5cc-4127-bf62-2ef1064b5e83
+langcode: en
+status: true
+dependencies:
+  config:
+    - image.style.multi_image_landscape_portrait_first_image_desktop
+    - image.style.multi_image_landscape_portrait_first_image_mobile
+  theme:
+    - provus_calvin
+id: multi_image_landscape_portrait_first_image
+label: 'Multi-image Landscape Portrait First Image'
+image_style_mappings:
+  -
+    image_mapping_type: image_style
+    image_mapping: multi_image_landscape_portrait_first_image_desktop
+    breakpoint_id: provus_calvin.large
+    multiplier: 1x
+  -
+    image_mapping_type: image_style
+    image_mapping: multi_image_landscape_portrait_first_image_mobile
+    breakpoint_id: provus_calvin.xs
+    multiplier: 1x
+breakpoint_group: provus_calvin
+fallback_image_style: '_original image_'

@@ -1,0 +1,17 @@
+uuid: 75102811-83c3-496b-b491-687648408614
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: multi_image_landscape_portrait_first_image_mobile
+label: 'Multi-image Landscape Portrait First Image | Mobile'
+effects:
+  f46ac71d-82d1-4f39-b898-ce794ab68f3f:
+    uuid: f46ac71d-82d1-4f39-b898-ce794ab68f3f
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 285
+      height: 214
+      crop_type: focal_point

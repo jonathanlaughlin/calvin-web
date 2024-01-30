@@ -1,0 +1,89 @@
+// Multi-image component styles.
+.multi-image {
+  $multi-image: &;
+  width: 100%;
+  
+  .container {
+    display: flex;
+    justify-content: center;
+    @include media-breakpoint-up(xl) {
+      justify-content: flex-start;
+    }
+  }
+  
+  &__second {
+    &__link {
+      max-width: rem-calc(105);
+      margin: 0 auto;
+
+      @include media-breakpoint-up(lg) {
+        margin: rem-calc(20) auto 0 auto;
+      }
+
+      @include media-breakpoint-up(xl) {
+        max-width: rem-calc(155);
+        margin: rem-calc(29) auto 0 auto;
+      }
+
+      a {
+        font-family: $font-heading;
+        font-size: rem-calc(19);
+        line-height: rem-calc(29);
+        color: $black;
+        text-decoration: underline;
+        display: inline;
+        position: relative;
+
+        @include media-breakpoint-up(xl) {
+          font-size: rem-calc(28);
+          line-height: rem-calc(38);
+        }
+
+        &:after {
+          content: " ";
+          background: url('../images/arrow-right.svg') no-repeat;
+          background-size: contain;
+          position: absolute;
+          height: rem-calc(12);
+          width: rem-calc(16);
+          bottom: 0;
+          margin-bottom: rem-calc(5);
+          margin-left: rem-calc(5);
+
+          @include media-breakpoint-up(xl) {
+            height: rem-calc(26);
+            width: rem-calc(19);
+            margin-bottom: rem-calc(-3);
+            margin-left: rem-calc(10);
+          }
+        }
+      }
+    }
+  }
+
+  &.variant {
+    &--portrait-landscape {
+      #{$multi-image}__second {
+        margin-left: rem-calc(-16);
+        margin-top: rem-calc(23);
+
+        @include media-breakpoint-up(xl) {
+          margin-left: rem-calc(-29);
+          margin-top: rem-calc(43);
+        }
+      }
+    }
+
+    &--landscape-portrait {
+      #{$multi-image}__second {
+        margin-left: rem-calc(-51);
+        margin-top: rem-calc(78);
+
+        @include media-breakpoint-up(xl) {
+          margin-left: rem-calc(-104);
+          margin-top: rem-calc(130);
+        }
+      }
+    }
+  }
+}

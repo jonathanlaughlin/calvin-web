@@ -1,0 +1,17 @@
+uuid: f46a310e-ae97-4ee4-891a-c228326cca64
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: multi_image_portrait_landscape_first_image_desktop
+label: 'Multi-image Portrait Landscape First Image | Desktop'
+effects:
+  299ccd74-c647-4cd9-8a25-9d3a0a739299:
+    uuid: 299ccd74-c647-4cd9-8a25-9d3a0a739299
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 330
+      height: 400
+      crop_type: focal_point

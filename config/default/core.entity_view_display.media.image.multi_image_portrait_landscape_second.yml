@@ -1,0 +1,40 @@
+uuid: 36cfc9e3-15dd-4aef-952f-2087d253b607
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.multi_image_portrait_landscape_second
+    - field.field.media.image.field_media_image
+    - media.type.image
+    - responsive_image.styles.multi_image_portrait_landscape_second
+  module:
+    - layout_builder
+    - responsive_image
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+_core:
+  default_config_hash: EzzyXWnj7j1XCfWgJIrdRyMSSotw92N0_l70u2n-O14
+id: media.image.multi_image_portrait_landscape_second
+targetEntityType: media
+bundle: image
+mode: multi_image_portrait_landscape_second
+content:
+  field_media_image:
+    type: responsive_image
+    label: hidden
+    settings:
+      responsive_image_style: multi_image_portrait_landscape_second
+      image_link: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  created: true
+  name: true
+  search_api_excerpt: true
+  thumbnail: true
+  uid: true

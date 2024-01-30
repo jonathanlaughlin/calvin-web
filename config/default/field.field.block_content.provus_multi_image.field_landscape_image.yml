@@ -1,0 +1,29 @@
+uuid: 10aba1d1-834b-4453-8da5-30c4d731ee8b
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_multi_image
+    - field.storage.block_content.field_landscape_image
+    - media.type.image
+id: block_content.provus_multi_image.field_landscape_image
+field_name: field_landscape_image
+entity_type: block_content
+bundle: provus_multi_image
+label: 'Landscape Image'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

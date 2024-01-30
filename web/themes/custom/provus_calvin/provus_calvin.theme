@@ -100,3 +100,23 @@ function provus_calvin_preprocess_block(&$variables) {
       }
   }
 }
+
+/**
+ * Implements hook_preprocess_HOOK() for block templates.
+ */
+function provus_calvin_preprocess_block__provus_multi_image(&$variables) {
+  $variables['content']['display'] = $variables['content']['field_display'][0]['#markup'];
+
+  // Assign first and second image, Set necessary view mode.
+  if ($variables['content']['display'] === 'portrait-landscape') {
+    $variables['content']['first_image'] = $variables['content']['field_portrait_image'][0];
+    $variables['content']['first_image']['#view_mode'] = 'multi_image_portrait_landscape_first_image';
+    $variables['content']['second_image'] = $variables['content']['field_landscape_image'][0];
+    $variables['content']['second_image']['#view_mode'] = 'multi_image_portrait_landscape_second';
+  } else {
+    $variables['content']['first_image'] = $variables['content']['field_landscape_image'][0];
+    $variables['content']['first_image']['#view_mode'] = 'multi_image_landscape_portrait_first_image';
+    $variables['content']['second_image'] = $variables['content']['field_portrait_image'][0];
+    $variables['content']['second_image']['#view_mode'] = 'multi_image_landscape_portrait_second_image';
+  }
+}

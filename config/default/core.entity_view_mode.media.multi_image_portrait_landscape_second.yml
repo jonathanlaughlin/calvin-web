@@ -1,0 +1,10 @@
+uuid: a1943904-e1c5-4010-b1ee-9e93cf8e5253
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.multi_image_portrait_landscape_second
+label: 'Multi-image Portrait Landscape Second'
+targetEntityType: media
+cache: true
