@@ -1,0 +1,9 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.provus_card_person
+label: 'Person'
+targetEntityType: node
+cache: true
