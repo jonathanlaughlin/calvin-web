@@ -5,9 +5,10 @@ dependencies:
   config:
     - config_pages.type.contact_information
     - field.field.config_pages.contact_information.field_email
+    - field.field.config_pages.contact_information.field_header
     - field.field.config_pages.contact_information.field_location
     - field.field.config_pages.contact_information.field_map_image
-    - field.field.config_pages.contact_information.field_phone_number
+    - field.field.config_pages.contact_information.field_phone_numbers
   module:
     - media_library
 id: config_pages.contact_information.default
@@ -17,15 +18,23 @@ mode: default
 content:
   field_email:
     type: email_default
-    weight: 1
+    weight: 2
     region: content
     settings:
       placeholder: ''
       size: 60
     third_party_settings: {  }
+  field_header:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
   field_location:
     type: string_textfield
-    weight: 2
+    weight: 3
     region: content
     settings:
       size: 60
@@ -33,14 +42,14 @@ content:
     third_party_settings: {  }
   field_map_image:
     type: media_library_widget
-    weight: 3
+    weight: 4
     region: content
     settings:
       media_types: {  }
     third_party_settings: {  }
-  field_phone_number:
+  field_phone_numbers:
     type: string_textfield
-    weight: 0
+    weight: 1
     region: content
     settings:
       size: 60

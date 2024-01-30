@@ -45,7 +45,7 @@
   margin-bottom: rem-calc(60);
 
   .row {
-    margin-right: rem-calc(-2);
+    margin: 0;
   }
 
   > .card {
@@ -358,6 +358,149 @@
         font-size: rem-calc(16);
         line-height: rem-calc(24);
         color: $gray;
+      }
+    }
+  }
+}
+
+// Person card.
+.group-provus_card_person {
+  > .row-cols-md-4 {
+    > * {
+      width: 100%;
+
+      @include media-breakpoint-up(md) {
+        width: 50%;
+      }
+
+      @include media-breakpoint-up(xl) {
+        width: 25%;
+      }
+    }
+  }
+}
+
+.node--view-mode-provus-card-person,
+.block-provus-card-person {
+  padding: 0 rem-calc(13) rem-calc(20) rem-calc(13);
+  margin-bottom: 0;
+
+  @media only screen and (min-width: 376px) and (max-width: 767px){
+    padding: 0 rem-calc(38) rem-calc(20);
+  }
+
+  @include media-breakpoint-up(lg) {
+    padding: 0 rem-calc(1.25) rem-calc(20) rem-calc(1.25);
+  }
+
+  .card {
+    display: block;
+    box-shadow: 0px rem-calc(3) rem-calc(8) 0px rgba(0, 0, 0, 0.1);
+    border-radius: 0;
+
+    > a {
+      text-decoration: none;
+    }
+
+    &-body {
+      padding-top: 0;
+    }
+
+    &-img-top {
+      border-radius: 0;
+      position: relative;
+      margin-bottom: rem-calc(20);
+
+      &__help-text {
+        position: absolute;
+        bottom: -100%;
+        left: 0;
+        width: 100%;
+        background: rgba(113, 177, 200, 0.8);
+        transition: all 0.3s;
+        font-size: rem-calc(14);
+        line-height: rem-calc(27);
+        font-weight: 500;
+        color: $white;
+        font-family: $font-body-secondary;
+        padding: rem-calc(8);
+        text-align: center;
+      }
+
+      img {
+        object-fit: cover;
+        width: 100%;
+        margin: 0;
+        aspect-ratio: 1 / 1;
+      }
+    }
+
+    &-title {
+      * {
+        @include heading-xs;
+        font-weight: 600;
+        line-height: rem-calc(28);
+        margin: 0 0 rem-calc(8);
+      }
+    }
+
+    &-subheader {
+      @include p-large;
+      font-weight: 500;
+      font-style: italic;
+      margin-bottom: rem-calc(10);
+      color: $black;
+    }
+
+    &-text {
+      font-family: $font-body-secondary;
+      font-size: rem-calc(14);
+      line-height: rem-calc(21);
+      color: $gray;
+    }
+
+    &-contact {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      margin-bottom: rem-calc(35);
+
+      > * {
+        display: flex;
+        align-items: flex-start;
+        font-size: rem-calc(14);
+        line-height: rem-calc(28);
+        font-weight: 400;
+        font-family: $font-body-secondary;
+        word-break: break-all;
+
+        svg {
+          margin: rem-calc(6) rem-calc(5) 0 0;
+          height: rem-calc(13);
+          color: $black;
+        }
+      }
+
+      &__email {
+        @include media-breakpoint-up(md) {
+          margin-top: rem-calc(13);
+          border-top: rem-calc(1) solid $gray-lighter;
+          padding-top: rem-calc(13);
+        }
+      }
+    }
+
+    &:hover {
+      .card {
+        &-title {
+          text-decoration: underline;
+        }
+
+        &-img-top {
+          &__help-text {
+            bottom: 0;
+          }
+        }
       }
     }
   }

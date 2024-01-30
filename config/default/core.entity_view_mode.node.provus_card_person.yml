@@ -1,0 +1,10 @@
+uuid: 65a37548-90c1-401c-994d-f1506de4bcc2
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.provus_card_person
+label: Person
+targetEntityType: node
+cache: true
