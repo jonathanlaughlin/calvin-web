@@ -71,6 +71,7 @@ content:
       ala_link_view_class: element
       ala_link_view_icon: inside
       ala_link_view_roles: hide
+      ala_link_view_icon_position: left
     third_party_settings: {  }
     weight: 3
     region: content

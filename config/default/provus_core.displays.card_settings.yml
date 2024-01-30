@@ -4,6 +4,9 @@ displays:
   provus_card:
     name: Default
     cardstyle: {  }
+  provus_card_person:
+    name: Person
+    cardstyle: {  }
   provus_card_tall:
     name: 'Card Tall'
     cardstyle: {  }
