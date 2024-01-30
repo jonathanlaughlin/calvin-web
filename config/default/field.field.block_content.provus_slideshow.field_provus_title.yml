@@ -1,0 +1,19 @@
+uuid: c32566a9-0bf3-4990-9785-ec0c1d4048d3
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_slideshow
+    - field.storage.block_content.field_provus_title
+id: block_content.provus_slideshow.field_provus_title
+field_name: field_provus_title
+entity_type: block_content
+bundle: provus_slideshow
+label: Title
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

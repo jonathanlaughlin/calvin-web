@@ -1,0 +1,19 @@
+uuid: e6ed1b8c-bc99-4b84-8d4b-020dc5877e8d
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_slideshow_item
+    - field.storage.block_content.field_provus_sub_title
+id: block_content.provus_slideshow_item.field_provus_sub_title
+field_name: field_provus_sub_title
+entity_type: block_content
+bundle: provus_slideshow_item
+label: Sub-title
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string
