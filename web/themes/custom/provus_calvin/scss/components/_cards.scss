@@ -44,6 +44,10 @@
 .block-provus-group-automatic {
   margin-bottom: rem-calc(60);
 
+  .row {
+    margin-right: rem-calc(-2);
+  }
+
   > .card {
     &-title {
       text-align: center;
