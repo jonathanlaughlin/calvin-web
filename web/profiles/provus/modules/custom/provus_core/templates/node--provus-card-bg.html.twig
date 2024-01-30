@@ -84,7 +84,7 @@
       <div{{ content_attributes.addClass('card') }} style="background-image:url('{{ file_url(content.image.0['#item'].entity.uri.value | image_style('provus_square_medium')) }}');">
         <div class="card-img-overlay">
           <div class="card-body">
-            <h3 class="card-title">{{ label }}</h3>
+            <h3 class="card-title">{{ label.0['#context'].value|length > 40 ? label.0['#context'].value|slice(0, 40) ~ '...' : label.0['#context'].value }}</h3>
           </div>
         </div>
       </div>
