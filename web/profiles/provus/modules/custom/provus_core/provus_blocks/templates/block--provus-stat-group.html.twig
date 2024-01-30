@@ -44,8 +44,15 @@
   {% endif %}
   {{ title_suffix }}
   {% block content %}
-    {% if content.field_provus_title|render %}
-      <h2 class="card-title">{{ content.field_provus_title }}</h2>
+    {% if content.field_provus_title|render or content.field_provus_body|render %}
+      <div class="card-header-container">
+        {% if content.field_provus_title|render %}
+          <h2 class="card-title">{{ content.field_provus_title }}</h2>
+        {% endif %}
+        {% if content.field_provus_body|render %}
+          <div class="card-body text-center">{{ content.field_provus_body }}</div>
+        {% endif %}
+      </div>
     {% endif %}
     <div{{ content_attributes.addClass(rowclass) }}>
       {% for block in blocks %}
@@ -54,5 +61,10 @@
         </div>
       {% endfor %}
     </div>
+    {% if content.field_provus_link|render %}
+      <div class="card-button text-center">
+        <a href="{{ content.field_provus_link.0['#url'] }}" class="btn btn-primary">{{ content.field_provus_link.0['#title'] }}</a>
+      </div>
+    {% endif %}
   {% endblock %}
 </div>

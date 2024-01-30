@@ -1,7 +1,7 @@
 // Group styles.
 .block-provus-stat-group {
   max-width: rem-calc(1220);
-  margin: auto;
+  margin: 0 auto rem-calc(60) auto;
   padding: 0;
 
   @include media-breakpoint-up(lg) {
@@ -18,10 +18,29 @@
   }
 
   > .card {
-    &-title {
-      text-align: center;
-      max-width: rem-calc(547);
-      margin: 0 auto rem-calc(16) auto;
+    &-header-container {
+      margin-bottom: rem-calc(50);
+
+      .card-title {
+        text-align: center;
+        max-width: rem-calc(547);
+        margin: 0 auto rem-calc(12) auto;
+      }
+
+      .card-body {
+        max-width: rem-calc(637);
+        margin: 0 auto;
+        padding: 0;
+
+        * {
+          font-size: rem-calc(16);
+          line-height: rem-calc(24);
+        }
+      }
+    }
+
+    &-button {
+      margin-top: rem-calc(30);
     }
   }
 
@@ -58,7 +77,9 @@
 
     .stat-group {
       &-item {
-        max-width: rem-calc(237);
+        @include media-breakpoint-up(md) {
+          max-width: rem-calc(237);
+        }
       }
 
       &-icon {

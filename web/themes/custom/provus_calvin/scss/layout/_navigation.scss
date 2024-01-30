@@ -3,6 +3,10 @@
   .nav-item {
     display: flex;
 
+    @include media-breakpoint-up(lg) {
+      padding-left: rem-calc(40);
+    }
+
     .nav-link {
       display: block;
       color: $white;
@@ -47,13 +51,11 @@
   }
   @include media-breakpoint-up(lg) {
     margin-top: 0;
-    gap: rem-calc(40);
   }
 }
 
 .navbar-toggler .navbar-toggler-icon {
   background-image: url(../images/mobile.svg);
-  filter: brightness(0) saturate(100%) invert(24%) sepia(11%) saturate(3991%) hue-rotate(189deg) brightness(94%) contrast(95%);
 }
 
 .region-secondary-menu nav .dropdown-toggle {
@@ -78,15 +80,22 @@
   }
 
   .navbar-collapse {
-    @include media-breakpoint-down(lg) {
-      position: fixed;
-      right: 0;
-      top: 0;
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 100%;
+    z-index: 103;
+    background: $primary;
+    height: 100%;
+    max-width: rem-calc(300);
+    overflow-y: auto;
+
+    @media only screen and (min-width: 376px) and (max-width: 767px){
       max-width: rem-calc(341);
-      width: 100%;
-      z-index: 103;
-      background: $primary;
-      height: 100%;
+    }
+
+    @include media-breakpoint-up(lg) {
+      max-width: rem-calc(341);
     }
   }
 
@@ -94,13 +103,19 @@
     margin-left: rem-calc(15);
 
     &:not(.collapsed) {
-      margin: auto auto auto 0;
       padding-left: 0;
-      z-index: 105;
+      margin-right: rem-calc(300);
+
+      @media only screen and (min-width: 376px) and (max-width: 767px){
+        margin-right: rem-calc(341);
+      }
+
+      @include media-breakpoint-up(lg) {
+        margin-right: rem-calc(341);
+      }
     }
 
     &-icon {
-      filter: none !important;
       width: rem-calc(32);
       height: rem-calc(24);
     }
