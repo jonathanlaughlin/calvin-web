@@ -44,6 +44,10 @@
 .block-provus-group-automatic {
   margin-bottom: rem-calc(60);
 
+  .row {
+    margin-right: rem-calc(-2);
+  }
+
   > .card {
     &-title {
       text-align: center;
@@ -129,28 +133,32 @@
 // Card bg.
 .card-wrapper.provus-card-bg {
   .card {
-    min-height: rem-calc(214);
+    min-height: rem-calc(215);
     border-radius: 0;
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
+
+    @media only screen and (min-width: 425px) and (max-width: 767px){
+      min-height: rem-calc(400);
+    }
+
+    @include media-breakpoint-up(lg) {
+      min-height: rem-calc(215);
+    }
 
     &-body {
       padding: 0;
     }
 
     &-title {
+      @include heading-xs;
+      font-family: $font-body-secondary;
+      color: $white;
+      line-height: rem-calc(23);
       margin: 0;
       text-align: left;
       text-decoration: underline;
-
-      * {
-        @include heading-xs;
-        font-family: $font-body-secondary;
-        color: $white;
-        line-height: rem-calc(23);
-        margin: 0;
-      }
     }
   }
 
