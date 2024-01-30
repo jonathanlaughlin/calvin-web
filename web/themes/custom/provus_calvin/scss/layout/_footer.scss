@@ -69,6 +69,7 @@ footer.site-footer {
               &__wrapper {
                 display: flex;
                 flex-direction: column;
+                margin-bottom: 0;
 
                 @include media-breakpoint-up (md) {
                   gap: 10px;

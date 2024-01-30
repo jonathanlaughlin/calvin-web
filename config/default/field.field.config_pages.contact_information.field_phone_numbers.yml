@@ -1,15 +1,15 @@
-uuid: f9d634bf-9c7c-4935-b14c-60de708b5d80
+uuid: d71fac4b-807b-4191-8ca6-44f4657aee2d
 langcode: en
 status: true
 dependencies:
   config:
     - config_pages.type.contact_information
-    - field.storage.config_pages.field_phone_number
-id: config_pages.contact_information.field_phone_number
-field_name: field_phone_number
+    - field.storage.config_pages.field_phone_numbers
+id: config_pages.contact_information.field_phone_numbers
+field_name: field_phone_numbers
 entity_type: config_pages
 bundle: contact_information
-label: 'Phone Number'
+label: 'Phone Numbers'
 description: ''
 required: true
 translatable: false

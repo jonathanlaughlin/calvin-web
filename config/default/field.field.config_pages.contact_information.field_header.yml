@@ -1,0 +1,21 @@
+uuid: 816131e1-7025-4a4a-b4b0-2027e3e95e26
+langcode: en
+status: true
+dependencies:
+  config:
+    - config_pages.type.contact_information
+    - field.storage.config_pages.field_header
+id: config_pages.contact_information.field_header
+field_name: field_header
+entity_type: config_pages
+bundle: contact_information
+label: Header
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: 'Get in Touch'
+default_value_callback: ''
+settings: {  }
+field_type: string
