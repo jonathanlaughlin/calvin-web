@@ -3,10 +3,19 @@
     {{ content.field_map_image.0 }}
   {% endif %}
   <div class="info-wrapper">
-    <h3>Get in touch</h3>
-    {% if content.field_phone_number|render %}
+    {% if content.field_email|render %}
+      <h3>{{ content.field_header.0 }}</h3>
+    {% endif %}
+    {% if content.field_phone_numbers|render %}
       <div class="phone-number">
-        <i class="fa-solid fa-phone"></i><span>{{ content.field_phone_number.0 }}</span>
+        <i class="fa-solid fa-phone"></i>
+        <div class="phone-number__wrapper">
+          {% for key, item in content.field_phone_numbers %}
+            {% if key|first != '#' %}
+              <span>{{ item }}</span>
+            {% endif %}
+          {% endfor %}
+        </div>
       </div>
     {% endif %}
     {% if content.field_email|render %}
