@@ -40,6 +40,7 @@
       // Navbar toggle.
       $('.navbar-toggler').click(function () {
         $(this).parent().toggleClass('burger-menu--expanded');
+        $('#navbar-top').toggleClass('burger-menu--expanded');
       });
 
       // Navbar Overlay click.

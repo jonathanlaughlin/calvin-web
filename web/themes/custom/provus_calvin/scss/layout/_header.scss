@@ -128,6 +128,13 @@ body:not(.path-admin) {
         display: flex;
       }
 
+      .nav-item {
+        .nav-link {
+          line-height: rem-calc(21);
+          font-weight: 500;
+        }
+      }
+
       &--mobile {
         display: flex;
         flex-direction: column;
@@ -150,6 +157,9 @@ body:not(.path-admin) {
         }
 
         .nav-item {
+          display: block;
+          width: 100%;
+
           .nav-link {
             padding: 0;
             font-size: rem-calc(13);
@@ -164,6 +174,13 @@ body:not(.path-admin) {
     &__primary {
       nav {
         padding: 0;
+      }
+
+      .nav-item {
+        .nav-link {
+          line-height: rem-calc(25);
+          font-weight: 500;
+        }
       }
 
       &-menu {
@@ -217,16 +234,24 @@ body:not(.path-admin) {
     padding: rem-calc(7) rem-calc(24);
 
     @include media-breakpoint-up(lg) {
+      padding: rem-calc(6) 0;
+    }
+
+    @media only screen and (min-width: 1025px) {
       padding: rem-calc(6) rem-calc(62);
     }
 
     > .container {
-      justify-content: space-between;
+      justify-content: flex-end;
       max-width: rem-calc(1250);
+
+      @include media-breakpoint-up(lg) {
+        justify-content: space-between;
+      }
     }
     .nav-link {
       color: $text-contrast;
-      font-size: rem-calc(14);
+      font-size: rem-calc(13);
       text-decoration: none;
       &:hover,
       &:focus {
@@ -234,6 +259,13 @@ body:not(.path-admin) {
         text-decoration: underline;
       }
     }
+
+    &.burger-menu--expanded {
+      > .container {
+        margin-left: rem-calc(-280);
+      }
+    }
+
     .block-provus-button {
       .field--name-field-provus-links {
         display: flex;
@@ -281,6 +313,7 @@ body:not(.path-admin) {
         align-items: center;
         border: rem-calc(1) solid $white;
         background: linear-gradient(0deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.1));
+        margin-left: rem-calc(10);
       }
 
       > *:not(.fa-magnifying-glass) {
@@ -289,6 +322,10 @@ body:not(.path-admin) {
         @include media-breakpoint-up(lg) {
           display: block;
         }
+      }
+
+      .fa-magnifying-glass {
+        color: $primary;
       }
 
       span {
@@ -322,6 +359,9 @@ body:not(.path-admin) {
   // Provus Menu
   #navbar-main {
     background: linear-gradient(180deg, $black 0%, rgba(0, 0, 0, 0.0001) 83.62%);
+    background-position-y: rem-calc(-53);
+    background-repeat: no-repeat;
+    background-size: 100% 125%;
     padding: 0;
     position: absolute;
     z-index: 13;
@@ -344,7 +384,7 @@ body:not(.path-admin) {
 
       @include media-breakpoint-up(lg) {
         height: rem-calc(130);
-        padding: 0;
+        padding: 0 rem-calc(20);
         justify-content: space-between;
         margin: auto;
       }
