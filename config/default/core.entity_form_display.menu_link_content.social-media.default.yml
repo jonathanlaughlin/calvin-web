@@ -8,6 +8,7 @@ dependencies:
   module:
     - fontawesome_iconpicker_widget
     - link
+    - menu_item_extras
 id: menu_link_content.social-media.default
 targetEntityType: menu_link_content
 bundle: social-media
