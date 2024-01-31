@@ -35,7 +35,7 @@
       border: rem-calc(1) solid $primary-darker;
       margin-left: rem-calc(-1);
       margin-bottom: rem-calc(-1);
-      margin: 0 rem-calc(12) rem-calc(-1) rem-calc(-1);
+      margin: 0 0 rem-calc(-1) rem-calc(-1);
 
       &:after {
         background-image: url('../images/arrow-simple-yellow.svg');
@@ -83,19 +83,14 @@
     position: fixed;
     right: 0;
     top: 0;
-    width: 100%;
     z-index: 103;
     background: $primary;
     height: 100%;
-    max-width: rem-calc(300);
+    width: calc(100% - 80px);
     overflow-y: auto;
 
     @media only screen and (min-width: 376px) and (max-width: 767px){
-      max-width: rem-calc(341);
-    }
-
-    @include media-breakpoint-up(lg) {
-      max-width: rem-calc(341);
+      width: calc(100% - 80px);
     }
   }
 
@@ -104,11 +99,7 @@
 
     &:not(.collapsed) {
       padding-left: 0;
-      margin-right: rem-calc(300);
-
-      @media only screen and (min-width: 376px) and (max-width: 767px){
-        margin-right: rem-calc(341);
-      }
+      margin: 0 auto 0 rem-calc(5);
 
       @include media-breakpoint-up(lg) {
         margin-right: rem-calc(341);
