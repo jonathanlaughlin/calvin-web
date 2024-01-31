@@ -5,11 +5,15 @@ footer.site-footer {
   font-size: rem-calc(14);
 
   .site-footer__top {
-    max-width: rem-calc(1440px);
+    max-width: rem-calc(1280px);
     margin: 0 auto;
     @include media-breakpoint-up(lg) {
       display: flex;
       flex-wrap: wrap;
+      padding: rem-calc(15 50);
+    }
+
+    @include media-breakpoint-up(xl) {
       padding: rem-calc(15 0);
     }
 
@@ -18,12 +22,17 @@ footer.site-footer {
       .contact-information-wrapper {
         display: flex;
         justify-content: center;
-        padding: rem-calc(40 20);
+        padding: rem-calc(40 6);
         border-bottom: 1px solid $footer-hr-color;
+
+        @include media-breakpoint-up(sm) {
+          padding: rem-calc(40 28);
+        }
 
         @include media-breakpoint-up(lg) {
           border-bottom: none;
           justify-content: flex-start;
+          padding: rem-calc(40 0);
         }
 
         img {
@@ -32,7 +41,7 @@ footer.site-footer {
         }
 
         .info-wrapper {
-          margin-left: rem-calc(20);
+          margin-left: rem-calc(15);
 
           h3 {
             font-size: rem-calc(21);
@@ -41,9 +50,6 @@ footer.site-footer {
             color: $white;
           }
           div {
-            font-family: $font-body-secondary;
-            font-size: rem-calc(13);
-            line-height: rem-calc(24);
             margin-bottom: rem-calc(12);
             display: flex;
 
@@ -53,12 +59,23 @@ footer.site-footer {
 
             svg {
               color: $black;
-              margin-right: rem-calc(5);
+              margin-right: rem-calc(6);
               margin-top: rem-calc(2);
+
+              @include media-breakpoint-up(lg) {
+                margin-right: rem-calc(13);
+              }
             }
 
             span {
+              font-family: $font-body-secondary;
+              font-size: rem-calc(13);
+              line-height: rem-calc(21);
               color: $white;
+
+              @include media-breakpoint-up(lg) {
+                font-size: rem-calc(14);
+              }
             }
 
             &.address span {
@@ -87,6 +104,7 @@ footer.site-footer {
                   a:hover,
                   a:focus {
                     color: $white;
+                    text-decoration: none;
                   }
                 }
               }
@@ -98,20 +116,23 @@ footer.site-footer {
 
     &-menu {
       flex: 1 0 50%;
+      min-height: 326px;
+
       .region-footer-second {
-        padding: rem-calc(40 20);
+        padding: rem-calc(40 28);
         border-bottom: 1px solid $footer-hr-color;
         margin: 0;
 
         @include media-breakpoint-up(lg) {
           border-bottom: none;
+          padding: rem-calc(40 0);
         }
 
         nav {
-          max-width: rem-calc(552);
+          max-width: rem-calc(400);
           margin: 0 auto;
           padding: 0;
-
+  
           @include media-breakpoint-up(lg) {
             max-width: none;
           }
@@ -159,16 +180,20 @@ footer.site-footer {
     }
 
     &-socials {
-      padding: rem-calc(25 20);
-      flex: 0 0 50%;
+      padding: rem-calc(25 0);
+      flex: 0 0 100%;
 
       @include media-breakpoint-up(lg) {
         margin-top: rem-calc(-90);
       }
 
       .nav {
-        max-width: rem-calc(360);
+        max-width: rem-calc(360) !important;
         margin: 0 auto;
+
+        @include media-breakpoint-up(lg) {
+          margin-left: 0;
+        }
 
         ul {
           width: 100%;
@@ -177,9 +202,21 @@ footer.site-footer {
           padding: 0;
           display: flex;
           justify-content: space-between;
-          
-          svg {
-            color: $white;
+          li {
+            svg {
+              color: $white;
+            }
+
+            &:first-child,
+            &:last-child{
+              svg {
+                color: $black;
+              }
+            }
+
+            .fa-arrow-right-long {
+              transform: scale(1.3);
+            }
           }
         }
       }
@@ -187,7 +224,7 @@ footer.site-footer {
   }
   .site-footer__bottom {
     background-color: $background-black;
-    padding: rem-calc(12 20);
+    padding: rem-calc(12 0);
 
     p {
       font-size: rem-calc(12);
@@ -199,9 +236,8 @@ footer.site-footer {
 
       @include media-breakpoint-up(lg) {
         text-align: left;
-        margin-left: rem-calc(80);
         font-size: rem-calc(13);
-      line-height: rem-calc(21);
+        line-height: rem-calc(21);
       }
     }
   }

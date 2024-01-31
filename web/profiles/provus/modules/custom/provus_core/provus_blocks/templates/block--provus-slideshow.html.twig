@@ -69,6 +69,7 @@
                 {% endif %}
                 {% if item.field_provus_body|render %}
                   <div class="slide-body">{{ item.field_provus_body }}</div>
+                  <div class="slide-body mobile"><p>{{ item.field_provus_body.0['#text']|striptags|length > 50 ? item.field_provus_body.0['#text']|striptags|slice(0, 50) ~ '...' : item.field_provus_body.0['#text']|striptags }}</p></div>
                 {% endif %}
                 {% if item.field_provus_url_slide_show_item.0 is not empty %}
                   <a href="{{ item.field_provus_url_slide_show_item[0]['#url'] }}" class="btn btn-primary">{{ item.field_provus_button_text.0 }}</a>
@@ -79,6 +80,7 @@
         {% endif %}
       {% endfor %}
       </div>
+      <div class="play-pause-controls"></div>
     </div>
   {% endblock %}
 </div>

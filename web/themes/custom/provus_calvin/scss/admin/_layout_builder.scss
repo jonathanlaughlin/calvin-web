@@ -476,13 +476,12 @@ a > .layout-builder__link-wrapped {
     }
 
     .w-100 {
-      &:hover {
-        .trigger,
-        .contextual-links {
-          left: 76px;
-        }
+      .trigger,
+      .contextual-links {
+        left: 76px !important;
       }
     }
+    
   }
 
   .layout-builder-block {

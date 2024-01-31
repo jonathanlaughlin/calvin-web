@@ -80,6 +80,12 @@
   }
 }
 
+.group-provus_card {
+  > .row {
+    margin: 0;
+  }
+}
+
 // 4 Card featured
 .four-card-featured-group-wrapper {
   display: block;
@@ -233,83 +239,249 @@
 }
 
 // Testimonial card
-.card.card-testimonial {
-  box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.08), 0px 0px 2px rgba(0, 0, 0, 0.04);
-  border-radius: $card-border-radius;
-  background: $primary-shade;
-  .testimonial-content {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    height: 100%;
-    padding: rem-calc(40 24);
-    color: $white;
+
+.block-provus-testimonial {
+  
+  width: 100vw;
+  left: calc(-1 * (100vw - 100%) / 2);
+  position: relative;
+}
+
+.card-testimonial {
+  padding: rem-calc(20) 0 rem-calc(55) 0;
+  margin-bottom: rem-calc(60);
+
+  &.bg-color--blue {
+    background: $blue;
   }
+
+  &.bg-color--red {
+    background: $primary;
+  }
+
+  &.bg-color--yellow {
+    background: $button-primary;
+  }
+
+  &.bg-color--grey {
+    background: $background-grey-v2;
+  }
+
+  &.bg-color--yellow,
+  &.bg-color--grey {
+    a,
+    p,
+    .testimonial-role,
+    .testimonial-name {
+      color: $black !important;
+    }
+  }
+
   @include media-breakpoint-up(lg) {
-    .col-lg-12 .testimonial-content {
-      padding: rem-calc(75);
-    }
-    .col-lg-6 .testimonial-content {
-      padding: rem-calc(75 0 75 75);
-    }
+    padding: rem-calc(32) 0 rem-calc(50) 0;
   }
-  .testimonial-body {
-    font-weight: 700;
-    font-size: rem-calc(20);
-    line-height: rem-calc(26);
-    letter-spacing: rem-calc(-0.784);
-    margin-bottom: rem-calc(40);
-    @include media-breakpoint-up(md) {
-      font-size: rem-calc(36);
-      line-height: rem-calc(44);
+
+  .row {
+    margin: 0 rem-calc(52);
+
+    @include media-breakpoint-down(md) {
+      > .image {
+        order: 1;
+      }
+
+      > .content {
+        order: 2;
+      }
     }
-    &:before {
-      display: inline-block;
-      content: '“';
-    }
-    &:after {
-      display: inline-block;
-      content: '“';
-    }
-  }
-  .testimonial-name,
-  .testimonial-role {
-    font-weight: 500;
-    font-size: rem-calc(12);
-    line-height: rem-calc(19);
-    letter-spacing: 0.25em;
-    text-transform: uppercase;
-  }
-  .testimonial-name {
-    font-weight: 800;
-  }
-  .testimonial-image {
-    text-align: right;
-    height: 100%;
-    display: flex;
-    flex-direction: row-reverse;
-    align-content: flex-end;
-    img {
-      height: auto;
-      object-fit: cover;
+
+    > .content {
       @include media-breakpoint-up(lg) {
+        padding-right: rem-calc(30);
+      }
+      @include media-breakpoint-up(xl) {
+        padding-right: 0;
+      }
+    }
+
+    .testimonial-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      height: 100%;
+      color: $white;
+    }
+
+    .testimonial-body {
+      margin-top: rem-calc(58);
+      margin-bottom: rem-calc(30);
+
+      p {
+        font-family: $font-body;
+        position: relative;
+        display: inline;
+        font-weight: 400;
+        font-size: rem-calc(21);
+        line-height: rem-calc(31);
+        margin-bottom: rem-calc(40);
+        color: $white;
+
+        @include media-breakpoint-up(md) {
+          font-size: rem-calc(28);
+          line-height: rem-calc(38);
+        }
+
+        &:before,
+        &:after {
+          display: inline-block;
+          position: absolute;
+        }
+
+        &:before {
+          content: open-quote;
+          left: rem-calc(-15);
+        }
+
+        &:after {
+          content: close-quote;
+          right: rem-calc(-15);
+        }
+      }
+    }
+
+    .testimonial-name {
+      font-family: $font-body-secondary;
+      font-size: rem-calc(18);
+      line-height: rem-calc(27);
+      font-weight: 600;
+
+      @include media-breakpoint-up (lg) {
+        font-size: rem-calc(19);
+        line-height: rem-calc(28);
+      }
+    }
+
+    .testimonial-role {
+      font-family: $font-body-secondary;
+      font-weight: 400;
+      font-size: rem-calc(14);
+      line-height: rem-calc(24);
+      margin-bottom: rem-calc(30);
+    }
+
+    .testimonial-link {
+      a {
+        font-family: $font-body-secondary;
+        font-size: rem-calc(16);
+        font-weight: 500;
+        line-height: rem-calc(26);
+        text-decoration: underline;
+        color: $white;
+        position: relative;
+
+        &:after {
+          content: " ";
+          background: url('../images/arrow-right.svg') no-repeat;
+          background-size: contain;
+          position: absolute;
+          height: rem-calc(12);
+          width: rem-calc(16);
+          bottom: 0;
+          margin-bottom: rem-calc(5);
+          margin-left: rem-calc(7);
+        }
+      }
+    }
+
+    > div {
+      padding: 0;
+
+      .testimonial-image {
+        text-align: right;
         height: 100%;
-        width: auto;
-        margin-top: 0;
+        display: flex;
+        flex-direction: row-reverse;
+        align-content: flex-end;
+        position: relative;
+        max-width: rem-calc(314);
+        margin: rem-calc(58) auto 0 auto;
+
+        &::before {
+          content: open-quote;
+          position: absolute;
+          font-size: rem-calc(200);
+          line-height: normal;
+          text-shadow: rem-calc(0) rem-calc(3) rem-calc(8) rgba(0, 0, 0, 0.10);
+          color: $white;
+          z-index: rem-calc(13);
+          top: rem-calc(60);
+          left: rem-calc(-40);
+        }
+
+        &::after {
+          visibility: hidden;
+          content: close-quote;
+        }
+
+        .field__item {
+          z-index: rem-calc(11);
+        }
+
+        .stripes {
+          position: absolute;
+          content: '';
+          max-width: rem-calc(304);
+          max-height: rem-calc(391);
+          width: 100%;
+          bottom: rem-calc(-29);
+          top: rem-calc(-48);
+          right: rem-calc(-81);
+          background: repeating-linear-gradient(rem-calc(150)deg, transparent, transparent rem-calc(25), rgba(0, 0, 0, 0.1) rem-calc(25), rgba(0, 0, 0, 0.1) rem-calc(56));
+          z-index: rem-calc(10);
+
+          @include media-breakpoint-up(md) {
+            max-height: rem-calc(350);
+          }
+
+          @include media-breakpoint-up(lg) {
+            right: rem-calc(-69);
+            max-width: rem-calc(291);
+            max-height: rem-calc(374);
+          }
+        }
+
+        img {
+          margin: 0;
+        }
       }
     }
   }
+
   .image-location-left & {
-    > .row {
-      flex-direction: row-reverse;
-      .col-lg-6:first-child {
+    .row {
+      flex-direction: column-reverse;
+
+      @include media-breakpoint-up(md) {
+        flex-direction: row-reverse;
+      }
+
+      div.image {
         @include media-breakpoint-down(lg) {
           order: 2;
         }
-        .testimonial-content {
-          @include media-breakpoint-up(lg) {
-            padding: rem-calc(75 75 75 0);
+        .testimonial-image {
+          .stripes {
+            left: rem-calc(-81);
+
+            @include media-breakpoint-up(lg) {
+              left: rem-calc(-69);
+            }
           }
+        }
+      }
+
+      div.content {
+        @include media-breakpoint-up(md) {
+          padding-left: rem-calc(40);
         }
       }
     }
