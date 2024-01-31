@@ -1,0 +1,17 @@
+uuid: 4aa2c08f-1ba0-4117-9696-c1ebea486728
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: testimonial_desktop
+label: 'Testimonial | Desktop'
+effects:
+  70a1ab22-871c-4f0e-9abe-8c60bfe931e2:
+    uuid: 70a1ab22-871c-4f0e-9abe-8c60bfe931e2
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 300
+      height: 300
+      crop_type: focal_point

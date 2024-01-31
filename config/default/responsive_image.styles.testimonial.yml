@@ -1,0 +1,24 @@
+uuid: d6c1fc74-7123-4dfa-8096-f110cfa45a76
+langcode: en
+status: true
+dependencies:
+  config:
+    - image.style.testimonial_desktop
+    - image.style.testimonial_mobile
+  theme:
+    - provus_calvin
+id: testimonial
+label: Testimonial
+image_style_mappings:
+  -
+    image_mapping_type: image_style
+    image_mapping: testimonial_desktop
+    breakpoint_id: provus_calvin.large
+    multiplier: 1x
+  -
+    image_mapping_type: image_style
+    image_mapping: testimonial_mobile
+    breakpoint_id: provus_calvin.xs
+    multiplier: 1x
+breakpoint_group: provus_calvin
+fallback_image_style: '_original image_'
