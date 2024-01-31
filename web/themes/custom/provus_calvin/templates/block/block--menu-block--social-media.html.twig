@@ -3,7 +3,7 @@
     {% if social_media_links is not empty %}
       {% for link in social_media_links %}
         <li>
-          <a href="{{ link.url }}" alt="{{ link.title }}"><i class="{{ link.icon_class }}"></i></a>
+          <a href="{{ link.url }}" alt="{{ link.title }}"><i class="fa-brands fa-{{ link.icon_class }}"></i></a>
         </li>
       {% endfor %}
     {% endif %}
