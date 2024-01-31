@@ -1,6 +1,10 @@
 .slideshow-with-items-container {
   margin-bottom: rem-calc(60);
 
+  @include media-breakpoint-up(md) {
+    padding: 0 rem-calc(30);
+  }
+
   h2 {
     margin-bottom: rem-calc(30);
   }
@@ -36,10 +40,6 @@
   .slide-show-item-content {
     position: relative;
     padding: 0 rem-calc(12);
-
-    @include media-breakpoint-up(lg) {
-      padding: 0;
-    }
 
     .image-container {
       z-index: 1;
@@ -79,6 +79,8 @@
       z-index: 2;
       box-shadow: 0 rem-calc(3) rem-calc(8) 0 rgba(0, 0, 0, 0.1);
       margin-bottom: rem-calc(24);
+      max-height: calc(100% - 96px);
+      overflow-y: auto;
 
       @include media-breakpoint-up(lg) {
         position: absolute;
@@ -117,18 +119,35 @@
               @include heading-large;
               color: $white;
               margin: 0 0 rem-calc(30);
+              text-decoration: none;
             }
           }
         }
 
         &-body {
           margin-bottom: rem-calc(16);
+          max-width: rem-calc(356);
+          display: none;
+
+          @include media-breakpoint-up(lg) {
+            display: block;
+          }
+
+          &.mobile {
+            display: block;
+
+            @include media-breakpoint-up(lg) {
+              display: none;
+            }
+          }
 
           * {
+            @include heading-xxs;
+            margin-bottom: rem-calc(16);
+            max-width: rem-calc(356);
             color: $gray;
 
             @include media-breakpoint-up(lg) {
-              @include heading-xxs;
               color: $white;
               font-weight: 400;
             }
@@ -139,6 +158,7 @@
       .btn {
         @include media-breakpoint-down(md) {
           margin: 0 auto;
+          display: block;
         }
       }
     }
@@ -179,7 +199,7 @@
 
         &:hover {
           &::before {
-            color: $primary-hover;
+            color: rgba(0, 0, 0, 0.25);
           }
         }
       }
@@ -225,6 +245,7 @@
       }
     }
 
+    &:focus,
     &:hover {
       background: $primary-hover;
 
@@ -233,4 +254,8 @@
       }
     }
   }
+}
+
+.play-pause-controls {
+  position: relative;
 }
