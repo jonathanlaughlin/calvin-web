@@ -1,0 +1,23 @@
+uuid: d71e3295-db1e-4f62-bbc1-6848257365d3
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_testimonial
+    - field.storage.block_content.field_provus_link
+  module:
+    - link
+id: block_content.provus_testimonial.field_provus_link
+field_name: field_provus_link
+entity_type: block_content
+bundle: provus_testimonial
+label: Link
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 2
+  link_type: 17
+field_type: link

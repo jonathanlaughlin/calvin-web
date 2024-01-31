@@ -1,0 +1,17 @@
+uuid: e9585c46-de28-461c-82d4-379fc68da5b7
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: testimonial_mobile
+label: 'Testimonial | Mobile'
+effects:
+  82828f50-44bf-445a-8969-6b4e483f1879:
+    uuid: 82828f50-44bf-445a-8969-6b4e483f1879
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 314
+      height: 314
+      crop_type: focal_point

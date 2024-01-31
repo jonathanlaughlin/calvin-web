@@ -14,7 +14,7 @@ entity_type: block_content
 bundle: provus_testimonial
 label: 'Media Image'
 description: ''
-required: false
+required: true
 translatable: true
 default_value: {  }
 default_value_callback: ''
