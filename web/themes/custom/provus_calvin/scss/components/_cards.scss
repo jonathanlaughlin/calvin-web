@@ -80,6 +80,12 @@
   }
 }
 
+.group-provus_card {
+  > .row {
+    margin: 0;
+  }
+}
+
 // 4 Card featured
 .four-card-featured-group-wrapper {
   display: block;

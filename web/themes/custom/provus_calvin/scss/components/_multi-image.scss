@@ -2,6 +2,7 @@
 .multi-image {
   $multi-image: &;
   width: 100%;
+  margin-bottom: rem-calc(60);
   
   .container {
     display: flex;

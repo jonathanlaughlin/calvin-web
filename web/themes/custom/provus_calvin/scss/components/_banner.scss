@@ -64,11 +64,11 @@
 .component__large-banner {
   @include breakout;
   height: rem-calc(581);
-
   display: flex;
   align-items: end;
   position: relative;
   overflow: hidden;
+  margin-bottom: rem-calc(60);
 
   @include media-breakpoint-up(md) {
     height: rem-calc(680);
@@ -258,6 +258,10 @@
 
   @include media-breakpoint-up(lg) {
     height: rem-calc(535);
+
+    .component__large-banner-inner {
+      margin-bottom: rem-calc(110);
+    }
   }
 
   .large-banner-links {
