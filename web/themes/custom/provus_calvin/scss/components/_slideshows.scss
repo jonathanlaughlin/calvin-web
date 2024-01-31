@@ -105,8 +105,10 @@
   margin-bottom: rem-calc(42);
   margin-right: rem-calc(15);
   z-index: 500;
-  width: rem-calc(15);
-  height: rem-calc(15);
+  width: rem-calc(25);
+  height: rem-calc(25);
+  padding: rem-calc(5);
+  background: $primary;
   .play-btn {
     position: relative;
     width: rem-calc(15);

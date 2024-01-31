@@ -1,8 +1,6 @@
 (function ($, Drupal) {
   if ($('.slide-show-with-items-container').length > 0) {
-    console.log('start slider')
     $('.slide-show-with-items-container').each(function() {
-      console.log('Each slideshow');
       const sliderSpeed = $(this).attr('data-slide-speed');
       const sliderAutoplay = $(this).attr('data-autoplay');
       $(this).slick({
@@ -15,7 +13,6 @@
         pauseOnHover: false,
         autoplay: sliderAutoplay == 'true' ? true : false,
         autoplaySpeed: sliderSpeed,
-        infinite: true,
         responsive: [
           {
             breakpoint: 991,
@@ -31,7 +28,6 @@
 
     // Slideshow.
     window.addEventListener('load',function(){
-      console.log('on loaded');
       $(".slide-show-with-items-container").each(function(){
         let playPauseContainer = document.createElement('div');
         let playBtn = document.createElement('div');
@@ -43,18 +39,18 @@
         $(pauseBtn).addClass('pause-btn');
         $(playBtn).appendTo($(playPauseContainer));
         $(pauseBtn).appendTo($(playPauseContainer));
-        $(playPauseContainer).appendTo($(this));
+        $(playPauseContainer).appendTo($(this).parent().find('.play-pause-controls'));
 
 
         $(pauseBtn).on('click', function(){
           $(this).addClass('hide');
-          $(playBtn).removeClass('hide');;
-          $(this).closest('.slide-show-with-items-container').slick('slickPause')
+          $(playBtn).removeClass('hide');
+          $(this).parents('.slideshow-with-items-container').find('.slide-show-with-items-container').slick('slickPause');
         });
         $(playBtn).on('click', function(){
           $(this).addClass('hide');
-          $(pauseBtn).removeClass('hide');;
-          $(this).closest('.slide-show-with-items-container').slick('slickPlay')
+          $(pauseBtn).removeClass('hide');
+          $(this).parents('.slideshow-with-items-container').find('.slide-show-with-items-container').slick('slickPlay');
         });
       });
     });
