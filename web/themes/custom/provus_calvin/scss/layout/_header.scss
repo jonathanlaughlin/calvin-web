@@ -242,11 +242,16 @@ body:not(.path-admin) {
     }
 
     > .container {
-      justify-content: flex-end;
       max-width: rem-calc(1250);
 
       @include media-breakpoint-up(lg) {
         justify-content: space-between;
+      }
+
+      .header__primary {
+        .nav {
+          justify-content: space-between;
+        }
       }
     }
     .nav-link {
@@ -262,7 +267,17 @@ body:not(.path-admin) {
 
     &.burger-menu--expanded {
       > .container {
-        margin-left: rem-calc(-280);
+        justify-content: flex-end;
+        margin-right: calc(100% - 55px);
+        margin-left: -50%;
+
+        .header__primary {
+          .nav {
+            > li:not(:last-child) {
+              display: none;
+            }
+          }
+        }
       }
     }
 

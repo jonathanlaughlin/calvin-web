@@ -1,0 +1,23 @@
+uuid: 7d182cf4-0777-4646-84c7-5170e70342a9
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_testimonial
+    - field.storage.block_content.field_background_color
+  module:
+    - options
+id: block_content.provus_testimonial.field_background_color
+field_name: field_background_color
+entity_type: block_content
+bundle: provus_testimonial
+label: 'Background Color'
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: blue
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,6 +1,6 @@
 <div class="site-footer__container">
   {% if page.footer_first or page.footer_second or page.footer_third %}
-    <div class="site-footer__top clearfix">
+    <div class="site-footer__top container clearfix">
       {% if page.footer_first.provus_calvin_config_pages %}
         <div class="site-footer__top-site-information">
           {{ page.footer_first.provus_calvin_config_pages }}
@@ -12,13 +12,15 @@
         </div>
       {% endif %}
       {% if page.footer_third.provus_calvin_socialmedia %}
-        <div class="site-footer__top-socials">
+        <div class="site-footer__top-socials container">
           {{ page.footer_third.provus_calvin_socialmedia }}
         </div>
       {% endif %}
     </div>
   {% endif %}
   <div class="site-footer__bottom">
-    <p>© {{ 'now' | date('Y') }} {{ 'Calvin University | All rights reserved'|t }}</p>
+    <div class="container">
+      <p>© {{ 'now' | date('Y') }} {{ 'Calvin University | All rights reserved'|t }}</p>
+    </div>
   </div>
 </div>
