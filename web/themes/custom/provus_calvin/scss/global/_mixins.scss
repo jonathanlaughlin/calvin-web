@@ -28,6 +28,8 @@ $rem-base: 16px;
   position: relative;
   left: calc(-1 * (100vw - 100%) / 2);
   .gin--vertical-toolbar & {
-    margin-left: rem-calc(-33);
+    @media only screen and (min-width: 767px) {
+      margin-left: rem-calc(-33);
+    }
   }
 }
