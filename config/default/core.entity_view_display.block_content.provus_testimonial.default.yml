@@ -4,13 +4,15 @@ status: true
 dependencies:
   config:
     - block_content.type.provus_testimonial
+    - field.field.block_content.provus_testimonial.field_background_color
     - field.field.block_content.provus_testimonial.field_provus_image_position
+    - field.field.block_content.provus_testimonial.field_provus_link
     - field.field.block_content.provus_testimonial.field_provus_media_image
     - field.field.block_content.provus_testimonial.field_provus_testimonial_body
     - field.field.block_content.provus_testimonial.field_provus_testimonial_name
     - field.field.block_content.provus_testimonial.field_provus_testimonial_role
   module:
-    - media
+    - linkit
     - options
 _core:
   default_config_hash: 7CdKt30wX7ZtvBUpVV0Dji4ZDvt1t4JrtpWsxtmqHhs
@@ -19,6 +21,13 @@ targetEntityType: block_content
 bundle: provus_testimonial
 mode: default
 content:
+  field_background_color:
+    type: list_key
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
   field_provus_image_position:
     type: list_default
     label: hidden
@@ -26,14 +35,25 @@ content:
     third_party_settings: {  }
     weight: 4
     region: content
-  field_provus_media_image:
-    type: media_thumbnail
+  field_provus_link:
+    type: linkit
     label: hidden
     settings:
-      image_link: ''
-      image_style: ''
-      image_loading:
-        attribute: lazy
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+      linkit_profile: default
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_provus_media_image:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: testimonial
+      link: false
     third_party_settings: {  }
     weight: 0
     region: content
@@ -60,4 +80,5 @@ content:
     third_party_settings: {  }
     weight: 3
     region: content
-hidden: {  }
+hidden:
+  search_api_excerpt: true

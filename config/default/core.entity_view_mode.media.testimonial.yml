@@ -1,0 +1,10 @@
+uuid: 1fb96d38-e94e-4b77-85fd-5603288d6b7d
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.testimonial
+label: Testimonial
+targetEntityType: media
+cache: true
