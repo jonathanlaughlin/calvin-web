@@ -1,0 +1,30 @@
+uuid: fc6b7745-5e42-4ffe-8e0d-4ee05b71543b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.place.body
+    - node.type.place
+  module:
+    - text
+    - user
+id: node.place.default
+targetEntityType: node
+bundle: place
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  addtoany: true
+  search_api_excerpt: true

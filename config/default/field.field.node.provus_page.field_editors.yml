@@ -1,0 +1,24 @@
+uuid: 05317b97-9c7b-4301-9044-d28cbefd396c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_editors
+    - filter.format.full_html
+    - node.type.provus_page
+  module:
+    - text
+id: node.provus_page.field_editors
+field_name: field_editors
+entity_type: node
+bundle: provus_page
+label: Editors
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+field_type: text_long

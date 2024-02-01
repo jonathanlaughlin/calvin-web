@@ -1,0 +1,24 @@
+uuid: 10752871-f82d-43ea-830d-13baa9b2df23
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_approved_by
+    - filter.format.full_html
+    - node.type.provus_page
+  module:
+    - text
+id: node.provus_page.field_approved_by
+field_name: field_approved_by
+entity_type: node
+bundle: provus_page
+label: 'Approved by'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+field_type: text_long

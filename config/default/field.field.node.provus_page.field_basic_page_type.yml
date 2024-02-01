@@ -1,0 +1,29 @@
+uuid: eb61c86d-6e19-4a4a-87dd-f3e58bb40ee0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_basic_page_type
+    - node.type.provus_page
+    - taxonomy.vocabulary.basic_page_type
+id: node.provus_page.field_basic_page_type
+field_name: field_basic_page_type
+entity_type: node
+bundle: provus_page
+label: 'Basic page type'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      basic_page_type: basic_page_type
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference
