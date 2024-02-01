@@ -548,6 +548,12 @@
   }
 }
 
+.group-provus_card_person {
+  @media only screen and (min-width: 1200px) and (max-width: 1320px){
+    padding: 0 rem-calc(15);
+  }
+}
+
 .node--view-mode-provus-card-person,
 .block-provus-card-person {
   padding: 0 rem-calc(18) rem-calc(20);
