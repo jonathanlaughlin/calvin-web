@@ -133,6 +133,12 @@
 }
 
 // Card bg.
+.group-provus_card_bg {
+  @include media-breakpoint-down(lg) {
+    padding: 0 rem-calc(15);
+  }
+}
+
 .card-wrapper.provus-card-bg {
   .card {
     min-height: rem-calc(215);
@@ -161,6 +167,10 @@
       margin: 0;
       text-align: left;
       text-decoration: underline;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
     }
   }
 
@@ -241,7 +251,7 @@
 // Testimonial card
 
 .block-provus-testimonial {
-  
+
   width: 100vw;
   left: calc(-1 * (100vw - 100%) / 2);
   position: relative;
