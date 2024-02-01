@@ -1,0 +1,8 @@
+uuid: 0553afc6-d69a-427e-b584-2342ca6373be
+langcode: en
+status: true
+dependencies: {  }
+name: 'Basic page type'
+vid: basic_page_type
+description: ''
+weight: 0

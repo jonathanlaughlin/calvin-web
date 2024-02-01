@@ -1,0 +1,17 @@
+<div {{ attributes.addClass(classes) }}>
+  {{ title_suffix }}
+  <div class="container this-or-that">
+    {% for key, items in content.field_this_or_that_items['#items'] %}
+      <div class="this-or-that__item">
+        {% set item = content.field_this_or_that_items[key] %}
+        <div class="this-or-that__item__title">{{ item.field_provus_title }}</div>
+        <div class="this-or-that__item__body">{{ item.body }}</div>
+        {% if item.field_provus_link.0["#url"] is not empty %}
+          <div class="this-or-that__item__link">
+            <a href="{{ item.field_provus_link.0['#url'] }}" class="btn btn-primary">{{ item.field_provus_link.0["#title"]|default('Read More') }}</a>
+          </div>
+        {% endif %}
+      </div>
+    {% endfor %}
+  </div>
+</div>
