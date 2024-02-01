@@ -558,23 +558,32 @@
   }
 }
 
+.group-provus_card_person {
+  @media only screen and (min-width: 1200px) and (max-width: 1320px){
+    padding: 0 rem-calc(15);
+  }
+}
+
 .node--view-mode-provus-card-person,
 .block-provus-card-person {
-  padding: 0 rem-calc(13) rem-calc(20) rem-calc(13);
+  padding: 0 rem-calc(18) rem-calc(20);
   margin-bottom: 0;
 
   @media only screen and (min-width: 376px) and (max-width: 767px){
-    padding: 0 rem-calc(38) rem-calc(20);
+    max-width: rem-calc(315);
+    padding: 0;
+    margin: auto;
   }
 
   @include media-breakpoint-up(lg) {
-    padding: 0 rem-calc(1.25) rem-calc(20) rem-calc(1.25);
+    padding: 0 rem-calc(2.5) rem-calc(20) rem-calc(2.5);
   }
 
   .card {
     display: block;
     box-shadow: 0px rem-calc(3) rem-calc(8) 0px rgba(0, 0, 0, 0.1);
     border-radius: 0;
+    padding-bottom: rem-calc(20);
 
     > a {
       text-decoration: none;
@@ -582,6 +591,25 @@
 
     &-body {
       padding-top: 0;
+      padding-bottom: 0;
+
+      .card-text {
+        display: -webkit-box;
+        -webkit-line-clamp: 4;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        margin-bottom: rem-calc(20);
+      }
+
+      .card-text,
+      .card-text p,
+      .card-text span,
+      .card-text * {
+        font-family: $font-body-secondary;
+        font-size: rem-calc(14);
+        line-height: rem-calc(21);
+        color: $gray;
+      }
     }
 
     &-img-top {
@@ -603,6 +631,10 @@
         font-family: $font-body-secondary;
         padding: rem-calc(8);
         text-align: center;
+
+        @include media-breakpoint-down(lg) {
+          bottom: 0;
+        }
       }
 
       img {
@@ -619,6 +651,7 @@
         font-weight: 600;
         line-height: rem-calc(28);
         margin: 0 0 rem-calc(8);
+        text-decoration: underline;
       }
     }
 
@@ -630,18 +663,11 @@
       color: $black;
     }
 
-    &-text {
-      font-family: $font-body-secondary;
-      font-size: rem-calc(14);
-      line-height: rem-calc(21);
-      color: $gray;
-    }
-
     &-contact {
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      margin-bottom: rem-calc(35);
+      margin-bottom: rem-calc(20);
 
       > * {
         display: flex;
@@ -651,29 +677,25 @@
         font-weight: 400;
         font-family: $font-body-secondary;
         word-break: break-all;
+        color: $primary;
+        text-decoration: underline;
 
         svg {
-          margin: rem-calc(6) rem-calc(5) 0 0;
+          margin: rem-calc(8) rem-calc(5) 0 0;
           height: rem-calc(13);
           color: $black;
         }
       }
 
       &__email {
-        @include media-breakpoint-up(md) {
-          margin-top: rem-calc(13);
-          border-top: rem-calc(1) solid $gray-lighter;
-          padding-top: rem-calc(13);
-        }
+        margin-top: rem-calc(13);
+        border-top: rem-calc(1) solid $gray-lightest2;
+        padding-top: rem-calc(13);
       }
     }
 
     &:hover {
       .card {
-        &-title {
-          text-decoration: underline;
-        }
-
         &-img-top {
           &__help-text {
             bottom: 0;
