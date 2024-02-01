@@ -54,5 +54,16 @@
         });
       });
     });
+
+    $(window).resize(function() {
+      setTimeout(function() {
+        $('.play-btn.hide').each(function() {
+          $(this).parents('.slideshow-with-items-container').find('.slide-show-with-items-container').slick('slickPlay');
+        })
+        $('.pause-btn.hide').each(function() {
+          $(this).parents('.slideshow-with-items-container').find('.slide-show-with-items-container').slick('slickPause');
+        })
+      }, 1000 );
+    });
   }
 })(jQuery, Drupal);

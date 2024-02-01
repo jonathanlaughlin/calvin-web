@@ -1,0 +1,9 @@
+status: 2
+pattern: '[block_content:field_provus_title] (This or That Item) - [random:number]'
+escape: false
+preserve_titles: false
+save: false
+chunk: 50
+dependencies:
+  config:
+    - block_content.type.this_or_that_item

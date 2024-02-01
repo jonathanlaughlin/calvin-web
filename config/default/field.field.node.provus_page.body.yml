@@ -1,0 +1,24 @@
+uuid: db6025d7-c642-46de-80ff-2f504d7cc700
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.provus_page
+  module:
+    - text
+id: node.provus_page.body
+field_name: body
+entity_type: node
+bundle: provus_page
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary
