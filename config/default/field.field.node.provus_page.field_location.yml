@@ -1,0 +1,29 @@
+uuid: 1092380f-eacc-4538-be82-f8c3daa2ebd4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_location
+    - node.type.place
+    - node.type.provus_page
+id: node.provus_page.field_location
+field_name: field_location
+entity_type: node
+bundle: provus_page
+label: Location
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      place: place
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

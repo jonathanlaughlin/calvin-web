@@ -1,0 +1,29 @@
+uuid: c744fed7-6ca1-4927-b362-45360ca92cc2
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.this_or_that
+    - block_content.type.this_or_that_item
+    - field.storage.block_content.field_this_or_that_items
+id: block_content.this_or_that.field_this_or_that_items
+field_name: field_this_or_that_items
+entity_type: block_content
+bundle: this_or_that
+label: 'This or That Items'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      this_or_that_item: this_or_that_item
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

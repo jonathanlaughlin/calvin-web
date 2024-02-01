@@ -1,0 +1,19 @@
+uuid: c7034676-fe4b-42f8-966e-d8915937b03f
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - text
+id: node.field_editors
+field_name: field_editors
+entity_type: node
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

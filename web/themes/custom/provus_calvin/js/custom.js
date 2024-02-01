@@ -62,6 +62,24 @@
         $(this).toggleClass('expanded');
         $(this).siblings('.header__info__content').toggleClass('expanded');
       });
+
+      $(window).resize(function(){
+        if ($(this).width() >= 991) {
+          // Disable burger on small desktop.
+          if ($('.navbar-collapse.show').length > 0) {
+            $('.burger-menu--expanded').each(function(index) {
+              $(this).removeClass('burger-menu--expanded');
+            });
+          }
+        }
+
+        if ($(this).width() < 991) {
+          if ($('.navbar-collapse.show').length > 0) {
+            $('#navbar-main > .container').addClass('burger-menu--expanded');
+            $('#navbar-top').addClass('burger-menu--expanded');
+          }
+        }
+      });
     }
   }
 
