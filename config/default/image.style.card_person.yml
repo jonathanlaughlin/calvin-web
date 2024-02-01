@@ -1,0 +1,15 @@
+uuid: e9dc26f9-e425-4f77-8e0f-55690e46a477
+langcode: en
+status: true
+dependencies: {  }
+name: card_person
+label: 'Card Person'
+effects:
+  e39c55dd-b666-46a5-b487-801c503d0589:
+    uuid: e39c55dd-b666-46a5-b487-801c503d0589
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 315
+      height: 315
+      anchor: center-center
