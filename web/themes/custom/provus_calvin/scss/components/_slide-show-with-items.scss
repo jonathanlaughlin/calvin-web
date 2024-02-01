@@ -5,6 +5,12 @@
     padding: 0 rem-calc(30);
   }
 
+  @media only screen and (min-width: 991px) and (max-width: 1220px){
+    width: calc(100% + 24px);
+    margin-left: rem-calc(-12);
+  }
+
+
   h2 {
     margin-bottom: rem-calc(30);
   }
@@ -197,6 +203,7 @@
           transition: all 0.3s;
         }
 
+        &:focus,
         &:hover {
           &::before {
             color: rgba(0, 0, 0, 0.25);
