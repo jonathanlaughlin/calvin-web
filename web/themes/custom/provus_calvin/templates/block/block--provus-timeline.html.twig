@@ -1,0 +1,36 @@
+{{ attach_library('provus_calvin/timeline') }}
+<div {{ attributes.addClass(classes) }}>
+  {{ title_prefix }}
+  {% if label %}
+    <h2{{ title_attributes }}>{{ label }}</h2>
+  {% endif %}
+  {{ title_suffix }}
+  {% block content %}
+  <div class="container timeline">
+    <div class="timeline__image">
+      <div class="image-overlay"></div>
+      {{ content.field_provus_media_image }}
+    </div>
+    <div class="timeline__contents ">
+      <div class="timeline__contents__wrapper">
+        <ul class="nav-timeline">
+          {% if content.timeline_items %}
+            {% for item in content.timeline_items %}
+              <li class="timeline-item">
+                <div class="timeline-item__title">{{ item.title.0 }}</div>
+                {% if item.description %}
+                  <p class="timeline-item__description">{{ item.description.0 }}</p>
+                {% endif %}       
+              </li>
+            {% endfor %}
+          {% endif %}       
+        </ul>
+        <div class="show-more">
+          <div class="gradient"></div>
+          <a href="javascript.void()"id="timeline-show-more">+ Show more important dates</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  {% endblock %}
+</div>

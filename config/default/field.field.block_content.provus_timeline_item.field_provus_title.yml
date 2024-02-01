@@ -1,0 +1,19 @@
+uuid: e3940a6c-643b-4750-879e-a2595864197a
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_timeline_item
+    - field.storage.block_content.field_provus_title
+id: block_content.provus_timeline_item.field_provus_title
+field_name: field_provus_title
+entity_type: block_content
+bundle: provus_timeline_item
+label: Title
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

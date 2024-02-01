@@ -1,0 +1,26 @@
+uuid: 2c65e1b7-a700-457b-a175-d88581b9a671
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_timeline
+    - core.entity_view_mode.block_content.full
+    - field.field.block_content.provus_timeline.field_provus_block_items
+    - field.field.block_content.provus_timeline.field_provus_media_image
+id: block_content.provus_timeline.full
+targetEntityType: block_content
+bundle: provus_timeline
+mode: full
+content:
+  field_provus_media_image:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: call_out
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_provus_block_items: true
+  search_api_excerpt: true

@@ -248,6 +248,18 @@ function provus_blocks_preprocess_block(&$vars) {
       $display_type = explode('_', $group_display);
       $vars['group_number'] = !empty($display_type[1]) ? $display_type[1] : NULL;
     }
+    elseif ($block_type == 'provus_timeline') {
+      _provus_preprocess_blocks($vars, $block, 'field_provus_block_items');
+      if (!empty($vars['blocks'])) {
+        $vars['content']['timeline_items'] = [];
+        foreach($vars['blocks'] as $block) {
+          $vars['content']['timeline_items'][] = [
+            'title' => $block['content']['field_provus_title'],
+            'description' => $block['content']['field_provus_description'],
+          ];
+        }
+      }      
+    }
   }
 }
 

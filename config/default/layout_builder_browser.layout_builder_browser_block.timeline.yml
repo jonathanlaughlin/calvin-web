@@ -1,0 +1,11 @@
+uuid: d778063d-16b8-4c91-9981-fc0c2ae8b2ea
+langcode: en
+status: true
+dependencies: {  }
+id: timeline
+block_id: 'inline_block:provus_timeline'
+category: provus_complex_content
+label: Timeline
+image_path: ''
+image_alt: ''
+weight: null
