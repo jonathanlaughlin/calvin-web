@@ -1,0 +1,19 @@
+uuid: b9cd08e2-211c-4124-b18e-32f26eb1d0ac
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_majors_and_programs
+field_name: field_majors_and_programs
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

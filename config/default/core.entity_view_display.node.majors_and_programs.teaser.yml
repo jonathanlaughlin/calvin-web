@@ -1,0 +1,32 @@
+uuid: 02d13b1a-fd23-4872-8996-7279f0f9a97a
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.majors_and_programs.body
+    - node.type.majors_and_programs
+  module:
+    - text
+    - user
+id: node.majors_and_programs.teaser
+targetEntityType: node
+bundle: majors_and_programs
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  addtoany: true
+  search_api_excerpt: true

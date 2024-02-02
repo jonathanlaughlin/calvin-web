@@ -5,6 +5,8 @@ dependencies:
   config:
     - core.entity_view_mode.node.teaser
     - field.field.node.provus_landing_page.body
+    - field.field.node.provus_landing_page.field_department
+    - field.field.node.provus_landing_page.field_majors_and_programs
     - field.field.node.provus_landing_page.field_metatag
     - field.field.node.provus_landing_page.layout_builder__layout
     - node.type.provus_landing_page
@@ -17,6 +19,11 @@ targetEntityType: node
 bundle: provus_landing_page
 mode: teaser
 content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
   links:
     settings: {  }
     third_party_settings: {  }
@@ -25,6 +32,8 @@ content:
 hidden:
   addtoany: true
   body: true
+  field_department: true
+  field_majors_and_programs: true
   field_metatag: true
   layout_builder__layout: true
   search_api_excerpt: true

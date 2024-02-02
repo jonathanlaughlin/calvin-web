@@ -1,0 +1,30 @@
+uuid: e12001d9-ccc8-404f-a84b-5d9bc25be52e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.majors_and_programs.body
+    - node.type.majors_and_programs
+  module:
+    - text
+    - user
+id: node.majors_and_programs.default
+targetEntityType: node
+bundle: majors_and_programs
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  addtoany: true
+  search_api_excerpt: true
