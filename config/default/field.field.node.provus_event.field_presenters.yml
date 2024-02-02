@@ -1,0 +1,29 @@
+uuid: ae4ea75c-8b40-4afd-a70d-21e182f665d4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_presenters
+    - node.type.provus_event
+    - node.type.provus_person
+id: node.provus_event.field_presenters
+field_name: field_presenters
+entity_type: node
+bundle: provus_event
+label: Presenters
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      provus_person: provus_person
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

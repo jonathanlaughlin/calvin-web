@@ -1,0 +1,29 @@
+uuid: 4fb2fdd6-38e0-4de0-8b4d-75e866082798
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_series
+    - node.type.provus_event
+    - taxonomy.vocabulary.event_series
+id: node.provus_event.field_series
+field_name: field_series
+entity_type: node
+bundle: provus_event
+label: Series
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      event_series: event_series
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

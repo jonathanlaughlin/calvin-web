@@ -1,0 +1,19 @@
+uuid: 2f379dc4-ef3d-46a7-81a2-c4a9a964d3b5
+langcode: en
+status: true
+dependencies:
+  module:
+    - link
+    - node
+id: node.field_live_streaming
+field_name: field_live_streaming
+entity_type: node
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,19 @@
+uuid: 12499324-fbea-4dd7-af65-cf1d95a9035a
+langcode: en
+status: true
+dependencies:
+  module:
+    - link
+    - node
+id: node.field_buy_tickets
+field_name: field_buy_tickets
+entity_type: node
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

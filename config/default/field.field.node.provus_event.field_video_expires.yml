@@ -1,0 +1,21 @@
+uuid: 2381f5f1-c8a6-4977-9d25-faa6f9403d5b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_video_expires
+    - node.type.provus_event
+  module:
+    - datetime
+id: node.provus_event.field_video_expires
+field_name: field_video_expires
+entity_type: node
+bundle: provus_event
+label: 'Video expires'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

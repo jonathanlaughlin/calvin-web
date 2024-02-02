@@ -1,0 +1,21 @@
+uuid: 60067f66-efe2-4943-ac60-64d881b7ec6b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_geolocation
+    - node.type.provus_event
+  module:
+    - geolocation
+id: node.provus_event.field_geolocation
+field_name: field_geolocation
+entity_type: node
+bundle: provus_event
+label: Geolocation
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: geolocation

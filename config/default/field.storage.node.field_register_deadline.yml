@@ -1,0 +1,20 @@
+uuid: fadb4444-363c-48fc-8990-caf70347cf71
+langcode: en
+status: true
+dependencies:
+  module:
+    - datetime
+    - node
+id: node.field_register_deadline
+field_name: field_register_deadline
+entity_type: node
+type: datetime
+settings:
+  datetime_type: datetime
+module: datetime
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false
