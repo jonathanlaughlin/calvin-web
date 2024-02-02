@@ -65,7 +65,7 @@ displays:
           label: hidden
           settings:
             image_link: ''
-            image_style: provus_landscape_medium
+            image_style: card_person
           third_party_settings: {  }
           weight: 0
           region: content

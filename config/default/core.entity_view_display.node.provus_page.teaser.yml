@@ -1,0 +1,44 @@
+uuid: 3fb709dd-56c1-4b68-a21a-20cb85551b76
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.provus_page.body
+    - field.field.node.provus_page.field_approved_by
+    - field.field.node.provus_page.field_basic_page_type
+    - field.field.node.provus_page.field_department
+    - field.field.node.provus_page.field_editors
+    - field.field.node.provus_page.field_location
+    - field.field.node.provus_page.field_provus_media_files
+    - node.type.provus_page
+  module:
+    - text
+    - user
+id: node.provus_page.teaser
+targetEntityType: node
+bundle: provus_page
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  addtoany: true
+  field_approved_by: true
+  field_basic_page_type: true
+  field_department: true
+  field_editors: true
+  field_location: true
+  field_provus_media_files: true
+  search_api_excerpt: true
