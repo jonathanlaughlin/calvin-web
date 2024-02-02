@@ -1,0 +1,11 @@
+uuid: 4b03cced-db1b-4c96-b1f4-a807f32f297e
+langcode: en
+status: true
+dependencies: {  }
+id: this_or_that
+block_id: 'inline_block:this_or_that'
+category: provus_complex_content
+label: 'This or That'
+image_path: /themes/custom/provus_bootstrap/images/components/accordion.svg
+image_alt: ''
+weight: -100

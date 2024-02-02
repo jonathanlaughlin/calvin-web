@@ -188,15 +188,19 @@ footer.site-footer {
       }
 
       .nav {
-        max-width: rem-calc(360) !important;
-        margin: 0 auto;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        padding: 0 30px;
 
         @include media-breakpoint-up(lg) {
-          margin-left: 0;
+          justify-content: flex-start;
+          padding: 0;
         }
 
         ul {
           width: 100%;
+          max-width: rem-calc(360) !important;
           list-style: none;
           margin: 0;
           padding: 0;
@@ -225,19 +229,28 @@ footer.site-footer {
   .site-footer__bottom {
     background-color: $background-black;
     padding: rem-calc(12 0);
-
-    p {
-      font-size: rem-calc(12);
-      line-height: rem-calc(21);
-      font-weight: 300;
-      margin: 0;
-      text-align: center;
-      color: $white;
-
+    
+    .container {
       @include media-breakpoint-up(lg) {
-        text-align: left;
-        font-size: rem-calc(13);
+        padding: rem-calc(0 50);
+      }
+
+      @include media-breakpoint-up(xl) {
+        padding: 0;
+      }
+      p {
+        font-size: rem-calc(12);
         line-height: rem-calc(21);
+        font-weight: 300;
+        margin: 0;
+        text-align: center;
+        color: $white;
+
+        @include media-breakpoint-up(lg) {
+          text-align: left;
+          font-size: rem-calc(13);
+          line-height: rem-calc(21);
+        }
       }
     }
   }
