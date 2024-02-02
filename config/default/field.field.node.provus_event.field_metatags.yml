@@ -1,0 +1,21 @@
+uuid: 41945223-8307-40d8-b436-1832a69a21be
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_metatags
+    - node.type.provus_event
+  module:
+    - metatag
+id: node.provus_event.field_metatags
+field_name: field_metatags
+entity_type: node
+bundle: provus_event
+label: Metatags
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

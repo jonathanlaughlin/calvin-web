@@ -1,0 +1,24 @@
+uuid: 18228193-2389-4e9a-b750-6e01bfade40b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.majors_and_programs
+  module:
+    - text
+id: node.majors_and_programs.body
+field_name: body
+entity_type: node
+bundle: majors_and_programs
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary
