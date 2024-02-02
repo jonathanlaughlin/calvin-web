@@ -15,6 +15,7 @@ dependencies:
     - field.field.node.provus_event.field_live_streaming
     - field.field.node.provus_event.field_live_video_embed
     - field.field.node.provus_event.field_metatag
+    - field.field.node.provus_event.field_metatags
     - field.field.node.provus_event.field_partnership_with
     - field.field.node.provus_event.field_place
     - field.field.node.provus_event.field_presenters
@@ -159,6 +160,13 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 6
+    region: content
+  field_metatags:
+    type: metatag_empty_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 119
     region: content
   field_partnership_with:
     type: text_default
