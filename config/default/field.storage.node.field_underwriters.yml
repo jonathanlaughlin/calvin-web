@@ -1,0 +1,19 @@
+uuid: 88139a17-aadf-48ea-9e3f-f132c35e4449
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - text
+id: node.field_underwriters
+field_name: field_underwriters
+entity_type: node
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

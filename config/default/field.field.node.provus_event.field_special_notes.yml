@@ -1,0 +1,24 @@
+uuid: ff1d0de8-d729-41df-b60f-1fae0bd0d4f0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_special_notes
+    - filter.format.full_html
+    - node.type.provus_event
+  module:
+    - text
+id: node.provus_event.field_special_notes
+field_name: field_special_notes
+entity_type: node
+bundle: provus_event
+label: 'Special notes'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+field_type: text_long

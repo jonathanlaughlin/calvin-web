@@ -1,0 +1,19 @@
+uuid: fc64a9cb-8790-49b5-8817-7a5b62f1e607
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - text
+id: node.field_partnership_with
+field_name: field_partnership_with
+entity_type: node
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

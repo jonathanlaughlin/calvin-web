@@ -1,0 +1,24 @@
+uuid: e9e1a797-64f6-4cb4-8ba0-95817c4f79a0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_partnership_with
+    - filter.format.full_html
+    - node.type.provus_event
+  module:
+    - text
+id: node.provus_event.field_partnership_with
+field_name: field_partnership_with
+entity_type: node
+bundle: provus_event
+label: 'Partnership with'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+field_type: text_long

@@ -1,0 +1,20 @@
+uuid: 2071b3a9-9802-4ba2-a04f-5e21ca705e2e
+langcode: en
+status: true
+dependencies:
+  module:
+    - datetime
+    - node
+id: node.field_video_expires
+field_name: field_video_expires
+entity_type: node
+type: datetime
+settings:
+  datetime_type: datetime
+module: datetime
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false
