@@ -1,0 +1,31 @@
+uuid: 420c3d8c-d04c-4ec2-8a3f-1fe2a92121dd
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_timeline
+    - core.entity_view_mode.block_content.provus_card_right
+    - field.field.block_content.provus_timeline.field_provus_block_items
+    - field.field.block_content.provus_timeline.field_provus_media_image
+    - image.style.provus_square_medium
+  module:
+    - media
+id: block_content.provus_timeline.provus_card_right
+targetEntityType: block_content
+bundle: provus_timeline
+mode: provus_card_right
+content:
+  field_provus_media_image:
+    type: media_thumbnail
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: provus_square_medium
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  field_provus_block_items: true
+  search_api_excerpt: true

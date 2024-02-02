@@ -93,3 +93,7 @@ slideshow:
     js/slideshow.js : { minified: true }
   dependencies:
     - provus_calvin/slick
+
+timeline:
+  js:
+    js/timeline.js : { minified: true }

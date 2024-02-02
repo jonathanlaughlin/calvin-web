@@ -131,7 +131,6 @@ third_party_settings:
       allowlisted_blocks:
         'Custom block types':
           - call_out
-          - provusmulti_image
           - provus_accordion
           - provus_basic_text
           - provus_button
@@ -153,6 +152,8 @@ third_party_settings:
           - provus_stat_group
           - provus_tabs
           - provus_testimonial
+          - provus_timeline
+          - provus_timeline_item
         'Inline blocks':
           - 'inline_block:provus_accordion'
           - 'inline_block:provus_basic_text'
@@ -177,6 +178,8 @@ third_party_settings:
           - 'inline_block:provus_stat_group'
           - 'inline_block:provus_tabs'
           - 'inline_block:provus_testimonial'
+          - 'inline_block:provus_timeline'
+          - 'inline_block:provus_timeline_item'
       restricted_categories:
         - 'Content fields'
         - Help

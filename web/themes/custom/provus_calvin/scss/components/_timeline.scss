@@ -1,0 +1,197 @@
+.timeline {
+  $timeline: &;
+  position: relative;
+  margin-bottom: rem-calc(60);
+  
+  &__image {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    z-index: 10;
+    max-height: rem-calc(686);
+
+    .image-overlay {
+      border-top: rem-calc(288) solid transparent;
+      border-right: rem-calc(444) solid $black;
+      position: absolute;
+      z-index: 1;
+      opacity: 20%;
+      right: rem-calc(-20);
+      top: 50%;
+      transform: translateY(-50%);
+
+      @include media-breakpoint-up(md) {
+        border-top: rem-calc(688) solid transparent;
+        border-right: rem-calc(844) solid $black;
+      }
+
+      @include media-breakpoint-up(lg) {
+        border-top: rem-calc(838) solid transparent;
+        border-right: rem-calc(1290) solid $black;
+      }
+    }
+    
+    img {
+      object-fit: cover;
+      width: 100%;
+      height: rem-calc(236);
+      margin-bottom: 0;
+
+      @media only screen and (min-width: 376) and (max-width: 767){
+        height: rem-calc(336);
+      }
+
+      @include media-breakpoint-up(md) {
+        height: rem-calc(486);
+      }
+
+      @include media-breakpoint-up(lg) {
+        height: rem-calc(686);
+      }
+    }
+  }
+  
+  &__contents {
+    background: #8C2131;
+    color: white;
+    overflow: hidden;
+    padding: rem-calc(40) rem-calc(25);
+    z-index: 11;
+    position: relative;
+    margin: rem-calc(0) rem-calc(17);
+    margin-top: rem-calc(-33);
+
+    @include media-breakpoint-up(lg) {
+      position: absolute;
+      width: calc(50% + 60px);
+      top: rem-calc(45);
+      right: rem-calc(-25);
+      padding: rem-calc(50) rem-calc(70);
+      margin: 0;
+      margin-top: 0;
+    }
+    
+    @include media-breakpoint-up(xl) {
+      right: rem-calc(-50);
+    }
+    
+    &__wrapper{
+      position: relative;
+      width: 100%;
+      height: 100%;
+      ul.nav-timeline {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        max-height: rem-calc(470);
+        overflow: hidden;
+        z-index: 12;
+        .timeline-item {
+          padding-bottom: rem-calc(37);
+          border-left: rem-calc(1) solid rgba(255, 255, 255, 0.5);
+          border-top: solid rem-calc(1) #8C2131;
+          position: relative;
+          padding-left: rem-calc(20);
+          margin-left: rem-calc(7);
+
+          &:last-child{
+            border: 0;
+            padding-bottom: 0;
+          }
+          &:before{
+            content: '';
+            width: rem-calc(12);
+            height: rem-calc(12);
+            background: #F3CD01;
+            border: rem-calc(1) solid #F3CD01;
+            border-radius: 50%;
+            position: absolute;
+            left: rem-calc(-7);
+            top: 0;
+          }
+
+          &__title,
+          &__description {
+            color: $white;
+            font-family: $font-heading-secondary;
+          }
+          
+          &__title {
+            font-size: rem-calc(15);
+            line-height: rem-calc(24);
+            font-weight: rem-calc(700);
+            margin: 0;
+            margin-top: rem-calc(-4);
+
+            @include media-breakpoint-up(md) {
+              font-size: rem-calc(17);
+              line-height: rem-calc(27);
+               margin-top: rem-calc(-7);
+            }
+          }
+          
+          &__description {
+            font-size: rem-calc(13);
+            line-height: rem-calc(22);
+            font-weight: rem-calc(400);
+            margin: 0;
+
+            @include media-breakpoint-up(md) {
+              font-size: rem-calc(14);
+              line-height: rem-calc(24);
+            }
+          }
+        }
+      }
+
+      .show-more-gradient {
+        position: absolute;
+        width: 100%;
+        height: rem-calc(206);
+        margin: rem-calc(-206) auto 0 auto;
+        background: linear-gradient(to top, #8C2131 0%, rgba(140, 33, 49, 0.2) 100%);
+        z-index: 15;
+      }
+      
+      .show-more {
+        position: relative;
+        width: 100%;
+        .gradient {
+          position: absolute;
+          width: 100%;
+          height: rem-calc(200);
+          top: rem-calc(-200);
+          background: linear-gradient(to top, #8C2131 0%, rgba(140, 33, 49, 0.1) 100%);
+          z-index: 15;
+        }
+
+        a {
+          font-family: $font-heading-secondary;
+          color: white;
+          margin-left: rem-calc(32);
+          font-size: rem-calc(17);
+          line-height: rem-calc(28);
+          font-weight: rem-calc(500);
+          text-decoration: underline;
+        }
+      }
+    }
+    
+    &.is-expanded {
+      bottom: auto;
+      #{$timeline}__contents__wrapper{
+        ul.nav-timeline {
+          max-height: none;          
+        }
+
+        .show-more {
+          position: relative;
+          margin-top: rem-calc(30);
+          .gradient {
+            display: none;
+          }
+        }
+      }
+    }
+  }
+}
