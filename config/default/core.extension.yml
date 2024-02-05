@@ -107,6 +107,7 @@ module:
   smart_trim: 0
   system: 0
   taxonomy: 0
+  tb_megamenu: 0
   telephone: 0
   text: 0
   toastify: 0
