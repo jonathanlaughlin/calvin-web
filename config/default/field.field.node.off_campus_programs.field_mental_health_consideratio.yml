@@ -1,0 +1,21 @@
+uuid: 5613db6c-90e8-405b-9a8b-05fdeab451ea
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_mental_health_consideratio
+    - node.type.off_campus_programs
+  module:
+    - options
+id: node.off_campus_programs.field_mental_health_consideratio
+field_name: field_mental_health_consideratio
+entity_type: node
+bundle: off_campus_programs
+label: 'Mental Health Considerations'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

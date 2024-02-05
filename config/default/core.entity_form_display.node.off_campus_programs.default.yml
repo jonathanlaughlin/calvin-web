@@ -1,0 +1,277 @@
+uuid: ec51a4f1-535e-491e-831d-e04f8b32f862
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.off_campus_programs.body
+    - field.field.node.off_campus_programs.field_application_deadline
+    - field.field.node.off_campus_programs.field_application_link
+    - field.field.node.off_campus_programs.field_banner_image
+    - field.field.node.off_campus_programs.field_class_level
+    - field.field.node.off_campus_programs.field_cost
+    - field.field.node.off_campus_programs.field_cost_description
+    - field.field.node.off_campus_programs.field_cost_estimate_or_exact
+    - field.field.node.off_campus_programs.field_cultural_acclimation_diffi
+    - field.field.node.off_campus_programs.field_cultural_interaction
+    - field.field.node.off_campus_programs.field_dates
+    - field.field.node.off_campus_programs.field_gpa
+    - field.field.node.off_campus_programs.field_health_considerations
+    - field.field.node.off_campus_programs.field_language_importance
+    - field.field.node.off_campus_programs.field_lodging
+    - field.field.node.off_campus_programs.field_mental_health_consideratio
+    - field.field.node.off_campus_programs.field_off_campus_location
+    - field.field.node.off_campus_programs.field_physical_expectations
+    - field.field.node.off_campus_programs.field_profile_cost
+    - field.field.node.off_campus_programs.field_program_type
+    - field.field.node.off_campus_programs.field_safety_and_security_concer
+    - node.type.off_campus_programs
+  module:
+    - content_moderation
+    - datetime
+    - field_group
+    - link
+    - media_library
+    - path
+    - text
+third_party_settings:
+  field_group:
+    group_profile:
+      children:
+        - field_physical_expectations
+        - field_language_importance
+        - field_cultural_acclimation_diffi
+        - field_cultural_interaction
+        - field_safety_and_security_concer
+        - field_health_considerations
+        - field_mental_health_consideratio
+        - field_lodging
+        - field_profile_cost
+      label: Profile
+      region: content
+      parent_name: ''
+      weight: 23
+      format_type: details
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        open: false
+        description: ''
+        required_fields: true
+        effect: none
+id: node.off_campus_programs.default
+targetEntityType: node
+bundle: off_campus_programs
+mode: default
+content:
+  body:
+    type: text_textarea_with_summary
+    weight: 10
+    region: content
+    settings:
+      rows: 9
+      summary_rows: 3
+      placeholder: ''
+      show_summary: false
+    third_party_settings: {  }
+  created:
+    type: datetime_timestamp
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_application_deadline:
+    type: text_textarea
+    weight: 17
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_application_link:
+    type: link_default
+    weight: 16
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_banner_image:
+    type: media_library_widget
+    weight: 6
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_class_level:
+    type: options_select
+    weight: 14
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_cost:
+    type: string_textfield
+    weight: 18
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_cost_description:
+    type: text_textarea
+    weight: 19
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_cost_estimate_or_exact:
+    type: boolean_checkbox
+    weight: 20
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_cultural_acclimation_diffi:
+    type: options_select
+    weight: 23
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_cultural_interaction:
+    type: options_select
+    weight: 24
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_dates:
+    type: datetime_default
+    weight: 13
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_gpa:
+    type: string_textfield
+    weight: 15
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_health_considerations:
+    type: options_select
+    weight: 26
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_language_importance:
+    type: options_select
+    weight: 22
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_lodging:
+    type: options_select
+    weight: 28
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_mental_health_consideratio:
+    type: options_select
+    weight: 27
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_off_campus_location:
+    type: text_textarea
+    weight: 12
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_physical_expectations:
+    type: options_select
+    weight: 21
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_profile_cost:
+    type: options_select
+    weight: 29
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_program_type:
+    type: entity_reference_autocomplete
+    weight: 11
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_safety_and_security_concer:
+    type: options_select
+    weight: 25
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  moderation_state:
+    type: moderation_state_default
+    weight: 8
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 7
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  promote:
+    type: boolean_checkbox
+    weight: 4
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 9
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  sticky:
+    type: boolean_checkbox
+    weight: 5
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  uid:
+    type: entity_reference_autocomplete
+    weight: 1
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden: {  }

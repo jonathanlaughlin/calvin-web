@@ -1,0 +1,21 @@
+uuid: 8a256ce8-2359-47bc-889d-5ce53b936f5b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_physical_expectations
+    - node.type.off_campus_programs
+  module:
+    - options
+id: node.off_campus_programs.field_physical_expectations
+field_name: field_physical_expectations
+entity_type: node
+bundle: off_campus_programs
+label: 'Physical Expectations'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

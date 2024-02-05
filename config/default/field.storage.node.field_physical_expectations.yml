@@ -1,0 +1,30 @@
+uuid: 406a6091-0df4-414f-b37a-d9512b18eb87
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_physical_expectations
+field_name: field_physical_expectations
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: low
+      label: Low
+    -
+      value: moderate
+      label: Moderate
+    -
+      value: high
+      label: High
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,21 @@
+uuid: 9d877f55-4f4c-4a32-8f75-b9c3a1e88895
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_cost_estimate_or_exact
+    - node.type.off_campus_programs
+id: node.off_campus_programs.field_cost_estimate_or_exact
+field_name: field_cost_estimate_or_exact
+entity_type: node
+bundle: off_campus_programs
+label: 'Cost Estimate or Exact'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Exact
+  off_label: Estimate
+field_type: boolean
