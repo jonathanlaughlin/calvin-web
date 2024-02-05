@@ -16889,6 +16889,10 @@ body:not(.path-admin) .header {
           border-bottom: 0; } }
       body:not(.path-admin) .header .tbm-link:hover {
         background-color: transparent; }
+    body:not(.path-admin) .header .tbm-nav {
+      -webkit-flex-wrap: wrap;
+          -ms-flex-wrap: wrap;
+              flex-wrap: wrap; }
     body:not(.path-admin) .header .tbm-submenu-header-previous, body:not(.path-admin) .header .tbm-submenu-toggle {
       width: 5.375rem;
       position: relative;
