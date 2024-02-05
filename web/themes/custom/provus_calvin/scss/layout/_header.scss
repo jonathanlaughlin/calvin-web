@@ -325,6 +325,10 @@ body:not(.path-admin) {
         }
       }
 
+      &-nav {
+        flex-wrap: wrap;
+      }
+
       &-submenu-header-previous,
       &-submenu-toggle {
         width: rem-calc(86);
