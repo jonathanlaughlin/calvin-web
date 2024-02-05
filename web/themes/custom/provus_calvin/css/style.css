@@ -15190,45 +15190,53 @@ a.list-group-item {
         -webkit-justify-content: flex-start;
             -ms-flex-pack: start;
                 justify-content: flex-start; } }
-  .multi-image__second__link {
-    max-width: 6.5625rem;
-    margin: 0 auto; }
-    @media (min-width: 62rem) {
-      .multi-image__second__link {
-        margin: 1.25rem auto 0 auto; } }
-    @media (min-width: 75rem) {
-      .multi-image__second__link {
-        max-width: 9.6875rem;
-        margin: 1.8125rem auto 0 auto; } }
-    .multi-image__second__link a {
-      font-family: "Fjalla One", sans-serif;
-      font-size: 1.1875rem;
-      line-height: 1.8125rem;
-      color: #000000;
-      text-decoration: underline;
-      display: inline;
-      position: relative; }
-      @media (min-width: 75rem) {
-        .multi-image__second__link a {
-          font-size: 1.75rem;
-          line-height: 2.375rem; } }
-      .multi-image__second__link a:after {
-        content: " ";
-        background: url("../images/arrow-right.svg") no-repeat;
-        -webkit-background-size: contain;
-                background-size: contain;
-        position: absolute;
-        height: 0.75rem;
-        width: 1rem;
-        bottom: 0;
-        margin-bottom: 0.3125rem;
-        margin-left: 0.3125rem; }
-        @media (min-width: 75rem) {
-          .multi-image__second__link a:after {
-            height: 1.625rem;
-            width: 1.1875rem;
-            margin-bottom: -0.1875rem;
-            margin-left: 0.625rem; } }
+    .multi-image .container img {
+      margin: 0; }
+  .multi-image__second {
+    position: relative; }
+    .multi-image__second__link {
+      width: 105px;
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      -webkit-transform: translateX(-50%);
+           -o-transform: translateX(-50%);
+              transform: translateX(-50%); }
+      @media (min-width: 36rem) {
+        .multi-image__second__link {
+          width: 9.6875rem; } }
+      .multi-image__second__link a {
+        font-family: "Fjalla One", sans-serif;
+        font-size: 1.1875rem;
+        line-height: 1.8125rem;
+        color: #000000;
+        text-decoration: underline;
+        display: block;
+        position: relative; }
+        @media (min-width: 36rem) {
+          .multi-image__second__link a {
+            font-size: 1.75rem;
+            line-height: 2.375rem; } }
+        .multi-image__second__link a:after {
+          content: " ";
+          background: url("../images/arrow-right.svg") no-repeat;
+          -webkit-background-size: contain;
+                  background-size: contain;
+          position: absolute;
+          height: 0.75rem;
+          width: 1rem;
+          bottom: 0;
+          margin-bottom: 0.3125rem;
+          margin-left: 0.3125rem; }
+          @media (min-width: 75rem) {
+            .multi-image__second__link a:after {
+              height: 1.625rem;
+              width: 1.1875rem;
+              margin-bottom: -0.1875rem;
+              margin-left: 0.625rem; } }
+  @media only screen and (min-width: 36rem) and (max-width: 47.9375rem) {
+    .multi-image.variant--portrait-landscape .multi-image__first img {
+      width: 330px; } }
   .multi-image.variant--portrait-landscape .multi-image__second {
     margin-left: -1rem;
     margin-top: 1.4375rem; }
@@ -15236,13 +15244,22 @@ a.list-group-item {
       .multi-image.variant--portrait-landscape .multi-image__second {
         margin-left: -1.8125rem;
         margin-top: 2.6875rem; } }
+    @media only screen and (min-width: 36rem) and (max-width: 47.9375rem) {
+      .multi-image.variant--portrait-landscape .multi-image__second img {
+        width: 310px; } }
+  @media only screen and (min-width: 36rem) and (max-width: 47.9375rem) {
+    .multi-image.variant--landscape-portrait .multi-image__first img {
+      width: 475px; } }
   .multi-image.variant--landscape-portrait .multi-image__second {
     margin-left: -3.1875rem;
     margin-top: 4.875rem; }
-    @media (min-width: 75rem) {
+    @media (min-width: 36rem) {
       .multi-image.variant--landscape-portrait .multi-image__second {
         margin-left: -6.5rem;
         margin-top: 8.125rem; } }
+    @media only screen and (min-width: 36rem) and (max-width: 47.9375rem) {
+      .multi-image.variant--landscape-portrait .multi-image__second img {
+        width: 221px; } }
 
 /* Node */
 .node__content {
