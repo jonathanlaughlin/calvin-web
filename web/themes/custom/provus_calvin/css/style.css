@@ -14396,6 +14396,9 @@ body.js-off-canvas-dialog-open::after {
         -webkit-box-orient: vertical;
         overflow: hidden;
         margin-bottom: 1.25rem; }
+        .node--view-mode-provus-card-person .card-body .card-text *,
+        .block-provus-card-person .card-body .card-text * {
+          display: inline; }
       .node--view-mode-provus-card-person .card-body .card-text,
       .node--view-mode-provus-card-person .card-body .card-text p,
       .node--view-mode-provus-card-person .card-body .card-text span,
