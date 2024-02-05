@@ -187,6 +187,7 @@ third_party_settings:
           - provus_stat_group
           - provus_tabs
           - provus_testimonial
+          - this_or_that
         'Inline blocks':
           - 'inline_block:provus_accordion'
           - 'inline_block:provus_basic_text'
@@ -211,6 +212,7 @@ third_party_settings:
           - 'inline_block:provus_stat_group'
           - 'inline_block:provus_tabs'
           - 'inline_block:provus_testimonial'
+          - 'inline_block:this_or_that'
       restricted_categories:
         - 'Content fields'
         - Help
