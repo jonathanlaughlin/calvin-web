@@ -1,0 +1,19 @@
+uuid: 920e30a0-5ff1-4e50-99c9-6729e79b063d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_gpa
+    - node.type.off_campus_programs
+id: node.off_campus_programs.field_gpa
+field_name: field_gpa
+entity_type: node
+bundle: off_campus_programs
+label: GPA
+description: 'Is there a minimum GPA level requirement to apply?'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

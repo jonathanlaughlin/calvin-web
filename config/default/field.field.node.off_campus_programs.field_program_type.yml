@@ -1,0 +1,29 @@
+uuid: 3a22fa34-3c45-4cbf-8797-dd0a0f5ac7c3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_program_type
+    - node.type.off_campus_programs
+    - taxonomy.vocabulary.off_campus_program_type
+id: node.off_campus_programs.field_program_type
+field_name: field_program_type
+entity_type: node
+bundle: off_campus_programs
+label: 'Program type'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      off_campus_program_type: off_campus_program_type
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

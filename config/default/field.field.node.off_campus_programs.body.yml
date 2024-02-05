@@ -1,0 +1,24 @@
+uuid: ec501154-9d81-4dd2-9738-e655c183955b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.off_campus_programs
+  module:
+    - text
+id: node.off_campus_programs.body
+field_name: body
+entity_type: node
+bundle: off_campus_programs
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

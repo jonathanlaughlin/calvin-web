@@ -1,0 +1,21 @@
+uuid: 49941ed4-be74-40e4-8ce2-9f366fc1383f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_cultural_acclimation_diffi
+    - node.type.off_campus_programs
+  module:
+    - options
+id: node.off_campus_programs.field_cultural_acclimation_diffi
+field_name: field_cultural_acclimation_diffi
+entity_type: node
+bundle: off_campus_programs
+label: 'Cultural Acclimation Difficulty'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

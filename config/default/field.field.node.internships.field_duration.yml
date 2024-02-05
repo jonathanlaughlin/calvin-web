@@ -1,0 +1,19 @@
+uuid: b9a17016-132f-4e17-989a-f82cd029ace6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_duration
+    - node.type.internships
+id: node.internships.field_duration
+field_name: field_duration
+entity_type: node
+bundle: internships
+label: Duration
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

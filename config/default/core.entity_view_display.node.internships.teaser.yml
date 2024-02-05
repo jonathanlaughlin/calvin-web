@@ -1,0 +1,66 @@
+uuid: fd9e644b-1419-41f1-b904-b6da7015b4c6
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.internships.body
+    - field.field.node.internships.field_application_deadline
+    - field.field.node.internships.field_application_details
+    - field.field.node.internships.field_banner_image
+    - field.field.node.internships.field_compensation
+    - field.field.node.internships.field_contact
+    - field.field.node.internships.field_department
+    - field.field.node.internships.field_duration
+    - field.field.node.internships.field_fax
+    - field.field.node.internships.field_field
+    - field.field.node.internships.field_files
+    - field.field.node.internships.field_majors_and_programs
+    - field.field.node.internships.field_organization
+    - field.field.node.internships.field_paid
+    - field.field.node.internships.field_provus_email
+    - field.field.node.internships.field_provus_telephone
+    - field.field.node.internships.field_related_info
+    - field.field.node.internships.field_related_video
+    - node.type.internships
+  module:
+    - text
+    - user
+id: node.internships.teaser
+targetEntityType: node
+bundle: internships
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  addtoany: true
+  field_application_deadline: true
+  field_application_details: true
+  field_banner_image: true
+  field_compensation: true
+  field_contact: true
+  field_department: true
+  field_duration: true
+  field_fax: true
+  field_field: true
+  field_files: true
+  field_majors_and_programs: true
+  field_organization: true
+  field_paid: true
+  field_provus_email: true
+  field_provus_telephone: true
+  field_related_info: true
+  field_related_video: true
+  search_api_excerpt: true

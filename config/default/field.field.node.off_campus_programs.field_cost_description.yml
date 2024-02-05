@@ -1,0 +1,24 @@
+uuid: fa135391-0bb6-4c98-9b9d-84685b9ea9e3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_cost_description
+    - filter.format.full_html
+    - node.type.off_campus_programs
+  module:
+    - text
+id: node.off_campus_programs.field_cost_description
+field_name: field_cost_description
+entity_type: node
+bundle: off_campus_programs
+label: 'Cost description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+field_type: text_long
