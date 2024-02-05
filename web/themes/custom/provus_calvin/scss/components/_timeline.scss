@@ -52,7 +52,7 @@
   }
   
   &__contents {
-    background: #8C2131;
+    background: $primary;
     color: white;
     overflow: hidden;
     padding: rem-calc(40) rem-calc(25);
@@ -89,7 +89,7 @@
         .timeline-item {
           padding-bottom: rem-calc(37);
           border-left: rem-calc(1) solid rgba(255, 255, 255, 0.5);
-          border-top: solid rem-calc(1) #8C2131;
+          border-top: solid rem-calc(1) $primary;
           position: relative;
           padding-left: rem-calc(20);
           margin-left: rem-calc(7);
@@ -102,8 +102,8 @@
             content: '';
             width: rem-calc(12);
             height: rem-calc(12);
-            background: #F3CD01;
-            border: rem-calc(1) solid #F3CD01;
+            background: $button-primary;
+            border: rem-calc(1) solid $button-primary;
             border-radius: 50%;
             position: absolute;
             left: rem-calc(-7);
@@ -149,7 +149,7 @@
         width: 100%;
         height: rem-calc(206);
         margin: rem-calc(-206) auto 0 auto;
-        background: linear-gradient(to top, #8C2131 0%, rgba(140, 33, 49, 0.2) 100%);
+        background: linear-gradient(to top, $primary 0%, rgba(140, 33, 49, 0.2) 100%);
         z-index: 15;
       }
       
@@ -161,7 +161,7 @@
           width: 100%;
           height: rem-calc(200);
           top: rem-calc(-200);
-          background: linear-gradient(to top, #8C2131 0%, rgba(140, 33, 49, 0.1) 100%);
+          background: linear-gradient(to top, $primary 0%, rgba(140, 33, 49, 0.1) 100%);
           z-index: 15;
         }
 
