@@ -16028,7 +16028,8 @@ blockquote,
   -webkit-box-direction: normal;
   -webkit-flex-direction: column;
       -ms-flex-direction: column;
-          flex-direction: column; }
+          flex-direction: column;
+  padding: 0 0.9375rem; }
   @media (min-width: 48rem) {
     .this-or-that {
       -webkit-box-orient: horizontal;
@@ -16036,44 +16037,61 @@ blockquote,
       -webkit-flex-direction: row;
           -ms-flex-direction: row;
               flex-direction: row; } }
+  @media (min-width: 62rem) {
+    .this-or-that {
+      padding: 0; } }
   .this-or-that__item {
     width: 100%;
     -webkit-box-shadow: 0 0.1875rem 0.5rem 0 rgba(0, 0, 0, 0.3);
             box-shadow: 0 0.1875rem 0.5rem 0 rgba(0, 0, 0, 0.3);
-    padding: 1.875rem;
+    padding: 3.125rem 1.875rem;
     margin-bottom: 1.875rem !important; }
-    @media (min-width: 48rem) {
+    @media (min-width: 62rem) {
       .this-or-that__item {
-        max-width: 36.8125rem;
-        padding: 4.6875rem; } }
+        max-width: 32.5rem;
+        padding: 4.46875rem 4.65625rem; } }
+    @media (min-width: 75rem) {
+      .this-or-that__item {
+        max-width: 36.8125rem; } }
     @media (max-width: 47.99875rem) {
       .this-or-that__item:first-of-type {
-        margin: auto; } }
-    @media (min-width: 48rem) {
+        margin: auto;
+        margin-right: auto !important; } }
+    @media (max-width: 74.99875rem) {
       .this-or-that__item:first-of-type {
+        margin: initial;
+        margin-right: 1.25rem; } }
+    @media (min-width: 75rem) {
+      .this-or-that__item:first-of-type {
+        margin: initial;
         margin-right: auto; } }
     @media (max-width: 47.99875rem) {
       .this-or-that__item:last-of-type {
-        margin: auto; } }
-    @media (min-width: 48rem) {
+        margin: auto;
+        margin-left: auto !important; } }
+    @media (max-width: 74.99875rem) {
       .this-or-that__item:last-of-type {
+        margin: initial;
+        margin-left: 1.25rem; } }
+    @media (min-width: 75rem) {
+      .this-or-that__item:last-of-type {
+        margin: initial;
         margin-left: auto; } }
-    @media (min-width: 48rem) {
-      .this-or-that__item:nth-child(2)::before {
-        content: '- or -';
-        text-transform: uppercase;
-        position: absolute;
-        left: 50%;
-        top: 50%;
-        -webkit-transform: translate(-50%, -50%);
-             -o-transform: translate(-50%, -50%);
-                transform: translate(-50%, -50%);
-        color: white;
-        font-size: 1.1875rem;
-        line-height: 2.875rem;
-        background: #8C2131;
-        border-radius: 50%;
-        padding: 1rem; } }
+    .this-or-that__item:nth-child(2)::before {
+      content: '- or -';
+      text-transform: uppercase;
+      position: absolute;
+      left: 50%;
+      top: calc(50% - 20px);
+      -webkit-transform: translate(-50%, -50%);
+           -o-transform: translate(-50%, -50%);
+              transform: translate(-50%, -50%);
+      color: white;
+      font-size: 1.1875rem;
+      line-height: 2.875rem;
+      background: #8C2131;
+      border-radius: 50%;
+      padding: 1rem; }
     .this-or-that__item__title * {
       color: #000000;
       font-family: "Fjalla One", sans-serif;
@@ -16102,12 +16120,13 @@ blockquote,
         font-weight: 900;
         color: #F3CD01;
         left: 0 !important;
-        top: initial !important;
-        width: initial !important;
-        height: initial !important;
-        background-color: white !important; }
+        top: 0.3125rem !important;
+        width: 1.06937rem !important;
+        height: 0.8125rem !important;
+        background-color: white !important;
+        line-height: 1; }
     .this-or-that__item__link {
-      margin-top: 1.875rem; }
+      margin-top: 1.5625rem; }
       .this-or-that__item__link .btn, .this-or-that__item__link .layout-builder-active .button--primary, .layout-builder-active .this-or-that__item__link .button--primary, .this-or-that__item__link .layout-builder-active #edit-discard-changes, .layout-builder-active .this-or-that__item__link #edit-discard-changes, .this-or-that__item__link .layout-builder-active #edit-revert, .layout-builder-active .this-or-that__item__link #edit-revert {
         width: 100%;
         padding: 1.03125rem; }
