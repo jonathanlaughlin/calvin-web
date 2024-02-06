@@ -1,0 +1,15 @@
+uuid: f57437c5-78d5-4649-b020-5957c6c931df
+langcode: en
+status: true
+dependencies: {  }
+name: video_large_
+label: 'Video (Large)'
+effects:
+  7333ebbc-e50f-4c8e-b75f-17031e79f400:
+    uuid: 7333ebbc-e50f-4c8e-b75f-17031e79f400
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 1220
+      height: 686
+      anchor: center-center

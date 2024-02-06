@@ -188,6 +188,7 @@ third_party_settings:
           - provus_testimonial
           - provus_timeline
           - this_or_that
+          - video
         'Inline blocks':
           - 'inline_block:provus_accordion'
           - 'inline_block:provus_basic_text'
@@ -214,6 +215,7 @@ third_party_settings:
           - 'inline_block:provus_testimonial'
           - 'inline_block:this_or_that'
           - 'inline_block:provus_timeline'
+          - 'inline_block:video'
       restricted_categories:
         - 'Content fields'
         - Help

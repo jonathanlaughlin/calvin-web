@@ -134,6 +134,13 @@
       // Mobile menu.
       mobileMenu();
 
+      // Video.
+      $('.video-component').each(function() {
+        $(this).find('.btn').click(function() {
+          $(this).closest('.video-component').toggleClass('show');
+        });
+      });
+
       $(window).resize(function(){
         if ($(this).width() > 991) {
           $('.header__primary-menu').insertAfter($('.region-header'));

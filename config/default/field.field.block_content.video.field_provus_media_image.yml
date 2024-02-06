@@ -1,0 +1,29 @@
+uuid: 6f66a96b-3279-41cb-be2a-fa24ff1f4469
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.video
+    - field.storage.block_content.field_provus_media_image
+    - media.type.image
+id: block_content.video.field_provus_media_image
+field_name: field_provus_media_image
+entity_type: block_content
+bundle: video
+label: 'Media Image'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

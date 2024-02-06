@@ -1,0 +1,40 @@
+uuid: c094e62f-c31b-45b1-baf5-b395e68a4e3c
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.video
+    - field.field.media.image.field_media_image
+    - media.type.image
+    - responsive_image.styles.video
+  module:
+    - layout_builder
+    - responsive_image
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+_core:
+  default_config_hash: EzzyXWnj7j1XCfWgJIrdRyMSSotw92N0_l70u2n-O14
+id: media.image.video
+targetEntityType: media
+bundle: image
+mode: video
+content:
+  field_media_image:
+    type: responsive_image
+    label: visually_hidden
+    settings:
+      responsive_image_style: video
+      image_link: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  created: true
+  name: true
+  search_api_excerpt: true
+  thumbnail: true
+  uid: true

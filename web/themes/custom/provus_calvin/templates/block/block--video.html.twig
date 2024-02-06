@@ -1,0 +1,18 @@
+<div {{ attributes.addClass(classes) }}>
+  {{ title_suffix }}
+  <div class="container video-component">
+    {# Image wrapper #}
+    <div class="video-component__image">
+      <a class="btn btn-primary">
+        <div class="video-component__icon"><i class="fa-solid fa-play"></i></div>
+        {{ 'Watch Video'|trans }}
+      </a>
+      <div class="video-component__image-overlay"></div>
+      {{ content.field_provus_media_image }}
+    </div>
+    {# Video wrapper #}
+    <div class="video-component__video">
+      {{ content.field_remote_video }}
+    </div>
+  </div>
+</div>

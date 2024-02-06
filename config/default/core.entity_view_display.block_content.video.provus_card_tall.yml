@@ -1,0 +1,31 @@
+uuid: 66f73c4f-a00f-4111-bf87-7959273420af
+langcode: en
+status: false
+dependencies:
+  config:
+    - block_content.type.video
+    - core.entity_view_mode.block_content.provus_card_tall
+    - field.field.block_content.video.field_provus_media_image
+    - field.field.block_content.video.field_remote_video
+    - image.style.provus_portrait_medium
+  module:
+    - media
+id: block_content.video.provus_card_tall
+targetEntityType: block_content
+bundle: video
+mode: provus_card_tall
+content:
+  field_provus_media_image:
+    type: media_thumbnail
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: provus_portrait_medium
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  field_remote_video: true
+  search_api_excerpt: true
