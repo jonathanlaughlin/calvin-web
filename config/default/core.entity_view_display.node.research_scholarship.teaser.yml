@@ -1,0 +1,64 @@
+uuid: 1c9ae027-d529-4db0-8985-ba9b2e1233f4
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.research_scholarship.body
+    - field.field.node.research_scholarship.field_articles
+    - field.field.node.research_scholarship.field_banner_image
+    - field.field.node.research_scholarship.field_department
+    - field.field.node.research_scholarship.field_facebook_link
+    - field.field.node.research_scholarship.field_funded_by
+    - field.field.node.research_scholarship.field_header_logo
+    - field.field.node.research_scholarship.field_linkedin
+    - field.field.node.research_scholarship.field_location
+    - field.field.node.research_scholarship.field_profiles
+    - field.field.node.research_scholarship.field_provus_media_files
+    - field.field.node.research_scholarship.field_related_video
+    - field.field.node.research_scholarship.field_scholarships
+    - field.field.node.research_scholarship.field_student_researchers
+    - field.field.node.research_scholarship.field_twitter_link
+    - field.field.node.research_scholarship.field_website
+    - field.field.node.research_scholarship.field_youtube_channel
+    - node.type.research_scholarship
+  module:
+    - text
+    - user
+id: node.research_scholarship.teaser
+targetEntityType: node
+bundle: research_scholarship
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  addtoany: true
+  field_articles: true
+  field_banner_image: true
+  field_department: true
+  field_facebook_link: true
+  field_funded_by: true
+  field_header_logo: true
+  field_linkedin: true
+  field_location: true
+  field_profiles: true
+  field_provus_media_files: true
+  field_related_video: true
+  field_scholarships: true
+  field_student_researchers: true
+  field_twitter_link: true
+  field_website: true
+  field_youtube_channel: true
+  search_api_excerpt: true

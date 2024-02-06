@@ -1,0 +1,29 @@
+uuid: c13dd793-a182-4e85-b238-bfd951548a75
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_scholarships
+    - node.type.research_scholarship
+    - node.type.scholarships
+id: node.research_scholarship.field_scholarships
+field_name: field_scholarships
+entity_type: node
+bundle: research_scholarship
+label: Scholarships
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      scholarships: scholarships
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

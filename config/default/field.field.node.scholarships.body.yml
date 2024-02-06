@@ -1,0 +1,24 @@
+uuid: 1df74984-0ee7-443c-ba48-1335c8319038
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.scholarships
+  module:
+    - text
+id: node.scholarships.body
+field_name: body
+entity_type: node
+bundle: scholarships
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary
