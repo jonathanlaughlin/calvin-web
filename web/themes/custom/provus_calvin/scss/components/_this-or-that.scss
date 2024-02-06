@@ -4,28 +4,44 @@
   justify-content: space-between;
   position: relative;
   flex-direction: column;
+  padding: 0 rem-calc(15);
 
   @include media-breakpoint-up(md) {
     flex-direction: row;
   }
 
+  @include media-breakpoint-up(lg) {
+    padding: 0;
+  }
+
   &__item {
     width: 100%;
     box-shadow: 0 rem-calc(3) rem-calc(8) 0 rgba(0, 0, 0, 0.3);
-    padding: rem-calc(30);
+    padding: rem-calc(50) rem-calc(30);
     margin-bottom: rem-calc(30) !important;
 
-    @include media-breakpoint-up(md) {
+    @include media-breakpoint-up(lg) {
+      max-width: rem-calc(520);
+      padding: rem-calc(71.5) rem-calc(74.5);
+    }
+
+    @include media-breakpoint-up(xl) {
       max-width: rem-calc(589);
-      padding: rem-calc(75);
     }
 
     &:first-of-type {
       @include media-breakpoint-down(md) {
         margin: auto;
+        margin-right: auto !important;
       }
 
-      @include media-breakpoint-up(md) {
+      @include media-breakpoint-down(xl) {
+        margin: initial;
+        margin-right: rem-calc(20);
+      }
+
+      @include media-breakpoint-up(xl) {
+        margin: initial;
         margin-right: auto;
       }
     }
@@ -33,29 +49,34 @@
     &:last-of-type {
       @include media-breakpoint-down(md) {
         margin: auto;
+        margin-left: auto !important;
       }
 
-      @include media-breakpoint-up(md) {
+      @include media-breakpoint-down(xl) {
+        margin: initial;
+        margin-left: rem-calc(20);
+      }
+
+      @include media-breakpoint-up(xl) {
+        margin: initial;
         margin-left: auto;
       }
     }
 
     &:nth-child(2) {
-      @include media-breakpoint-up(md) {
-        &::before {
-          content: '- or -';
-          text-transform: uppercase;
-          position: absolute;
-          left: 50%;
-          top: 50%;
-          transform: translate(-50%, -50%);
-          color: $white;
-          font-size: rem-calc(19);
-          line-height: rem-calc(46);
-          background: $primary;
-          border-radius: 50%;
-          padding: rem-calc(16);
-        }
+      &::before {
+        content: '- or -';
+        text-transform: uppercase;
+        position: absolute;
+        left: 50%;
+        top: calc(50% - 20px);
+        transform: translate(-50%, -50%);
+        color: $white;
+        font-size: rem-calc(19);
+        line-height: rem-calc(46);
+        background: $primary;
+        border-radius: 50%;
+        padding: rem-calc(16);
       }
     }
 
@@ -82,17 +103,19 @@
             font-weight: 900;
             color: $button-primary;
             left: 0 !important;
-            top: initial !important;
-            width: initial !important;
-            height: initial !important;
+            top: rem-calc(5) !important;
+            width: rem-calc(17.11) !important;
+            height: rem-calc(13) !important;
             background-color: white !important;
+            line-height: 1;
           }
         }
       }
     }
 
     &__link {
-      margin-top: rem-calc(30);
+      margin-top: rem-calc(25);
+
       .btn {
         width: 100%;
         padding: rem-calc(16.5);
