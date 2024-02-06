@@ -1,0 +1,19 @@
+uuid: f0517d9a-8e57-4c15-ab8d-03b315ad2aad
+langcode: en
+status: true
+dependencies:
+  module:
+    - link
+    - node
+id: node.field_facebook_link
+field_name: field_facebook_link
+entity_type: node
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

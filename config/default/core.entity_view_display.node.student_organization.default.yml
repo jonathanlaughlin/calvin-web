@@ -4,8 +4,15 @@ status: true
 dependencies:
   config:
     - field.field.node.student_organization.body
+    - field.field.node.student_organization.field_banner_image
+    - field.field.node.student_organization.field_facebook_link
+    - field.field.node.student_organization.field_instagram_link
+    - field.field.node.student_organization.field_twitter_link
+    - field.field.node.student_organization.field_website
+    - field.field.node.student_organization.field_youtube_channel
     - node.type.student_organization
   module:
+    - link
     - text
     - user
 id: node.student_organization.default
@@ -19,6 +26,75 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 101
+    region: content
+  field_banner_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_facebook_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_instagram_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_twitter_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_website:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_youtube_channel:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 106
     region: content
   links:
     settings: {  }
