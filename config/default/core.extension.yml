@@ -76,6 +76,7 @@ module:
   metatag: 0
   metatag_ai: 0
   mysql: 0
+  name: 0
   node: 0
   options: 0
   path: 0

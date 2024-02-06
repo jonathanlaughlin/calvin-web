@@ -1,0 +1,23 @@
+uuid: 861b2f48-3ad9-4574-bbd5-56f7094506a3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_related_info
+    - node.type.internships
+  module:
+    - link
+id: node.internships.field_related_info
+field_name: field_related_info
+entity_type: node
+bundle: internships
+label: 'Related info'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 17
+field_type: link

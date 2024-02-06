@@ -1,0 +1,27 @@
+uuid: 3dc52ef2-a6e2-41bd-b443-60f8b7c5af2d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_files
+    - node.type.internships
+  module:
+    - file
+id: node.internships.field_files
+field_name: field_files
+entity_type: node
+bundle: internships
+label: Files
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'txt pdf doc docx xlsx'
+  max_filesize: ''
+  description_field: false
+field_type: file

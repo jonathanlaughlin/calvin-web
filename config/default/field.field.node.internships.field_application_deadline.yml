@@ -1,0 +1,24 @@
+uuid: f461e00a-40d6-43b8-9bfe-90f475c1ccf6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_application_deadline
+    - filter.format.full_html
+    - node.type.internships
+  module:
+    - text
+id: node.internships.field_application_deadline
+field_name: field_application_deadline
+entity_type: node
+bundle: internships
+label: 'Application deadline'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+field_type: text_long
