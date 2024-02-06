@@ -1,0 +1,24 @@
+uuid: 6e96eb02-d27c-46de-9f2d-e961ad6168d9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_approved_by
+    - filter.format.full_html
+    - node.type.policies
+  module:
+    - text
+id: node.policies.field_approved_by
+field_name: field_approved_by
+entity_type: node
+bundle: policies
+label: 'Approved by'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+field_type: text_long

@@ -1,0 +1,105 @@
+uuid: e5dc1d5f-c077-4d56-888d-b2a263185178
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.policies.body
+    - field.field.node.policies.field_approved_by
+    - field.field.node.policies.field_audience
+    - field.field.node.policies.field_banner_image
+    - field.field.node.policies.field_contact_description
+    - field.field.node.policies.field_date_issues
+    - field.field.node.policies.field_department
+    - field.field.node.policies.field_last_updated
+    - field.field.node.policies.field_provus_media_files
+    - node.type.policies
+  module:
+    - datetime
+    - text
+    - user
+id: node.policies.default
+targetEntityType: node
+bundle: policies
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_approved_by:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_audience:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 106
+    region: content
+  field_banner_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_contact_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 109
+    region: content
+  field_date_issues:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_department:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_last_updated:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 108
+    region: content
+  field_provus_media_files:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  addtoany: true
+  search_api_excerpt: true
