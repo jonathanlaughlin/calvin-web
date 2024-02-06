@@ -176,6 +176,7 @@ third_party_settings:
           - provus_group
           - provus_group_automatic
           - provus_heading
+          - provus_inline_anchor_menu
           - provus_large_banner
           - provus_list
           - provus_media
@@ -201,6 +202,7 @@ third_party_settings:
           - 'inline_block:provus_group'
           - 'inline_block:provus_group_automatic'
           - 'inline_block:provus_heading'
+          - 'inline_block:provus_inline_anchor_menu'
           - 'inline_block:provus_large_banner'
           - 'inline_block:provus_list'
           - 'inline_block:provus_media'

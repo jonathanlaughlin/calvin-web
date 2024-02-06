@@ -1,0 +1,22 @@
+uuid: aea145fa-7238-4b4a-ba70-235f78beb977
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_inline_anchor_menu
+    - field.field.block_content.provus_inline_anchor_menu.field_provus_title
+id: block_content.provus_inline_anchor_menu.default
+targetEntityType: block_content
+bundle: provus_inline_anchor_menu
+mode: default
+content:
+  field_provus_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  search_api_excerpt: true

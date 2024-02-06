@@ -1,0 +1,49 @@
+.inline-anchor-menu {
+  background-color: $background-grey-v2;
+  padding: rem-calc(15 50);
+  margin-bottom: rem-calc(60);
+  
+
+  @include media-breakpoint-up(md) {
+    display: flex;
+  }
+  @include media-breakpoint-up(lg) {
+    padding: rem-calc(15 120);
+  }
+
+  &__title {
+    font-family: $font-heading;
+    font-size: rem-calc(19);
+    line-height: rem-calc(31);
+    margin: 0;
+    padding: 0;
+    margin-top: rem-calc(5);
+    margin-right: rem-calc(60);
+  }
+  
+  &__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    column-gap: rem-calc(50);
+    flex: 1;
+    flex-wrap: wrap;
+
+    li {
+      padding-left: 0 !important;
+      &::before {
+        content: none !important;
+      }
+
+      &.item {
+        a {
+          font-size: rem-calc(16);
+          line-height: rem-calc(26);
+          text-decoration: underline;
+          color: $primary;
+        }
+      }
+    }
+  }
+}
