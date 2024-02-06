@@ -7,7 +7,6 @@
         return true;
       }
       const text = $(this).text().trim();
-       console.log(text,$(this).attr('class'));
       if (text !== '') {
         // Replace space with dash.
         const id = text.replace(/\s+/g, '-').toLowerCase();
