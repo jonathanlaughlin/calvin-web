@@ -1,0 +1,21 @@
+uuid: 94049817-9cb6-456e-ac6a-c49f87039960
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_featured
+    - node.type.provus_news
+id: node.provus_news.field_featured
+field_name: field_featured
+entity_type: node
+bundle: provus_news
+label: Featured
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'Yes'
+  off_label: 'No'
+field_type: boolean

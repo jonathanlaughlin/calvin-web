@@ -1,0 +1,24 @@
+uuid: a45276d9-d9c4-4740-b2f3-68c6dcc34552
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_feature_image_caption
+    - filter.format.full_html
+    - node.type.provus_news
+  module:
+    - text
+id: node.provus_news.field_feature_image_caption
+field_name: field_feature_image_caption
+entity_type: node
+bundle: provus_news
+label: 'Feature image caption'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+field_type: text_long

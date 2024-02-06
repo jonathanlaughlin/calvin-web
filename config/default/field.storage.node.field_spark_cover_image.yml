@@ -1,0 +1,20 @@
+uuid: 30c75828-86b8-4ee5-8e5c-43c14b98c4b1
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+    - node
+id: node.field_spark_cover_image
+field_name: field_spark_cover_image
+entity_type: node
+type: entity_reference
+settings:
+  target_type: media
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

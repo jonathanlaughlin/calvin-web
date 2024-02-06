@@ -1,0 +1,8 @@
+uuid: 8dece8ba-23a6-44d8-be79-77d6d6c381f0
+langcode: en
+status: true
+dependencies: {  }
+name: 'News type'
+vid: news_type
+description: ''
+weight: 0
