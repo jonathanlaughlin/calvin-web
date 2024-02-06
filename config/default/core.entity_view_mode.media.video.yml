@@ -1,0 +1,10 @@
+uuid: f7d3fcc2-6292-49bf-a7fe-1a589c2d0c8a
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.video
+label: Video
+targetEntityType: media
+cache: true

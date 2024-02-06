@@ -1,0 +1,8 @@
+uuid: 9df63d12-62fa-4513-a12c-59be85570c23
+langcode: en
+status: true
+dependencies: {  }
+id: video
+label: Video
+revision: 0
+description: ''

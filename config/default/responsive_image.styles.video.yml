@@ -1,0 +1,24 @@
+uuid: 3d1e22a2-9471-4319-be66-48ec111e66b7
+langcode: en
+status: true
+dependencies:
+  config:
+    - image.style.video_large_
+    - image.style.video_small_
+  theme:
+    - provus_calvin
+id: video
+label: Video
+image_style_mappings:
+  -
+    image_mapping_type: image_style
+    image_mapping: video_large_
+    breakpoint_id: provus_calvin.medium
+    multiplier: 1x
+  -
+    image_mapping_type: image_style
+    image_mapping: video_small_
+    breakpoint_id: provus_calvin.xs
+    multiplier: 1x
+breakpoint_group: provus_calvin
+fallback_image_style: '_original image_'

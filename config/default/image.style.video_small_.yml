@@ -1,0 +1,15 @@
+uuid: 4cbb44b0-d0fd-4238-8cac-ae48a846d013
+langcode: en
+status: true
+dependencies: {  }
+name: video_small_
+label: 'Video (Small)'
+effects:
+  5f657137-afee-44db-9f2c-f9eb7c14e9a7:
+    uuid: 5f657137-afee-44db-9f2c-f9eb7c14e9a7
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 573
+      height: 410
+      anchor: center-center

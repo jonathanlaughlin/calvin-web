@@ -1,0 +1,11 @@
+uuid: daa82d9b-9f27-416a-9fef-818fa4adfd79
+langcode: en
+status: true
+dependencies: {  }
+id: video
+block_id: 'inline_block:video'
+category: provus_simple_content
+label: Video
+image_path: /themes/custom/provus_bootstrap/images/components/banner.svg
+image_alt: ''
+weight: null
