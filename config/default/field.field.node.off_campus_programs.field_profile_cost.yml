@@ -1,0 +1,21 @@
+uuid: 76f20f3c-2056-4fd6-9588-8ef526d1eef7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_profile_cost
+    - node.type.off_campus_programs
+  module:
+    - options
+id: node.off_campus_programs.field_profile_cost
+field_name: field_profile_cost
+entity_type: node
+bundle: off_campus_programs
+label: Cost
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string
