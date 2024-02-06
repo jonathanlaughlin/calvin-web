@@ -1,0 +1,48 @@
+uuid: 73c99594-b0c1-4b25-99dc-dcfff4b1a50c
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.policies.body
+    - field.field.node.policies.field_approved_by
+    - field.field.node.policies.field_audience
+    - field.field.node.policies.field_banner_image
+    - field.field.node.policies.field_contact_description
+    - field.field.node.policies.field_date_issues
+    - field.field.node.policies.field_department
+    - field.field.node.policies.field_last_updated
+    - field.field.node.policies.field_provus_media_files
+    - node.type.policies
+  module:
+    - text
+    - user
+id: node.policies.teaser
+targetEntityType: node
+bundle: policies
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  addtoany: true
+  field_approved_by: true
+  field_audience: true
+  field_banner_image: true
+  field_contact_description: true
+  field_date_issues: true
+  field_department: true
+  field_last_updated: true
+  field_provus_media_files: true
+  search_api_excerpt: true
