@@ -6,6 +6,6 @@ id: timeline
 block_id: 'inline_block:provus_timeline'
 category: provus_complex_content
 label: Timeline
-image_path: ''
+image_path: /themes/custom/provus_calvin/images/components/card.svg
 image_alt: ''
-weight: null
+weight: -100
