@@ -9,9 +9,12 @@ dependencies:
     - field.field.node.bootstrap_site_alert.field_bs_alert_no_admin
     - field.field.node.bootstrap_site_alert.field_bs_alert_only_paths
     - field.field.node.bootstrap_site_alert.field_bs_alert_severity
+    - field.field.node.bootstrap_site_alert.field_provus_media_image
     - field.field.node.bootstrap_site_alert.field_site_alert
     - node.type.bootstrap_site_alert
   module:
+    - content_moderation
+    - media_library
     - path
     - text
 _core:
@@ -28,55 +31,68 @@ content:
     settings: {  }
     third_party_settings: {  }
   field_bs_alert_active:
+    type: boolean_checkbox
     weight: 1
+    region: content
     settings:
       display_label: true
     third_party_settings: {  }
-    type: boolean_checkbox
-    region: content
   field_bs_alert_dismiss:
+    type: boolean_checkbox
     weight: 3
+    region: content
     settings:
       display_label: true
     third_party_settings: {  }
-    type: boolean_checkbox
-    region: content
   field_bs_alert_exclude:
+    type: boolean_checkbox
     weight: 5
+    region: content
     settings:
       display_label: true
     third_party_settings: {  }
-    type: boolean_checkbox
-    region: content
   field_bs_alert_no_admin:
+    type: boolean_checkbox
     weight: 4
+    region: content
     settings:
       display_label: true
     third_party_settings: {  }
-    type: boolean_checkbox
-    region: content
   field_bs_alert_only_paths:
+    type: string_textarea
     weight: 6
+    region: content
     settings:
       rows: 5
       placeholder: ''
     third_party_settings: {  }
-    type: string_textarea
-    region: content
   field_bs_alert_severity:
+    type: options_select
     weight: 2
+    region: content
     settings: {  }
     third_party_settings: {  }
-    type: options_select
+  field_provus_media_image:
+    type: media_library_widget
+    weight: 4
     region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
   field_site_alert:
+    type: text_textarea
     weight: 7
+    region: content
     settings:
       rows: 5
       placeholder: ''
     third_party_settings: {  }
-    type: text_textarea
+  moderation_state:
+    type: moderation_state_default
+    weight: 100
     region: content
+    settings: {  }
+    third_party_settings: {  }
   path:
     type: path
     weight: 14
@@ -85,29 +101,29 @@ content:
     third_party_settings: {  }
   promote:
     type: boolean_checkbox
-    settings:
-      display_label: true
     weight: 10
     region: content
+    settings:
+      display_label: true
     third_party_settings: {  }
   simple_sitemap:
     weight: 10
+    region: content
     settings: {  }
     third_party_settings: {  }
-    region: content
   status:
     type: boolean_checkbox
-    settings:
-      display_label: true
     weight: 19
     region: content
+    settings:
+      display_label: true
     third_party_settings: {  }
   sticky:
     type: boolean_checkbox
-    settings:
-      display_label: true
     weight: 11
     region: content
+    settings:
+      display_label: true
     third_party_settings: {  }
   title:
     type: string_textfield
@@ -120,11 +136,11 @@ content:
   uid:
     type: entity_reference_autocomplete
     weight: 8
+    region: content
     settings:
       match_operator: CONTAINS
       size: 60
       placeholder: ''
-    region: content
     third_party_settings: {  }
   url_redirects:
     weight: 17
