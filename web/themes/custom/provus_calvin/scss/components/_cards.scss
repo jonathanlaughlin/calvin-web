@@ -599,6 +599,10 @@
         -webkit-box-orient: vertical;
         overflow: hidden;
         margin-bottom: rem-calc(20);
+
+        * {
+          display: inline;
+        }
       }
 
       .card-text,

@@ -1,6 +1,12 @@
 /* Node */
 .node__content {
   margin-top: 0;
+
+  > ._none > .container {
+    @include media-breakpoint-up(md) {
+      padding: 0 rem-calc(5);
+    }
+  }
 }
 .exclude-node-title {
   .block-page-title-block {
