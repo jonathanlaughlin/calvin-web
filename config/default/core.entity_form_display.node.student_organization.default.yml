@@ -4,9 +4,17 @@ status: true
 dependencies:
   config:
     - field.field.node.student_organization.body
+    - field.field.node.student_organization.field_banner_image
+    - field.field.node.student_organization.field_facebook_link
+    - field.field.node.student_organization.field_instagram_link
+    - field.field.node.student_organization.field_twitter_link
+    - field.field.node.student_organization.field_website
+    - field.field.node.student_organization.field_youtube_channel
     - node.type.student_organization
   module:
     - content_moderation
+    - link
+    - media_library
     - path
     - text
 id: node.student_organization.default
@@ -29,6 +37,53 @@ content:
     weight: 10
     region: content
     settings: {  }
+    third_party_settings: {  }
+  field_banner_image:
+    type: media_library_widget
+    weight: 6
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_facebook_link:
+    type: link_default
+    weight: 123
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_instagram_link:
+    type: link_default
+    weight: 125
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_twitter_link:
+    type: link_default
+    weight: 124
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_website:
+    type: link_default
+    weight: 122
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_youtube_channel:
+    type: link_default
+    weight: 126
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
     third_party_settings: {  }
   moderation_state:
     type: moderation_state_default
