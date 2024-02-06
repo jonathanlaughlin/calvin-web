@@ -1,0 +1,19 @@
+uuid: 4fe43674-dd1c-438b-a0dc-4522e35724d9
+langcode: en
+status: true
+dependencies:
+  module:
+    - link
+    - node
+id: node.field_podcast_link
+field_name: field_podcast_link
+entity_type: node
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

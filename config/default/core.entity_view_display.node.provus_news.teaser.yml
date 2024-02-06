@@ -5,10 +5,20 @@ dependencies:
   config:
     - core.entity_view_mode.node.teaser
     - field.field.node.provus_news.body
+    - field.field.node.provus_news.field_author
+    - field.field.node.provus_news.field_feature_image
+    - field.field.node.provus_news.field_feature_image_caption
+    - field.field.node.provus_news.field_featured
+    - field.field.node.provus_news.field_issue_link
     - field.field.node.provus_news.field_metatag
+    - field.field.node.provus_news.field_news_type
+    - field.field.node.provus_news.field_podcast_link
     - field.field.node.provus_news.field_provus_media_files
     - field.field.node.provus_news.field_provus_media_image
     - field.field.node.provus_news.field_provus_publish_date
+    - field.field.node.provus_news.field_related_news
+    - field.field.node.provus_news.field_source
+    - field.field.node.provus_news.field_spark_cover_image
     - node.type.provus_news
   module:
     - text
@@ -40,8 +50,18 @@ content:
     region: content
 hidden:
   addtoany: true
+  field_author: true
+  field_feature_image: true
+  field_feature_image_caption: true
+  field_featured: true
+  field_issue_link: true
   field_metatag: true
+  field_news_type: true
+  field_podcast_link: true
   field_provus_media_files: true
   field_provus_media_image: true
   field_provus_publish_date: true
+  field_related_news: true
+  field_source: true
+  field_spark_cover_image: true
   search_api_excerpt: true
