@@ -15195,7 +15195,7 @@ a.list-group-item {
   .multi-image__second {
     position: relative; }
     .multi-image__second__link {
-      width: 105px;
+      width: 6.5625rem;
       position: absolute;
       bottom: 0;
       left: 50%;
@@ -15236,7 +15236,7 @@ a.list-group-item {
               margin-left: 0.625rem; } }
   @media only screen and (min-width: 36rem) and (max-width: 47.9375rem) {
     .multi-image.variant--portrait-landscape .multi-image__first img {
-      width: 330px; } }
+      width: 20.625rem; } }
   .multi-image.variant--portrait-landscape .multi-image__second {
     margin-left: -1rem;
     margin-top: 1.4375rem; }
@@ -15246,10 +15246,10 @@ a.list-group-item {
         margin-top: 2.6875rem; } }
     @media only screen and (min-width: 36rem) and (max-width: 47.9375rem) {
       .multi-image.variant--portrait-landscape .multi-image__second img {
-        width: 310px; } }
+        width: 19.375rem; } }
   @media only screen and (min-width: 36rem) and (max-width: 47.9375rem) {
     .multi-image.variant--landscape-portrait .multi-image__first img {
-      width: 475px; } }
+      width: 29.6875rem; } }
   .multi-image.variant--landscape-portrait .multi-image__second {
     margin-left: -3.1875rem;
     margin-top: 4.875rem; }
@@ -15259,7 +15259,7 @@ a.list-group-item {
         margin-top: 8.125rem; } }
     @media only screen and (min-width: 36rem) and (max-width: 47.9375rem) {
       .multi-image.variant--landscape-portrait .multi-image__second img {
-        width: 221px; } }
+        width: 13.8125rem; } }
 
 /* Node */
 .node__content {

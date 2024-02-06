@@ -19,7 +19,7 @@
   &__second {
     position: relative;
     &__link {
-      width: 105px;
+      width: rem-calc(105);
       position: absolute;
       bottom: 0;
       left: 50%;
@@ -69,8 +69,8 @@
     &--portrait-landscape {
       #{$multi-image}__first {
         img {
-          @media only screen and (min-width: 576px) and (max-width: 767px){
-            width: 330px;
+          @media only screen and (min-width: rem-calc(576)) and (max-width: rem-calc(767)){
+            width: rem-calc(330);
           }
         }
       }
@@ -85,8 +85,8 @@
         }
 
         img {
-          @media only screen and (min-width: 576px) and (max-width: 767px){
-            width: 310px;
+          @media only screen and (min-width: rem-calc(576)) and (max-width: rem-calc(767)){
+            width: rem-calc(310);
           }
         }
       }
@@ -95,8 +95,8 @@
     &--landscape-portrait {
       #{$multi-image}__first {
         img {
-          @media only screen and (min-width: 576px) and (max-width: 767px){
-            width: 475px;
+          @media only screen and (min-width: rem-calc(576)) and (max-width: rem-calc(767)){
+            width: rem-calc(475);
           }
         }
       }
@@ -111,8 +111,8 @@
         }
 
         img {
-          @media only screen and (min-width: 576px) and (max-width: 767px){
-            width: 221px;
+          @media only screen and (min-width: rem-calc(576)) and (max-width: rem-calc(767)){
+            width: rem-calc(221);
           }
         }
       }
