@@ -1,0 +1,29 @@
+uuid: a0f2d08a-ef24-4496-b6b1-2a5ad3f5ab53
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_profiles
+    - node.type.provus_person
+    - node.type.research_scholarship
+id: node.research_scholarship.field_profiles
+field_name: field_profiles
+entity_type: node
+bundle: research_scholarship
+label: Profiles
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      provus_person: provus_person
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference
