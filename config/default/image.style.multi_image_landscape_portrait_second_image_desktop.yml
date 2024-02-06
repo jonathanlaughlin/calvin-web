@@ -7,10 +7,10 @@ dependencies:
 name: multi_image_landscape_portrait_second_image_desktop
 label: 'Multi-image Landscape Portrait Second Image | Desktop'
 effects:
-  4f246c8a-93f6-403b-946a-45a5c38acca6:
-    uuid: 4f246c8a-93f6-403b-946a-45a5c38acca6
+  c57ba048-9f24-47d9-a57e-50a9234351fb:
+    uuid: c57ba048-9f24-47d9-a57e-50a9234351fb
     id: focal_point_scale_and_crop
-    weight: 1
+    weight: 2
     data:
       width: 221
       height: 268

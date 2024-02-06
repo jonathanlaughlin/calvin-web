@@ -13,7 +13,7 @@ image_style_mappings:
   -
     image_mapping_type: image_style
     image_mapping: multi_image_landscape_portrait_first_image_desktop
-    breakpoint_id: provus_calvin.large
+    breakpoint_id: provus_calvin.medium
     multiplier: 1x
   -
     image_mapping_type: image_style
