@@ -7,6 +7,74 @@
 
   'use strict';
 
+  const mobileMenu = () => {
+    // Main menu mobile dropdown.
+    $('.tbm--mobile .tbm-item--has-dropdown').each(function() {
+      const headerText = $(this).find('> .tbm-link-container a').text();
+      const headerContainer = document.createElement('div');
+      const headerDiv = document.createElement('div');
+      const buttonPrevious = document.createElement('button');
+      const buttonToggle = document.createElement('button');
+      // Submenu header.
+      $(headerContainer).addClass('tbm-submenu-header-container');
+      $(headerDiv).addClass('tbm-submenu-header');
+      $(headerDiv).text(headerText);
+      $(buttonPrevious).addClass('tbm-submenu-header-previous');
+      $(buttonPrevious).appendTo($(headerContainer));
+      $(headerDiv).appendTo($(headerContainer));
+      $(this).find('> .tbm-submenu').prepend(headerContainer);
+      // Submenu button toggle.
+      $(buttonToggle).addClass('tbm-submenu-inner-toggle tbm-submenu-toggle');
+      $(this).find('.tbm-group').each(function() {
+        $(this).find('> .tbm-link-container').append(buttonToggle);
+      });
+      // Submenu button toggle function.
+      $('.tbm-submenu-inner-toggle').each(function() {
+        $(this).click(function() {
+          $(this).parents('.tbm-group').find('> .tbm-group-container').toggleClass('show');
+        });
+      });
+    });
+
+    // Main menu mobile submenu dropdown.
+    $('.tbm--mobile .tbm-item.tbm-group').each(function() {
+      const headerText = $(this).find('> .tbm-link-container a').text();
+      const headerContainer = document.createElement('div');
+      const headerDiv = document.createElement('div');
+      const buttonPrevious = document.createElement('button');
+      const buttonToggle = document.createElement('button');
+      // Submenu header.
+      $(headerContainer).addClass('tbm-submenu-header-container');
+      $(headerDiv).addClass('tbm-submenu-header');
+      $(headerDiv).text(headerText);
+      $(buttonPrevious).addClass('tbm-submenu-header-previous');
+      $(buttonPrevious).appendTo($(headerContainer));
+      $(headerDiv).appendTo($(headerContainer));
+      $(this).find('.tbm-subnav').prepend(headerContainer);
+      // Submenu button toggle.
+      $(buttonToggle).addClass('tbm-submenu-inner-toggle tbm-submenu-toggle');
+      $(this).find('.tbm-group').each(function() {
+        $(this).find('> .tbm-link-container').append(buttonToggle);
+      });
+    });
+
+    // Submenu previous function.
+    $('.tbm-submenu-header-previous').each(function() {
+      $(this).click(function() {
+        $(this).closest('.tbm-item').removeClass('open');
+        $(this).closest('.tbm-group-container').removeClass('show');
+      });
+    });
+
+    // Main menu position
+    if ($(window).width() <= 991) {
+      $('.header__primary-menu').insertAfter($('.burger-menu-title'));
+    }
+    else {
+      $('.header__primary-menu').insertAfter($('.region-header'));
+    }
+  };
+
   Drupal.behaviors.provus = {
     attach: function(context, settings) {
 
@@ -63,17 +131,27 @@
         $(this).siblings('.header__info__content').toggleClass('expanded');
       });
 
+      // Mobile menu.
+      mobileMenu();
+
       $(window).resize(function(){
-        if ($(this).width() >= 991) {
+        if ($(this).width() > 991) {
+          $('.header__primary-menu').insertAfter($('.region-header'));
+
           // Disable burger on small desktop.
           if ($('.navbar-collapse.show').length > 0) {
             $('.burger-menu--expanded').each(function(index) {
               $(this).removeClass('burger-menu--expanded');
             });
           }
+
+          $('.tbm--mobile').closest('.tbm-item').removeClass('open');
+          $('.tbm--mobile').closest('.tbm-group-container').removeClass('show');
         }
 
-        if ($(this).width() < 991) {
+        if ($(this).width() <= 991) {
+          $('.header__primary-menu').insertAfter($('.burger-menu-title'));
+
           if ($('.navbar-collapse.show').length > 0) {
             $('#navbar-main > .container').addClass('burger-menu--expanded');
             $('#navbar-top').addClass('burger-menu--expanded');

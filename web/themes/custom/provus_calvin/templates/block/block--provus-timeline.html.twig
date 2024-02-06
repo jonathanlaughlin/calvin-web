@@ -11,7 +11,7 @@
       <div class="image-overlay"></div>
       {{ content.field_provus_media_image }}
     </div>
-    <div class="timeline__contents ">
+    <div class="timeline__contents">
       <div class="timeline__contents__wrapper">
         <ul class="nav-timeline">
           {% if content.timeline_items %}
@@ -27,7 +27,9 @@
         </ul>
         <div class="show-more">
           <div class="gradient"></div>
-          <a href="javascript.void()"id="timeline-show-more">+ Show more important dates</a>
+          <div class="action">
+            <a href="javascript.void()"id="timeline-show-more">{{ '+ Show more important dates'|t }}</a>
+          </div>
         </div>
       </div>
     </div>
