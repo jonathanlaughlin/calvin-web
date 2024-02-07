@@ -16134,6 +16134,12 @@ blockquote,
 .timeline {
   position: relative;
   margin-bottom: 3.75rem; }
+  @media (min-width: 48rem) {
+    .timeline {
+      padding: 0 0.9375rem; } }
+  @media (min-width: 87.5rem) {
+    .timeline {
+      padding: 0; } }
   .timeline__image {
     width: 100%;
     position: relative;
@@ -16192,11 +16198,11 @@ blockquote,
         position: absolute;
         width: calc(50% + 60px);
         top: 2.8125rem;
-        right: -1.5625rem;
         padding: 3.125rem 4.375rem;
         margin: 0;
-        margin-top: 0; } }
-    @media (min-width: 75rem) {
+        margin-top: 0;
+        right: -0.3125rem; } }
+    @media (min-width: 87.5rem) {
       .timeline__contents {
         right: -3.125rem; } }
     .timeline__contents__wrapper {

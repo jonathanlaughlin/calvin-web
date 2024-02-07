@@ -3,6 +3,14 @@
   position: relative;
   margin-bottom: rem-calc(60);
   
+  @include media-breakpoint-up(md) {
+    padding: 0 rem-calc(15);
+  }
+
+  @include media-breakpoint-up(xxl) {
+    padding: 0;
+  }
+  
   &__image {
     width: 100%;
     position: relative;
@@ -70,13 +78,13 @@
       position: absolute;
       width: calc(50% + 60px);
       top: rem-calc(45);
-      right: rem-calc(-25);
       padding: rem-calc(50) rem-calc(70);
       margin: 0;
       margin-top: 0;
+      right: rem-calc(-5);
     }
     
-    @include media-breakpoint-up(xl) {
+    @include media-breakpoint-up(xxl) {
       right: rem-calc(-50);
     }
     
