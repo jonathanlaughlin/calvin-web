@@ -677,26 +677,4 @@ body:not(.path-admin) {
       }
     }
   }
-
-  &.scrolled {
-    header {
-      position: fixed;
-      width: 100%;
-      z-index: 101;
-      left: 0;
-      top: 0;
-    }
-
-    #main {
-      margin-top: rem-calc(50);
-    }
-
-    #navbar-main {
-      > .container {
-        @include media-breakpoint-up(lg) {
-          height: rem-calc(100);
-        }
-      }
-    }
-  }
 }
