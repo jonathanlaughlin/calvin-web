@@ -1,0 +1,11 @@
+uuid: 069b3ad0-be55-49ee-a8fb-e676f2d726f3
+langcode: en
+status: true
+dependencies: {  }
+id: inline_anchor_menu
+block_id: 'inline_block:provus_inline_anchor_menu'
+category: provus_views
+label: 'Inline anchor menu'
+image_path: /themes/custom/provus_bootstrap/images/components/list.svg
+image_alt: ''
+weight: -100

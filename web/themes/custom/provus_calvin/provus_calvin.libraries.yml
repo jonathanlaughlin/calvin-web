@@ -97,3 +97,7 @@ slideshow:
 timeline:
   js:
     js/timeline.js : { minified: true }
+
+inline-anchor-menu:
+  js:
+    js/inline-anchor-menu.js : { minified: true }

@@ -1,0 +1,17 @@
+{{ attach_library('provus_calvin/inline-anchor-menu') }}
+<div {{ attributes.addClass(classes) }}>
+  {{ title_prefix }}
+  {% if label %}
+    <h2{{ title_attributes }}>{{ label }}</h2>
+  {% endif %}
+  {{ title_suffix }}
+  {% block content %}
+  <div class="container inline-anchor-menu">
+    {% if content.field_provus_title %}
+      <h2 class="inline-anchor-menu__title">{{ content.field_provus_title.0 }}</h2>
+    {% endif %}
+    <ul class="inline-anchor-menu__list">
+    </ul>
+  </div>
+  {% endblock %}
+</div>

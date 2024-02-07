@@ -71,6 +71,10 @@ function provus_calvin_preprocess_links(&$vars) {
  * Implements hook_preprocess_HOOK() for block templates.
  */
 function provus_calvin_preprocess_block(&$variables) {
+  if ($variables['base_plugin_id'] === 'inline_block') {
+    // Assign class identifier to all inline block.
+    $variables['attributes']['class'][] = "provus-component";
+  }
   // Check if the block is the social-media menu.
   if ($variables['base_plugin_id'] == 'menu_block' && $variables['derivative_plugin_id'] == 'social-media') {
     // Load the menu and retrieve the menu links.

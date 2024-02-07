@@ -1,0 +1,22 @@
+uuid: f93e001a-dc71-4c7d-a462-66b8266fe7b7
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_inline_anchor_menu
+    - field.field.block_content.provus_inline_anchor_menu.field_provus_title
+id: block_content.provus_inline_anchor_menu.default
+targetEntityType: block_content
+bundle: provus_inline_anchor_menu
+mode: default
+content:
+  field_provus_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  info: true

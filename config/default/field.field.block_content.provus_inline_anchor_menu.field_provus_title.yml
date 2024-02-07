@@ -1,0 +1,19 @@
+uuid: 76afd146-8a06-4f28-81cd-2b7f07e48a4b
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_inline_anchor_menu
+    - field.storage.block_content.field_provus_title
+id: block_content.provus_inline_anchor_menu.field_provus_title
+field_name: field_provus_title
+entity_type: block_content
+bundle: provus_inline_anchor_menu
+label: Title
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

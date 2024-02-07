@@ -1,0 +1,8 @@
+uuid: a24c8967-044c-4da6-9b66-cf4261996052
+langcode: en
+status: true
+dependencies: {  }
+id: provus_inline_anchor_menu
+label: 'Inline anchor menu'
+revision: 0
+description: ''
