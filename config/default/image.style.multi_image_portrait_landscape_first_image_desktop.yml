@@ -7,10 +7,10 @@ dependencies:
 name: multi_image_portrait_landscape_first_image_desktop
 label: 'Multi-image Portrait Landscape First Image | Desktop'
 effects:
-  299ccd74-c647-4cd9-8a25-9d3a0a739299:
-    uuid: 299ccd74-c647-4cd9-8a25-9d3a0a739299
+  99460cce-71ca-46c9-a8ae-6cf1a46e7dad:
+    uuid: 99460cce-71ca-46c9-a8ae-6cf1a46e7dad
     id: focal_point_scale_and_crop
-    weight: 1
+    weight: 2
     data:
       width: 330
       height: 400

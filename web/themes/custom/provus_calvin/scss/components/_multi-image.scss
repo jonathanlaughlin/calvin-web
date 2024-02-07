@@ -10,20 +10,23 @@
     @include media-breakpoint-up(xl) {
       justify-content: flex-start;
     }
+
+    img {
+      margin: 0;
+    }
   }
   
   &__second {
+    position: relative;
     &__link {
-      max-width: rem-calc(105);
-      margin: 0 auto;
+      width: rem-calc(105);
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
 
-      @include media-breakpoint-up(lg) {
-        margin: rem-calc(20) auto 0 auto;
-      }
-
-      @include media-breakpoint-up(xl) {
-        max-width: rem-calc(155);
-        margin: rem-calc(29) auto 0 auto;
+      @include media-breakpoint-up(sm) {
+        width: rem-calc(155);
       }
 
       a {
@@ -32,10 +35,10 @@
         line-height: rem-calc(29);
         color: $black;
         text-decoration: underline;
-        display: inline;
+        display: block;
         position: relative;
 
-        @include media-breakpoint-up(xl) {
+        @include media-breakpoint-up(sm) {
           font-size: rem-calc(28);
           line-height: rem-calc(38);
         }
@@ -64,6 +67,14 @@
 
   &.variant {
     &--portrait-landscape {
+      #{$multi-image}__first {
+        img {
+          @media only screen and (min-width: rem-calc(576)) and (max-width: rem-calc(767)){
+            width: rem-calc(330);
+          }
+        }
+      }
+
       #{$multi-image}__second {
         margin-left: rem-calc(-16);
         margin-top: rem-calc(23);
@@ -72,17 +83,37 @@
           margin-left: rem-calc(-29);
           margin-top: rem-calc(43);
         }
+
+        img {
+          @media only screen and (min-width: rem-calc(576)) and (max-width: rem-calc(767)){
+            width: rem-calc(310);
+          }
+        }
       }
     }
 
     &--landscape-portrait {
+      #{$multi-image}__first {
+        img {
+          @media only screen and (min-width: rem-calc(576)) and (max-width: rem-calc(767)){
+            width: rem-calc(475);
+          }
+        }
+      }
+
       #{$multi-image}__second {
         margin-left: rem-calc(-51);
         margin-top: rem-calc(78);
 
-        @include media-breakpoint-up(xl) {
+        @include media-breakpoint-up(sm) {
           margin-left: rem-calc(-104);
           margin-top: rem-calc(130);
+        }
+
+        img {
+          @media only screen and (min-width: rem-calc(576)) and (max-width: rem-calc(767)){
+            width: rem-calc(221);
+          }
         }
       }
     }

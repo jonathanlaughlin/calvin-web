@@ -7,10 +7,10 @@ dependencies:
 name: multi_image_landscape_portrait_second_image_mobile
 label: 'Multi-image Landscape Portrait Second Image | Mobile'
 effects:
-  d472b91e-a49f-4d31-810b-0985f3c91ccc:
-    uuid: d472b91e-a49f-4d31-810b-0985f3c91ccc
+  e0a52f0b-fa35-47ad-b234-d61067b32bec:
+    uuid: e0a52f0b-fa35-47ad-b234-d61067b32bec
     id: focal_point_scale_and_crop
-    weight: 1
+    weight: 2
     data:
       width: 133
       height: 161

@@ -7,10 +7,10 @@ dependencies:
 name: multi_image_portrait_landscape_first_image_mobile
 label: 'Multi-image Portrait Landscape First Image | Mobile'
 effects:
-  f8eceafc-a460-4049-b0d6-1896cdcc55ba:
-    uuid: f8eceafc-a460-4049-b0d6-1896cdcc55ba
+  a8dba74c-a1d3-4806-9ba3-2f6c44fec6bf:
+    uuid: a8dba74c-a1d3-4806-9ba3-2f6c44fec6bf
     id: focal_point_scale_and_crop
-    weight: 1
+    weight: 2
     data:
       width: 197
       height: 239
