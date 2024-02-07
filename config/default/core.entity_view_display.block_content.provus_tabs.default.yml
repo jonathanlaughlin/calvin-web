@@ -4,8 +4,12 @@ status: true
 dependencies:
   config:
     - block_content.type.provus_tabs
+    - field.field.block_content.provus_tabs.field_provus_body
     - field.field.block_content.provus_tabs.field_provus_items
     - field.field.block_content.provus_tabs.field_provus_orientation
+    - field.field.block_content.provus_tabs.field_provus_title
+  module:
+    - text
 _core:
   default_config_hash: m7eb1Odq0gvSiPKn53wPp8gGvEiRBUzRSa0VOC5Jzw4
 id: block_content.provus_tabs.default
@@ -13,6 +17,13 @@ targetEntityType: block_content
 bundle: provus_tabs
 mode: default
 content:
+  field_provus_body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
   field_provus_items:
     type: entity_reference_entity_view
     label: hidden
@@ -22,5 +33,14 @@ content:
     third_party_settings: {  }
     weight: 0
     region: content
+  field_provus_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
 hidden:
   field_provus_orientation: true
+  search_api_excerpt: true

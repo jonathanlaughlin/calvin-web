@@ -3,17 +3,33 @@ langcode: en
 status: true
 dependencies:
   config:
+    - block_content.type.call_out
+    - block_content.type.provus_accordion
     - block_content.type.provus_basic_text
     - block_content.type.provus_button
     - block_content.type.provus_card
+    - block_content.type.provus_cta
     - block_content.type.provus_divider_line
+    - block_content.type.provus_faq_group
     - block_content.type.provus_files_list
     - block_content.type.provus_group
     - block_content.type.provus_group_automatic
     - block_content.type.provus_heading
+    - block_content.type.provus_large_banner
     - block_content.type.provus_list
     - block_content.type.provus_media
+    - block_content.type.provus_multi_image
+    - block_content.type.provus_person_list
+    - block_content.type.provus_photo_gallery
+    - block_content.type.provus_short_banner
+    - block_content.type.provus_slideshow
+    - block_content.type.provus_stat_group
     - block_content.type.provus_tab_item
+    - block_content.type.provus_tabs
+    - block_content.type.provus_testimonial
+    - block_content.type.provus_timeline
+    - block_content.type.this_or_that
+    - block_content.type.video
     - field.storage.block_content.field_provus_items
 _core:
   default_config_hash: nqitcu7HsVbAYqg32N1CWC44l3AiUdwcv8rKltUz9Nc
@@ -31,16 +47,32 @@ settings:
   handler: 'default:block_content'
   handler_settings:
     target_bundles:
+      provus_accordion: provus_accordion
       provus_basic_text: provus_basic_text
       provus_button: provus_button
+      provus_cta: provus_cta
+      call_out: call_out
       provus_card: provus_card
       provus_divider_line: provus_divider_line
+      provus_faq_group: provus_faq_group
       provus_files_list: provus_files_list
       provus_group: provus_group
       provus_group_automatic: provus_group_automatic
       provus_heading: provus_heading
+      provus_large_banner: provus_large_banner
       provus_list: provus_list
       provus_media: provus_media
+      provus_multi_image: provus_multi_image
+      provus_person_list: provus_person_list
+      provus_photo_gallery: provus_photo_gallery
+      provus_short_banner: provus_short_banner
+      provus_slideshow: provus_slideshow
+      provus_stat_group: provus_stat_group
+      provus_tabs: provus_tabs
+      provus_testimonial: provus_testimonial
+      this_or_that: this_or_that
+      provus_timeline: provus_timeline
+      video: video
     sort:
       field: _none
       direction: ASC

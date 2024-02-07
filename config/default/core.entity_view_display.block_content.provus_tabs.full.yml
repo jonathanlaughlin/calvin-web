@@ -1,0 +1,29 @@
+uuid: d2e98561-6825-4b14-827c-87b699d0b675
+langcode: en
+status: false
+dependencies:
+  config:
+    - block_content.type.provus_tabs
+    - core.entity_view_mode.block_content.full
+    - field.field.block_content.provus_tabs.field_provus_body
+    - field.field.block_content.provus_tabs.field_provus_items
+    - field.field.block_content.provus_tabs.field_provus_orientation
+    - field.field.block_content.provus_tabs.field_provus_title
+id: block_content.provus_tabs.full
+targetEntityType: block_content
+bundle: provus_tabs
+mode: full
+content:
+  field_provus_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  field_provus_body: true
+  field_provus_items: true
+  field_provus_orientation: true
+  search_api_excerpt: true
