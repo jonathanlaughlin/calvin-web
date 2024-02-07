@@ -242,9 +242,29 @@ body:not(.path-admin) {
       &-submenu {
         box-shadow: 0 rem-calc(3) rem-calc(8) 0 rgba(0, 0, 0, 0.3);
         width: 100vw !important;
-        left: calc(50% - 182px);
+        left: calc(50% - 37px);
         transform: translateX(-50%);
         padding: rem-calc(30) rem-calc(60) 0 rem-calc(60);
+
+        > .tbm-row {
+          > .tbm-column {
+            position: relative;
+
+            &:hover {
+              @include media-breakpoint-up(xl) {
+                &:after {
+                  content: '';
+                  width: rem-calc(91);
+                  height: rem-calc(2);
+                  position: absolute;
+                  top: rem-calc(-5);
+                  left: 0;
+                  background-color: $button-primary;
+                }
+              }
+            }
+          }
+        }
 
         // First tier.
         ul.tbm-subnav.level-1 {
@@ -322,6 +342,10 @@ body:not(.path-admin) {
 
         &:hover {
           background-color: transparent;
+          text-decoration: underline;
+          @include media-breakpoint-up(xl) {
+            color: $primary;
+          }
         }
       }
 
@@ -432,7 +456,6 @@ body:not(.path-admin) {
                 font-weight: 500;
                 font-size: rem-calc(15);
                 line-height: rem-calc(53);
-                text-decoration: none;
                 padding: rem-calc(5) rem-calc(25);
                 border-bottom: rem-calc(1) solid $primary-darker;
                 text-transform: initial;
