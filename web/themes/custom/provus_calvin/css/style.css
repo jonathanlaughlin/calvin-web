@@ -17433,20 +17433,6 @@ body:not(.path-admin) #navbar-main {
       background: rgba(0, 0, 0, 0.4);
       z-index: 102; }
 
-body:not(.path-admin).scrolled header {
-  position: fixed;
-  width: 100%;
-  z-index: 101;
-  left: 0;
-  top: 0; }
-
-body:not(.path-admin).scrolled #main {
-  margin-top: 3.125rem; }
-
-@media (min-width: 62rem) {
-  body:not(.path-admin).scrolled #navbar-main > .container {
-    height: 6.25rem; } }
-
 #navbar-main .navbar-nav .nav-item {
   display: -webkit-box;
   display: -webkit-flex;
