@@ -1,0 +1,372 @@
+uuid: 3e68b279-bbb3-4005-971a-c0ef023e3d82
+langcode: en
+status: true
+dependencies:
+  theme:
+    - provus_calvin
+  menu:
+    - main
+id: main__provus_calvin
+menu: main
+theme: provus_calvin
+block_config: |-
+  {
+      "animation": "slide",
+      "duration": 400,
+      "delay": 200,
+      "breakpoint": 991,
+      "hide-mobile-menu": "",
+      "auto-arrow": "",
+      "always-show-submenu": "",
+      "number-columns": 7
+  }
+menu_config: |-
+  {
+      "menu_link_content:108a71cb-5b83-46c1-938a-6fdf7f56f77c": {
+          "rows_content": [
+              [
+                  {
+                      "col_content": [
+                          {
+                              "plugin_id": "menu_link_content:9b47ecf2-b00a-4738-aaea-b1aab4573e4c",
+                              "type": "menu_item",
+                              "tb_item_config": [],
+                              "weight": "-50"
+                          }
+                      ],
+                      "col_config": {
+                          "width": "4",
+                          "class": "",
+                          "hidewcol": "0",
+                          "showblocktitle": "1"
+                      }
+                  },
+                  {
+                      "col_content": [
+                          {
+                              "plugin_id": "menu_link_content:10d20879-4d81-4f5c-b32a-a04409ebec3d",
+                              "type": "menu_item",
+                              "tb_item_config": [],
+                              "weight": "-49"
+                          }
+                      ],
+                      "col_config": {
+                          "width": "4",
+                          "class": "",
+                          "hidewcol": "",
+                          "showblocktitle": "1"
+                      }
+                  },
+                  {
+                      "col_content": [
+                          {
+                              "plugin_id": "menu_link_content:a3453a27-7620-4483-ac15-36ffdd13befc",
+                              "type": "menu_item",
+                              "tb_item_config": [],
+                              "weight": "-48"
+                          }
+                      ],
+                      "col_config": {
+                          "width": "4",
+                          "class": "",
+                          "hidewcol": "",
+                          "showblocktitle": "1"
+                      }
+                  }
+              ],
+              [
+                  {
+                      "col_content": [
+                          {
+                              "plugin_id": "menu_link_content:eaaa5b1c-51fb-45bc-b083-4443adb725e2",
+                              "type": "menu_item",
+                              "tb_item_config": [],
+                              "weight": "-47"
+                          }
+                      ],
+                      "col_config": {
+                          "width": "12",
+                          "class": "",
+                          "hidewcol": "",
+                          "showblocktitle": "1"
+                      }
+                  }
+              ]
+          ],
+          "submenu_config": {
+              "width": "1440",
+              "class": "",
+              "group": "0"
+          },
+          "item_config": {
+              "class": "",
+              "xicon": "",
+              "caption": "",
+              "alignsub": "",
+              "group": "0",
+              "hidewcol": "0",
+              "hidesub": "0",
+              "label": ""
+          }
+      },
+      "menu_link_content:9b47ecf2-b00a-4738-aaea-b1aab4573e4c": {
+          "rows_content": [
+              [
+                  {
+                      "col_content": [
+                          {
+                              "plugin_id": "menu_link_content:df43e946-3303-45b0-bd17-9f0f58b994dd",
+                              "type": "menu_item",
+                              "tb_item_config": [],
+                              "weight": "-50"
+                          },
+                          {
+                              "plugin_id": "menu_link_content:6b81f46b-8a84-46f5-a828-3c89207bba11",
+                              "type": "menu_item",
+                              "tb_item_config": [],
+                              "weight": "-49"
+                          }
+                      ],
+                      "col_config": {
+                          "width": "12",
+                          "class": "",
+                          "hidewcol": "0",
+                          "showblocktitle": "1"
+                      }
+                  }
+              ]
+          ],
+          "submenu_config": {
+              "width": "",
+              "class": "",
+              "group": "1"
+          },
+          "item_config": {
+              "class": "",
+              "xicon": "",
+              "caption": "",
+              "alignsub": "",
+              "group": "1",
+              "hidewcol": "0",
+              "hidesub": "0",
+              "label": ""
+          }
+      },
+      "menu_link_content:df43e946-3303-45b0-bd17-9f0f58b994dd": {
+          "rows_content": [],
+          "submenu_config": {
+              "width": "",
+              "class": "",
+              "group": "1"
+          },
+          "item_config": {
+              "class": "",
+              "xicon": "",
+              "caption": "",
+              "alignsub": "",
+              "group": "1",
+              "hidewcol": "0",
+              "hidesub": "0",
+              "label": ""
+          }
+      },
+      "menu_link_content:6b81f46b-8a84-46f5-a828-3c89207bba11": {
+          "rows_content": [],
+          "submenu_config": {
+              "width": "",
+              "class": "",
+              "group": "1"
+          },
+          "item_config": {
+              "class": "",
+              "xicon": "",
+              "caption": "",
+              "alignsub": "",
+              "group": "1",
+              "hidewcol": "0",
+              "hidesub": "0",
+              "label": ""
+          }
+      },
+      "menu_link_content:10d20879-4d81-4f5c-b32a-a04409ebec3d": {
+          "rows_content": [
+              [
+                  {
+                      "col_content": [
+                          {
+                              "plugin_id": "menu_link_content:1e198933-9d1d-4cb5-9556-6939307aacc2",
+                              "type": "menu_item",
+                              "tb_item_config": [],
+                              "weight": "-50"
+                          }
+                      ],
+                      "col_config": {
+                          "width": "12",
+                          "class": "",
+                          "hidewcol": "0",
+                          "showblocktitle": "1"
+                      }
+                  }
+              ]
+          ],
+          "submenu_config": {
+              "width": "",
+              "class": "",
+              "group": "1"
+          },
+          "item_config": {
+              "class": "",
+              "xicon": "",
+              "caption": "",
+              "alignsub": "",
+              "group": "1",
+              "hidewcol": "0",
+              "hidesub": "0",
+              "label": ""
+          }
+      },
+      "menu_link_content:1e198933-9d1d-4cb5-9556-6939307aacc2": {
+          "rows_content": [],
+          "submenu_config": {
+              "width": "",
+              "class": "",
+              "group": "1"
+          },
+          "item_config": {
+              "class": "",
+              "xicon": "",
+              "caption": "",
+              "alignsub": "",
+              "group": "1",
+              "hidewcol": "0",
+              "hidesub": "0",
+              "label": ""
+          }
+      },
+      "menu_link_content:a3453a27-7620-4483-ac15-36ffdd13befc": {
+          "rows_content": [],
+          "submenu_config": {
+              "width": "",
+              "class": "",
+              "group": "1"
+          },
+          "item_config": {
+              "class": "",
+              "xicon": "",
+              "caption": "",
+              "alignsub": "",
+              "group": "1",
+              "hidewcol": "0",
+              "hidesub": "0",
+              "label": ""
+          }
+      },
+      "menu_link_content:eaaa5b1c-51fb-45bc-b083-4443adb725e2": {
+          "rows_content": [],
+          "submenu_config": {
+              "width": "",
+              "class": "",
+              "group": "1"
+          },
+          "item_config": {
+              "class": "",
+              "xicon": "",
+              "caption": "",
+              "alignsub": "",
+              "group": "1",
+              "hidewcol": "0",
+              "hidesub": "0",
+              "label": ""
+          }
+      },
+      "menu_link_content:dd1d4cfe-6bd4-4f85-b774-25fb336847f0": {
+          "rows_content": [],
+          "submenu_config": {
+              "width": "",
+              "class": "",
+              "group": "0"
+          },
+          "item_config": {
+              "class": "",
+              "xicon": "",
+              "caption": "",
+              "alignsub": "",
+              "group": "0",
+              "hidewcol": "0",
+              "hidesub": "0",
+              "label": ""
+          }
+      },
+      "menu_link_content:9bfdbaff-43b1-47c6-b2a9-7789701c5862": {
+          "rows_content": [],
+          "submenu_config": {
+              "width": "",
+              "class": "",
+              "group": "0"
+          },
+          "item_config": {
+              "class": "",
+              "xicon": "",
+              "caption": "",
+              "alignsub": "",
+              "group": "0",
+              "hidewcol": "0",
+              "hidesub": "0",
+              "label": ""
+          }
+      },
+      "menu_link_content:6e16ce2f-1b4a-4a31-b433-12f92451ae66": {
+          "rows_content": [],
+          "submenu_config": {
+              "width": "",
+              "class": "",
+              "group": "0"
+          },
+          "item_config": {
+              "class": "",
+              "xicon": "",
+              "caption": "",
+              "alignsub": "",
+              "group": "0",
+              "hidewcol": "0",
+              "hidesub": "0",
+              "label": ""
+          }
+      },
+      "menu_link_content:94b0627e-f2f4-4b58-9544-8fb79609d8b8": {
+          "rows_content": [],
+          "submenu_config": {
+              "width": "",
+              "class": "",
+              "group": "0"
+          },
+          "item_config": {
+              "class": "",
+              "xicon": "",
+              "caption": "",
+              "alignsub": "",
+              "group": "0",
+              "hidewcol": "0",
+              "hidesub": "0",
+              "label": ""
+          }
+      },
+      "menu_link_content:ce07f2ea-8670-4beb-b0a7-b50e77543636": {
+          "rows_content": [],
+          "submenu_config": {
+              "width": "",
+              "class": "",
+              "group": "0"
+          },
+          "item_config": {
+              "class": "",
+              "xicon": "",
+              "caption": "",
+              "alignsub": "",
+              "group": "0",
+              "hidewcol": "0",
+              "hidesub": "0",
+              "label": ""
+          }
+      }
+  }

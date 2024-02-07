@@ -28,12 +28,6 @@
       $(this).find('.tbm-group').each(function() {
         $(this).find('> .tbm-link-container').append(buttonToggle);
       });
-      // Submenu button toggle function.
-      $('.tbm-submenu-inner-toggle').each(function() {
-        $(this).click(function() {
-          $(this).parents('.tbm-group').find('> .tbm-group-container').toggleClass('show');
-        });
-      });
     });
 
     // Main menu mobile submenu dropdown.
@@ -53,9 +47,9 @@
       $(this).find('.tbm-subnav').prepend(headerContainer);
       // Submenu button toggle.
       $(buttonToggle).addClass('tbm-submenu-inner-toggle tbm-submenu-toggle');
-      $(this).find('.tbm-group').each(function() {
+      if ($(this).find('> .tbm-link-container > .tbm-submenu-inner-toggle').length < 1) {
         $(this).find('> .tbm-link-container').append(buttonToggle);
-      });
+      }
     });
 
     // Submenu previous function.
@@ -63,6 +57,13 @@
       $(this).click(function() {
         $(this).closest('.tbm-item').removeClass('open');
         $(this).closest('.tbm-group-container').removeClass('show');
+      });
+    });
+
+    // Submenu button toggle function.
+    $('.tbm-submenu-inner-toggle').each(function() {
+      $(this).click(function() {
+        $(this).parents('.tbm-group').find('> .tbm-group-container').toggleClass('show');
       });
     });
 
@@ -132,7 +133,9 @@
       });
 
       // Mobile menu.
-      mobileMenu();
+      setTimeout(function() {
+        mobileMenu();
+      }, 1000 );
 
       // Video.
       $('.video-component').each(function() {
