@@ -15,17 +15,22 @@
   }
 
   &__item {
+    position: relative;
     width: 100%;
     box-shadow: 0 rem-calc(3) rem-calc(8) 0 rgba(0, 0, 0, 0.3);
-    padding: rem-calc(50) rem-calc(30);
+    padding: rem-calc(50) rem-calc(25);
     margin-bottom: rem-calc(30) !important;
 
+    @include media-breakpoint-up(md) {
+      position: initial;
+    }
+
     @include media-breakpoint-up(lg) {
-      max-width: rem-calc(520);
+      max-width: rem-calc(540);
       padding: rem-calc(71.5) rem-calc(74.5);
     }
 
-    @include media-breakpoint-up(xl) {
+    @include media-breakpoint-up(xxl) {
       max-width: rem-calc(589);
     }
 
@@ -40,7 +45,7 @@
         margin-right: rem-calc(20);
       }
 
-      @include media-breakpoint-up(xl) {
+      @include media-breakpoint-up(xxl) {
         margin: initial;
         margin-right: auto;
       }
@@ -57,7 +62,7 @@
         margin-left: rem-calc(20);
       }
 
-      @include media-breakpoint-up(xl) {
+      @include media-breakpoint-up(xxl) {
         margin: initial;
         margin-left: auto;
       }
@@ -69,14 +74,19 @@
         text-transform: uppercase;
         position: absolute;
         left: 50%;
-        top: calc(50% - 20px);
-        transform: translate(-50%, -50%);
+        top: rem-calc(-55);
+        transform: translateX(-50%);
         color: $white;
         font-size: rem-calc(19);
         line-height: rem-calc(46);
         background: $primary;
         border-radius: 50%;
         padding: rem-calc(16);
+
+        @include media-breakpoint-up(md) {
+          top: calc(50% - 30px);
+          transform: translate(-50%, -50%);
+        }
       }
     }
 
@@ -115,10 +125,13 @@
 
     &__link {
       margin-top: rem-calc(25);
+      min-height: rem-calc(50);
+      display: flex;
 
       .btn {
         width: 100%;
-        padding: rem-calc(16.5);
+        padding: rem-calc(15);
+        height: auto;
       }
     }
   }
