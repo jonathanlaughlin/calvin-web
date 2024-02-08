@@ -11,7 +11,7 @@ id: node.research_scholarship.field_facebook_link
 field_name: field_facebook_link
 entity_type: node
 bundle: research_scholarship
-label: 'Facebook link'
+label: 'Facebook Link'
 description: ''
 required: false
 translatable: false

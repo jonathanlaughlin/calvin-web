@@ -6,10 +6,11 @@ dependencies:
     - field.field.node.provus_page.body
     - field.field.node.provus_page.field_approved_by
     - field.field.node.provus_page.field_basic_page_type
-    - field.field.node.provus_page.field_department
+    - field.field.node.provus_page.field_departments
     - field.field.node.provus_page.field_editors
     - field.field.node.provus_page.field_location
     - field.field.node.provus_page.field_provus_media_files
+    - field.field.node.provus_page.field_questions_contact
     - node.type.provus_page
   module:
     - text
@@ -41,13 +42,13 @@ content:
     third_party_settings: {  }
     weight: 106
     region: content
-  field_department:
+  field_departments:
     type: entity_reference_label
     label: above
     settings:
       link: true
     third_party_settings: {  }
-    weight: 102
+    weight: 111
     region: content
   field_editors:
     type: text_default
@@ -72,6 +73,14 @@ content:
       link: false
     third_party_settings: {  }
     weight: 3
+    region: content
+  field_questions_contact:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 112
     region: content
   links:
     settings: {  }

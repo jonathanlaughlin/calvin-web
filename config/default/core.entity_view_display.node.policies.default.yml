@@ -9,7 +9,7 @@ dependencies:
     - field.field.node.policies.field_banner_image
     - field.field.node.policies.field_contact_description
     - field.field.node.policies.field_date_issues
-    - field.field.node.policies.field_department
+    - field.field.node.policies.field_departments
     - field.field.node.policies.field_last_updated
     - field.field.node.policies.field_provus_media_files
     - node.type.policies
@@ -69,13 +69,13 @@ content:
     third_party_settings: {  }
     weight: 107
     region: content
-  field_department:
+  field_departments:
     type: entity_reference_label
     label: above
     settings:
       link: true
     third_party_settings: {  }
-    weight: 102
+    weight: 111
     region: content
   field_last_updated:
     type: datetime_default

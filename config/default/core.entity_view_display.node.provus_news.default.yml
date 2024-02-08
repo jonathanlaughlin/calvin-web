@@ -12,7 +12,6 @@ dependencies:
     - field.field.node.provus_news.field_metatag
     - field.field.node.provus_news.field_news_type
     - field.field.node.provus_news.field_podcast_link
-    - field.field.node.provus_news.field_provus_media_files
     - field.field.node.provus_news.field_provus_media_image
     - field.field.node.provus_news.field_provus_publish_date
     - field.field.node.provus_news.field_related_news
@@ -121,15 +120,6 @@ content:
       target: ''
     third_party_settings: {  }
     weight: 9
-    region: content
-  field_provus_media_files:
-    type: entity_reference_entity_view
-    label: hidden
-    settings:
-      view_mode: default
-      link: false
-    third_party_settings: {  }
-    weight: 3
     region: content
   field_provus_media_image:
     type: entity_reference_entity_view

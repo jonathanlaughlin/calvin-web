@@ -1,29 +1,29 @@
-uuid: 0c7182a6-0696-4516-b4dc-084662d68e33
+uuid: 349c04fe-052e-43e1-a707-2b625fe90a1c
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_department
+    - field.storage.node.field_departments
+    - node.type.department
     - node.type.research_scholarship
-    - taxonomy.vocabulary.department
-id: node.research_scholarship.field_department
-field_name: field_department
+id: node.research_scholarship.field_departments
+field_name: field_departments
 entity_type: node
 bundle: research_scholarship
-label: Department
+label: Departments
 description: ''
 required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
 settings:
-  handler: 'default:taxonomy_term'
+  handler: 'default:node'
   handler_settings:
     target_bundles:
       department: department
     sort:
-      field: name
-      direction: asc
+      field: _none
+      direction: ASC
     auto_create: false
     auto_create_bundle: ''
 field_type: entity_reference

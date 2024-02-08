@@ -11,7 +11,7 @@ id: node.provus_event.field_address
 field_name: field_address
 entity_type: node
 bundle: provus_event
-label: Address
+label: Location
 description: ''
 required: false
 translatable: false

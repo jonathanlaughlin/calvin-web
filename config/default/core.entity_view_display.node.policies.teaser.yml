@@ -10,7 +10,7 @@ dependencies:
     - field.field.node.policies.field_banner_image
     - field.field.node.policies.field_contact_description
     - field.field.node.policies.field_date_issues
-    - field.field.node.policies.field_department
+    - field.field.node.policies.field_departments
     - field.field.node.policies.field_last_updated
     - field.field.node.policies.field_provus_media_files
     - node.type.policies
@@ -42,7 +42,7 @@ hidden:
   field_banner_image: true
   field_contact_description: true
   field_date_issues: true
-  field_department: true
+  field_departments: true
   field_last_updated: true
   field_provus_media_files: true
   search_api_excerpt: true

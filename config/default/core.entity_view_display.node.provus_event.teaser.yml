@@ -10,7 +10,7 @@ dependencies:
     - field.field.node.provus_event.field_audio_url
     - field.field.node.provus_event.field_banner_image
     - field.field.node.provus_event.field_buy_tickets
-    - field.field.node.provus_event.field_department
+    - field.field.node.provus_event.field_departments
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_geolocation
     - field.field.node.provus_event.field_live_streaming
@@ -67,7 +67,7 @@ hidden:
   field_audio_url: true
   field_banner_image: true
   field_buy_tickets: true
-  field_department: true
+  field_departments: true
   field_event_type: true
   field_geolocation: true
   field_live_streaming: true

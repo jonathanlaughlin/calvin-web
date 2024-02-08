@@ -1,29 +1,29 @@
-uuid: a49ad614-e0af-453a-8670-a7944c06923d
+uuid: a6608c4d-41bb-440d-a664-e53abe71874d
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_department
+    - field.storage.node.field_questions_contact
     - node.type.provus_page
-    - taxonomy.vocabulary.department
-id: node.provus_page.field_department
-field_name: field_department
+    - node.type.provus_person
+id: node.provus_page.field_questions_contact
+field_name: field_questions_contact
 entity_type: node
 bundle: provus_page
-label: Department
+label: Questions/Contact
 description: ''
 required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
 settings:
-  handler: 'default:taxonomy_term'
+  handler: 'default:node'
   handler_settings:
     target_bundles:
-      department: department
+      provus_person: provus_person
     sort:
-      field: name
-      direction: asc
+      field: _none
+      direction: ASC
     auto_create: false
     auto_create_bundle: ''
 field_type: entity_reference

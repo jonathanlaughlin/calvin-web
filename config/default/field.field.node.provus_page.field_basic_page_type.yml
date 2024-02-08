@@ -10,7 +10,7 @@ id: node.provus_page.field_basic_page_type
 field_name: field_basic_page_type
 entity_type: node
 bundle: provus_page
-label: 'Basic page type'
+label: Type
 description: ''
 required: false
 translatable: false

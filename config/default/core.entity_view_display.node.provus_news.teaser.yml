@@ -13,7 +13,6 @@ dependencies:
     - field.field.node.provus_news.field_metatag
     - field.field.node.provus_news.field_news_type
     - field.field.node.provus_news.field_podcast_link
-    - field.field.node.provus_news.field_provus_media_files
     - field.field.node.provus_news.field_provus_media_image
     - field.field.node.provus_news.field_provus_publish_date
     - field.field.node.provus_news.field_related_news
@@ -58,7 +57,6 @@ hidden:
   field_metatag: true
   field_news_type: true
   field_podcast_link: true
-  field_provus_media_files: true
   field_provus_media_image: true
   field_provus_publish_date: true
   field_related_news: true

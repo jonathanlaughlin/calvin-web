@@ -10,7 +10,7 @@ third_party_settings:
     parent: ''
 _core:
   default_config_hash: Yv77cbIj0J3jUZWW95lj4x1WAv5bveY7-NXSlKcbFic
-name: News
+name: 'News Article'
 type: provus_news
 description: ''
 help: ''

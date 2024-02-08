@@ -10,7 +10,7 @@ id: node.provus_page.field_provus_media_files
 field_name: field_provus_media_files
 entity_type: node
 bundle: provus_page
-label: 'Related Files'
+label: Files
 description: ''
 required: false
 translatable: false
