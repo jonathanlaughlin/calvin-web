@@ -1,29 +1,29 @@
-uuid: e3674e6b-64cc-40c2-9e15-0e0d660d64c9
+uuid: de509ae1-0aab-4ab0-8c60-b51cd84ce9d8
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_department
-    - node.type.internships
-    - taxonomy.vocabulary.department
-id: node.internships.field_department
-field_name: field_department
+    - field.storage.node.field_departments
+    - node.type.department
+    - node.type.provus_page
+id: node.provus_page.field_departments
+field_name: field_departments
 entity_type: node
-bundle: internships
-label: Department
+bundle: provus_page
+label: Departments
 description: ''
 required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
 settings:
-  handler: 'default:taxonomy_term'
+  handler: 'default:node'
   handler_settings:
     target_bundles:
       department: department
     sort:
-      field: name
-      direction: asc
+      field: _none
+      direction: ASC
     auto_create: false
     auto_create_bundle: ''
 field_type: entity_reference

@@ -1,7 +1,9 @@
 uuid: e9dc26f9-e425-4f77-8e0f-55690e46a477
 langcode: en
 status: true
-dependencies: {  }
+dependencies:
+  module:
+    - focal_point
 name: card_person
 label: 'Card Person'
 effects:
@@ -13,3 +15,11 @@ effects:
       width: 315
       height: 315
       anchor: center-center
+  141dbe0d-3fe9-4eb6-9f2e-194556912428:
+    uuid: 141dbe0d-3fe9-4eb6-9f2e-194556912428
+    id: focal_point_scale_and_crop
+    weight: 2
+    data:
+      width: 315
+      height: 315
+      crop_type: focal_point

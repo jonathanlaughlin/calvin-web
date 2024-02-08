@@ -9,7 +9,7 @@ dependencies:
     - field.field.node.provus_event.field_audio_url
     - field.field.node.provus_event.field_banner_image
     - field.field.node.provus_event.field_buy_tickets
-    - field.field.node.provus_event.field_department
+    - field.field.node.provus_event.field_departments
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_geolocation
     - field.field.node.provus_event.field_live_streaming
@@ -150,11 +150,15 @@ content:
       placeholder_url: ''
       placeholder_title: ''
     third_party_settings: {  }
-  field_department:
-    type: options_buttons
-    weight: 3
+  field_departments:
+    type: entity_reference_autocomplete
+    weight: 12
     region: content
-    settings: {  }
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   field_event_type:
     type: entity_reference_autocomplete
@@ -492,7 +496,7 @@ content:
           region: ''
         sync_mode: auto
         button_position: LEFT_TOP
-        direction: duplex
+        direction: one_way
         ignore:
           organization: false
           address-line1: false

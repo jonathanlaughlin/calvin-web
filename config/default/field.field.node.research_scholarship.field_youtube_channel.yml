@@ -11,7 +11,7 @@ id: node.research_scholarship.field_youtube_channel
 field_name: field_youtube_channel
 entity_type: node
 bundle: research_scholarship
-label: Youtube
+label: 'Youtube Link'
 description: ''
 required: false
 translatable: false

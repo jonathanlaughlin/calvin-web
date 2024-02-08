@@ -1,15 +1,17 @@
 uuid: 2bfc626a-40ce-41cd-b1cc-35b5a59d86e1
 langcode: en
 status: true
-dependencies: {  }
+dependencies:
+  module:
+    - focal_point
 name: call_out_large_
 label: 'Call-Out (Large)'
 effects:
-  50a57764-7e0a-4764-b796-0786e51ff745:
-    uuid: 50a57764-7e0a-4764-b796-0786e51ff745
-    id: image_scale_and_crop
-    weight: 1
+  950cefc6-78f9-4181-997e-1cb6192196e1:
+    uuid: 950cefc6-78f9-4181-997e-1cb6192196e1
+    id: focal_point_scale_and_crop
+    weight: 2
     data:
       width: 1220
       height: 686
-      anchor: center-center
+      crop_type: focal_point

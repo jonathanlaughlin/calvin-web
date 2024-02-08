@@ -7,10 +7,11 @@ dependencies:
     - field.field.node.provus_page.body
     - field.field.node.provus_page.field_approved_by
     - field.field.node.provus_page.field_basic_page_type
-    - field.field.node.provus_page.field_department
+    - field.field.node.provus_page.field_departments
     - field.field.node.provus_page.field_editors
     - field.field.node.provus_page.field_location
     - field.field.node.provus_page.field_provus_media_files
+    - field.field.node.provus_page.field_questions_contact
     - node.type.provus_page
   module:
     - text
@@ -37,8 +38,9 @@ hidden:
   addtoany: true
   field_approved_by: true
   field_basic_page_type: true
-  field_department: true
+  field_departments: true
   field_editors: true
   field_location: true
   field_provus_media_files: true
+  field_questions_contact: true
   search_api_excerpt: true

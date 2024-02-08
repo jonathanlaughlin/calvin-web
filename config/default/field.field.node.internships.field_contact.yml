@@ -21,10 +21,10 @@ settings:
   components:
     title: true
     given: true
-    middle: true
+    middle: false
     family: true
-    generational: true
-    credentials: true
+    generational: false
+    credentials: false
   minimum_components:
     title: false
     given: true
@@ -109,10 +109,10 @@ settings:
     generational: 5
     credentials: 35
   title_display:
-    title: description
-    given: description
+    title: title
+    given: title
     middle: description
-    family: description
+    family: title
     generational: description
     credentials: description
   preferred_field_reference: ''
