@@ -14119,7 +14119,6 @@ body.js-off-canvas-dialog-open::after {
   position: relative; }
 
 .card-testimonial {
-  padding: 1.25rem 0 3.4375rem 0;
   margin-bottom: 3.75rem; }
   .card-testimonial.bg-color--blue {
     background: #71B1C8; }
@@ -14137,11 +14136,11 @@ body.js-off-canvas-dialog-open::after {
   .card-testimonial.bg-color--grey .testimonial-role,
   .card-testimonial.bg-color--grey .testimonial-name {
     color: #000000 !important; }
-  @media (min-width: 62rem) {
-    .card-testimonial {
-      padding: 2rem 0 3.125rem 0; } }
+  .card-testimonial.bg-color--grey a {
+    color: #8C2131 !important; }
   .card-testimonial .row {
-    margin: 0 3.25rem; }
+    margin: 4.875rem  0 3.5rem 0;
+    padding: 0 3.125rem; }
     @media (max-width: 47.99875rem) {
       .card-testimonial .row > .image {
         -webkit-box-ordinal-group: 2;
@@ -14154,11 +14153,11 @@ body.js-off-canvas-dialog-open::after {
             -ms-flex-order: 2;
                 order: 2; } }
     @media (min-width: 62rem) {
+      .card-testimonial .row {
+        margin-top: 5.0625rem; } }
+    @media (min-width: 48rem) {
       .card-testimonial .row > .content {
-        padding-right: 1.875rem; } }
-    @media (min-width: 75rem) {
-      .card-testimonial .row > .content {
-        padding-right: 0; } }
+        padding-right: 3.125rem; } }
     .card-testimonial .row .testimonial-content {
       display: -webkit-box;
       display: -webkit-flex;
@@ -14176,7 +14175,6 @@ body.js-off-canvas-dialog-open::after {
       height: 100%;
       color: white; }
     .card-testimonial .row .testimonial-body {
-      margin-top: 3.625rem;
       margin-bottom: 1.875rem; }
       .card-testimonial .row .testimonial-body p {
         font-family: "Fjalla One", sans-serif;
@@ -14193,13 +14191,15 @@ body.js-off-canvas-dialog-open::after {
             line-height: 2.375rem; } }
         .card-testimonial .row .testimonial-body p:before, .card-testimonial .row .testimonial-body p:after {
           display: inline-block;
-          position: absolute; }
+          line-height: 2.1875rem;
+          width: 24px; }
         .card-testimonial .row .testimonial-body p:before {
           content: open-quote;
-          left: -0.9375rem; }
+          position: absolute;
+          left: -1rem; }
         .card-testimonial .row .testimonial-body p:after {
           content: close-quote;
-          right: -0.9375rem; }
+          right: -1.375rem; }
     .card-testimonial .row .testimonial-name {
       font-family: "Montserrat", sans-serif;
       font-size: 1.125rem;
@@ -14238,7 +14238,6 @@ body.js-off-canvas-dialog-open::after {
       padding: 0; }
       .card-testimonial .row > div .testimonial-image {
         text-align: right;
-        height: 100%;
         display: -webkit-box;
         display: -webkit-flex;
         display: -ms-flexbox;
@@ -14253,7 +14252,11 @@ body.js-off-canvas-dialog-open::after {
                 align-content: flex-end;
         position: relative;
         max-width: 19.625rem;
-        margin: 3.625rem auto 0 auto; }
+        margin: 0 auto;
+        margin-bottom: 3.6875rem; }
+        @media (min-width: 62rem) {
+          .card-testimonial .row > div .testimonial-image {
+            margin-bottom: 0; } }
         .card-testimonial .row > div .testimonial-image::before {
           content: open-quote;
           position: absolute;
@@ -14263,7 +14266,10 @@ body.js-off-canvas-dialog-open::after {
           color: white;
           z-index: 13;
           top: 3.75rem;
-          left: -2.5rem; }
+          left: -2.25rem; }
+          @media (min-width: 75rem) {
+            .card-testimonial .row > div .testimonial-image::before {
+              left: -1.6875rem; } }
         .card-testimonial .row > div .testimonial-image::after {
           visibility: hidden;
           content: close-quote; }
@@ -14273,23 +14279,26 @@ body.js-off-canvas-dialog-open::after {
           position: absolute;
           content: '';
           max-width: 19rem;
-          max-height: 24.4375rem;
           width: 100%;
-          bottom: -1.8125rem;
-          top: -3rem;
+          height: 125%;
           right: -5.0625rem;
-          background: -webkit-repeating-linear-gradient(9.375rem deg, transparent, transparent 1.5625rem, rgba(0, 0, 0, 0.1) 1.5625rem, rgba(0, 0, 0, 0.1) 3.5rem);
-          background: -o-repeating-linear-gradient(9.375rem deg, transparent, transparent 1.5625rem, rgba(0, 0, 0, 0.1) 1.5625rem, rgba(0, 0, 0, 0.1) 3.5rem);
-          background: repeating-linear-gradient(9.375rem deg, transparent, transparent 1.5625rem, rgba(0, 0, 0, 0.1) 1.5625rem, rgba(0, 0, 0, 0.1) 3.5rem);
-          z-index: 10; }
+          background: -webkit-repeating-linear-gradient(300deg, transparent, transparent 1.5625rem, rgba(0, 0, 0, 0.1) 1.5625rem, rgba(0, 0, 0, 0.1) 3.5rem);
+          background: -o-repeating-linear-gradient(300deg, transparent, transparent 1.5625rem, rgba(0, 0, 0, 0.1) 1.5625rem, rgba(0, 0, 0, 0.1) 3.5rem);
+          background: repeating-linear-gradient(150deg, transparent, transparent 1.5625rem, rgba(0, 0, 0, 0.1) 1.5625rem, rgba(0, 0, 0, 0.1) 3.5rem);
+          z-index: 10;
+          top: -3.125rem; }
+          @media (min-width: 36rem) {
+            .card-testimonial .row > div .testimonial-image .stripes {
+              top: -2.8125rem; } }
+          @media only screen and (min-width: 47.9375rem) and (max-width: 53rem) {
+            .card-testimonial .row > div .testimonial-image .stripes {
+              height: 130%; } }
           @media (min-width: 48rem) {
             .card-testimonial .row > div .testimonial-image .stripes {
-              max-height: 21.875rem; } }
+              height: 125%; } }
           @media (min-width: 62rem) {
             .card-testimonial .row > div .testimonial-image .stripes {
-              right: -4.3125rem;
-              max-width: 18.1875rem;
-              max-height: 23.375rem; } }
+              right: -4.3125rem; } }
         .card-testimonial .row > div .testimonial-image img {
           margin: 0; }
   .image-location-left .card-testimonial .row {
@@ -14318,7 +14327,8 @@ body.js-off-canvas-dialog-open::after {
           left: -4.3125rem; } }
     @media (min-width: 48rem) {
       .image-location-left .card-testimonial .row div.content {
-        padding-left: 2.5rem; } }
+        padding-left: 2.5rem;
+        padding-right: 0; } }
 
 .provus-card .card-body {
   padding: 1.25rem 1.75rem 1.875rem 1.75rem; }
