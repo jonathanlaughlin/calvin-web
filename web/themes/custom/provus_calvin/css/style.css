@@ -15372,42 +15372,69 @@ body.lg-on {
   body.lg-on #page-wrapper {
     overflow: hidden; }
 
-.gallery-container:not(.justified-gallery) {
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
-  display: flex;
-  -webkit-flex-wrap: wrap;
-      -ms-flex-wrap: wrap;
-          flex-wrap: wrap; }
-  .gallery-container:not(.justified-gallery) a {
-    -webkit-box-flex: 0;
-    -webkit-flex: 0 0 calc(25% - 10px);
-        -ms-flex: 0 0 calc(25% - 10px);
-            flex: 0 0 calc(25% - 10px);
-    max-width: calc(25% - 10px);
-    max-height: 11.25rem;
-    margin: 0.3125rem; }
-    .gallery-container:not(.justified-gallery) a img {
-      width: 100%;
-      height: 100%;
-      -o-object-fit: cover;
-         object-fit: cover;
-      max-height: 11.25rem; }
-    .gallery-container:not(.justified-gallery) a:nth-child(4n - 3) {
-      margin-left: 0;
-      -webkit-box-flex: 0;
-      -webkit-flex: 0 0 calc(25% - 5px);
-          -ms-flex: 0 0 calc(25% - 5px);
-              flex: 0 0 calc(25% - 5px);
-      max-width: calc(25% - 5px); }
-    .gallery-container:not(.justified-gallery) a:nth-child(4n) {
-      margin-right: 0;
-      -webkit-box-flex: 0;
-      -webkit-flex: 0 0 calc(25% - 5px);
-          -ms-flex: 0 0 calc(25% - 5px);
-              flex: 0 0 calc(25% - 5px);
-      max-width: calc(25% - 5px); }
+.block-provus-photo-gallery {
+  margin-bottom: 3.125rem; }
+
+.gallery-container {
+  padding: 0; }
+  @media (min-width: 48rem) {
+    .gallery-container {
+      padding: 0 0.9375rem; } }
+  .gallery-container__header {
+    margin-bottom: 2.8125rem; }
+    .gallery-container__header .card-title {
+      text-align: center; }
+    .gallery-container__header .card-description {
+      max-width: 42.375rem;
+      margin: 0 auto; }
+      .gallery-container__header .card-description p {
+        text-align: center;
+        font-size: 1rem;
+        line-height: 1.5rem; }
+  .gallery-container__items {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -webkit-flex-direction: column;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    gap: 2.125rem; }
+    @media (min-width: 48rem) {
+      .gallery-container__items {
+        display: grid; } }
+    .gallery-container__items .card {
+      background: none;
+      -webkit-box-shadow: none;
+              box-shadow: none;
+      border-radius: 0%; }
+      .gallery-container__items .card-img-top img {
+        margin-bottom: 0; }
+      .gallery-container__items .card .card-body {
+        padding: 0; }
+        .gallery-container__items .card .card-body .card-title,
+        .gallery-container__items .card .card-body .card-subtitle {
+          font-family: "Montserrat", sans-serif;
+          text-decoration: underline; }
+        .gallery-container__items .card .card-body .card-title {
+          font-weight: 600;
+          color: #000000;
+          font-size: 1rem;
+          line-height: 1.5rem;
+          margin-top: 0.5rem;
+          margin-bottom: 0; }
+        .gallery-container__items .card .card-body .card-subtitle {
+          font-weight: 400;
+          color: #616161;
+          font-size: 0.875rem;
+          line-height: 1.5rem; }
+  @media (min-width: 48rem) {
+    .gallery-container .grid-3 {
+      grid-template-columns: repeat(3, 1fr); }
+    .gallery-container .grid-4 {
+      grid-template-columns: repeat(4, 1fr); } }
 
 .lg-close:after {
   background-color: black;

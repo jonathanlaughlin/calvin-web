@@ -1,0 +1,19 @@
+uuid: f8286d21-7d3b-424b-83fc-532ea0628d1c
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_photo_gallery
+    - field.storage.block_content.field_provus_header
+id: block_content.provus_photo_gallery.field_provus_header
+field_name: field_provus_header
+entity_type: block_content
+bundle: provus_photo_gallery
+label: Header
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

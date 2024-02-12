@@ -1,20 +1,18 @@
-uuid: f60647aa-f9c9-4145-ac7e-7ea7a40578bd
+uuid: 129cc274-67a8-45a0-adcc-1a9c475cd509
 langcode: en
 status: true
 dependencies:
   config:
-    - block_content.type.provus_photo_gallery
-    - field.storage.block_content.field_provus_photos
+    - block_content.type.photo_gallery_item
+    - field.storage.block_content.field_provus_media_image
     - media.type.image
-_core:
-  default_config_hash: 8EiHJJHl5QcqHjozIRgKH0YI0xjPCxo_gJgxmz9tOSc
-id: block_content.provus_photo_gallery.field_provus_photos
-field_name: field_provus_photos
+id: block_content.photo_gallery_item.field_provus_media_image
+field_name: field_provus_media_image
 entity_type: block_content
-bundle: provus_photo_gallery
-label: Photos
+bundle: photo_gallery_item
+label: 'Media Image'
 description: ''
-required: false
+required: true
 translatable: false
 default_value: {  }
 default_value_callback: ''

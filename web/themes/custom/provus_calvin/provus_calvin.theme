@@ -110,6 +110,29 @@ function provus_calvin_preprocess_block(&$variables) {
       }
     }
   }
+
+  if (!empty($variables['elements']['content']['#block_content'])) {
+    $block = $variables['elements']['content']['#block_content'];
+    $block_type = $block->bundle();
+
+    if ($block_type == 'provus_photo_gallery') {
+      _provus_preprocess_blocks($variables, $block, 'field_photo_gallery_items');
+      if (!empty($variables['blocks'])) {
+        $variables['content']['photo_gallery_items'] = [];
+        $variables['content']['field_provus_body'] = $block->get('field_provus_body')->value;
+        $variables['content']['field_grid'] = $block->get('field_grid')->value;
+        foreach($variables['blocks'] as $block) {
+          $field_provus_media_image = $block['content']['field_provus_media_image'][0]['#media'];
+          $variables['content']['photo_gallery_items'][] = [
+            'media' => $block['content']['field_provus_media_image'],
+            'media_uri' => $field_provus_media_image->field_media_image->entity->getFileUri(),
+            'title' => $block['content']['field_provus_title'],
+            'subtitle' => $block['content']['field_provus_sub_title'],
+          ];
+        }
+      }
+    }
+  }
 }
 
 /**
