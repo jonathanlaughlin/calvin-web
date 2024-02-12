@@ -1,0 +1,33 @@
+uuid: 82d1d0a9-7098-464f-9723-4b8ef5a540a1
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+    - options
+id: block_content.field_stat_columns
+field_name: field_stat_columns
+entity_type: block_content
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: column_1
+      label: '1 Column'
+    -
+      value: column_2
+      label: '2 Columns'
+    -
+      value: column_3
+      label: '3 Columns'
+    -
+      value: column_4
+      label: '4 Columns'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

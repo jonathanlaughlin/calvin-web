@@ -36,7 +36,12 @@
   'block-' ~ plugin_id|clean_class,
 ]
 %}
-{%  set rowclass = 'row'  %}
+{%
+  set rowclass = [
+  'row',
+  content.field_stat_columns.0['#markup']|default('column_3'),
+]
+%}
 <div{{ attributes.addClass(classes) }}>
   {{ title_prefix }}
   {% if label %}

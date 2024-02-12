@@ -15038,18 +15038,6 @@ body.js-off-canvas-dialog-open::after {
     padding: 0 3.125rem;
     margin-bottom: 3.75rem; }
     @media (min-width: 48rem) {
-      .block-provus-stat-group .col {
-        width: 50%; } }
-    @media (min-width: 62rem) {
-      .block-provus-stat-group .col {
-        width: 33%; } }
-    @media (min-width: 62rem) {
-      .block-provus-stat-group .col:nth-child(3n-1) > div {
-        margin: auto; } }
-    @media (min-width: 62rem) {
-      .block-provus-stat-group .col:nth-child(3n) > div {
-        margin-left: auto; } }
-    @media (min-width: 48rem) {
       .block-provus-stat-group .col .stat-group-item {
         max-width: 14.8125rem; } }
     .block-provus-stat-group .col .stat-group-icon {
@@ -15069,6 +15057,39 @@ body.js-off-canvas-dialog-open::after {
       font-weight: 400;
       line-height: 3.125rem;
       margin-bottom: 1rem; }
+  @media (min-width: 62rem) {
+    .block-provus-stat-group .column_1 .col > div {
+      margin: auto; } }
+  @media (min-width: 48rem) {
+    .block-provus-stat-group .column_1 .col .stat-group-item {
+      max-width: 27.3125rem; } }
+  @media (min-width: 48rem) {
+    .block-provus-stat-group .column_2 .col {
+      width: 50%; } }
+  @media (min-width: 62rem) {
+    .block-provus-stat-group .column_2 .col:nth-child(even) > div {
+      margin-left: auto; } }
+  @media (min-width: 48rem) {
+    .block-provus-stat-group .column_2 .col .stat-group-item {
+      max-width: 27.3125rem; } }
+  @media (min-width: 48rem) {
+    .block-provus-stat-group .column_3 .col {
+      width: 50%; } }
+  @media (min-width: 62rem) {
+    .block-provus-stat-group .column_3 .col {
+      width: 33%; } }
+  @media (min-width: 62rem) {
+    .block-provus-stat-group .column_3 .col:nth-child(3n-1) > div {
+      margin: auto; } }
+  @media (min-width: 62rem) {
+    .block-provus-stat-group .column_3 .col:nth-child(3n) > div {
+      margin-left: auto; } }
+  @media (min-width: 48rem) {
+    .block-provus-stat-group .column_4 .col {
+      width: 50%; } }
+  @media (min-width: 62rem) {
+    .block-provus-stat-group .column_4 .col {
+      width: 25%; } }
 
 .inline-anchor-menu {
   background-color: #F6F6F6;
