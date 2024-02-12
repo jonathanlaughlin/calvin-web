@@ -16031,19 +16031,37 @@ nav.tabs ul li.nav-item.active a {
     max-width: 46.875rem; }
   .block-provus-tabs .btn, .block-provus-tabs .layout-builder-active .button--primary, .layout-builder-active .block-provus-tabs .button--primary, .block-provus-tabs .layout-builder-active #edit-discard-changes, .layout-builder-active .block-provus-tabs #edit-discard-changes, .block-provus-tabs .layout-builder-active #edit-revert, .layout-builder-active .block-provus-tabs #edit-revert {
     -webkit-box-shadow: none !important;
-            box-shadow: none !important; }
+            box-shadow: none !important;
+    border-color: transparent;
+    text-transform: uppercase; }
     .block-provus-tabs .btn-secondary, .block-provus-tabs .layout-builder-active #edit-discard-changes, .layout-builder-active .block-provus-tabs #edit-discard-changes {
+      position: relative;
       display: inline-block;
       margin: 0 0.625rem 0.625rem;
       padding: 0.9375rem;
       min-width: 10.6875rem; }
       @media (min-width: 62rem) {
         .block-provus-tabs .btn-secondary, .block-provus-tabs .layout-builder-active #edit-discard-changes, .layout-builder-active .block-provus-tabs #edit-discard-changes {
-          min-width: 11.875rem; } }
+          min-width: 11.875rem;
+          max-width: 12.5rem; } }
       .block-provus-tabs .btn-secondary.active, .block-provus-tabs .layout-builder-active .active#edit-discard-changes, .layout-builder-active .block-provus-tabs .active#edit-discard-changes {
         background-color: #F3CD01;
         border-color: #F3CD01;
         color: #000000; }
+        .block-provus-tabs .btn-secondary.active::after, .block-provus-tabs .layout-builder-active .active#edit-discard-changes::after, .layout-builder-active .block-provus-tabs .active#edit-discard-changes::after {
+          content: '\f00c';
+          font-family: "Font Awesome 5 Free";
+          font-weight: 900;
+          top: initial;
+          color: #000000;
+          -webkit-text-stroke: 0.0625rem #F3CD01;
+          line-height: 1;
+          margin-left: 0.625rem; }
+        .block-provus-tabs .btn-secondary.active:hover, .block-provus-tabs .layout-builder-active .active#edit-discard-changes:hover, .layout-builder-active .block-provus-tabs .active#edit-discard-changes:hover {
+          border-color: #FFE141;
+          background-color: #FFE141; }
+          .block-provus-tabs .btn-secondary.active:hover::after, .block-provus-tabs .layout-builder-active .active#edit-discard-changes:hover::after, .layout-builder-active .block-provus-tabs .active#edit-discard-changes:hover::after {
+            -webkit-text-stroke: 0.0625rem #FFE141; }
   .block-provus-tabs .tab-description {
     margin: 0 auto 2rem auto;
     max-width: 46.875rem;
