@@ -15267,13 +15267,22 @@ a.list-group-item {
       @media (min-width: 36rem) {
         .multi-image__second__link {
           width: 9.6875rem; } }
+      @media (min-width: 48rem) {
+        .multi-image__second__link {
+          bottom: 12px; } }
+      @media (min-width: 62rem) {
+        .multi-image__second__link {
+          bottom: 4px; } }
+      @media (min-width: 75rem) {
+        .multi-image__second__link {
+          bottom: 12px; } }
       .multi-image__second__link a {
         font-family: "Fjalla One", sans-serif;
         font-size: 1.1875rem;
         line-height: 1.8125rem;
         color: #000000;
         text-decoration: underline;
-        display: block;
+        display: inline-block;
         position: relative; }
         @media (min-width: 36rem) {
           .multi-image__second__link a {
@@ -15282,23 +15291,30 @@ a.list-group-item {
         .multi-image__second__link a:after {
           content: " ";
           background: url("../images/arrow-right.svg") no-repeat;
-          -webkit-background-size: contain;
-                  background-size: contain;
           position: absolute;
           height: 0.75rem;
           width: 1rem;
-          bottom: 0;
-          margin-bottom: 0.3125rem;
-          margin-left: 0.3125rem; }
-          @media (min-width: 75rem) {
+          right: 0;
+          bottom: 8px; }
+          @media (min-width: 48rem) {
             .multi-image__second__link a:after {
-              height: 1.625rem;
-              width: 1.1875rem;
-              margin-bottom: -0.1875rem;
-              margin-left: 0.625rem; } }
-  @media only screen and (min-width: 36rem) and (max-width: 47.9375rem) {
-    .multi-image.variant--portrait-landscape .multi-image__first img {
-      width: 20.625rem; } }
+              scale: 1.5;
+              bottom: 12px;
+              right: 5px; } }
+  .multi-image.variant--portrait-landscape .multi-image__first img {
+    max-width: 197px; }
+    @media screen and (max-width: 23.75rem) {
+      .multi-image.variant--portrait-landscape .multi-image__first img {
+        max-width: 187px; } }
+    @media (min-width: 48rem) {
+      .multi-image.variant--portrait-landscape .multi-image__first img {
+        max-width: 330px; } }
+    @media (min-width: 62rem) {
+      .multi-image.variant--portrait-landscape .multi-image__first img {
+        max-width: 227px; } }
+    @media (min-width: 75rem) {
+      .multi-image.variant--portrait-landscape .multi-image__first img {
+        max-width: 330px; } }
   .multi-image.variant--portrait-landscape .multi-image__second {
     margin-left: -1rem;
     margin-top: 1.4375rem; }
@@ -15306,22 +15322,62 @@ a.list-group-item {
       .multi-image.variant--portrait-landscape .multi-image__second {
         margin-left: -1.8125rem;
         margin-top: 2.6875rem; } }
-    @media only screen and (min-width: 36rem) and (max-width: 47.9375rem) {
-      .multi-image.variant--portrait-landscape .multi-image__second img {
-        width: 19.375rem; } }
-  @media only screen and (min-width: 36rem) and (max-width: 47.9375rem) {
-    .multi-image.variant--landscape-portrait .multi-image__first img {
-      width: 29.6875rem; } }
+    .multi-image.variant--portrait-landscape .multi-image__second img {
+      max-width: 186px; }
+      @media screen and (max-width: 23.75rem) {
+        .multi-image.variant--portrait-landscape .multi-image__second img {
+          max-width: 176px; } }
+      @media (min-width: 48rem) {
+        .multi-image.variant--portrait-landscape .multi-image__second img {
+          max-width: 310px; } }
+      @media (min-width: 62rem) {
+        .multi-image.variant--portrait-landscape .multi-image__second img {
+          max-width: 216px; } }
+      @media (min-width: 75rem) {
+        .multi-image.variant--portrait-landscape .multi-image__second img {
+          max-width: 310px; } }
+  .multi-image.variant--landscape-portrait .multi-image__first img {
+    max-width: 285px; }
+    @media screen and (max-width: 23.75rem) {
+      .multi-image.variant--landscape-portrait .multi-image__first img {
+        max-width: 275px; } }
+    @media (min-width: 48rem) {
+      .multi-image.variant--landscape-portrait .multi-image__first img {
+        max-width: 475px; } }
+    @media (min-width: 62rem) {
+      .multi-image.variant--landscape-portrait .multi-image__first img {
+        max-width: 315px; } }
+    @media (min-width: 75rem) {
+      .multi-image.variant--landscape-portrait .multi-image__first img {
+        max-width: 475px; } }
   .multi-image.variant--landscape-portrait .multi-image__second {
-    margin-left: -3.1875rem;
+    margin-left: -4.6875rem;
     margin-top: 4.875rem; }
     @media (min-width: 36rem) {
       .multi-image.variant--landscape-portrait .multi-image__second {
-        margin-left: -6.5rem;
+        margin-left: -4.1875rem;
         margin-top: 8.125rem; } }
-    @media only screen and (min-width: 36rem) and (max-width: 47.9375rem) {
-      .multi-image.variant--landscape-portrait .multi-image__second img {
-        width: 13.8125rem; } }
+    @media (min-width: 62rem) {
+      .multi-image.variant--landscape-portrait .multi-image__second {
+        margin-left: -6.5rem;
+        margin-top: 3.625rem; } }
+    @media (min-width: 75rem) {
+      .multi-image.variant--landscape-portrait .multi-image__second {
+        margin-top: 9.0625rem; } }
+    .multi-image.variant--landscape-portrait .multi-image__second img {
+      max-width: 10.0625rem; }
+      @media screen and (max-width: 23.75rem) {
+        .multi-image.variant--landscape-portrait .multi-image__second img {
+          max-width: 151px; } }
+      @media (min-width: 48rem) {
+        .multi-image.variant--landscape-portrait .multi-image__second img {
+          max-width: 221px; } }
+      @media (min-width: 62rem) {
+        .multi-image.variant--landscape-portrait .multi-image__second img {
+          max-width: 191px; } }
+      @media (min-width: 75rem) {
+        .multi-image.variant--landscape-portrait .multi-image__second img {
+          max-width: 221px; } }
 
 /* Node */
 .node__content {
