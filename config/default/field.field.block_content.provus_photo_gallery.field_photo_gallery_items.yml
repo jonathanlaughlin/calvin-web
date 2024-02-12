@@ -1,0 +1,29 @@
+uuid: b876a8b8-9114-4635-838c-4239e37bce48
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.photo_gallery_item
+    - block_content.type.provus_photo_gallery
+    - field.storage.block_content.field_photo_gallery_items
+id: block_content.provus_photo_gallery.field_photo_gallery_items
+field_name: field_photo_gallery_items
+entity_type: block_content
+bundle: provus_photo_gallery
+label: 'Photo Gallery Items'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      photo_gallery_item: photo_gallery_item
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

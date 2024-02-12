@@ -1,9 +1,8 @@
 // photo gallery
 (function ($, Drupal) {
   function runPhotoGallery(){
-    var elements = document.getElementsByClassName('gallery-container');
+    var elements = document.getElementsByClassName('gallery-container__items');
     for (let item of elements) {
-      console.log('each gallery');
       lightGallery(item, {
         autoplayFirstVideo: false,
         pager: false,
