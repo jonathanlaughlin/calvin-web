@@ -13812,6 +13812,14 @@ body.js-off-canvas-dialog-open::after {
   .call-out__image {
     position: relative;
     overflow: hidden; }
+    .call-out__image .field {
+      margin: 0; }
+    .call-out__image .image-overlay {
+      position: absolute;
+      background-color: rgba(0, 0, 0, 0.4);
+      z-index: 1;
+      width: 100%;
+      height: 100%; }
     .call-out__image img {
       -o-object-fit: cover;
          object-fit: cover;
@@ -13874,33 +13882,20 @@ body.js-off-canvas-dialog-open::after {
     @media only screen and (min-width: 83.75rem) {
       .call-out.variant--left .call-out__content {
         margin-left: -3.125rem; } }
+  .call-out.variant--left .image-overlay {
+    -webkit-clip-path: polygon(0 0, 0 80%, 80% 0);
+            clip-path: polygon(0 0, 0 80%, 80% 0); }
   .call-out.variant--right .call-out__content {
     right: 0; }
-    @media (min-width: 62rem) {
+    @media only screen and (min-width: 75rem) and (max-width: 83.75rem) {
       .call-out.variant--right .call-out__content {
         margin-right: 0; } }
-    @media (min-width: 75rem) {
+    @media only screen and (min-width: 83.75rem) {
       .call-out.variant--right .call-out__content {
         margin-right: -3.125rem; } }
   .call-out.variant--right .image-overlay {
-    border-top: 18rem solid transparent;
-    border-right: 27.75rem solid #000000;
-    position: absolute;
-    z-index: 1;
-    opacity: 20%;
-    right: -20%;
-    top: 50%;
-    -webkit-transform: translateY(-50%);
-         -o-transform: translateY(-50%);
-            transform: translateY(-50%); }
-    @media (min-width: 48rem) {
-      .call-out.variant--right .image-overlay {
-        border-top: 43rem solid transparent;
-        border-right: 52.75rem solid #000000; } }
-    @media (min-width: 62rem) {
-      .call-out.variant--right .image-overlay {
-        border-top: 52.375rem solid transparent;
-        border-right: 80.625rem solid #000000; } }
+    -webkit-clip-path: polygon(100% 20%, 20% 100%, 100% 100%);
+            clip-path: polygon(100% 20%, 20% 100%, 100% 100%); }
 
 .card-wrapper {
   height: calc(100% - 20px);
