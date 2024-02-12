@@ -42,7 +42,7 @@ filters:
     status: false
     weight: -10
     settings:
-      allowed_html: ''
+      allowed_html: '<a class="btn btn-primary btn-secondary btn-tertiary cta-link">'
       filter_html_help: true
       filter_html_nofollow: false
   slick_filter:
