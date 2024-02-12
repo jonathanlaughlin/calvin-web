@@ -27,7 +27,7 @@ content:
     type: entity_reference_entity_view
     label: hidden
     settings:
-      view_mode: multi_image_portrait_landscape_second
+      view_mode: default
       link: false
     third_party_settings: {  }
     weight: 1
@@ -36,7 +36,7 @@ content:
     type: entity_reference_entity_view
     label: hidden
     settings:
-      view_mode: multi_image_portrait_landscape_first_image
+      view_mode: default
       link: false
     third_party_settings: {  }
     weight: 2

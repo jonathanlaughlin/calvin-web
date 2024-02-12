@@ -51,30 +51,6 @@
     padding: 0 rem-calc(50);
     margin-bottom: rem-calc(60);
 
-    @include media-breakpoint-up(md) {
-      width: 50%;
-    }
-
-    @include media-breakpoint-up(lg) {
-      width: 33%;
-    }
-
-    &:nth-child(3n-1) {
-      > div {
-        @include media-breakpoint-up(lg) {
-          margin: auto;
-        }
-      }
-    }
-
-    &:nth-child(3n) {
-      > div {
-        @include media-breakpoint-up(lg) {
-          margin-left: auto;
-        }
-      }
-    }
-
     .stat-group {
       &-item {
         @include media-breakpoint-up(md) {
@@ -105,6 +81,88 @@
           line-height: rem-calc(50);
           margin-bottom: rem-calc(16);
         }
+      }
+    }
+  }
+
+  .column_1 {
+    .col {
+      > div {
+        @include media-breakpoint-up(lg) {
+          margin: auto;
+        }
+      }
+
+      .stat-group {
+        &-item {
+          @include media-breakpoint-up(md) {
+            max-width: rem-calc(437);
+          }
+        }
+      }
+    }
+  }
+
+  .column_2 {
+    .col {
+      @include media-breakpoint-up(md) {
+        width: 50%;
+      }
+
+      &:nth-child(even) {
+        > div {
+          @include media-breakpoint-up(lg) {
+            margin-left: auto;
+          }
+        }
+      }
+
+      .stat-group {
+        &-item {
+          @include media-breakpoint-up(md) {
+            max-width: rem-calc(437);
+          }
+        }
+      }
+    }
+  }
+
+  .column_3 {
+    .col {
+      @include media-breakpoint-up(md) {
+        width: 50%;
+      }
+
+      @include media-breakpoint-up(lg) {
+        width: 33%;
+      }
+
+      &:nth-child(3n-1) {
+        > div {
+          @include media-breakpoint-up(lg) {
+            margin: auto;
+          }
+        }
+      }
+
+      &:nth-child(3n) {
+        > div {
+          @include media-breakpoint-up(lg) {
+            margin-left: auto;
+          }
+        }
+      }
+    }
+  }
+
+  .column_4 {
+    .col {
+      @include media-breakpoint-up(md) {
+        width: 50%;
+      }
+
+      @include media-breakpoint-up(lg) {
+        width: 25%;
       }
     }
   }

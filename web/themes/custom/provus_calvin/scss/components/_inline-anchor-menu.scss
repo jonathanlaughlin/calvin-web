@@ -29,11 +29,21 @@
     column-gap: rem-calc(50);
     flex: 1;
     flex-wrap: wrap;
+    justify-content: space-between;
+    flex-direction: column;
+
+    @include media-breakpoint-up(md) {
+      flex-direction: row;
+    }
 
     li {
       padding-left: 0 !important;
       &::before {
         content: none !important;
+      }
+
+      &:last-child {
+        margin-right: auto;
       }
 
       &.item {

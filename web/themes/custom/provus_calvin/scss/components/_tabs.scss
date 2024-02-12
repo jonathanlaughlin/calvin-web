@@ -94,7 +94,10 @@ nav.tabs ul {
 
   .btn {
     box-shadow: none !important;
+    border-color: transparent;
+    text-transform: uppercase;
     &-secondary {
+      position: relative;
       display: inline-block;
       margin: 0 rem-calc(10) rem-calc(10);
       padding: rem-calc(15);
@@ -102,11 +105,32 @@ nav.tabs ul {
 
       @include media-breakpoint-up(lg) {
         min-width: rem-calc(190);
+        max-width: rem-calc(200);
       }
       &.active {
         background-color: $button-primary;
         border-color: $button-primary;
         color: $black;
+
+        &::after {
+          content: '\f00c';
+          font-family: "Font Awesome 5 Free";
+          font-weight: 900;
+          top: initial;
+          color: $black;
+          -webkit-text-stroke: rem-calc(1) $button-primary;
+          line-height: 1;
+          margin-left: rem-calc(10);
+        }
+
+        &:hover {
+          border-color: $button-primary-hover;
+          background-color: $button-primary-hover;
+
+          &::after {
+            -webkit-text-stroke: rem-calc(1) $button-primary-hover;
+          }
+        }
       }
     }
   }

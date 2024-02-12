@@ -29,14 +29,27 @@
         width: rem-calc(155);
       }
 
+      @include media-breakpoint-up(md) {
+        bottom: 12px;
+      }
+
+      @include media-breakpoint-up(lg) {
+        bottom: 4px;
+      }
+
+      @include media-breakpoint-up(xl) {
+        bottom: 12px;
+      }
+
       a {
         font-family: $font-heading;
         font-size: rem-calc(19);
         line-height: rem-calc(29);
         color: $black;
         text-decoration: underline;
-        display: block;
+        display: inline-block;
         position: relative;
+
 
         @include media-breakpoint-up(sm) {
           font-size: rem-calc(28);
@@ -46,19 +59,16 @@
         &:after {
           content: " ";
           background: url('../images/arrow-right.svg') no-repeat;
-          background-size: contain;
           position: absolute;
           height: rem-calc(12);
           width: rem-calc(16);
-          bottom: 0;
-          margin-bottom: rem-calc(5);
-          margin-left: rem-calc(5);
+          right: 0;
+          bottom: 8px;
 
-          @include media-breakpoint-up(xl) {
-            height: rem-calc(26);
-            width: rem-calc(19);
-            margin-bottom: rem-calc(-3);
-            margin-left: rem-calc(10);
+          @include media-breakpoint-up(md) {
+            scale: 1.5;
+            bottom: 12px;
+            right: 5px;
           }
         }
       }
@@ -69,8 +79,22 @@
     &--portrait-landscape {
       #{$multi-image}__first {
         img {
-          @media only screen and (min-width: rem-calc(576)) and (max-width: rem-calc(767)){
-            width: rem-calc(330);
+          max-width: 197px;
+
+          @media screen and (max-width: 380px) {
+            max-width: 187px;
+          }
+
+          @include media-breakpoint-up(md) {
+            max-width: 330px;
+          }
+
+          @include media-breakpoint-up(lg) {
+            max-width: 227px;
+          }
+
+          @include media-breakpoint-up(xl) {
+            max-width: 330px;
           }
         }
       }
@@ -85,8 +109,22 @@
         }
 
         img {
-          @media only screen and (min-width: rem-calc(576)) and (max-width: rem-calc(767)){
-            width: rem-calc(310);
+          max-width: 186px;
+
+          @media screen and (max-width: 380px) {
+            max-width: 176px;
+          }
+
+          @include media-breakpoint-up(md) {
+            max-width: 310px;
+          }
+
+          @include media-breakpoint-up(lg) {
+            max-width: 216px;
+          }
+
+          @include media-breakpoint-up(xl) {
+            max-width: 310px;
           }
         }
       }
@@ -95,24 +133,62 @@
     &--landscape-portrait {
       #{$multi-image}__first {
         img {
-          @media only screen and (min-width: rem-calc(576)) and (max-width: rem-calc(767)){
-            width: rem-calc(475);
+          max-width: 285px;
+
+          @media screen and (max-width: 380px) {
+            max-width: 275px;
+          }
+
+          @include media-breakpoint-up(md) {
+            max-width: 475px;
+          }
+
+          @include media-breakpoint-up(lg) {
+            max-width: 315px;
+          }
+
+          @include media-breakpoint-up(xl) {
+            max-width: 475px;
           }
         }
       }
 
       #{$multi-image}__second {
-        margin-left: rem-calc(-51);
+        margin-left: rem-calc(-75);
         margin-top: rem-calc(78);
 
         @include media-breakpoint-up(sm) {
-          margin-left: rem-calc(-104);
+          margin-left: rem-calc(-67);
           margin-top: rem-calc(130);
         }
 
+        @include media-breakpoint-up(lg) {
+          margin-left: rem-calc(-104);
+          margin-top: rem-calc(58);
+        }
+
+        @include media-breakpoint-up(xl) {
+          margin-top: rem-calc(145);
+        }
+
         img {
-          @media only screen and (min-width: rem-calc(576)) and (max-width: rem-calc(767)){
-            width: rem-calc(221);
+         
+          max-width: rem-calc(161);
+
+          @media screen and (max-width: 380px) {
+            max-width: 151px;
+          }
+
+          @include media-breakpoint-up(md) {
+            max-width: 221px;
+          }
+
+          @include media-breakpoint-up(lg) {
+            max-width: 191px;
+          }
+
+          @include media-breakpoint-up(xl) {
+            max-width: 221px;
           }
         }
       }
