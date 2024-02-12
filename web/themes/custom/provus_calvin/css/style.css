@@ -15124,11 +15124,29 @@ body.js-off-canvas-dialog-open::after {
             flex: 1;
     -webkit-flex-wrap: wrap;
         -ms-flex-wrap: wrap;
-            flex-wrap: wrap; }
+            flex-wrap: wrap;
+    -webkit-box-pack: justify;
+    -webkit-justify-content: space-between;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -webkit-flex-direction: column;
+        -ms-flex-direction: column;
+            flex-direction: column; }
+    @media (min-width: 48rem) {
+      .inline-anchor-menu__list {
+        -webkit-box-orient: horizontal;
+        -webkit-box-direction: normal;
+        -webkit-flex-direction: row;
+            -ms-flex-direction: row;
+                flex-direction: row; } }
     .inline-anchor-menu__list li {
       padding-left: 0 !important; }
       .inline-anchor-menu__list li::before {
         content: none !important; }
+      .inline-anchor-menu__list li:last-child {
+        margin-right: auto; }
       .inline-anchor-menu__list li.item a {
         font-size: 1rem;
         line-height: 1.625rem;
