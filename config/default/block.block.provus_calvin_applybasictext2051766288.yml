@@ -1,0 +1,25 @@
+uuid: d986892b-d430-4b79-acef-e52991ea4d5e
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:provus_basic_text:3acbae62-64e7-4fcb-b522-3c4ce384c2f2'
+  module:
+    - block_content
+  theme:
+    - provus_calvin
+id: provus_calvin_applybasictext2051766288
+theme: provus_calvin
+region: megamenu
+weight: 0
+provider: null
+plugin: 'block_content:3acbae62-64e7-4fcb-b522-3c4ce384c2f2'
+settings:
+  id: 'block_content:3acbae62-64e7-4fcb-b522-3c4ce384c2f2'
+  label: 'Apply (Basic Text) - 2051766288'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

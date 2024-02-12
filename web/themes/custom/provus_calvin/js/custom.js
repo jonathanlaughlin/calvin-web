@@ -132,6 +132,19 @@
         $(this).siblings('.header__info__content').toggleClass('expanded');
       });
 
+      // Block in megamenu.
+      $('.tbm-block').each(function() {
+        const submenuHeight = $(this).parents('.tbm-submenu').outerHeight();
+        const submenuOffset = $(this).parents('.tbm-submenu').offset().top;
+        const blockOffset = $(this).offset().top;
+        const offset = submenuOffset - blockOffset;
+        const line = document.createElement('div');
+
+        $(line).addClass('tbm-block__line');
+        $(line).css({'height': submenuHeight, 'top': offset});
+        $(this).prepend(line);
+      });
+
       // Mobile menu.
       setTimeout(function() {
         mobileMenu();

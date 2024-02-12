@@ -35,7 +35,7 @@ menu_config: |-
                           }
                       ],
                       "col_config": {
-                          "width": "4",
+                          "width": "3",
                           "class": "",
                           "hidewcol": "0",
                           "showblocktitle": "1"
@@ -51,7 +51,7 @@ menu_config: |-
                           }
                       ],
                       "col_config": {
-                          "width": "4",
+                          "width": "3",
                           "class": "",
                           "hidewcol": "",
                           "showblocktitle": "1"
@@ -67,7 +67,22 @@ menu_config: |-
                           }
                       ],
                       "col_config": {
-                          "width": "4",
+                          "width": "3",
+                          "class": "",
+                          "hidewcol": "",
+                          "showblocktitle": "1"
+                      }
+                  },
+                  {
+                      "col_content": [
+                          {
+                              "block_id": "provus_calvin_applybasictext2051766288",
+                              "type": "block",
+                              "tb_item_config": []
+                          }
+                      ],
+                      "col_config": {
+                          "width": "3",
                           "class": "",
                           "hidewcol": "",
                           "showblocktitle": "1"
@@ -102,7 +117,7 @@ menu_config: |-
               "class": "",
               "xicon": "",
               "caption": "",
-              "alignsub": "",
+              "alignsub": "center",
               "group": "0",
               "hidewcol": "0",
               "hidesub": "0",
