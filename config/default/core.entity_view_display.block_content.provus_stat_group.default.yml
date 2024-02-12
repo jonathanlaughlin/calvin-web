@@ -8,8 +8,10 @@ dependencies:
     - field.field.block_content.provus_stat_group.field_provus_items
     - field.field.block_content.provus_stat_group.field_provus_link
     - field.field.block_content.provus_stat_group.field_provus_title
+    - field.field.block_content.provus_stat_group.field_stat_columns
   module:
     - link
+    - options
     - text
 _core:
   default_config_hash: DPiV40P5lQ1afs77HAJQwcAVTloSBOpA0sFReJIlL0A
@@ -53,6 +55,13 @@ content:
       link_to_entity: false
     third_party_settings: {  }
     weight: 0
+    region: content
+  field_stat_columns:
+    type: list_key
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
     region: content
 hidden:
   search_api_excerpt: true

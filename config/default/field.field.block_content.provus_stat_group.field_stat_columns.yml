@@ -1,0 +1,23 @@
+uuid: 948af23a-7481-45a9-956a-4a47cc03764d
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_stat_group
+    - field.storage.block_content.field_stat_columns
+  module:
+    - options
+id: block_content.provus_stat_group.field_stat_columns
+field_name: field_stat_columns
+entity_type: block_content
+bundle: provus_stat_group
+label: 'Stat Columns'
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: column_3
+default_value_callback: ''
+settings: {  }
+field_type: list_string
