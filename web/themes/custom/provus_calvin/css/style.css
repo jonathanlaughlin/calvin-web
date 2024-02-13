@@ -14313,6 +14313,9 @@ body.js-off-canvas-dialog-open::after {
         padding-left: 2.5rem;
         padding-right: 0; } }
 
+.provus-card > a {
+  text-decoration: none; }
+
 .provus-card .card-body {
   padding: 1.25rem 1.75rem 1.875rem 1.75rem; }
   @media (min-width: 48rem) {
@@ -14320,17 +14323,20 @@ body.js-off-canvas-dialog-open::after {
       padding: 0.9375rem 2.1875rem 1.25rem 2.1875rem; } }
   .provus-card .card-body .card-title,
   .provus-card .card-body .card-title a,
-  .provus-card .card-body .card-title a span {
+  .provus-card .card-body .card-title a span,
+  .provus-card .card-body .card-title span {
     font-family: "Montserrat", sans-serif;
     font-size: 1.0625rem;
     line-height: 1.6875rem;
     font-weight: 600;
     color: #000000;
-    margin-top: 0; }
+    margin-top: 0;
+    text-decoration: underline; }
     @media (min-width: 62rem) {
       .provus-card .card-body .card-title,
       .provus-card .card-body .card-title a,
-      .provus-card .card-body .card-title a span {
+      .provus-card .card-body .card-title a span,
+      .provus-card .card-body .card-title span {
         font-size: 1.1875rem;
         line-height: 1.75rem; } }
   .provus-card .card-body .card-text p, .provus-card .card-body .card-text span {
