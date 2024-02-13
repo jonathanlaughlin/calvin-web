@@ -15115,9 +15115,7 @@ body.js-off-canvas-dialog-open::after {
     display: -webkit-flex;
     display: -ms-flexbox;
     display: flex;
-    -webkit-column-gap: 3.125rem;
-       -moz-column-gap: 3.125rem;
-            column-gap: 3.125rem;
+    grid-column-gap: 3.125rem;
     -webkit-box-flex: 1;
     -webkit-flex: 1;
         -ms-flex: 1;
@@ -15142,7 +15140,8 @@ body.js-off-canvas-dialog-open::after {
             -ms-flex-direction: row;
                 flex-direction: row; } }
     .inline-anchor-menu__list li {
-      padding-left: 0 !important; }
+      padding-left: 0 !important;
+      border: solid 1px #F6F6F6; }
       .inline-anchor-menu__list li::before {
         content: none !important; }
       .inline-anchor-menu__list li:last-child {
