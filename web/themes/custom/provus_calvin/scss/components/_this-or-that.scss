@@ -10,7 +10,7 @@
     flex-direction: row;
   }
 
-  @include media-breakpoint-up(lg) {
+  @include media-breakpoint-up(xl) {
     padding: 0;
   }
 
@@ -26,7 +26,7 @@
     }
 
     @include media-breakpoint-up(lg) {
-      max-width: rem-calc(540);
+      margin: 0 rem-calc(20) rem-calc(30);
       padding: rem-calc(71.5) rem-calc(74.5);
     }
 
