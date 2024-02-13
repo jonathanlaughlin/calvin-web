@@ -16302,7 +16302,7 @@ blockquote,
       -webkit-flex-direction: row;
           -ms-flex-direction: row;
               flex-direction: row; } }
-  @media (min-width: 62rem) {
+  @media (min-width: 75rem) {
     .this-or-that {
       padding: 0; } }
   .this-or-that__item {
@@ -16317,7 +16317,7 @@ blockquote,
         position: initial; } }
     @media (min-width: 62rem) {
       .this-or-that__item {
-        max-width: 33.75rem;
+        margin: 0 1.25rem 1.875rem;
         padding: 4.46875rem 4.65625rem; } }
     @media (min-width: 87.5rem) {
       .this-or-that__item {
