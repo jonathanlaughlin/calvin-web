@@ -1,0 +1,17 @@
+uuid: eb0ccf9c-40c4-4ad3-bafc-2fe4a9167fcc
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: large_banner_badge
+label: 'Large Banner Badge'
+effects:
+  8104801b-1441-4ab5-be2f-bcba56e456ab:
+    uuid: 8104801b-1441-4ab5-be2f-bcba56e456ab
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 135
+      height: 140
+      crop_type: focal_point
