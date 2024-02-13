@@ -23,6 +23,7 @@
     position: relative;
     overflow: hidden;
     height: rem-calc(210);
+    width: 100%;
 
     @include media-breakpoint-up(sm) {
       aspect-ratio: 16/9;

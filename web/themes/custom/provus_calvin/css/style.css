@@ -15743,11 +15743,12 @@ body.lg-on {
     -o-transition: all 0.3s;
     transition: all 0.3s; }
     .slide-show-with-items-container .slick-arrow::before {
-      color: #000000;
+      color: white;
       font-family: 'Font Awesome\ 5 Free';
       font-weight: 900;
       -webkit-text-stroke: 0.0625rem #8C2131;
-      position: relative; }
+      position: relative;
+      opacity: 1; }
     .slide-show-with-items-container .slick-arrow.slick-prev::before {
       content: '\f060'; }
     .slide-show-with-items-container .slick-arrow.slick-next::before {
@@ -16582,7 +16583,8 @@ blockquote,
   .video-component__image {
     position: relative;
     overflow: hidden;
-    height: 13.125rem; }
+    height: 13.125rem;
+    width: 100%; }
     @media (min-width: 36rem) {
       .video-component__image {
         aspect-ratio: 16/9;
