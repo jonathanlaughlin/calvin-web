@@ -510,6 +510,10 @@
 }
 
 .provus-card {
+  > a {
+    text-decoration: none;
+  }
+
   .card-body {
     padding: rem-calc(20 28 30 28);
 
@@ -519,13 +523,15 @@
 
     .card-title,
     .card-title a,
-    .card-title a span{
+    .card-title a span,
+    .card-title span {
       font-family: $font-heading-secondary;
       font-size: rem-calc(17);
       line-height: rem-calc(27);
       font-weight: 600;
       color: $black;
       margin-top: 0;
+      text-decoration: underline;
 
       @include media-breakpoint-up(lg) {
         font-size: rem-calc(19);
