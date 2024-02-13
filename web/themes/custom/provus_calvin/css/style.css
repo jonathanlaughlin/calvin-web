@@ -14232,21 +14232,10 @@ body.js-off-canvas-dialog-open::after {
     .card-testimonial .row > div {
       padding: 0; }
       .card-testimonial .row > div .testimonial-image {
-        text-align: right;
-        display: -webkit-box;
-        display: -webkit-flex;
-        display: -ms-flexbox;
-        display: flex;
-        -webkit-box-orient: horizontal;
-        -webkit-box-direction: reverse;
-        -webkit-flex-direction: row-reverse;
-            -ms-flex-direction: row-reverse;
-                flex-direction: row-reverse;
-        -webkit-align-content: flex-end;
-            -ms-flex-line-pack: end;
-                align-content: flex-end;
+        width: -webkit-fit-content;
+        width: -moz-fit-content;
+        width: fit-content;
         position: relative;
-        max-width: 19.625rem;
         margin: 0 auto;
         margin-bottom: 3.6875rem; }
         @media (min-width: 62rem) {
@@ -14259,12 +14248,9 @@ body.js-off-canvas-dialog-open::after {
           line-height: normal;
           text-shadow: 0 0.1875rem 0.5rem rgba(0, 0, 0, 0.1);
           color: white;
-          z-index: 10;
+          z-index: 15;
           top: 3.75rem;
-          left: -2.25rem; }
-          @media (min-width: 75rem) {
-            .card-testimonial .row > div .testimonial-image::before {
-              left: -1.6875rem; } }
+          left: -2.5625rem; }
         .card-testimonial .row > div .testimonial-image::after {
           visibility: hidden;
           content: close-quote; }
