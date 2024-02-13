@@ -379,6 +379,24 @@ body:not(.path-admin) {
 
       &-nav {
         flex-wrap: wrap;
+
+        > .tbm-item {
+          > .tbm-link-container {
+            > * {
+              @include media-breakpoint-up(lg) {
+                padding: 0;
+                margin: rem-calc(10) rem-calc(20);
+                border-bottom: rem-calc(2) solid transparent;
+
+                &:hover {
+                  color: $white;
+                  text-decoration: none;
+                  border-color: $button-primary;
+                }
+              }
+            }
+          }
+        }
       }
 
       &-submenu-header-previous,

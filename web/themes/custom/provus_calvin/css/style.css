@@ -17332,6 +17332,15 @@ body:not(.path-admin) .header {
       -webkit-flex-wrap: wrap;
           -ms-flex-wrap: wrap;
               flex-wrap: wrap; }
+      @media (min-width: 62rem) {
+        body:not(.path-admin) .header .tbm-nav > .tbm-item > .tbm-link-container > * {
+          padding: 0;
+          margin: 0.625rem 1.25rem;
+          border-bottom: 0.125rem solid transparent; }
+          body:not(.path-admin) .header .tbm-nav > .tbm-item > .tbm-link-container > *:hover {
+            color: white;
+            text-decoration: none;
+            border-color: #F3CD01; } }
     body:not(.path-admin) .header .tbm-submenu-header-previous, body:not(.path-admin) .header .tbm-submenu-toggle {
       width: 5.375rem;
       position: relative;
