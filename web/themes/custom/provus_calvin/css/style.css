@@ -15401,9 +15401,6 @@ a.list-group-item {
 /* Node */
 .node__content {
   margin-top: 0; }
-  @media (min-width: 48rem) {
-    .node__content > ._none > .container {
-      padding: 0 0.3125rem; } }
 
 .exclude-node-title .block-page-title-block {
   display: none; }
@@ -15452,9 +15449,6 @@ body.lg-on {
 
 .gallery-container {
   padding: 0; }
-  @media (min-width: 48rem) {
-    .gallery-container {
-      padding: 0 0.9375rem; } }
   .gallery-container__header {
     margin-bottom: 2.8125rem; }
     .gallery-container__header .card-title {
@@ -15475,8 +15469,9 @@ body.lg-on {
     -webkit-box-direction: normal;
     -webkit-flex-direction: column;
         -ms-flex-direction: column;
-            flex-direction: column;
-    gap: 2.125rem; }
+            flex-direction: column; }
+    .gallery-container__items > a {
+      text-decoration: none; }
     @media (min-width: 48rem) {
       .gallery-container__items {
         display: grid; } }
@@ -15491,15 +15486,15 @@ body.lg-on {
         padding: 0; }
         .gallery-container__items .card .card-body .card-title,
         .gallery-container__items .card .card-body .card-subtitle {
-          font-family: "Montserrat", sans-serif;
-          text-decoration: underline; }
+          font-family: "Montserrat", sans-serif; }
         .gallery-container__items .card .card-body .card-title {
           font-weight: 600;
           color: #000000;
           font-size: 1rem;
           line-height: 1.5rem;
           margin-top: 0.5rem;
-          margin-bottom: 0; }
+          margin-bottom: 0;
+          text-decoration: underline; }
         .gallery-container__items .card .card-body .card-subtitle {
           font-weight: 400;
           color: #616161;
@@ -15507,9 +15502,11 @@ body.lg-on {
           line-height: 1.5rem; }
   @media (min-width: 48rem) {
     .gallery-container .grid-3 {
-      grid-template-columns: repeat(3, 1fr); }
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem; }
     .gallery-container .grid-4 {
-      grid-template-columns: repeat(4, 1fr); } }
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.0625rem; } }
 
 .lg-close:after {
   background-color: black;
@@ -15524,6 +15521,10 @@ body.lg-on {
   background-color: black;
   -webkit-box-shadow: 0 0 0 0.1875rem black;
           box-shadow: 0 0 0 0.1875rem black; }
+
+.lg-outer .lg-thumb-item.active,
+.lg-outer .lg-thumb-item:hover {
+  border: solid 2px #a90707 !important; }
 
 .slideshow-with-items-container {
   margin-bottom: 3.75rem; }

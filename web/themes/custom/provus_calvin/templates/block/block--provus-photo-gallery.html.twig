@@ -44,7 +44,7 @@
   {% endif %}
   {{ title_suffix }}
   {% block content %}
-    <div class="gallery-container" >
+    <div class="row gallery-container" >
       <div class="gallery-container__header">
         {% if content.field_provus_header %}
           <h2 class="card-title">{{ content.field_provus_header.0 }}</h2>
@@ -58,19 +58,19 @@
       <div class="gallery-container__items {{ content.field_grid }}" id="animated-thumbnails-gallery-{{ elements.content['#block_content'].id() }}">
         {% if content.photo_gallery_items %}
           {% for item in content.photo_gallery_items %}
-            <a href="{{ file_url(item.media_uri | image_style('card')) }}">
+            <a href="{{ file_url(item.media_uri) }}">
               <div class="card">
                 <div class="card-img-top">
                   {% if item.media %}
-                    {{ item.media.0 }}
+                    <img src="{{ file_url(item.media_uri | image_style('card')) }}" alt="{{ item.title.0 }} - {{ item.subtitle.0 }}">
                   {% endif %}
                 </div>
                 <div class="card-body">
                   {% if item.title %}
-                    <h3 class="card-title">{{ item.title }}</h3>
+                    <h3 class="card-title">{{ item.title.0 }}</h3>
                   {% endif %}
                   {% if item.subtitle %}
-                    <div class="card-subtitle">{{ item.subtitle }}</div>
+                    <div class="card-subtitle">{{ item.subtitle.0 }}</div>
                   {% endif %}
                 </div>
               </div>
