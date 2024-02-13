@@ -13745,10 +13745,12 @@ body.js-off-canvas-dialog-open::after {
         min-width: 11.4375rem;
         padding: 1rem 1rem;
         text-transform: uppercase;
-        text-decoration: none; }
+        text-decoration: none;
+        margin-bottom: 0.625rem; }
         @media (min-width: 62rem) {
           .component__large-banner-content .large-banner-links a {
-            min-width: 11.875rem; } }
+            min-width: 11.875rem;
+            margin-bottom: 0; } }
         .component__large-banner-content .large-banner-links a:not(:last-child) {
           margin-right: 0.625rem; }
   .component__large-banner-badge {
