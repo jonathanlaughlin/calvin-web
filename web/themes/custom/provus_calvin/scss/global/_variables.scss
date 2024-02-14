@@ -59,7 +59,7 @@ $text-secondary: $gray;
 $text-contrast: #FFFFFF;
 $text-hint: #747474;
 $body-color: $black;
-
+$text-grey: #919191;
 // Accent.
 $accent-light: $secondary-accent;
 $accent-dark: $secondary-contrast;
@@ -99,6 +99,9 @@ $card-border-dark: #D9DBDD;
 // HR Color
 $hr-color: $text-primary;
 $footer-hr-color: #979797;
+
+// Footer.
+$footer-link: #C8C8C8;
 
 // Border Color
 $border-color: $card-border-color;
