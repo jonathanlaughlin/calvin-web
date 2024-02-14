@@ -15534,6 +15534,116 @@ body.lg-on {
 .lg-outer .lg-thumb-item:hover {
   border: solid 2px #a90707 !important; }
 
+.search-bar-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 1055;
+  display: block;
+  width: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  outline: 0;
+  background-color: #8C2131;
+  display: none; }
+  @media (min-width: 62rem) {
+    .search-bar-popup {
+      bottom: auto;
+      min-height: 28.125rem; } }
+  .search-bar-popup__header {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: end;
+    -webkit-justify-content: flex-end;
+        -ms-flex-pack: end;
+            justify-content: flex-end; }
+    .search-bar-popup__header .close {
+      background-color: transparent;
+      border: 0;
+      padding: 0;
+      margin-top: 1.25rem;
+      margin-right: 0.9375rem; }
+      .search-bar-popup__header .close svg {
+        width: 1.6875rem;
+        height: 1.6875rem;
+        color: white; }
+  .search-bar-popup__body {
+    padding-top: 4.375rem; }
+    .search-bar-popup__body .container {
+      max-width: calc(100% - 56px);
+      margin: 0 auto; }
+      @media (min-width: 62rem) {
+        .search-bar-popup__body .container {
+          max-width: 50rem; } }
+    .search-bar-popup__body .input-group {
+      position: relative; }
+      .search-bar-popup__body .input-group input {
+        font-family: "Montserrat", sans-serif;
+        width: 100%;
+        border-radius: 0%;
+        font-size: 1.0625rem;
+        color: #919191;
+        padding: 1rem;
+        padding-right: 3.125rem;
+        z-index: 10; }
+        .search-bar-popup__body .input-group input::-webkit-input-placeholder {
+          color: #919191; }
+        .search-bar-popup__body .input-group input::-moz-placeholder {
+          color: #919191; }
+        .search-bar-popup__body .input-group input::-ms-input-placeholder {
+          color: #919191; }
+        .search-bar-popup__body .input-group input::placeholder {
+          color: #919191; }
+      .search-bar-popup__body .input-group svg {
+        position: absolute;
+        z-index: 15;
+        right: 1.3125rem;
+        color: #8C2131;
+        width: 1.1875rem;
+        height: 1.3125rem;
+        top: 1.125rem; }
+    .search-bar-popup__body .popular-searches {
+      margin-top: 4.4375rem; }
+      .search-bar-popup__body .popular-searches h2, .search-bar-popup__body .popular-searches .h2 {
+        margin: 0;
+        padding: 0;
+        font-size: 1.0625rem;
+        line-height: 1.3125rem;
+        color: white;
+        margin-bottom: 0.5625rem; }
+        @media (min-width: 48rem) {
+          .search-bar-popup__body .popular-searches h2, .search-bar-popup__body .popular-searches .h2 {
+            font-size: 1.3125rem;
+            line-height: 1.9375rem; } }
+      .search-bar-popup__body .popular-searches ul {
+        margin: 0;
+        padding: 0;
+        margin-top: 0.1875rem;
+        display: grid;
+        grid-auto-flow: column;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(5, auto); }
+        @media (min-width: 48rem) {
+          .search-bar-popup__body .popular-searches ul {
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(3, auto); } }
+        .search-bar-popup__body .popular-searches ul li a {
+          font-size: 0.8125rem;
+          line-height: 2.375rem;
+          font-family: "Montserrat", sans-serif;
+          color: white;
+          text-decoration: none; }
+          @media (min-width: 48rem) {
+            .search-bar-popup__body .popular-searches ul li a {
+              text-decoration: underline;
+              font-size: 0.875rem;
+              line-height: 2.5rem; } }
+          .search-bar-popup__body .popular-searches ul li a:hover {
+            text-decoration: underline; }
+
 .slideshow-with-items-container {
   margin-bottom: 3.75rem; }
   @media (min-width: 48rem) {
