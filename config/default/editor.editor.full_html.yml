@@ -107,6 +107,12 @@ settings:
         -
           label: 'CTA Link'
           element: '<a class="cta-link">'
+        -
+          label: 'OL Styled'
+          element: '<ol class="styled">'
+        -
+          label: 'UL Styled'
+          element: '<ul class="styled">'
     linkit_extension:
       linkit_enabled: true
       linkit_profile: default
