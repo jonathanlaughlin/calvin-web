@@ -1,7 +1,7 @@
 footer.site-footer {
   background-color: $background-black-lighter;
   padding: 0;
-  color: $text-contrast;
+  color: $footer-link;
   font-size: rem-calc(14);
 
   .site-footer__top {
@@ -47,7 +47,7 @@ footer.site-footer {
             font-size: rem-calc(21);
             margin-top: 0;
             line-height: rem-calc(31);
-            color: $white;
+            color: $footer-link;
           }
           div {
             margin-bottom: rem-calc(12);
@@ -58,7 +58,7 @@ footer.site-footer {
             }
 
             svg {
-              color: $black;
+              color: $footer-link;
               margin-right: rem-calc(6);
               margin-top: rem-calc(2);
 
@@ -71,7 +71,7 @@ footer.site-footer {
               font-family: $font-body-secondary;
               font-size: rem-calc(13);
               line-height: rem-calc(21);
-              color: $white;
+              color: $footer-link;
 
               @include media-breakpoint-up(lg) {
                 font-size: rem-calc(14);
@@ -159,7 +159,7 @@ footer.site-footer {
               }
 
               a.nav-link {
-                color: $text-contrast;
+                color: $footer-link;
                 padding: 0;
                 font-size: rem-calc(13);
                 line-height: rem-calc(10);
@@ -208,7 +208,12 @@ footer.site-footer {
           justify-content: space-between;
           li {
             svg {
-              color: $white;
+              color: $footer-link;
+              font-size: 1.5rem;
+              &:hover,
+              &:focus {
+                color: $yellow;
+              }
             }
 
             .fa-arrow-right-long {
@@ -238,7 +243,7 @@ footer.site-footer {
         font-weight: 300;
         margin: 0;
         text-align: center;
-        color: $white;
+        color: $footer-link;
 
         @include media-breakpoint-up(lg) {
           text-align: left;
