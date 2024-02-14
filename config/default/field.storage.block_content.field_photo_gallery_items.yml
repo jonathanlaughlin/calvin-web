@@ -1,0 +1,19 @@
+uuid: 8105db04-e9e6-4537-959f-8b625cf7892c
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+id: block_content.field_photo_gallery_items
+field_name: field_photo_gallery_items
+entity_type: block_content
+type: entity_reference
+settings:
+  target_type: block_content
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

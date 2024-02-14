@@ -11,7 +11,7 @@ id: node.student_organization.field_facebook_link
 field_name: field_facebook_link
 entity_type: node
 bundle: student_organization
-label: 'Facebook link'
+label: 'Facebook Link'
 description: ''
 required: false
 translatable: false

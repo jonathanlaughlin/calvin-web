@@ -239,27 +239,53 @@ body:not(.path-admin) {
         border: none;
       }
 
+      &-item--has-dropdown {
+        &.open {
+          .tbm-submenu {
+            visibility: visible;
+          }
+        }
+      }
+
       &-submenu {
         box-shadow: 0 rem-calc(3) rem-calc(8) 0 rgba(0, 0, 0, 0.3);
         width: 100vw !important;
         left: calc(50% - 37px);
+        top: calc(100% + 10px);
         transform: translateX(-50%);
         padding: rem-calc(30) rem-calc(60) 0 rem-calc(60);
 
+        @media only screen and (min-width: 992px) and (max-width: 1215px){
+          left: calc(50% - 17px);
+        }
+
+        @include media-breakpoint-up(lg) {
+          display: block;
+          visibility: hidden;
+        }
+
         > .tbm-row {
+          margin-top: 0 !important;
+
           > .tbm-column {
             position: relative;
 
             &:hover {
-              @include media-breakpoint-up(xl) {
-                &:after {
-                  content: '';
-                  width: rem-calc(91);
-                  height: rem-calc(2);
-                  position: absolute;
-                  top: rem-calc(-5);
-                  left: 0;
-                  background-color: $button-primary;
+              > .tbm-column-inner {
+                > * {
+                  position: relative;
+
+                  @include media-breakpoint-up(xl) {
+                    &:after {
+                      content: '';
+                      width: rem-calc(91);
+                      height: rem-calc(2);
+                      position: absolute;
+                      top: rem-calc(-5);
+                      left: 0;
+                      background-color: $button-primary;
+                    }
+                  }
                 }
               }
             }
@@ -276,7 +302,7 @@ body:not(.path-admin) {
             > .tbm-link-container {
               height: auto;
 
-              a {
+              * {
                 @include media-breakpoint-up(lg) {
                   font-family: $font-body-secondary;
                   color: $black;
@@ -331,8 +357,10 @@ body:not(.path-admin) {
         text-decoration: none;
         padding: rem-calc(5) rem-calc(25);
         border-bottom: rem-calc(1) solid $primary-darker;
+        width: calc(100% - 86px);
 
         @include media-breakpoint-up(lg) {
+          width: 100%;
           font-weight: 700;
           font-size: rem-calc(16);
           line-height: rem-calc(25);
@@ -351,6 +379,24 @@ body:not(.path-admin) {
 
       &-nav {
         flex-wrap: wrap;
+
+        > .tbm-item {
+          > .tbm-link-container {
+            > * {
+              @include media-breakpoint-up(lg) {
+                padding: 0;
+                margin: rem-calc(10) rem-calc(20);
+                border-bottom: rem-calc(2) solid transparent;
+
+                &:hover {
+                  color: $white;
+                  text-decoration: none;
+                  border-color: $button-primary;
+                }
+              }
+            }
+          }
+        }
       }
 
       &-submenu-header-previous,
@@ -377,6 +423,99 @@ body:not(.path-admin) {
       &-submenu-header-previous {
         &::before {
           transform: translate(-50%, -50%) rotate(180deg);
+        }
+      }
+
+      &-block {
+        position: relative;
+        padding: rem-calc(20) rem-calc(15);
+        border-bottom: rem-calc(1) solid $primary-darker;
+
+        @include media-breakpoint-up(lg) {
+          padding: 0 0 0 rem-calc(30);
+          border-bottom: 0;
+        }
+
+        @include media-breakpoint-up(xl) {
+          &:after {
+            left: rem-calc(30) !important;
+          }
+        }
+
+        h2 {
+          font-family: $font-body-secondary;
+          color: $white;
+          font-weight: 500;
+          font-size: rem-calc(15);
+          line-height: rem-calc(25);
+          text-transform: initial;
+          margin-top: 0;
+          margin-bottom: rem-calc(20);
+
+          @include media-breakpoint-up(lg) {
+            color: $black;
+          }
+        }
+
+        .block {
+          padding: rem-calc(10);
+
+          @include media-breakpoint-up(lg) {
+            padding: 0;
+          }
+        }
+
+        &__line {
+          display: none;
+
+          @include media-breakpoint-up(lg) {
+            display: block;
+            position: absolute;
+            left: 0;
+            background: $gray-lightest3;
+            width: rem-calc(1);
+          }
+        }
+
+        li {
+          width: 100%;
+        }
+
+        p,
+        span,
+        a {
+          @include media-breakpoint-up(lg) {
+            font-family: $font-body-secondary;
+            color: $gray;
+            font-weight: 400;
+            font-size: rem-calc(13);
+            line-height: rem-calc(25);
+            text-transform: initial;
+            padding: 0;
+            margin-bottom: rem-calc(10);
+          }
+        }
+
+        a {
+          @include media-breakpoint-up(lg) {
+            &:hover {
+              color: $primary;
+            }
+          }
+        }
+
+        .btn {
+          padding: rem-calc(16.5) rem-calc(15);
+          min-width: rem-calc(172);
+
+          * {
+            font-family: $font-body;
+            font-weight: 400;
+            text-transform: uppercase;
+            font-size: rem-calc(15);
+            line-height: rem-calc(15);
+            color: $black;
+          }
         }
       }
 
@@ -411,6 +550,9 @@ body:not(.path-admin) {
             &-header {
               width: calc(100% - 68px);
               text-align: center;
+              font-size: rem-calc(15);
+              line-height: rem-calc(31);
+              font-weight: 400;
 
               &-container {
                 display: flex;
@@ -424,6 +566,9 @@ body:not(.path-admin) {
           }
 
           &-item {
+            width: 100%;
+            margin-right: 0 !important;
+
             &.open {
               .tbm-group.active .tbm-subnav,
               > .tbm-submenu {
@@ -455,8 +600,8 @@ body:not(.path-admin) {
                 color: $white;
                 font-weight: 500;
                 font-size: rem-calc(15);
-                line-height: rem-calc(53);
-                padding: rem-calc(5) rem-calc(25);
+                line-height: 1.5;
+                padding: rem-calc(20) rem-calc(25);
                 border-bottom: rem-calc(1) solid $primary-darker;
                 text-transform: initial;
 

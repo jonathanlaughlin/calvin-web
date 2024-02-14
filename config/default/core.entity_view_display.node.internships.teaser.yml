@@ -5,12 +5,12 @@ dependencies:
   config:
     - core.entity_view_mode.node.teaser
     - field.field.node.internships.body
-    - field.field.node.internships.field_application_deadline
+    - field.field.node.internships.field_application_deadlines
     - field.field.node.internships.field_application_details
     - field.field.node.internships.field_banner_image
     - field.field.node.internships.field_compensation
     - field.field.node.internships.field_contact
-    - field.field.node.internships.field_department
+    - field.field.node.internships.field_departments
     - field.field.node.internships.field_duration
     - field.field.node.internships.field_fax
     - field.field.node.internships.field_field
@@ -46,12 +46,12 @@ content:
     region: content
 hidden:
   addtoany: true
-  field_application_deadline: true
+  field_application_deadlines: true
   field_application_details: true
   field_banner_image: true
   field_compensation: true
   field_contact: true
-  field_department: true
+  field_departments: true
   field_duration: true
   field_fax: true
   field_field: true

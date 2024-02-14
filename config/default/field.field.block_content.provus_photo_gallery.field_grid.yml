@@ -1,0 +1,23 @@
+uuid: 0bdf3965-4b1c-469e-931d-c56090486505
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_photo_gallery
+    - field.storage.block_content.field_grid
+  module:
+    - options
+id: block_content.provus_photo_gallery.field_grid
+field_name: field_grid
+entity_type: block_content
+bundle: provus_photo_gallery
+label: Grid
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: grid-3
+default_value_callback: ''
+settings: {  }
+field_type: list_string

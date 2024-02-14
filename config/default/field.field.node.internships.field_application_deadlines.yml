@@ -1,0 +1,21 @@
+uuid: 25f8c4f2-c0f3-4994-87ec-6e08efff0e2a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_application_deadlines
+    - node.type.internships
+  module:
+    - datetime
+id: node.internships.field_application_deadlines
+field_name: field_application_deadlines
+entity_type: node
+bundle: internships
+label: 'Application deadline'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

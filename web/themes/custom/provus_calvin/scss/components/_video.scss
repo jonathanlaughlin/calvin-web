@@ -23,9 +23,11 @@
     position: relative;
     overflow: hidden;
     height: rem-calc(210);
+    width: 100%;
 
-    @include media-breakpoint-up(md) {
-      height: rem-calc(450);
+    @include media-breakpoint-up(sm) {
+      aspect-ratio: 16/9;
+      height: auto;
     }
 
     @include media-breakpoint-up(lg) {
@@ -42,6 +44,7 @@
       justify-content: center;
       align-items: center;
       padding: rem-calc(10) rem-calc(12);
+      text-transform: uppercase;
     }
 
     &-overlay {
@@ -64,8 +67,9 @@
       width: 100%;
       height: rem-calc(210);
 
-      @include media-breakpoint-up(md) {
-        height: rem-calc(450);
+      @include media-breakpoint-up(sm) {
+        aspect-ratio: 16/9;
+        height: auto;
       }
 
       @include media-breakpoint-up(lg) {

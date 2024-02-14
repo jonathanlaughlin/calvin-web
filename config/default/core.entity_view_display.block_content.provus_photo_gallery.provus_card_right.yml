@@ -1,0 +1,29 @@
+uuid: 536a6cbd-932b-4576-a567-2ab24b10d30d
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_photo_gallery
+    - core.entity_view_mode.block_content.provus_card_right
+    - field.field.block_content.provus_photo_gallery.field_grid
+    - field.field.block_content.provus_photo_gallery.field_photo_gallery_items
+    - field.field.block_content.provus_photo_gallery.field_provus_body
+    - field.field.block_content.provus_photo_gallery.field_provus_header
+id: block_content.provus_photo_gallery.provus_card_right
+targetEntityType: block_content
+bundle: provus_photo_gallery
+mode: provus_card_right
+content:
+  field_provus_header:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+hidden:
+  field_grid: true
+  field_photo_gallery_items: true
+  field_provus_body: true
+  search_api_excerpt: true

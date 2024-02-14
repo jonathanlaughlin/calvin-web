@@ -1,0 +1,27 @@
+uuid: 4b8ca497-0fd2-4680-a7ac-829662d89efc
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+    - options
+id: block_content.field_grid
+field_name: field_grid
+entity_type: block_content
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: grid-3
+      label: '3 Columns'
+    -
+      value: grid-4
+      label: '4 Columns'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

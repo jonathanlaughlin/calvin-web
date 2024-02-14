@@ -26,14 +26,25 @@
     padding: 0;
     list-style: none;
     display: flex;
-    column-gap: rem-calc(50);
+    grid-column-gap: rem-calc(50);
     flex: 1;
     flex-wrap: wrap;
+    justify-content: space-between;
+    flex-direction: column;
+
+    @include media-breakpoint-up(md) {
+      flex-direction: row;
+    }
 
     li {
       padding-left: 0 !important;
+      border: solid 1px $background-grey-v2;
       &::before {
         content: none !important;
+      }
+
+      &:last-child {
+        margin-right: auto;
       }
 
       &.item {

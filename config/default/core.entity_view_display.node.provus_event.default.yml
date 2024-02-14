@@ -9,7 +9,7 @@ dependencies:
     - field.field.node.provus_event.field_audio_url
     - field.field.node.provus_event.field_banner_image
     - field.field.node.provus_event.field_buy_tickets
-    - field.field.node.provus_event.field_department
+    - field.field.node.provus_event.field_departments
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_geolocation
     - field.field.node.provus_event.field_live_streaming
@@ -107,13 +107,13 @@ content:
     third_party_settings: {  }
     weight: 8
     region: content
-  field_department:
+  field_departments:
     type: entity_reference_label
     label: above
     settings:
       link: true
     third_party_settings: {  }
-    weight: 102
+    weight: 111
     region: content
   field_event_type:
     type: entity_reference_label

@@ -1,0 +1,29 @@
+uuid: 349c04fe-052e-43e1-a707-2b625fe90a1c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_departments
+    - node.type.department
+    - node.type.research_scholarship
+id: node.research_scholarship.field_departments
+field_name: field_departments
+entity_type: node
+bundle: research_scholarship
+label: Departments
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      department: department
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

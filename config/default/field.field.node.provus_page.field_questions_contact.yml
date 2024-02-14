@@ -1,0 +1,29 @@
+uuid: a6608c4d-41bb-440d-a664-e53abe71874d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_questions_contact
+    - node.type.provus_page
+    - node.type.provus_person
+id: node.provus_page.field_questions_contact
+field_name: field_questions_contact
+entity_type: node
+bundle: provus_page
+label: Questions/Contact
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      provus_person: provus_person
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference
