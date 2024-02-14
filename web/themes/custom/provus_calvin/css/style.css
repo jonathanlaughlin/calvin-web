@@ -16417,6 +16417,7 @@ blockquote,
       line-height: 1.5rem;
       line-height: 1.625rem; }
     .this-or-that__item__body ul li {
+      padding-left: 2rem !important;
       margin-bottom: 1.25rem; }
       .this-or-that__item__body ul li::before {
         content: '\f00c' !important;
