@@ -105,6 +105,7 @@
 
       ul {
         li {
+          padding-left: rem-calc(32) !important;
           margin-bottom: rem-calc(20);
 
           &::before {
