@@ -16192,15 +16192,15 @@ main ul:not(.nav):not(.contextual-links) {
   padding-left: 0; }
   main ul:not(.nav):not(.contextual-links) li {
     position: relative;
-    padding-left: 2rem; }
+    padding-left: 0.9375rem; }
     main ul:not(.nav):not(.contextual-links) li:before {
       content: '';
       position: absolute;
       top: 1rem;
-      left: 1rem;
+      left: 0.1875rem;
       width: 0.125rem;
       height: 0.125rem;
-      background-color: #000000; }
+      background-color: #616161; }
 
 li {
   font-family: "Montserrat", sans-serif;
@@ -16209,6 +16209,40 @@ li {
   font-weight: 400;
   color: #616161;
   line-height: 2.375rem; }
+
+.ck-content ol, ol {
+  counter-reset: my-counter 0;
+  list-style-type: none !important; }
+  .ck-content ol li::before, ol li::before {
+    font-size: 1rem;
+    line-height: 2.375rem;
+    counter-increment: my-counter;
+    content: counter(my-counter) ".";
+    margin-right: 0.625rem; }
+  .ck-content ol .ck-list-bogus-paragraph, ol .ck-list-bogus-paragraph {
+    display: inline; }
+
+.ck-content ul {
+  margin-left: 1.25rem; }
+  .ck-content ul.styled {
+    margin-left: 0; }
+
+ol, ul, ul:not(.nav):not(.contextual-links) {
+  padding-left: 0 !important; }
+  ol.styled li, ul.styled li, ul:not(.nav):not(.contextual-links).styled li {
+    list-style: none;
+    padding-left: 0; }
+    ol.styled li::before, ul.styled li::before, ul:not(.nav):not(.contextual-links).styled li::before {
+      font-family: "Font Awesome 5 Free";
+      content: '\f00c';
+      color: #F3CD01;
+      position: initial;
+      background: none;
+      font-weight: 900;
+      -webkit-text-stroke: 0.05625rem white;
+      margin-right: 1.25rem; }
+  ol.styled .ck-list-bogus-paragraph, ul.styled .ck-list-bogus-paragraph, ul:not(.nav):not(.contextual-links).styled .ck-list-bogus-paragraph {
+    display: inline; }
 
 .text-muted {
   color: #C2002F; }

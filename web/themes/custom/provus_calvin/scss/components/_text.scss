@@ -4,16 +4,16 @@ main ul:not(.nav):not(.contextual-links) {
 
   li {
     position: relative;
-    padding-left: rem-calc(32);
+    padding-left: rem-calc(15);
 
     &:before {
       content: '';
       position: absolute;
       top: rem-calc(16);
-      left: rem-calc(16);
+      left: rem-calc(3);
       width: rem-calc(2);
       height: rem-calc(2);
-      background-color: $black;
+      background-color: $gray;
     }
   }
 }
@@ -25,6 +25,53 @@ li {
   font-weight: 400;
   color: $gray;
   line-height: rem-calc(38);
+}
+
+.ck-content ol, ol {
+  counter-reset: my-counter 0;
+  list-style-type: none !important;
+  li {
+    &::before {
+      font-size: rem-calc(16);
+      line-height: rem-calc(38);
+      counter-increment: my-counter;
+      content: counter(my-counter) ".";
+      margin-right: rem-calc(10);
+    }
+  }
+  .ck-list-bogus-paragraph {
+    display: inline;
+  }
+}
+
+.ck-content ul {
+  margin-left: rem-calc(20);
+  &.styled {
+    margin-left: 0;
+  }
+}
+
+ol, ul, ul:not(.nav):not(.contextual-links) {
+  padding-left: 0 !important;
+  &.styled {
+    li {
+      list-style: none;
+      padding-left: 0;
+      &::before {
+        font-family: "Font Awesome 5 Free";
+        content: '\f00c';
+        color: $button-primary;
+        position: initial;
+        background: none;
+        font-weight: 900;
+        -webkit-text-stroke: rem-calc(0.9) $white;
+        margin-right: rem-calc(20);
+      }
+    }
+    .ck-list-bogus-paragraph {
+      display: inline;
+    }
+  }
 }
 
 // Muted colors
