@@ -1,0 +1,21 @@
+uuid: fd8c3da3-b1d3-4824-ab62-c04a907e9a8c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_department_fax
+    - node.type.department
+  module:
+    - telephone
+id: node.department.field_department_fax
+field_name: field_department_fax
+entity_type: node
+bundle: department
+label: 'Department Fax'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: telephone
