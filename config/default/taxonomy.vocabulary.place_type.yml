@@ -1,0 +1,8 @@
+uuid: d757c9b6-d738-4168-ba13-a9c168ddb5e6
+langcode: en
+status: true
+dependencies: {  }
+name: 'Place Type'
+vid: place_type
+description: ''
+weight: 0

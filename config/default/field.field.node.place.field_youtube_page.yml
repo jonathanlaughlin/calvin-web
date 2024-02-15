@@ -1,0 +1,23 @@
+uuid: 41d7cf93-4904-4e41-8a29-4c846b23adc4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_youtube_page
+    - node.type.place
+  module:
+    - link
+id: node.place.field_youtube_page
+field_name: field_youtube_page
+entity_type: node
+bundle: place
+label: 'Youtube page'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 16
+field_type: link

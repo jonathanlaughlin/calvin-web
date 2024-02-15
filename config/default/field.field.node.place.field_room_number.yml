@@ -1,0 +1,19 @@
+uuid: e750a3a9-b992-4429-854e-6dfcf44e9b3d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_room_number
+    - node.type.place
+id: node.place.field_room_number
+field_name: field_room_number
+entity_type: node
+bundle: place
+label: 'Room number'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

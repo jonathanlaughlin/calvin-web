@@ -1,0 +1,21 @@
+uuid: 188d6708-8b07-46b0-b45c-57af2a7b8569
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_contact_phone
+    - node.type.place
+  module:
+    - telephone
+id: node.place.field_contact_phone
+field_name: field_contact_phone
+entity_type: node
+bundle: place
+label: 'Contact phone'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: telephone
