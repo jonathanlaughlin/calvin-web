@@ -1,0 +1,29 @@
+uuid: 4474e35f-c8b8-4a39-944d-66c5184a1891
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_academic_division
+    - node.type.department
+    - taxonomy.vocabulary.academic_division
+id: node.department.field_academic_division
+field_name: field_academic_division
+entity_type: node
+bundle: department
+label: 'Academic Division'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      academic_division: academic_division
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

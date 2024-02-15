@@ -1,0 +1,29 @@
+uuid: 0435dd64-afee-4000-9d8c-85c3e662aa0c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_questions_contact
+    - node.type.department
+    - node.type.provus_person
+id: node.department.field_questions_contact
+field_name: field_questions_contact
+entity_type: node
+bundle: department
+label: 'Contact person'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      provus_person: provus_person
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -5,6 +5,35 @@ dependencies:
   config:
     - core.entity_view_mode.node.teaser
     - field.field.node.department.body
+    - field.field.node.department.field_about_us_introduction
+    - field.field.node.department.field_academic_division
+    - field.field.node.department.field_academic_subjects
+    - field.field.node.department.field_accreditation
+    - field.field.node.department.field_banner_image
+    - field.field.node.department.field_banner_subtitle
+    - field.field.node.department.field_banner_title
+    - field.field.node.department.field_careers_and_graduate_studi
+    - field.field.node.department.field_code
+    - field.field.node.department.field_department_email
+    - field.field.node.department.field_department_fax
+    - field.field.node.department.field_department_phone
+    - field.field.node.department.field_department_publications
+    - field.field.node.department.field_events
+    - field.field.node.department.field_facebook_page_name
+    - field.field.node.department.field_faculty_excellence
+    - field.field.node.department.field_graduate_success
+    - field.field.node.department.field_honors_description
+    - field.field.node.department.field_majors_and_programs
+    - field.field.node.department.field_overview_of_programs_offer
+    - field.field.node.department.field_people_stories
+    - field.field.node.department.field_publications
+    - field.field.node.department.field_questions_contact
+    - field.field.node.department.field_rankings_and_awards
+    - field.field.node.department.field_related_news
+    - field.field.node.department.field_research_overview
+    - field.field.node.department.field_student_success
+    - field.field.node.department.field_twitter_name
+    - field.field.node.department.field_why_study
     - node.type.department
   module:
     - text
@@ -29,4 +58,33 @@ content:
     region: content
 hidden:
   addtoany: true
+  field_about_us_introduction: true
+  field_academic_division: true
+  field_academic_subjects: true
+  field_accreditation: true
+  field_banner_image: true
+  field_banner_subtitle: true
+  field_banner_title: true
+  field_careers_and_graduate_studi: true
+  field_code: true
+  field_department_email: true
+  field_department_fax: true
+  field_department_phone: true
+  field_department_publications: true
+  field_events: true
+  field_facebook_page_name: true
+  field_faculty_excellence: true
+  field_graduate_success: true
+  field_honors_description: true
+  field_majors_and_programs: true
+  field_overview_of_programs_offer: true
+  field_people_stories: true
+  field_publications: true
+  field_questions_contact: true
+  field_rankings_and_awards: true
+  field_related_news: true
+  field_research_overview: true
+  field_student_success: true
+  field_twitter_name: true
+  field_why_study: true
   search_api_excerpt: true
