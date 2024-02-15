@@ -1,19 +1,15 @@
-uuid: 1bcdd565-3410-483e-be5e-53f71fbbc37f
+uuid: 2e62dc1b-62d0-4e0a-9d29-afbb3d9c314a
 langcode: en
 status: true
 dependencies:
   module:
     - node
-_core:
-  default_config_hash: 1NLIJIOb_B7VSYgp5x_7pfq-jOKV-UPS8wtTXYcm-qw
-id: node.field_provus_fname
-field_name: field_provus_fname
+id: node.field_academic_interests
+field_name: field_academic_interests
 entity_type: node
-type: string
+type: string_long
 settings:
-  max_length: 255
   case_sensitive: false
-  is_ascii: false
 module: core
 locked: false
 cardinality: 1

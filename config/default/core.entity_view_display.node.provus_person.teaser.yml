@@ -5,14 +5,31 @@ dependencies:
   config:
     - core.entity_view_mode.node.teaser
     - field.field.node.provus_person.body
+    - field.field.node.provus_person.field_academic_department
+    - field.field.node.provus_person.field_academic_interests
+    - field.field.node.provus_person.field_awards
+    - field.field.node.provus_person.field_biography
+    - field.field.node.provus_person.field_campus_address
+    - field.field.node.provus_person.field_degrees
+    - field.field.node.provus_person.field_education
+    - field.field.node.provus_person.field_facebook_link
+    - field.field.node.provus_person.field_instagram_link
+    - field.field.node.provus_person.field_job_function
     - field.field.node.provus_person.field_metatag
+    - field.field.node.provus_person.field_name
+    - field.field.node.provus_person.field_pedagogy
+    - field.field.node.provus_person.field_performances_or_exhibition
+    - field.field.node.provus_person.field_personal_website
+    - field.field.node.provus_person.field_professional_associations
+    - field.field.node.provus_person.field_professional_experience
+    - field.field.node.provus_person.field_professional_services
     - field.field.node.provus_person.field_provus_email
-    - field.field.node.provus_person.field_provus_fname
-    - field.field.node.provus_person.field_provus_lname
     - field.field.node.provus_person.field_provus_media_image
-    - field.field.node.provus_person.field_provus_tax_cat_person
     - field.field.node.provus_person.field_provus_telephone
-    - field.field.node.provus_person.field_provus_titles
+    - field.field.node.provus_person.field_publications
+    - field.field.node.provus_person.field_research_and_scholarship
+    - field.field.node.provus_person.field_twitter_link
+    - field.field.node.provus_person.field_type_of_profile
     - node.type.provus_person
   module:
     - text
@@ -32,6 +49,11 @@ content:
     third_party_settings: {  }
     weight: 101
     region: content
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
   links:
     settings: {  }
     third_party_settings: {  }
@@ -39,12 +61,29 @@ content:
     region: content
 hidden:
   addtoany: true
+  field_academic_department: true
+  field_academic_interests: true
+  field_awards: true
+  field_biography: true
+  field_campus_address: true
+  field_degrees: true
+  field_education: true
+  field_facebook_link: true
+  field_instagram_link: true
+  field_job_function: true
   field_metatag: true
+  field_name: true
+  field_pedagogy: true
+  field_performances_or_exhibition: true
+  field_personal_website: true
+  field_professional_associations: true
+  field_professional_experience: true
+  field_professional_services: true
   field_provus_email: true
-  field_provus_fname: true
-  field_provus_lname: true
   field_provus_media_image: true
-  field_provus_tax_cat_person: true
   field_provus_telephone: true
-  field_provus_titles: true
+  field_publications: true
+  field_research_and_scholarship: true
+  field_twitter_link: true
+  field_type_of_profile: true
   search_api_excerpt: true

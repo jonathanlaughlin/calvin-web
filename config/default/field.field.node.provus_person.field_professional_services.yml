@@ -1,0 +1,19 @@
+uuid: 59e20f01-e42b-4de4-ba40-98d56cf94799
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_professional_services
+    - node.type.provus_person
+id: node.provus_person.field_professional_services
+field_name: field_professional_services
+entity_type: node
+bundle: provus_person
+label: 'Professional services'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

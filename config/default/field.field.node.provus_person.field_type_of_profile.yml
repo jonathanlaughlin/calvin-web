@@ -1,0 +1,29 @@
+uuid: 7b1c8085-d548-4637-b108-89ff5a6f59fb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_type_of_profile
+    - node.type.provus_person
+    - taxonomy.vocabulary.profile_type
+id: node.provus_person.field_type_of_profile
+field_name: field_type_of_profile
+entity_type: node
+bundle: provus_person
+label: 'Type of Profile'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      profile_type: profile_type
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

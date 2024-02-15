@@ -1,17 +1,15 @@
-uuid: f637bc44-5792-49bb-994c-16e1c55b2bf9
+uuid: ca39a616-33e0-44de-b0b7-bcae8f3e4b97
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_provus_titles
+    - field.storage.node.field_education
     - node.type.provus_person
-_core:
-  default_config_hash: dLN8DkkxH6Uj6kjAL5IlS7R7BHqI1qay5_db_bROHk4
-id: node.provus_person.field_provus_titles
-field_name: field_provus_titles
+id: node.provus_person.field_education
+field_name: field_education
 entity_type: node
 bundle: provus_person
-label: Titles
+label: Education
 description: ''
 required: false
 translatable: false

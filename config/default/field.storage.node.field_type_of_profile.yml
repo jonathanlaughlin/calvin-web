@@ -1,14 +1,12 @@
-uuid: 16b8671e-06fd-4736-b487-cb23b20c2877
+uuid: 41867078-a2f6-4d2e-ac6a-7dcd5c5df562
 langcode: en
 status: true
 dependencies:
   module:
     - node
     - taxonomy
-_core:
-  default_config_hash: 4XT5I4w-poQNvxMa7uYPiotBk_MGGmQtpMFxtHPnsDM
-id: node.field_provus_tax_cat_person
-field_name: field_provus_tax_cat_person
+id: node.field_type_of_profile
+field_name: field_type_of_profile
 entity_type: node
 type: entity_reference
 settings:
