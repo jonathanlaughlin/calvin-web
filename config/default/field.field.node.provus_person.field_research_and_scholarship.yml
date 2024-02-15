@@ -1,0 +1,19 @@
+uuid: a79c68d9-7418-4414-beb9-b8cd4d837dae
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_research_and_scholarship
+    - node.type.provus_person
+id: node.provus_person.field_research_and_scholarship
+field_name: field_research_and_scholarship
+entity_type: node
+bundle: provus_person
+label: 'Research and scholarship'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long
