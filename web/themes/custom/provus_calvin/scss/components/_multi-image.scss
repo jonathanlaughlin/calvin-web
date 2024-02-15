@@ -25,16 +25,15 @@
       left: 50%;
       transform: translateX(-50%);
 
-      @include media-breakpoint-up(sm) {
-        width: rem-calc(155);
-      }
-
       @include media-breakpoint-up(md) {
-        bottom: 12px;
+        bottom: -10px;
+        left: 60%;
+        width: rem-calc(155);
       }
 
       @include media-breakpoint-up(lg) {
         bottom: 4px;
+        left: 50%;
       }
 
       @include media-breakpoint-up(xl) {
@@ -51,7 +50,7 @@
         position: relative;
 
 
-        @include media-breakpoint-up(sm) {
+        @include media-breakpoint-up(md) {
           font-size: rem-calc(28);
           line-height: rem-calc(38);
         }
@@ -86,7 +85,7 @@
           }
 
           @include media-breakpoint-up(md) {
-            max-width: 330px;
+            max-width: 187px;
           }
 
           @include media-breakpoint-up(lg) {
@@ -104,7 +103,7 @@
         margin-top: rem-calc(23);
 
         @include media-breakpoint-up(xl) {
-          margin-left: rem-calc(-29);
+          margin-left: rem-calc(-55);
           margin-top: rem-calc(43);
         }
 
@@ -116,7 +115,7 @@
           }
 
           @include media-breakpoint-up(md) {
-            max-width: 310px;
+            max-width: 176px;
           }
 
           @include media-breakpoint-up(lg) {
@@ -140,7 +139,7 @@
           }
 
           @include media-breakpoint-up(md) {
-            max-width: 475px;
+            max-width: 275px;
           }
 
           @include media-breakpoint-up(lg) {
@@ -180,7 +179,7 @@
           }
 
           @include media-breakpoint-up(md) {
-            max-width: 221px;
+            max-width: 151px;
           }
 
           @include media-breakpoint-up(lg) {
