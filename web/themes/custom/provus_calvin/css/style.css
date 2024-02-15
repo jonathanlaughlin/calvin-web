@@ -15575,6 +15575,9 @@ body.lg-on {
     .search-bar-popup__body .container {
       max-width: calc(100% - 56px);
       margin: 0 auto; }
+      @media screen and (max-width: 23.75rem) {
+        .search-bar-popup__body .container {
+          max-width: calc(100% - 30px); } }
       @media (min-width: 62rem) {
         .search-bar-popup__body .container {
           max-width: 50rem; } }
@@ -15638,9 +15641,11 @@ body.lg-on {
           text-decoration: none; }
           @media (min-width: 48rem) {
             .search-bar-popup__body .popular-searches ul li a {
-              text-decoration: underline;
               font-size: 0.875rem;
               line-height: 2.5rem; } }
+          @media (min-width: 62rem) {
+            .search-bar-popup__body .popular-searches ul li a {
+              text-decoration: underline; } }
           .search-bar-popup__body .popular-searches ul li a:hover {
             text-decoration: underline; }
 

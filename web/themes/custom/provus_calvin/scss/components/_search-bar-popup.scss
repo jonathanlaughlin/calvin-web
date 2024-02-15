@@ -42,6 +42,10 @@
       max-width: calc(100% - 56px);
       margin: 0 auto;
 
+      @media screen and (max-width: 380px) {
+        max-width: calc(100% - 30px);
+      }
+
       @include media-breakpoint-up(lg) {
         max-width: rem-calc(800);
       }
@@ -113,9 +117,12 @@
             text-decoration: none;
 
             @include media-breakpoint-up(md) {
-              text-decoration: underline;
               font-size: rem-calc(14);
               line-height: rem-calc(40);
+            }
+
+            @include media-breakpoint-up(lg) {
+              text-decoration: underline;
             }
 
             &:hover {
