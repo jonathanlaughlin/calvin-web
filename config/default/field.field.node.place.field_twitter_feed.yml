@@ -1,0 +1,19 @@
+uuid: bfdd4059-4d54-477a-a822-356ce234107e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_twitter_feed
+    - node.type.place
+id: node.place.field_twitter_feed
+field_name: field_twitter_feed
+entity_type: node
+bundle: place
+label: 'Twitter feed'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

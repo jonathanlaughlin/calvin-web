@@ -1,0 +1,21 @@
+uuid: 5125d11a-55bc-433c-8c8d-bf867823cdcf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_contact_fax
+    - node.type.place
+  module:
+    - telephone
+id: node.place.field_contact_fax
+field_name: field_contact_fax
+entity_type: node
+bundle: place
+label: 'Contact fax'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: telephone
