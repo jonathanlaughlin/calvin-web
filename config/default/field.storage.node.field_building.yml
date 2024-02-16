@@ -1,15 +1,17 @@
-uuid: e3bb9d6a-8689-4f57-8d60-3b8a5c4e0d94
+uuid: 5db055d0-f385-45f2-8768-d4949dfaf69b
 langcode: en
 status: true
 dependencies:
   module:
     - node
-id: node.field_campus_address
-field_name: field_campus_address
+id: node.field_building
+field_name: field_building
 entity_type: node
-type: string_long
+type: string
 settings:
+  max_length: 255
   case_sensitive: false
+  is_ascii: false
 module: core
 locked: false
 cardinality: 1

@@ -1,0 +1,20 @@
+uuid: 3d355e6e-f29f-429b-9737-77d536b101fa
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+    - node
+id: node.field_person_publications
+field_name: field_person_publications
+entity_type: node
+type: entity_reference
+settings:
+  target_type: media
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false
