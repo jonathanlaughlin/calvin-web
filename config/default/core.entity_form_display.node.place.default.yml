@@ -38,6 +38,7 @@ dependencies:
     - node.type.place
   module:
     - address
+    - conditional_fields
     - content_moderation
     - geolocation_address
     - geolocation_google_maps
@@ -91,7 +92,8 @@ content:
       match_limit: 10
       size: 60
       placeholder: ''
-    third_party_settings: {  }
+    third_party_settings:
+      conditional_fields: {  }
   field_banner_image:
     type: media_library_widget
     weight: 11
@@ -136,7 +138,8 @@ content:
     settings:
       rows: 5
       placeholder: ''
-    third_party_settings: {  }
+    third_party_settings:
+      conditional_fields: {  }
   field_geolocation:
     type: geolocation_googlegeocoder
     weight: 7
@@ -486,7 +489,8 @@ content:
     settings:
       rows: 5
       placeholder: ''
-    third_party_settings: {  }
+    third_party_settings:
+      conditional_fields: {  }
   field_linkedin_feed:
     type: link_default
     weight: 27
@@ -494,7 +498,8 @@ content:
     settings:
       placeholder_url: ''
       placeholder_title: ''
-    third_party_settings: {  }
+    third_party_settings:
+      conditional_fields: {  }
   field_location_description:
     type: string_textarea
     weight: 22
@@ -502,14 +507,16 @@ content:
     settings:
       rows: 5
       placeholder: ''
-    third_party_settings: {  }
+    third_party_settings:
+      conditional_fields: {  }
   field_logo:
     type: media_library_widget
     weight: 21
     region: content
     settings:
       media_types: {  }
-    third_party_settings: {  }
+    third_party_settings:
+      conditional_fields: {  }
   field_nickname:
     type: string_textfield
     weight: 20
@@ -517,7 +524,8 @@ content:
     settings:
       size: 60
       placeholder: ''
-    third_party_settings: {  }
+    third_party_settings:
+      conditional_fields: {  }
   field_office_hours:
     type: string_textarea
     weight: 17
@@ -543,16 +551,13 @@ content:
       match_limit: 10
       size: 60
       placeholder: ''
-    third_party_settings: {  }
+    third_party_settings:
+      conditional_fields: {  }
   field_primary_function:
-    type: entity_reference_autocomplete
+    type: options_select
     weight: 4
     region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+    settings: {  }
     third_party_settings: {  }
   field_room_number:
     type: string_textfield
@@ -577,7 +582,8 @@ content:
     settings:
       placeholder_url: ''
       placeholder_title: ''
-    third_party_settings: {  }
+    third_party_settings:
+      conditional_fields: {  }
   field_staff:
     type: entity_reference_autocomplete
     weight: 23
@@ -587,7 +593,8 @@ content:
       match_limit: 10
       size: 60
       placeholder: ''
-    third_party_settings: {  }
+    third_party_settings:
+      conditional_fields: {  }
   field_streaming_video:
     type: link_default
     weight: 12
@@ -622,7 +629,8 @@ content:
     settings:
       rows: 5
       placeholder: ''
-    third_party_settings: {  }
+    third_party_settings:
+      conditional_fields: {  }
   field_twitter_feed:
     type: string_textarea
     weight: 25
@@ -630,16 +638,13 @@ content:
     settings:
       rows: 5
       placeholder: ''
-    third_party_settings: {  }
+    third_party_settings:
+      conditional_fields: {  }
   field_type:
-    type: entity_reference_autocomplete
+    type: options_select
     weight: 3
     region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+    settings: {  }
     third_party_settings: {  }
   field_vimeo_page:
     type: link_default
@@ -648,7 +653,8 @@ content:
     settings:
       placeholder_url: ''
       placeholder_title: ''
-    third_party_settings: {  }
+    third_party_settings:
+      conditional_fields: {  }
   field_virtual_tour_panorama:
     type: link_default
     weight: 13
@@ -664,7 +670,8 @@ content:
     settings:
       placeholder_url: ''
       placeholder_title: ''
-    third_party_settings: {  }
+    third_party_settings:
+      conditional_fields: {  }
   moderation_state:
     type: moderation_state_default
     weight: 39
