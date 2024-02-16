@@ -42,7 +42,7 @@ settings:
   labels:
     title: Prefix
     given: 'First name'
-    middle: 'Middle name(s)'
+    middle: 'Middle name'
     family: 'Last name'
     generational: Generational
     credentials: Credentials
