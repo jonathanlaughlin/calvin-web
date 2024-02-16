@@ -1,0 +1,19 @@
+uuid: ce9898b3-8889-49e3-9a23-533e85004ab2
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_education
+field_name: field_education
+entity_type: node
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

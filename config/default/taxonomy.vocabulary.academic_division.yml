@@ -1,0 +1,8 @@
+uuid: f828cb4c-3def-46ba-8827-69f300a29224
+langcode: en
+status: true
+dependencies: {  }
+name: 'Academic Division'
+vid: academic_division
+description: ''
+weight: 0

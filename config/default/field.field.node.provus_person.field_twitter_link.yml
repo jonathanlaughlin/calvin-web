@@ -1,0 +1,23 @@
+uuid: d8775800-473f-445b-8bc3-e2bd3496f77d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_twitter_link
+    - node.type.provus_person
+  module:
+    - link
+id: node.provus_person.field_twitter_link
+field_name: field_twitter_link
+entity_type: node
+bundle: provus_person
+label: 'Twitter Link'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 17
+field_type: link

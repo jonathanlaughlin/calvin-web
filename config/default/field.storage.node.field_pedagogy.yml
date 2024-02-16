@@ -1,13 +1,11 @@
-uuid: 2d26b851-9f44-425f-aa57-ff776dceda11
+uuid: 9bb351bb-b762-4938-8848-4f6432457f98
 langcode: en
 status: true
 dependencies:
   module:
     - node
-_core:
-  default_config_hash: J59229ERfNdMJfbTCX9-QS5FYiTjAp4XpUL8iv0F0lQ
-id: node.field_provus_titles
-field_name: field_provus_titles
+id: node.field_pedagogy
+field_name: field_pedagogy
 entity_type: node
 type: string_long
 settings:

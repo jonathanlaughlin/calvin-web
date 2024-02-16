@@ -1,0 +1,23 @@
+uuid: 40644fd2-a836-4608-b1bf-481b8c8f03cd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_instagram_link
+    - node.type.provus_person
+  module:
+    - link
+id: node.provus_person.field_instagram_link
+field_name: field_instagram_link
+entity_type: node
+bundle: provus_person
+label: 'Instagram Link'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 17
+field_type: link

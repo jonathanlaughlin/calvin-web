@@ -1,0 +1,8 @@
+uuid: 53513932-1cbb-43d1-afa4-7f89f219042f
+langcode: en
+status: true
+dependencies: {  }
+name: 'Academic subjects'
+vid: academic_subjects
+description: ''
+weight: 0
