@@ -1,0 +1,8 @@
+uuid: 7f8a2c28-b940-489d-9a1e-a3c155c94094
+langcode: en
+status: true
+dependencies: {  }
+name: 'Place Primary function'
+vid: primary_function
+description: ''
+weight: 0

@@ -1,0 +1,29 @@
+uuid: 89ddbb02-6b99-4ddc-b164-59dc397d85d2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_primary_function
+    - node.type.place
+    - taxonomy.vocabulary.primary_function
+id: node.place.field_primary_function
+field_name: field_primary_function
+entity_type: node
+bundle: place
+label: 'Primary function'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      primary_function: primary_function
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

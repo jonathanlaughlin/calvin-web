@@ -1,0 +1,23 @@
+uuid: c79e6bd7-749c-4dd6-ae7c-12ff9bb4b025
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_virtual_tour_panorama
+    - node.type.place
+  module:
+    - link
+id: node.place.field_virtual_tour_panorama
+field_name: field_virtual_tour_panorama
+entity_type: node
+bundle: place
+label: 'Virtual tour panorama'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 16
+field_type: link

@@ -1,0 +1,19 @@
+uuid: 95e6c01d-17fd-4bc5-881c-9380a0447dbd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_contact_email
+    - node.type.place
+id: node.place.field_contact_email
+field_name: field_contact_email
+entity_type: node
+bundle: place
+label: 'Contact email'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: email

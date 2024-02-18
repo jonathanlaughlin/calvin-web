@@ -1,0 +1,19 @@
+uuid: 17fc4637-c947-4d34-81bf-27f22559428f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_id
+    - node.type.provus_person
+id: node.provus_person.field_id
+field_name: field_id
+entity_type: node
+bundle: provus_person
+label: ID
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

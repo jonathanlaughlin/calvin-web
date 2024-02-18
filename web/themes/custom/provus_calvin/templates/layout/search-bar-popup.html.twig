@@ -1,0 +1,36 @@
+<div class="search-bar-popup">
+  <div class="search-bar-popup__header">
+      <button type="button" class="close" id="search-bar-close" data-dismiss="modal" aria-label="Close">
+        <span class="fas fa-times"></span>
+      </button>
+  </div>
+  <div class="search-bar-popup__body">
+    <div class="container">
+      <div class="search-form">
+        <form action="/search">
+          <div class="input-group">
+            <input type="text" name="keys" class="form-control" placeholder="Search for...">
+            <span class="fas fa-search"></span>
+          </div>
+          <input type="hidden" name="sort_bef_combine" value="search_api_relevance_ASC">
+        </form>
+      </div>
+      <div class="popular-searches">
+        <h2>
+          Popular Searches
+        </h2>
+        <ul class="nav">
+          <li><a href="#">Majors & Programs</a></li>
+          <li><a href="#">Scholarships</a></li>
+          <li><a href="#">Dorms</a></li>
+          <li><a href="#">Athletics</a></li>
+          <li><a href="#">Faculty</a></li>
+          <li><a href="#">The Calvin Promise</a></li>
+          <li><a href="#">January Series</a></li>
+          <li><a href="#">Study Abroad</a></li>
+          <li><a href="#">International Admissions</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>

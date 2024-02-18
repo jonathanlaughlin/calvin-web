@@ -1,0 +1,19 @@
+uuid: 359cded4-c5c8-4e8c-84c2-ff595e17051e
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - telephone
+id: node.field_department_phone
+field_name: field_department_phone
+entity_type: node
+type: telephone
+settings: {  }
+module: telephone
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

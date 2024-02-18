@@ -1,0 +1,19 @@
+uuid: 2937514e-1e34-42d3-b7a9-3171b3684942
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_facebook_page_name
+    - node.type.department
+id: node.department.field_facebook_page_name
+field_name: field_facebook_page_name
+entity_type: node
+bundle: department
+label: 'Facebook page name'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

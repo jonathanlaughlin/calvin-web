@@ -1,0 +1,29 @@
+uuid: d0d46e64-5348-43bb-8fb5-648bcc06e243
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_department_publications
+    - node.type.department
+    - node.type.provus_news
+id: node.department.field_department_publications
+field_name: field_department_publications
+entity_type: node
+bundle: department
+label: Publications
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      provus_news: provus_news
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -1,0 +1,19 @@
+uuid: a73db38b-8144-452b-bf28-df09dd0d4779
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_building
+    - node.type.provus_person
+id: node.provus_person.field_building
+field_name: field_building
+entity_type: node
+bundle: provus_person
+label: Building
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

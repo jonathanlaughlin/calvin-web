@@ -25,16 +25,15 @@
       left: 50%;
       transform: translateX(-50%);
 
-      @include media-breakpoint-up(sm) {
-        width: rem-calc(155);
-      }
-
       @include media-breakpoint-up(md) {
-        bottom: 12px;
+        bottom: -10px;
+        left: 60%;
+        width: rem-calc(155);
       }
 
       @include media-breakpoint-up(lg) {
         bottom: 4px;
+        left: 50%;
       }
 
       @include media-breakpoint-up(xl) {
@@ -51,7 +50,7 @@
         position: relative;
 
 
-        @include media-breakpoint-up(sm) {
+        @include media-breakpoint-up(md) {
           font-size: rem-calc(28);
           line-height: rem-calc(38);
         }
@@ -79,22 +78,22 @@
     &--portrait-landscape {
       #{$multi-image}__first {
         img {
-          max-width: 197px;
+          max-width: rem-calc(197px;
 
           @media screen and (max-width: 380px) {
-            max-width: 187px;
+            max-width: rem-calc(187);
           }
 
           @include media-breakpoint-up(md) {
-            max-width: 330px;
+            max-width: rem-calc(187);
           }
 
           @include media-breakpoint-up(lg) {
-            max-width: 227px;
+            max-width: rem-calc(227);
           }
 
           @include media-breakpoint-up(xl) {
-            max-width: 330px;
+            max-width: rem-calc(330);
           }
         }
       }
@@ -104,7 +103,7 @@
         margin-top: rem-calc(23);
 
         @include media-breakpoint-up(xl) {
-          margin-left: rem-calc(-29);
+          margin-left: rem-calc(-55);
           margin-top: rem-calc(43);
         }
 
@@ -112,19 +111,19 @@
           max-width: 186px;
 
           @media screen and (max-width: 380px) {
-            max-width: 176px;
+            max-width: rem-calc(176);
           }
 
           @include media-breakpoint-up(md) {
-            max-width: 310px;
+            max-width: rem-calc(176);
           }
 
           @include media-breakpoint-up(lg) {
-            max-width: 216px;
+            max-width: rem-calc(216);
           }
 
           @include media-breakpoint-up(xl) {
-            max-width: 310px;
+            max-width: rem-calc(310);
           }
         }
       }
@@ -133,22 +132,22 @@
     &--landscape-portrait {
       #{$multi-image}__first {
         img {
-          max-width: 285px;
+          max-width: rem-calc(285);
 
           @media screen and (max-width: 380px) {
-            max-width: 275px;
+            max-width: rem-calc(275);
           }
 
           @include media-breakpoint-up(md) {
-            max-width: 475px;
+            max-width: rem-calc(275);
           }
 
           @include media-breakpoint-up(lg) {
-            max-width: 315px;
+            max-width: rem-calc(315);
           }
 
           @include media-breakpoint-up(xl) {
-            max-width: 475px;
+            max-width: rem-calc(475);
           }
         }
       }
@@ -176,19 +175,19 @@
           max-width: rem-calc(161);
 
           @media screen and (max-width: 380px) {
-            max-width: 151px;
+            max-width: rem-calc(151);
           }
 
           @include media-breakpoint-up(md) {
-            max-width: 221px;
+            max-width: rem-calc(151);
           }
 
           @include media-breakpoint-up(lg) {
-            max-width: 191px;
+            max-width: rem-calc(191);
           }
 
           @include media-breakpoint-up(xl) {
-            max-width: 221px;
+            max-width: rem-calc(221);
           }
         }
       }

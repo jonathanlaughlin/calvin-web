@@ -1,0 +1,19 @@
+uuid: 7f133f5a-62ec-4d17-9971-b5ad6d47bf5d
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_facebook_feed
+field_name: field_facebook_feed
+entity_type: node
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

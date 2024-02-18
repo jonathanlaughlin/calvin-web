@@ -1,0 +1,8 @@
+uuid: 36974715-d7cb-497c-8427-27b2d207e997
+langcode: en
+status: true
+dependencies: {  }
+name: 'Profile Type'
+vid: profile_type
+description: ''
+weight: 0

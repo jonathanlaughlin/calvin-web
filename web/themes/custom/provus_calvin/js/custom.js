@@ -106,6 +106,14 @@
         $('#searchCollapse .form-search').blur();
       });
 
+      $("#search-bar-toggle").click(function() {
+        $(".search-bar-popup").show();
+      });
+
+      $("#search-bar-close").click(function() {
+        $(".search-bar-popup").hide();
+      });
+
       // Navbar toggle.
       $('.navbar-toggler').click(function () {
         $(this).parent().toggleClass('burger-menu--expanded');

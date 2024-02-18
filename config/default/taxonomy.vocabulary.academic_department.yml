@@ -1,0 +1,8 @@
+uuid: d8483eb8-3aa3-47be-9762-924fddc4c119
+langcode: en
+status: true
+dependencies: {  }
+name: 'Academic Department'
+vid: academic_department
+description: ''
+weight: 0

@@ -1,0 +1,19 @@
+uuid: 0442f76d-e1c7-4222-8c3f-7e626deb5f28
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - text
+id: node.field_faculty_excellence
+field_name: field_faculty_excellence
+entity_type: node
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

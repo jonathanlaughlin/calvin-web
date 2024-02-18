@@ -1,0 +1,19 @@
+uuid: 80102d15-e96d-4b67-b972-2c302034989f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hours_description
+    - node.type.place
+id: node.place.field_hours_description
+field_name: field_hours_description
+entity_type: node
+bundle: place
+label: 'Hours description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

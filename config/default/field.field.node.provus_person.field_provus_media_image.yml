@@ -12,7 +12,7 @@ id: node.provus_person.field_provus_media_image
 field_name: field_provus_media_image
 entity_type: node
 bundle: provus_person
-label: Image
+label: 'Profile Image'
 description: ''
 required: false
 translatable: true

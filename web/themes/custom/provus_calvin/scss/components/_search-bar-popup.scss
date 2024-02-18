@@ -1,0 +1,136 @@
+.search-bar-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 1055;
+  display: block;
+  width: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  outline: 0;
+  background-color: $primary;
+  display: none;
+
+  @include media-breakpoint-up(lg) {
+    bottom:auto;
+    min-height: rem-calc(450);
+  }
+
+  &__header {
+    display: flex;
+    justify-content: flex-end;
+
+    .close {
+      background-color: transparent;
+      border: 0;
+      padding: 0;
+      margin-top: rem-calc(20);
+      margin-right: rem-calc(15);
+      svg {
+        width: rem-calc(27);
+        height: rem-calc(27);
+        color: $white;
+      }
+    }
+  }
+
+  &__body {
+    padding-top: rem-calc(70);
+
+    .container {
+      max-width: calc(100% - 56px);
+      margin: 0 auto;
+
+      @media screen and (max-width: 380px) {
+        max-width: calc(100% - 30px);
+      }
+
+      @include media-breakpoint-up(lg) {
+        max-width: rem-calc(800);
+      }
+    }
+
+    .input-group {
+      position: relative;
+      input {
+        font-family: $font-body-secondary;
+        width: 100%;
+        border-radius: 0%;
+        font-size: rem-calc(17);
+        color: $text-grey;
+        padding: 16px;
+        padding-right: rem-calc(50);
+        z-index : 10;
+        &::placeholder {
+          color: $text-grey;
+        }
+      }
+      svg {
+        position: absolute;
+        z-index : 15;
+        right: rem-calc(21);
+        color: $primary;
+        width: rem-calc(19);
+        height: rem-calc(21);
+        top: rem-calc(18);
+      }
+    }
+
+    .popular-searches {
+      margin-top: rem-calc(71);
+
+      h2 {
+        margin: 0;
+        padding: 0;
+        font-size: rem-calc(17);
+        line-height: rem-calc(21);
+        color: $white;
+        margin-bottom: rem-calc(9);
+
+        @include media-breakpoint-up(md) {
+          font-size: rem-calc(21);
+          line-height: rem-calc(31);
+        }
+      }
+
+      ul {
+        margin: 0;
+        padding: 0;
+        margin-top: rem-calc(3);
+        display: grid;
+        grid-auto-flow: column;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(5, auto);
+
+        @include media-breakpoint-up(md) {
+          grid-template-columns: repeat(3, 1fr);
+          grid-template-rows: repeat(3, auto);
+        }
+
+        li {
+          a {
+            font-size: rem-calc(13);
+            line-height: rem-calc(38);
+            font-family: $font-body-secondary;
+            color: $white;
+            text-decoration: none;
+
+            @include media-breakpoint-up(md) {
+              font-size: rem-calc(14);
+              line-height: rem-calc(40);
+            }
+
+            @include media-breakpoint-up(lg) {
+              text-decoration: underline;
+            }
+
+            &:hover {
+              text-decoration: underline;
+            }
+          }
+        }
+      }
+    }
+  }
+}

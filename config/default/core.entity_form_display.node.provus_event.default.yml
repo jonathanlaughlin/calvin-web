@@ -702,25 +702,7 @@ content:
       placeholder_url: ''
       placeholder_title: ''
     third_party_settings:
-      conditional_fields:
-        e9a8df6d-790e-4ab9-bfc1-1f3ecddab821:
-          entity_type: node
-          bundle: provus_event
-          dependee: field_series
-          settings:
-            state: visible
-            reset: false
-            condition: value
-            grouping: AND
-            values_set: 1
-            value: ''
-            values: {  }
-            value_form:
-              -
-                target_id: '3'
-            effect: show
-            effect_options: {  }
-            selector: ''
+      conditional_fields: {  }
   field_student_organization:
     type: entity_reference_autocomplete
     weight: 35

@@ -1,0 +1,21 @@
+uuid: 892556b4-3d12-4524-83f7-843180ef765f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_job_function
+    - node.type.provus_person
+  module:
+    - options
+id: node.provus_person.field_job_function
+field_name: field_job_function
+entity_type: node
+bundle: provus_person
+label: 'Job Function'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string
