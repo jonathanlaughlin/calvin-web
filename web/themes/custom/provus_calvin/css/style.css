@@ -14257,6 +14257,7 @@ body.js-off-canvas-dialog-open::after {
           visibility: hidden;
           content: close-quote; }
         .card-testimonial .row > div .testimonial-image .field__item {
+          position: relative;
           z-index: 11; }
         .card-testimonial .row > div .testimonial-image .stripes {
           position: absolute;
