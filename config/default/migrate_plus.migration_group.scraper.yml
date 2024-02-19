@@ -1,0 +1,12 @@
+uuid: e3c44405-c618-4e60-b456-659cad095b2f
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: VKqeSDjHF5WtCjKiknESuBekgNoKWqu0tSRYEsnzEUo
+id: scraper
+label: Scraper
+description: ''
+source_type: 'From migrate_scraper'
+module: null
+shared_configuration: null

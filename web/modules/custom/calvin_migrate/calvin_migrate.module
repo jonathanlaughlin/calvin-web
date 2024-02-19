@@ -1,0 +1,51 @@
+<?php
+
+/**
+ * @file
+ * Contains calvin_migrate.module.
+ */
+
+use Drupal\Core\Routing\RouteMatchInterface;
+use Drupal\pathauto\PathautoPatternInterface;
+
+/**
+ * Implements hook_help().
+ */
+function calvin_migrate_help($route_name, RouteMatchInterface $route_match) {
+  switch ($route_name) {
+    // Main module help for the calvin_migrate module.
+    case 'help.page.calvin_migrate':
+      $output = '';
+      $output .= '<h3>' . t('About') . '</h3>';
+      $output .= '<p>' . t('Migration for Calvin.') . '</p>';
+      return $output;
+
+    default:
+  }
+}
+
+/**
+ * Implements hook_pathauto_pattern_alter().
+ */
+function calvin_migrate_pathauto_pattern_alter(PathautoPatternInterface $pattern, array $context) {
+  $is_op_valid = in_array($context['op'], ['insert', 'update']);
+  $is_bundle_valid = in_array($context['bundle'], ['page', 'event', 'news']);
+  if ($context['module'] == 'node' && $is_op_valid && $is_bundle_valid) {
+    $node = $context['data']['node'];
+
+    try {
+      $has_subsite = $node->hasField('field_subsite') && !$node->get('field_subsite')->isEmpty();
+      $has_parent_menu = FALSE;
+      if (!$node->get('menu_link')->isEmpty()) {
+        $has_parent_menu = !empty($node->get('menu_link')->first()->get('entity')->getTarget()->getValue()->getParentId());
+      }
+
+      // Check if in subsite and has no parent menu.
+      if ($has_subsite && !$has_parent_menu) {
+        $new_pattern = '[node:field_subsite]/';
+        $new_pattern .= ($context['bundle'] == 'page') ? '[node:title]' : $pattern->getPattern();
+        $pattern->setPattern($new_pattern);
+      }
+    } catch (Exception $e) {}
+  }
+}
