@@ -11,7 +11,7 @@ id: node.policies.field_date_issues
 field_name: field_date_issues
 entity_type: node
 bundle: policies
-label: 'Date issues'
+label: 'Date issued'
 description: ''
 required: false
 translatable: false
