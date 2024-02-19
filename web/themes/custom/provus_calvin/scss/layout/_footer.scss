@@ -42,7 +42,10 @@ footer.site-footer {
 
         .info-wrapper {
           margin-left: rem-calc(15);
-
+          .phone-number,
+          .email {
+            margin-bottom: rem-calc(12);
+          }
           h3 {
             font-size: rem-calc(21);
             margin-top: 0;
@@ -50,12 +53,7 @@ footer.site-footer {
             color: $footer-link;
           }
           div {
-            margin-bottom: rem-calc(12);
             display: flex;
-
-            @include media-breakpoint-up(lg) {
-              margin-bottom: rem-calc(16);
-            }
 
             svg {
               color: $footer-link;
@@ -69,6 +67,20 @@ footer.site-footer {
 
             a {
               text-decoration: none;
+              color: $footer-link;
+              font-weight: normal;
+              font-family: $font-body-secondary;
+              &:hover,
+              &:focus {
+                color: $yellow;
+              }
+            }
+
+            .field {
+              &:not(:first-child) {
+                border-left:1px solid $gray-lighter;
+                padding-left: 10px;
+              }
             }
 
             span {
@@ -95,21 +107,6 @@ footer.site-footer {
                 @include media-breakpoint-up (md) {
                   gap: 10px;
                   flex-direction: row;
-
-                  span:not(:first-child) {
-                    border-left:1px solid $gray-lighter;
-                    padding-left: 10px;
-                  }
-                }
-
-                span {
-                  a,
-                  a:visited,
-                  a:hover,
-                  a:focus {
-                    color: $white;
-                    text-decoration: none;
-                  }
                 }
               }
             }

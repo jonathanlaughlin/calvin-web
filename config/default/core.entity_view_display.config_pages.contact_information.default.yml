@@ -8,16 +8,19 @@ dependencies:
     - field.field.config_pages.contact_information.field_header
     - field.field.config_pages.contact_information.field_location
     - field.field.config_pages.contact_information.field_map_image
+    - field.field.config_pages.contact_information.field_phone_number_1
+    - field.field.config_pages.contact_information.field_phone_number_2
     - field.field.config_pages.contact_information.field_phone_numbers
   module:
     - media
+    - telephone
 id: config_pages.contact_information.default
 targetEntityType: config_pages
 bundle: contact_information
 mode: default
 content:
   field_email:
-    type: basic_string
+    type: email_mailto
     label: hidden
     settings: {  }
     third_party_settings: {  }
@@ -49,6 +52,22 @@ content:
         attribute: lazy
     third_party_settings: {  }
     weight: 3
+    region: content
+  field_phone_number_1:
+    type: telephone_link
+    label: hidden
+    settings:
+      title: ''
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_phone_number_2:
+    type: telephone_link
+    label: hidden
+    settings:
+      title: ''
+    third_party_settings: {  }
+    weight: 7
     region: content
   field_phone_numbers:
     type: string
