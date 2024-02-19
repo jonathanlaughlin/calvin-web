@@ -9,16 +9,13 @@ dependencies:
     - field.field.node.research_scholarship.field_departments
     - field.field.node.research_scholarship.field_facebook_link
     - field.field.node.research_scholarship.field_funded_by
-    - field.field.node.research_scholarship.field_header_logo
     - field.field.node.research_scholarship.field_linkedin
     - field.field.node.research_scholarship.field_location
     - field.field.node.research_scholarship.field_profiles
     - field.field.node.research_scholarship.field_provus_media_files
-    - field.field.node.research_scholarship.field_related_video
     - field.field.node.research_scholarship.field_scholarships
     - field.field.node.research_scholarship.field_student_researchers
     - field.field.node.research_scholarship.field_twitter_link
-    - field.field.node.research_scholarship.field_website
     - field.field.node.research_scholarship.field_youtube_channel
     - node.type.research_scholarship
   module:
@@ -81,15 +78,6 @@ content:
     third_party_settings: {  }
     weight: 106
     region: content
-  field_header_logo:
-    type: entity_reference_entity_view
-    label: above
-    settings:
-      view_mode: default
-      link: false
-    third_party_settings: {  }
-    weight: 102
-    region: content
   field_linkedin:
     type: link
     label: above
@@ -127,15 +115,6 @@ content:
     third_party_settings: {  }
     weight: 3
     region: content
-  field_related_video:
-    type: entity_reference_entity_view
-    label: above
-    settings:
-      view_mode: default
-      link: false
-    third_party_settings: {  }
-    weight: 104
-    region: content
   field_scholarships:
     type: entity_reference_label
     label: above
@@ -162,18 +141,6 @@ content:
       target: ''
     third_party_settings: {  }
     weight: 104
-    region: content
-  field_website:
-    type: link
-    label: above
-    settings:
-      trim_length: 80
-      url_only: false
-      url_plain: false
-      rel: ''
-      target: ''
-    third_party_settings: {  }
-    weight: 102
     region: content
   field_youtube_channel:
     type: link
