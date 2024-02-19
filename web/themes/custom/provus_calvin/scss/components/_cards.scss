@@ -284,11 +284,17 @@
     .testimonial-name {
       color: $black !important;
     }
+    .testimonial-link a:after {
+      background-color: $black !important;
+    }
   }
 
   &.bg-color--grey {
     a {
       color: $primary !important;
+    }
+    .testimonial-link a:after {
+      background-color: $primary !important;
     }
   }
 
@@ -395,7 +401,9 @@
 
         &:after {
           content: " ";
-          background: url('../images/arrow-right.svg') no-repeat;
+          background-color: $white;
+          mask-image: url('../images/arrow-right.svg');
+          mask-repeat: no-repeat;
           background-size: contain;
           position: absolute;
           height: rem-calc(12);
@@ -403,6 +411,14 @@
           bottom: 0;
           margin-bottom: rem-calc(5);
           margin-left: rem-calc(7);
+          transition: all 0.3s ease-in-out;
+        }
+        &:hover,
+        &:focus {
+          text-transform: none;
+          &:after {
+            margin-left: rem-calc(15);
+          }
         }
       }
     }
