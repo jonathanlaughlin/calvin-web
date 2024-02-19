@@ -78,7 +78,7 @@
     &--portrait-landscape {
       #{$multi-image}__first {
         img {
-          max-width: rem-calc(197px;
+          max-width: rem-calc(197);
 
           @media screen and (max-width: 380px) {
             max-width: rem-calc(187);

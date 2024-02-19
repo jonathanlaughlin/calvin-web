@@ -12,7 +12,7 @@
         <div class="phone-number__wrapper">
           {% for key, item in content.field_phone_numbers %}
             {% if key|first != '#' %}
-              <span>{{ item }}</span>
+              <a href="tel:{{ item }}"><span>{{ item }}</span></a>
             {% endif %}
           {% endfor %}
         </div>
@@ -20,7 +20,7 @@
     {% endif %}
     {% if content.field_email|render %}
       <div class="email">
-        <i class="fa-solid fa-envelope"></i><span>{{ content.field_email.0 }}</span>
+        <i class="fa-solid fa-envelope"></i><a href="mailto:{{ content.field_email.0 }}"><span>{{ content.field_email.0 }}</span></a>
       </div>
     {% endif %}
     {% if content.field_location|render %}
