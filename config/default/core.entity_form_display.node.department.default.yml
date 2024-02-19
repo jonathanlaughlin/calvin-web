@@ -25,7 +25,6 @@ dependencies:
     - field.field.node.department.field_majors_and_programs
     - field.field.node.department.field_overview_of_programs_offer
     - field.field.node.department.field_people_stories
-    - field.field.node.department.field_publications
     - field.field.node.department.field_questions_contact
     - field.field.node.department.field_rankings_and_awards
     - field.field.node.department.field_related_news
@@ -36,7 +35,6 @@ dependencies:
     - node.type.department
   module:
     - content_moderation
-    - file
     - media_library
     - path
     - telephone
@@ -239,13 +237,6 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_publications:
-    type: file_generic
-    weight: 16
-    region: content
-    settings:
-      progress_indicator: throbber
-    third_party_settings: {  }
   field_questions_contact:
     type: entity_reference_autocomplete
     weight: 27
@@ -361,5 +352,10 @@ content:
       match_limit: 10
       size: 60
       placeholder: ''
+    third_party_settings: {  }
+  url_redirects:
+    weight: 50
+    region: content
+    settings: {  }
     third_party_settings: {  }
 hidden: {  }

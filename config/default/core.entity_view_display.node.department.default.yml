@@ -25,7 +25,6 @@ dependencies:
     - field.field.node.department.field_majors_and_programs
     - field.field.node.department.field_overview_of_programs_offer
     - field.field.node.department.field_people_stories
-    - field.field.node.department.field_publications
     - field.field.node.department.field_questions_contact
     - field.field.node.department.field_rankings_and_awards
     - field.field.node.department.field_related_news
@@ -35,7 +34,6 @@ dependencies:
     - field.field.node.department.field_why_study
     - node.type.department
   module:
-    - file
     - text
     - user
 id: node.department.default
@@ -208,14 +206,6 @@ content:
       link: true
     third_party_settings: {  }
     weight: 125
-    region: content
-  field_publications:
-    type: file_default
-    label: above
-    settings:
-      use_description_as_link_text: true
-    third_party_settings: {  }
-    weight: 123
     region: content
   field_questions_contact:
     type: entity_reference_label
