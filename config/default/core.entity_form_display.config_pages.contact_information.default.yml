@@ -8,9 +8,12 @@ dependencies:
     - field.field.config_pages.contact_information.field_header
     - field.field.config_pages.contact_information.field_location
     - field.field.config_pages.contact_information.field_map_image
+    - field.field.config_pages.contact_information.field_phone_number_1
+    - field.field.config_pages.contact_information.field_phone_number_2
     - field.field.config_pages.contact_information.field_phone_numbers
   module:
     - media_library
+    - telephone
 id: config_pages.contact_information.default
 targetEntityType: config_pages
 bundle: contact_information
@@ -46,6 +49,20 @@ content:
     region: content
     settings:
       media_types: {  }
+    third_party_settings: {  }
+  field_phone_number_1:
+    type: telephone_default
+    weight: 5
+    region: content
+    settings:
+      placeholder: ''
+    third_party_settings: {  }
+  field_phone_number_2:
+    type: telephone_default
+    weight: 6
+    region: content
+    settings:
+      placeholder: ''
     third_party_settings: {  }
   field_phone_numbers:
     type: string_textfield
