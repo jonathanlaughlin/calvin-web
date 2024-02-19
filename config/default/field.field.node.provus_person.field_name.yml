@@ -21,7 +21,7 @@ settings:
   components:
     title: true
     given: true
-    middle: true
+    middle: false
     family: true
     generational: false
     credentials: false
