@@ -17012,20 +17012,19 @@ footer.site-footer {
           height: max-content; }
         footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper {
           margin-left: 0.9375rem; }
+          footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper .phone-number,
+          footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper .email {
+            margin-bottom: 0.75rem; }
           footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper h3, footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper .h3 {
             font-size: 1.3125rem;
             margin-top: 0;
             line-height: 1.9375rem;
             color: #C8C8C8; }
           footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper div {
-            margin-bottom: 0.75rem;
             display: -webkit-box;
             display: -webkit-flex;
             display: -ms-flexbox;
             display: flex; }
-            @media (min-width: 62rem) {
-              footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper div {
-                margin-bottom: 1rem; } }
             footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper div svg {
               color: #C8C8C8;
               margin-right: 0.375rem;
@@ -17034,7 +17033,15 @@ footer.site-footer {
                 footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper div svg {
                   margin-right: 0.8125rem; } }
             footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper div a {
-              text-decoration: none; }
+              text-decoration: none;
+              color: #C8C8C8;
+              font-weight: normal;
+              font-family: "Montserrat", sans-serif; }
+              footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper div a:hover, footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper div a:focus {
+                color: #F3CD00; }
+            footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper div .field:not(:first-child) {
+              border-left: 1px solid #7C7C7C;
+              padding-left: 0.625rem; }
             footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper div span {
               font-family: "Montserrat", sans-serif;
               font-size: 0.8125rem;
@@ -17063,16 +17070,7 @@ footer.site-footer {
                   -webkit-box-direction: normal;
                   -webkit-flex-direction: row;
                       -ms-flex-direction: row;
-                          flex-direction: row; }
-                  footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper div.phone-number__wrapper span:not(:first-child) {
-                    border-left: 1px solid #7C7C7C;
-                    padding-left: 0.625rem; } }
-              footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper div.phone-number__wrapper span a,
-              footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper div.phone-number__wrapper span a:visited,
-              footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper div.phone-number__wrapper span a:hover,
-              footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper div.phone-number__wrapper span a:focus {
-                color: white;
-                text-decoration: none; }
+                          flex-direction: row; } }
     footer.site-footer .site-footer__top-menu {
       -webkit-box-flex: 1;
       -webkit-flex: 1 0 50%;
