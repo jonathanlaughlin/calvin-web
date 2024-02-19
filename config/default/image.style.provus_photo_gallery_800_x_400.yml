@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: uCKC1J-kqx7pEjAI5omf7XJW5DkRyag7DDl1q1o6Vk8
 name: provus_photo_gallery_800_x_400
-label: 'Photo Gallery - 800 x 400'
+label: 'Photo Gallery - 600 × 500'
 effects:
   3a7834b5-0324-4a52-ac8b-df4ac4161d6b:
     uuid: 3a7834b5-0324-4a52-ac8b-df4ac4161d6b

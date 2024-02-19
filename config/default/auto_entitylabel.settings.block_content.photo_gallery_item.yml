@@ -1,0 +1,9 @@
+status: 1
+pattern: 'Photogallery Item - [block_content:field_provus_title]'
+escape: false
+preserve_titles: false
+save: true
+chunk: 50
+dependencies:
+  config:
+    - block_content.type.photo_gallery_item
