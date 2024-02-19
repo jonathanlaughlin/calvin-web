@@ -14133,8 +14133,12 @@ body.js-off-canvas-dialog-open::after {
   .card-testimonial.bg-color--grey .testimonial-role,
   .card-testimonial.bg-color--grey .testimonial-name {
     color: #000000 !important; }
+  .card-testimonial.bg-color--yellow .testimonial-link a:after, .card-testimonial.bg-color--grey .testimonial-link a:after {
+    background-color: #000000 !important; }
   .card-testimonial.bg-color--grey a {
     color: #8C2131 !important; }
+  .card-testimonial.bg-color--grey .testimonial-link a:after {
+    background-color: #8C2131 !important; }
   .card-testimonial .row {
     margin: 4.875rem  0 3.5rem 0;
     padding: 0 3.125rem; }
@@ -14222,7 +14226,11 @@ body.js-off-canvas-dialog-open::after {
       position: relative; }
       .card-testimonial .row .testimonial-link a:after {
         content: " ";
-        background: url("../images/arrow-right.svg") no-repeat;
+        background-color: white;
+        -webkit-mask-image: url("../images/arrow-right.svg");
+                mask-image: url("../images/arrow-right.svg");
+        -webkit-mask-repeat: no-repeat;
+                mask-repeat: no-repeat;
         -webkit-background-size: contain;
                 background-size: contain;
         position: absolute;
@@ -14230,7 +14238,14 @@ body.js-off-canvas-dialog-open::after {
         width: 1rem;
         bottom: 0;
         margin-bottom: 0.3125rem;
-        margin-left: 0.4375rem; }
+        margin-left: 0.4375rem;
+        -webkit-transition: all 0.3s ease-in-out;
+        -o-transition: all 0.3s ease-in-out;
+        transition: all 0.3s ease-in-out; }
+      .card-testimonial .row .testimonial-link a:hover, .card-testimonial .row .testimonial-link a:focus {
+        text-transform: none; }
+        .card-testimonial .row .testimonial-link a:hover:after, .card-testimonial .row .testimonial-link a:focus:after {
+          margin-left: 0.9375rem; }
     .card-testimonial .row > div {
       padding: 0; }
       .card-testimonial .row > div .testimonial-image {
