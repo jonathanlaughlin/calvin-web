@@ -14257,6 +14257,7 @@ body.js-off-canvas-dialog-open::after {
           visibility: hidden;
           content: close-quote; }
         .card-testimonial .row > div .testimonial-image .field__item {
+          position: relative;
           z-index: 11; }
         .card-testimonial .row > div .testimonial-image .stripes {
           position: absolute;
@@ -15329,19 +15330,19 @@ a.list-group-item {
               bottom: 12px;
               right: 5px; } }
   .multi-image.variant--portrait-landscape .multi-image__first img {
-    max-width: 197px; }
+    max-width: 12.3125rem; }
     @media screen and (max-width: 23.75rem) {
       .multi-image.variant--portrait-landscape .multi-image__first img {
-        max-width: 187px; } }
+        max-width: 11.6875rem; } }
     @media (min-width: 48rem) {
       .multi-image.variant--portrait-landscape .multi-image__first img {
-        max-width: 187px; } }
+        max-width: 11.6875rem; } }
     @media (min-width: 62rem) {
       .multi-image.variant--portrait-landscape .multi-image__first img {
-        max-width: 227px; } }
+        max-width: 14.1875rem; } }
     @media (min-width: 75rem) {
       .multi-image.variant--portrait-landscape .multi-image__first img {
-        max-width: 330px; } }
+        max-width: 20.625rem; } }
   .multi-image.variant--portrait-landscape .multi-image__second {
     margin-left: -1rem;
     margin-top: 1.4375rem; }
@@ -15353,30 +15354,30 @@ a.list-group-item {
       max-width: 186px; }
       @media screen and (max-width: 23.75rem) {
         .multi-image.variant--portrait-landscape .multi-image__second img {
-          max-width: 176px; } }
+          max-width: 11rem; } }
       @media (min-width: 48rem) {
         .multi-image.variant--portrait-landscape .multi-image__second img {
-          max-width: 176px; } }
+          max-width: 11rem; } }
       @media (min-width: 62rem) {
         .multi-image.variant--portrait-landscape .multi-image__second img {
-          max-width: 216px; } }
+          max-width: 13.5rem; } }
       @media (min-width: 75rem) {
         .multi-image.variant--portrait-landscape .multi-image__second img {
-          max-width: 310px; } }
+          max-width: 19.375rem; } }
   .multi-image.variant--landscape-portrait .multi-image__first img {
-    max-width: 285px; }
+    max-width: 17.8125rem; }
     @media screen and (max-width: 23.75rem) {
       .multi-image.variant--landscape-portrait .multi-image__first img {
-        max-width: 275px; } }
+        max-width: 17.1875rem; } }
     @media (min-width: 48rem) {
       .multi-image.variant--landscape-portrait .multi-image__first img {
-        max-width: 275px; } }
+        max-width: 17.1875rem; } }
     @media (min-width: 62rem) {
       .multi-image.variant--landscape-portrait .multi-image__first img {
-        max-width: 315px; } }
+        max-width: 19.6875rem; } }
     @media (min-width: 75rem) {
       .multi-image.variant--landscape-portrait .multi-image__first img {
-        max-width: 475px; } }
+        max-width: 29.6875rem; } }
   .multi-image.variant--landscape-portrait .multi-image__second {
     margin-left: -4.6875rem;
     margin-top: 4.875rem; }
@@ -15395,16 +15396,16 @@ a.list-group-item {
       max-width: 10.0625rem; }
       @media screen and (max-width: 23.75rem) {
         .multi-image.variant--landscape-portrait .multi-image__second img {
-          max-width: 151px; } }
+          max-width: 9.4375rem; } }
       @media (min-width: 48rem) {
         .multi-image.variant--landscape-portrait .multi-image__second img {
-          max-width: 151px; } }
+          max-width: 9.4375rem; } }
       @media (min-width: 62rem) {
         .multi-image.variant--landscape-portrait .multi-image__second img {
-          max-width: 191px; } }
+          max-width: 11.9375rem; } }
       @media (min-width: 75rem) {
         .multi-image.variant--landscape-portrait .multi-image__second img {
-          max-width: 221px; } }
+          max-width: 13.8125rem; } }
 
 /* Node */
 .node__content {
@@ -17032,6 +17033,8 @@ footer.site-footer {
               @media (min-width: 62rem) {
                 footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper div svg {
                   margin-right: 0.8125rem; } }
+            footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper div a {
+              text-decoration: none; }
             footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper div span {
               font-family: "Montserrat", sans-serif;
               font-size: 0.8125rem;

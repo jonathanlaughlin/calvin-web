@@ -67,6 +67,10 @@ footer.site-footer {
               }
             }
 
+            a {
+              text-decoration: none;
+            }
+
             span {
               font-family: $font-body-secondary;
               font-size: rem-calc(13);
