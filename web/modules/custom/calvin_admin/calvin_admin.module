@@ -10,41 +10,45 @@
 /**
  * Implements hook_form_FORM_ID_alter().
  */
-function calvin_admin_form_node_place_form_alter(&$form, FormStateInterface &$form_state, $form_id) {
+function calvin_admin_form_node_form_alter(&$form, FormStateInterface &$form_state, $form_id) {
 
-  // Query the center and institute id.
-  $term_query = \Drupal::entityQuery('taxonomy_term')
+  if (in_array($form_id, ['node_place_form', 'node_place_edit_form'])) {
+    // Query the center and institute id.
+    $term_query = \Drupal::entityQuery('taxonomy_term')
       ->accessCheck(TRUE)
       ->condition('vid', 'place_type')
       ->condition('name', 'Center and institute');
-  $result = $term_query->execute();
-  $center_and_institute_id = null;
-  if (!empty($result)) {
-    $center_and_institute_id = reset($result);
+    $result = $term_query->execute();
+    $center_and_institute_id = null;
+    if (!empty($result)) {
+      $center_and_institute_id = reset($result);
 
-    $fields = [
-      'field_sub_name',
-      'field_nickname',
-      'field_logo',
-      'field_location_description',
-      'field_staff',
-      'field_facebook_feed',
-      'field_twitter_feed',
-      'field_instagram_feed',
-      'field_linkedin_feed',
-      'field_youtube_page',
-      'field_vimeo_page',
-      'field_short_url',
-      'field_articles',
-      'field_places',
-    ];
-
-    foreach($fields as $field) {
-      $form[$field]['#states'] = [
-        'visible' => [
-          '#edit-field-type' => ['value' => $center_and_institute_id]
-        ]
+      $fields = [
+        'field_sub_name',
+        'field_nickname',
+        'field_logo',
+        'field_location_description',
+        'field_staff',
+        'field_facebook_feed',
+        'field_twitter_feed',
+        'field_instagram_feed',
+        'field_linkedin_feed',
+        'field_youtube_page',
+        'field_vimeo_page',
+        'field_short_url',
+        'field_articles',
+        'field_places',
       ];
-    }    
+
+      foreach($fields as $field) {
+        $form[$field]['#states'] = [
+          'visible' => [
+            '#edit-field-type' => [
+              'value' => $center_and_institute_id
+            ]
+          ]
+        ];
+      }
+    }
   }
 }
