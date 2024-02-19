@@ -58,7 +58,7 @@
       <div class="gallery-container__items {{ content.field_grid }}" id="animated-thumbnails-gallery-{{ elements.content['#block_content'].id() }}">
         {% if content.photo_gallery_items %}
           {% for item in content.photo_gallery_items %}
-            <a href="{{ file_url(item.media_uri | image_style('provus_photo_gallery_800_x_400')) }}">
+            <a href="{{ file_url(item.media_uri | image_style('photo_gallery_popup')) }}">
               <div class="card">
                 <div class="card-img-top">
                   {% if item.media %}

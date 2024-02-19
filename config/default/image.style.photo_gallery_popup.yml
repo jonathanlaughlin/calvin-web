@@ -1,0 +1,15 @@
+uuid: 7255a94d-6d4f-4ed1-ada1-e8f7f0bbbe03
+langcode: en
+status: true
+dependencies: {  }
+name: photo_gallery_popup
+label: 'Photo Gallery - Popup'
+effects:
+  ae36adc2-757d-4377-b3f3-01566d9c475d:
+    uuid: ae36adc2-757d-4377-b3f3-01566d9c475d
+    id: image_scale
+    weight: 1
+    data:
+      width: 1000
+      height: 1000
+      upscale: false
