@@ -27,14 +27,12 @@ dependencies:
     - field.field.node.place.field_primary_function
     - field.field.node.place.field_room_number
     - field.field.node.place.field_short_name
-    - field.field.node.place.field_short_url
     - field.field.node.place.field_staff
     - field.field.node.place.field_streaming_video
     - field.field.node.place.field_sub_name
     - field.field.node.place.field_twitter_feed
     - field.field.node.place.field_type
     - field.field.node.place.field_vimeo_page
-    - field.field.node.place.field_virtual_tour_panorama
     - field.field.node.place.field_youtube_page
     - node.type.place
   module:
@@ -82,13 +80,11 @@ hidden:
   field_primary_function: true
   field_room_number: true
   field_short_name: true
-  field_short_url: true
   field_staff: true
   field_streaming_video: true
   field_sub_name: true
   field_twitter_feed: true
   field_type: true
   field_vimeo_page: true
-  field_virtual_tour_panorama: true
   field_youtube_page: true
   search_api_excerpt: true

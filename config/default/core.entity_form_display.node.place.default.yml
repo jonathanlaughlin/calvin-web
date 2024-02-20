@@ -26,14 +26,12 @@ dependencies:
     - field.field.node.place.field_primary_function
     - field.field.node.place.field_room_number
     - field.field.node.place.field_short_name
-    - field.field.node.place.field_short_url
     - field.field.node.place.field_staff
     - field.field.node.place.field_streaming_video
     - field.field.node.place.field_sub_name
     - field.field.node.place.field_twitter_feed
     - field.field.node.place.field_type
     - field.field.node.place.field_vimeo_page
-    - field.field.node.place.field_virtual_tour_panorama
     - field.field.node.place.field_youtube_page
     - node.type.place
   module:
@@ -575,15 +573,6 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_short_url:
-    type: link_default
-    weight: 30
-    region: content
-    settings:
-      placeholder_url: ''
-      placeholder_title: ''
-    third_party_settings:
-      conditional_fields: {  }
   field_staff:
     type: entity_reference_autocomplete
     weight: 23
@@ -655,14 +644,6 @@ content:
       placeholder_title: ''
     third_party_settings:
       conditional_fields: {  }
-  field_virtual_tour_panorama:
-    type: link_default
-    weight: 13
-    region: content
-    settings:
-      placeholder_url: ''
-      placeholder_title: ''
-    third_party_settings: {  }
   field_youtube_page:
     type: link_default
     weight: 28
@@ -727,5 +708,10 @@ content:
       match_limit: 10
       size: 60
       placeholder: ''
+    third_party_settings: {  }
+  url_redirects:
+    weight: 50
+    region: content
+    settings: {  }
     third_party_settings: {  }
 hidden: {  }
