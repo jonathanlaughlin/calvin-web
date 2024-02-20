@@ -62,7 +62,7 @@
               <div class="card">
                 <div class="card-img-top">
                   {% if item.media %}
-                    <img src="{{ file_url(item.media_uri | image_style('card')) }}" alt="{{ item.title.0 }} - {{ item.subtitle.0 }}">
+                    <img src="{{ file_url(item.media_uri | image_style('card')) }}" alt="{{ item.title.0 }} {%if item.subtitle.0  %}-{% endif %} {{ item.subtitle.0 }}">
                   {% endif %}
                 </div>
               </div>
