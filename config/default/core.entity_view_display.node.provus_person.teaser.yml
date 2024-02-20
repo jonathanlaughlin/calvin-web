@@ -28,9 +28,9 @@ dependencies:
     - field.field.node.provus_person.field_professional_services
     - field.field.node.provus_person.field_provus_email
     - field.field.node.provus_person.field_provus_media_image
-    - field.field.node.provus_person.field_provus_telephone
     - field.field.node.provus_person.field_research_and_scholarship
     - field.field.node.provus_person.field_room
+    - field.field.node.provus_person.field_telephone
     - field.field.node.provus_person.field_twitter_link
     - field.field.node.provus_person.field_type_of_profile
     - node.type.provus_person
@@ -87,9 +87,9 @@ hidden:
   field_professional_services: true
   field_provus_email: true
   field_provus_media_image: true
-  field_provus_telephone: true
   field_research_and_scholarship: true
   field_room: true
+  field_telephone: true
   field_twitter_link: true
   field_type_of_profile: true
   search_api_excerpt: true
