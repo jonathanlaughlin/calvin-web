@@ -15,10 +15,12 @@
       margin: 0;
     }
   }
+
   
-  &__second {
+  &__second,
+  &__first {
     position: relative;
-    &__link {
+    .link {
       width: rem-calc(105);
       position: absolute;
       bottom: 0;
@@ -46,13 +48,13 @@
         line-height: rem-calc(29);
         color: $black;
         text-decoration: underline;
-        display: inline-block;
         position: relative;
-
+        padding-right: 25px;
 
         @include media-breakpoint-up(md) {
           font-size: rem-calc(28);
           line-height: rem-calc(38);
+          padding-right: 35px;
         }
 
         &:after {
@@ -95,6 +97,10 @@
           @include media-breakpoint-up(xl) {
             max-width: rem-calc(330);
           }
+        }
+
+        .link {
+          display: none;
         }
       }
 
@@ -150,6 +156,11 @@
             max-width: rem-calc(475);
           }
         }
+
+        .link {
+          left: 50px;
+          transform: none;
+        }
       }
 
       #{$multi-image}__second {
@@ -163,11 +174,11 @@
 
         @include media-breakpoint-up(lg) {
           margin-left: rem-calc(-104);
-          margin-top: rem-calc(58);
+          margin-top: rem-calc(56);
         }
 
         @include media-breakpoint-up(xl) {
-          margin-top: rem-calc(145);
+          margin-top: rem-calc(163);
         }
 
         img {
@@ -189,6 +200,10 @@
           @include media-breakpoint-up(xl) {
             max-width: rem-calc(221);
           }
+        }
+
+        .link {
+          display: none;
         }
       }
     }
