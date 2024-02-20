@@ -1,0 +1,24 @@
+uuid: 1420a15d-c2f7-4830-a409-6f0ffde4d88f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_telephone
+    - node.type.provus_person
+  module:
+    - phone_number
+id: node.provus_person.field_telephone
+field_name: field_telephone
+entity_type: node
+bundle: provus_person
+label: Telephone
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_countries: {  }
+  allowed_types: {  }
+  extension_field: false
+field_type: phone_number

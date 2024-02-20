@@ -27,9 +27,9 @@ dependencies:
     - field.field.node.provus_person.field_professional_services
     - field.field.node.provus_person.field_provus_email
     - field.field.node.provus_person.field_provus_media_image
-    - field.field.node.provus_person.field_provus_telephone
     - field.field.node.provus_person.field_research_and_scholarship
     - field.field.node.provus_person.field_room
+    - field.field.node.provus_person.field_telephone
     - field.field.node.provus_person.field_twitter_link
     - field.field.node.provus_person.field_type_of_profile
     - node.type.provus_person
@@ -38,7 +38,7 @@ dependencies:
     - metatag
     - name
     - options
-    - telephone
+    - phone_number
     - text
     - user
 _core:
@@ -251,14 +251,6 @@ content:
     third_party_settings: {  }
     weight: 104
     region: content
-  field_provus_telephone:
-    type: telephone_link
-    label: hidden
-    settings:
-      title: ''
-    third_party_settings: {  }
-    weight: 107
-    region: content
   field_research_and_scholarship:
     type: basic_string
     label: above
@@ -273,6 +265,14 @@ content:
       link_to_entity: false
     third_party_settings: {  }
     weight: 132
+    region: content
+  field_telephone:
+    type: phone_number_international
+    label: above
+    settings:
+      as_link: false
+    third_party_settings: {  }
+    weight: 135
     region: content
   field_twitter_link:
     type: link
