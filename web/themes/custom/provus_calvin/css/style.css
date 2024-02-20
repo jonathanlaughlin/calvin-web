@@ -15297,9 +15297,9 @@ a.list-group-item {
                 justify-content: flex-start; } }
     .multi-image .container img {
       margin: 0; }
-  .multi-image__second {
+  .multi-image__second, .multi-image__first {
     position: relative; }
-    .multi-image__second__link {
+    .multi-image__second .link, .multi-image__first .link {
       width: 6.5625rem;
       position: absolute;
       bottom: 0;
@@ -15308,30 +15308,31 @@ a.list-group-item {
            -o-transform: translateX(-50%);
               transform: translateX(-50%); }
       @media (min-width: 48rem) {
-        .multi-image__second__link {
+        .multi-image__second .link, .multi-image__first .link {
           bottom: -10px;
           left: 60%;
           width: 9.6875rem; } }
       @media (min-width: 62rem) {
-        .multi-image__second__link {
+        .multi-image__second .link, .multi-image__first .link {
           bottom: 4px;
           left: 50%; } }
       @media (min-width: 75rem) {
-        .multi-image__second__link {
+        .multi-image__second .link, .multi-image__first .link {
           bottom: 12px; } }
-      .multi-image__second__link a {
+      .multi-image__second .link a, .multi-image__first .link a {
         font-family: "Fjalla One", sans-serif;
         font-size: 1.1875rem;
         line-height: 1.8125rem;
         color: #000000;
         text-decoration: underline;
-        display: inline-block;
-        position: relative; }
+        position: relative;
+        padding-right: 1.5625rem; }
         @media (min-width: 48rem) {
-          .multi-image__second__link a {
+          .multi-image__second .link a, .multi-image__first .link a {
             font-size: 1.75rem;
-            line-height: 2.375rem; } }
-        .multi-image__second__link a:after {
+            line-height: 2.375rem;
+            padding-right: 2.1875rem; } }
+        .multi-image__second .link a:after, .multi-image__first .link a:after {
           content: " ";
           background: url("../images/arrow-right.svg") no-repeat;
           position: absolute;
@@ -15340,7 +15341,7 @@ a.list-group-item {
           right: 0;
           bottom: 8px; }
           @media (min-width: 48rem) {
-            .multi-image__second__link a:after {
+            .multi-image__second .link a:after, .multi-image__first .link a:after {
               scale: 1.5;
               bottom: 12px;
               right: 5px; } }
@@ -15358,6 +15359,8 @@ a.list-group-item {
     @media (min-width: 75rem) {
       .multi-image.variant--portrait-landscape .multi-image__first img {
         max-width: 20.625rem; } }
+  .multi-image.variant--portrait-landscape .multi-image__first .link {
+    display: none; }
   .multi-image.variant--portrait-landscape .multi-image__second {
     margin-left: -1rem;
     margin-top: 1.4375rem; }
@@ -15393,6 +15396,11 @@ a.list-group-item {
     @media (min-width: 75rem) {
       .multi-image.variant--landscape-portrait .multi-image__first img {
         max-width: 29.6875rem; } }
+  .multi-image.variant--landscape-portrait .multi-image__first .link {
+    left: 50px;
+    -webkit-transform: none;
+         -o-transform: none;
+            transform: none; }
   .multi-image.variant--landscape-portrait .multi-image__second {
     margin-left: -4.6875rem;
     margin-top: 4.875rem; }
@@ -15403,10 +15411,10 @@ a.list-group-item {
     @media (min-width: 62rem) {
       .multi-image.variant--landscape-portrait .multi-image__second {
         margin-left: -6.5rem;
-        margin-top: 3.625rem; } }
+        margin-top: 3.5rem; } }
     @media (min-width: 75rem) {
       .multi-image.variant--landscape-portrait .multi-image__second {
-        margin-top: 9.0625rem; } }
+        margin-top: 10.1875rem; } }
     .multi-image.variant--landscape-portrait .multi-image__second img {
       max-width: 10.0625rem; }
       @media screen and (max-width: 23.75rem) {
@@ -15421,6 +15429,8 @@ a.list-group-item {
       @media (min-width: 75rem) {
         .multi-image.variant--landscape-portrait .multi-image__second img {
           max-width: 13.8125rem; } }
+    .multi-image.variant--landscape-portrait .multi-image__second .link {
+      display: none; }
 
 /* Node */
 .node__content {

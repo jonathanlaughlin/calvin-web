@@ -19,11 +19,16 @@
   <div class="container multi-image variant--{{ content.display }}">
     <div class="multi-image__first">
       {{ content.first_image }}
+      {% if content.field_provus_link|render %}
+      <div class="link">
+        {{ content.field_provus_link.0 }}
+      </div>
+      {% endif %}
     </div>
     <div class="multi-image__second">
       {{ content.second_image }}
       {% if content.field_provus_link|render %}
-      <div class="multi-image__second__link">
+      <div class="link">
         {{ content.field_provus_link.0 }}
       </div>
       {% endif %}
