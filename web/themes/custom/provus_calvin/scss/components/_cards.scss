@@ -10,6 +10,10 @@
   img {
     width: 100%;
     height: auto;
+    margin-bottom: 0;
+  }
+  .field--type-image {
+    transition: all 0.3s ease-in-out;
   }
 }
 
@@ -529,13 +533,28 @@
 .provus-card {
   > a {
     text-decoration: none;
+    &:hover,
+    &:focus {
+      .card-img-top {
+        .field--type-image {
+          transform: scale(1.05);
+        }
+      }
+      .card-title {
+        text-decoration: underline;
+        color: $primary;
+        span {
+          color: $primary;
+        }
+      }
+    }
   }
 
   .card-body {
-    padding: rem-calc(20 28 30 28);
+    padding: rem-calc(30 28 30 28);
 
     @include media-breakpoint-up(md) {
-      padding: rem-calc(15 35 20 35);
+      padding: rem-calc(20 35 20 35);
     }
 
     .card-title,
@@ -548,7 +567,6 @@
       font-weight: 600;
       color: $black;
       margin-top: 0;
-      text-decoration: underline;
 
       @include media-breakpoint-up(lg) {
         font-size: rem-calc(19);
