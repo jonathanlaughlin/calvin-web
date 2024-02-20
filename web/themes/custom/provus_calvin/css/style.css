@@ -13908,7 +13908,12 @@ body.js-off-canvas-dialog-open::after {
   overflow: hidden; }
   .card-img-top img {
     width: 100%;
-    height: auto; }
+    height: auto;
+    margin-bottom: 0; }
+  .card-img-top .field--type-image {
+    -webkit-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out; }
 
 .card {
   -webkit-box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.15);
@@ -14331,12 +14336,21 @@ body.js-off-canvas-dialog-open::after {
 
 .provus-card > a {
   text-decoration: none; }
+  .provus-card > a:hover .card-img-top .field--type-image, .provus-card > a:focus .card-img-top .field--type-image {
+    -webkit-transform: scale(1.05);
+         -o-transform: scale(1.05);
+            transform: scale(1.05); }
+  .provus-card > a:hover .card-title, .provus-card > a:focus .card-title {
+    text-decoration: underline;
+    color: #8C2131; }
+    .provus-card > a:hover .card-title span, .provus-card > a:focus .card-title span {
+      color: #8C2131; }
 
 .provus-card .card-body {
-  padding: 1.25rem 1.75rem 1.875rem 1.75rem; }
+  padding: 1.875rem 1.75rem 1.875rem 1.75rem; }
   @media (min-width: 48rem) {
     .provus-card .card-body {
-      padding: 0.9375rem 2.1875rem 1.25rem 2.1875rem; } }
+      padding: 1.25rem 2.1875rem 1.25rem 2.1875rem; } }
   .provus-card .card-body .card-title,
   .provus-card .card-body .card-title a,
   .provus-card .card-body .card-title a span,
@@ -14346,8 +14360,7 @@ body.js-off-canvas-dialog-open::after {
     line-height: 1.6875rem;
     font-weight: 600;
     color: #000000;
-    margin-top: 0;
-    text-decoration: underline; }
+    margin-top: 0; }
     @media (min-width: 62rem) {
       .provus-card .card-body .card-title,
       .provus-card .card-body .card-title a,
