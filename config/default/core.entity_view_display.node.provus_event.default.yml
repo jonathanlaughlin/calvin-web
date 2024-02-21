@@ -6,7 +6,6 @@ dependencies:
     - field.field.node.provus_event.body
     - field.field.node.provus_event.field_address
     - field.field.node.provus_event.field_alternate_title
-    - field.field.node.provus_event.field_audio_url
     - field.field.node.provus_event.field_banner_image
     - field.field.node.provus_event.field_buy_tickets
     - field.field.node.provus_event.field_departments
@@ -16,18 +15,15 @@ dependencies:
     - field.field.node.provus_event.field_live_video_embed
     - field.field.node.provus_event.field_metatag
     - field.field.node.provus_event.field_metatags
+    - field.field.node.provus_event.field_on_campus_location
     - field.field.node.provus_event.field_partnership_with
-    - field.field.node.provus_event.field_place
     - field.field.node.provus_event.field_presenters
     - field.field.node.provus_event.field_price
     - field.field.node.provus_event.field_provus_smartdate
     - field.field.node.provus_event.field_register
     - field.field.node.provus_event.field_register_deadline
     - field.field.node.provus_event.field_series
-    - field.field.node.provus_event.field_special_notes
-    - field.field.node.provus_event.field_streaming_video
     - field.field.node.provus_event.field_student_organization
-    - field.field.node.provus_event.field_survey
     - field.field.node.provus_event.field_underwriters
     - field.field.node.provus_event.field_video_expires
     - node.type.provus_event
@@ -73,18 +69,6 @@ content:
       link_to_entity: false
     third_party_settings: {  }
     weight: 7
-    region: content
-  field_audio_url:
-    type: link
-    label: above
-    settings:
-      trim_length: 80
-      url_only: false
-      url_plain: false
-      rel: ''
-      target: ''
-    third_party_settings: {  }
-    weight: 111
     region: content
   field_banner_image:
     type: entity_reference_entity_view
@@ -168,20 +152,20 @@ content:
     third_party_settings: {  }
     weight: 119
     region: content
+  field_on_campus_location:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 120
+    region: content
   field_partnership_with:
     type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
     weight: 113
-    region: content
-  field_place:
-    type: entity_reference_label
-    label: above
-    settings:
-      link: true
-    third_party_settings: {  }
-    weight: 117
     region: content
   field_presenters:
     type: entity_reference_label
@@ -255,25 +239,6 @@ content:
     third_party_settings: {  }
     weight: 106
     region: content
-  field_special_notes:
-    type: text_default
-    label: above
-    settings: {  }
-    third_party_settings: {  }
-    weight: 114
-    region: content
-  field_streaming_video:
-    type: link
-    label: above
-    settings:
-      trim_length: 80
-      url_only: false
-      url_plain: false
-      rel: ''
-      target: ''
-    third_party_settings: {  }
-    weight: 109
-    region: content
   field_student_organization:
     type: entity_reference_label
     label: above
@@ -281,18 +246,6 @@ content:
       link: true
     third_party_settings: {  }
     weight: 118
-    region: content
-  field_survey:
-    type: link
-    label: above
-    settings:
-      trim_length: 80
-      url_only: false
-      url_plain: false
-      rel: ''
-      target: ''
-    third_party_settings: {  }
-    weight: 115
     region: content
   field_underwriters:
     type: text_default

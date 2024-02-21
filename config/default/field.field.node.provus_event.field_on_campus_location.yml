@@ -1,0 +1,19 @@
+uuid: 0ca4fe34-df0f-4492-afae-f23529471662
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_on_campus_location
+    - node.type.provus_event
+id: node.provus_event.field_on_campus_location
+field_name: field_on_campus_location
+entity_type: node
+bundle: provus_event
+label: 'On-Campus Location'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

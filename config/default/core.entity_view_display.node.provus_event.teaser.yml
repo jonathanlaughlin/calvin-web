@@ -7,7 +7,6 @@ dependencies:
     - field.field.node.provus_event.body
     - field.field.node.provus_event.field_address
     - field.field.node.provus_event.field_alternate_title
-    - field.field.node.provus_event.field_audio_url
     - field.field.node.provus_event.field_banner_image
     - field.field.node.provus_event.field_buy_tickets
     - field.field.node.provus_event.field_departments
@@ -17,18 +16,15 @@ dependencies:
     - field.field.node.provus_event.field_live_video_embed
     - field.field.node.provus_event.field_metatag
     - field.field.node.provus_event.field_metatags
+    - field.field.node.provus_event.field_on_campus_location
     - field.field.node.provus_event.field_partnership_with
-    - field.field.node.provus_event.field_place
     - field.field.node.provus_event.field_presenters
     - field.field.node.provus_event.field_price
     - field.field.node.provus_event.field_provus_smartdate
     - field.field.node.provus_event.field_register
     - field.field.node.provus_event.field_register_deadline
     - field.field.node.provus_event.field_series
-    - field.field.node.provus_event.field_special_notes
-    - field.field.node.provus_event.field_streaming_video
     - field.field.node.provus_event.field_student_organization
-    - field.field.node.provus_event.field_survey
     - field.field.node.provus_event.field_underwriters
     - field.field.node.provus_event.field_video_expires
     - node.type.provus_event
@@ -64,7 +60,6 @@ hidden:
   addtoany: true
   field_address: true
   field_alternate_title: true
-  field_audio_url: true
   field_banner_image: true
   field_buy_tickets: true
   field_departments: true
@@ -74,18 +69,15 @@ hidden:
   field_live_video_embed: true
   field_metatag: true
   field_metatags: true
+  field_on_campus_location: true
   field_partnership_with: true
-  field_place: true
   field_presenters: true
   field_price: true
   field_provus_smartdate: true
   field_register: true
   field_register_deadline: true
   field_series: true
-  field_special_notes: true
-  field_streaming_video: true
   field_student_organization: true
-  field_survey: true
   field_underwriters: true
   field_video_expires: true
   search_api_excerpt: true
