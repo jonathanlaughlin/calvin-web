@@ -6,7 +6,6 @@ dependencies:
     - field.field.node.provus_event.body
     - field.field.node.provus_event.field_address
     - field.field.node.provus_event.field_alternate_title
-    - field.field.node.provus_event.field_audio_url
     - field.field.node.provus_event.field_banner_image
     - field.field.node.provus_event.field_buy_tickets
     - field.field.node.provus_event.field_departments
@@ -16,18 +15,15 @@ dependencies:
     - field.field.node.provus_event.field_live_video_embed
     - field.field.node.provus_event.field_metatag
     - field.field.node.provus_event.field_metatags
+    - field.field.node.provus_event.field_on_campus_location
     - field.field.node.provus_event.field_partnership_with
-    - field.field.node.provus_event.field_place
     - field.field.node.provus_event.field_presenters
     - field.field.node.provus_event.field_price
     - field.field.node.provus_event.field_provus_smartdate
     - field.field.node.provus_event.field_register
     - field.field.node.provus_event.field_register_deadline
     - field.field.node.provus_event.field_series
-    - field.field.node.provus_event.field_special_notes
-    - field.field.node.provus_event.field_streaming_video
     - field.field.node.provus_event.field_student_organization
-    - field.field.node.provus_event.field_survey
     - field.field.node.provus_event.field_underwriters
     - field.field.node.provus_event.field_video_expires
     - node.type.provus_event
@@ -54,7 +50,6 @@ third_party_settings:
         - field_live_video_embed
         - field_streaming_video
         - field_live_streaming
-        - field_audio_url
         - field_underwriters
         - field_partnership_with
         - field_special_notes
@@ -62,7 +57,23 @@ third_party_settings:
       label: 'January Series'
       region: content
       parent_name: ''
-      weight: 23
+      weight: 22
+      format_type: fieldset
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        description: ''
+        required_fields: true
+    group_location:
+      children:
+        - field_on_campus_location
+        - field_address
+        - field_geolocation
+      label: Location
+      region: content
+      parent_name: ''
+      weight: 20
       format_type: fieldset
       format_settings:
         classes: ''
@@ -79,7 +90,7 @@ mode: default
 content:
   body:
     type: text_textarea_with_summary
-    weight: 11
+    weight: 10
     region: content
     settings:
       rows: 9
@@ -95,7 +106,7 @@ content:
     third_party_settings: {  }
   field_address:
     type: address_default
-    weight: 20
+    weight: 22
     region: content
     settings:
       wrapper_type: fieldset
@@ -108,33 +119,6 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_audio_url:
-    type: link_default
-    weight: 28
-    region: content
-    settings:
-      placeholder_url: ''
-      placeholder_title: ''
-    third_party_settings:
-      conditional_fields:
-        efe5602d-8e40-48af-b516-a89a0fee6405:
-          entity_type: node
-          bundle: provus_event
-          dependee: field_series
-          settings:
-            state: visible
-            reset: false
-            condition: value
-            grouping: AND
-            values_set: 1
-            value: ''
-            values: {  }
-            value_form:
-              -
-                target_id: '3'
-            effect: show
-            effect_options: {  }
-            selector: ''
   field_banner_image:
     type: media_library_widget
     weight: 18
@@ -152,7 +136,7 @@ content:
     third_party_settings: {  }
   field_departments:
     type: entity_reference_autocomplete
-    weight: 12
+    weight: 11
     region: content
     settings:
       match_operator: CONTAINS
@@ -172,7 +156,7 @@ content:
     third_party_settings: {  }
   field_geolocation:
     type: geolocation_googlegeocoder
-    weight: 21
+    weight: 23
     region: content
     settings:
       auto_client_location: ''
@@ -506,77 +490,41 @@ content:
           postal-code: false
   field_live_streaming:
     type: link_default
-    weight: 27
-    region: content
-    settings:
-      placeholder_url: ''
-      placeholder_title: ''
-    third_party_settings:
-      conditional_fields:
-        d6f488a2-cb07-4717-9a88-cd257b67c46e:
-          entity_type: node
-          bundle: provus_event
-          dependee: field_series
-          settings:
-            state: visible
-            reset: false
-            condition: value
-            grouping: AND
-            values_set: 1
-            value: ''
-            values: {  }
-            value_form:
-              -
-                target_id: '3'
-            effect: show
-            effect_options: {  }
-            selector: ''
-  field_live_video_embed:
-    type: link_default
-    weight: 25
-    region: content
-    settings:
-      placeholder_url: ''
-      placeholder_title: ''
-    third_party_settings:
-      conditional_fields:
-        a5371ec9-3702-438f-a72a-1eb9ffeae288:
-          entity_type: node
-          bundle: provus_event
-          dependee: field_series
-          settings:
-            state: visible
-            reset: false
-            condition: value
-            grouping: AND
-            values_set: 1
-            value: ''
-            values: {  }
-            value_form:
-              -
-                target_id: '3'
-            effect: show
-            effect_options: {  }
-            selector: ''
-  field_metatag:
-    type: metatag_firehose
-    weight: 7
-    region: content
-    settings:
-      sidebar: true
-      use_details: true
-    third_party_settings: {  }
-  field_metatags:
-    type: metatag_firehose
     weight: 36
     region: content
     settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings:
+      conditional_fields: {  }
+  field_live_video_embed:
+    type: link_default
+    weight: 33
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings:
+      conditional_fields: {  }
+  field_metatag:
+    type: metatag_firehose
+    weight: 6
+    region: content
+    settings:
       sidebar: true
       use_details: true
     third_party_settings: {  }
+  field_on_campus_location:
+    type: string_textfield
+    weight: 21
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
   field_partnership_with:
     type: text_textarea
-    weight: 30
+    weight: 38
     region: content
     settings:
       rows: 5
@@ -601,19 +549,9 @@ content:
             effect: show
             effect_options: {  }
             selector: ''
-  field_place:
-    type: entity_reference_autocomplete
-    weight: 34
-    region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
-    third_party_settings: {  }
   field_presenters:
     type: entity_reference_autocomplete
-    weight: 33
+    weight: 23
     region: content
     settings:
       match_operator: CONTAINS
@@ -663,49 +601,13 @@ content:
     third_party_settings: {  }
   field_series:
     type: options_select
-    weight: 22
+    weight: 21
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_special_notes:
-    type: text_textarea
-    weight: 31
-    region: content
-    settings:
-      rows: 5
-      placeholder: ''
-    third_party_settings:
-      conditional_fields:
-        84f0920a-b211-460a-adbc-d9dad37696cd:
-          entity_type: node
-          bundle: provus_event
-          dependee: field_series
-          settings:
-            state: visible
-            reset: false
-            condition: value
-            grouping: AND
-            values_set: 1
-            value: ''
-            values: {  }
-            value_form:
-              -
-                target_id: '3'
-            effect: show
-            effect_options: {  }
-            selector: ''
-  field_streaming_video:
-    type: link_default
-    weight: 26
-    region: content
-    settings:
-      placeholder_url: ''
-      placeholder_title: ''
-    third_party_settings:
-      conditional_fields: {  }
   field_student_organization:
     type: entity_reference_autocomplete
-    weight: 35
+    weight: 25
     region: content
     settings:
       match_operator: CONTAINS
@@ -713,36 +615,9 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_survey:
-    type: link_default
-    weight: 32
-    region: content
-    settings:
-      placeholder_url: ''
-      placeholder_title: ''
-    third_party_settings:
-      conditional_fields:
-        4506901a-562f-4257-9220-3d4630a758fa:
-          entity_type: node
-          bundle: provus_event
-          dependee: field_series
-          settings:
-            state: visible
-            reset: false
-            condition: value
-            grouping: AND
-            values_set: 1
-            value: ''
-            values: {  }
-            value_form:
-              -
-                target_id: '3'
-            effect: show
-            effect_options: {  }
-            selector: ''
   field_underwriters:
     type: text_textarea
-    weight: 29
+    weight: 37
     region: content
     settings:
       rows: 5
@@ -769,7 +644,7 @@ content:
             selector: ''
   field_video_expires:
     type: datetime_default
-    weight: 24
+    weight: 32
     region: content
     settings: {  }
     third_party_settings:
@@ -794,38 +669,38 @@ content:
             selector: ''
   moderation_state:
     type: moderation_state_default
-    weight: 9
+    weight: 8
     region: content
     settings: {  }
     third_party_settings: {  }
   path:
     type: path
-    weight: 8
+    weight: 7
     region: content
     settings: {  }
     third_party_settings: {  }
   promote:
     type: boolean_checkbox
-    weight: 5
+    weight: 4
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   simple_sitemap:
-    weight: 4
+    weight: 3
     region: content
     settings: {  }
     third_party_settings: {  }
   status:
     type: boolean_checkbox
-    weight: 10
+    weight: 9
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   sticky:
     type: boolean_checkbox
-    weight: 6
+    weight: 5
     region: content
     settings:
       display_label: true
@@ -849,8 +724,9 @@ content:
       placeholder: ''
     third_party_settings: {  }
   url_redirects:
-    weight: 50
+    weight: 26
     region: content
     settings: {  }
     third_party_settings: {  }
-hidden: {  }
+hidden:
+  field_metatags: true
