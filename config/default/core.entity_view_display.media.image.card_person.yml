@@ -1,0 +1,40 @@
+uuid: ab088ff1-e693-4a1e-8236-995ee418c3cd
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.card_person
+    - field.field.media.image.field_media_image
+    - image.style.card_person
+    - media.type.image
+  module:
+    - image
+    - layout_builder
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+_core:
+  default_config_hash: EzzyXWnj7j1XCfWgJIrdRyMSSotw92N0_l70u2n-O14
+id: media.image.card_person
+targetEntityType: media
+bundle: image
+mode: card_person
+content:
+  field_media_image:
+    type: image
+    label: visually_hidden
+    settings:
+      image_link: ''
+      image_style: card_person
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  created: true
+  name: true
+  search_api_excerpt: true
+  thumbnail: true
+  uid: true

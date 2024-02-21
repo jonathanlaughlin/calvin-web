@@ -70,9 +70,9 @@ displays:
           weight: 0
           region: content
       telephone:
-        field: field_provus_telephone
+        field: field_telephone
         options:
-          type: text
+          type: telephone
           label: hidden
           third_party_settings: {  }
           weight: 0
@@ -86,7 +86,7 @@ displays:
           weight: 0
           region: content
       titles:
-        field: field_provus_titles
+        field: field_professional_experience
         options:
           type: text_long
           label: hidden

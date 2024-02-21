@@ -63,6 +63,14 @@ hr {
   }
 }
 
+.layout .block-views {
+  margin-bottom: rem-calc(60);
+}
+
 .provus-component {
   scroll-margin-top: 100px;
+}
+
+a > .layout-builder__link-wrapped {
+  position: initial !important;
 }

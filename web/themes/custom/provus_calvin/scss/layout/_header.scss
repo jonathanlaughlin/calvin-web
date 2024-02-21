@@ -1,4 +1,4 @@
-body:not(.path-admin) {
+body[class*="layout"] {
   // Main header styles
   .navbar-brand {
     img {

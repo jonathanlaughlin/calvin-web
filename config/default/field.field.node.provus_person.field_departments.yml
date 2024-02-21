@@ -1,13 +1,13 @@
-uuid: 99800e09-31f7-4c02-8b8b-d139abaf053d
+uuid: b1f95b72-5217-43e5-94ec-3e50b0bd0f1c
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_academic_department
+    - field.storage.node.field_departments
+    - node.type.department
     - node.type.provus_person
-    - taxonomy.vocabulary.academic_department
-id: node.provus_person.field_academic_department
-field_name: field_academic_department
+id: node.provus_person.field_departments
+field_name: field_departments
 entity_type: node
 bundle: provus_person
 label: 'Academic Department'
@@ -17,13 +17,13 @@ translatable: false
 default_value: {  }
 default_value_callback: ''
 settings:
-  handler: 'default:taxonomy_term'
+  handler: 'default:node'
   handler_settings:
     target_bundles:
-      academic_department: academic_department
+      department: department
     sort:
-      field: name
-      direction: asc
+      field: _none
+      direction: ASC
     auto_create: false
     auto_create_bundle: ''
 field_type: entity_reference

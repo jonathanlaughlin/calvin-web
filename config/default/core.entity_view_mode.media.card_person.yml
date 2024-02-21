@@ -1,0 +1,10 @@
+uuid: 7a920829-d2e1-4d1b-a776-140a16faed1e
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.card_person
+label: 'Card Person'
+targetEntityType: media
+cache: true
