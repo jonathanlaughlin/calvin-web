@@ -1,0 +1,8 @@
+uuid: c01b4ca0-7600-481f-98e5-b90fac05e586
+langcode: en
+status: true
+dependencies: {  }
+id: schedule_events
+label: 'Schedule of Events'
+revision: 0
+description: ''

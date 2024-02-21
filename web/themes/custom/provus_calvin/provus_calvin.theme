@@ -150,3 +150,35 @@ function provus_calvin_preprocess_block__provus_multi_image(&$variables) {
     $variables['content']['second_image'] = $variables['content']['field_portrait_image'][0];
   }
 }
+
+/**
+ * Implements hook_preprocess_HOOK() for block templates.
+ */
+function provus_calvin_preprocess_block__schedule_events(&$variables) {
+  // Query Upcoming event the next 30days.
+  $query = \Drupal::entityQuery('node')
+    ->condition('type', 'provus_event')
+    ->condition('field_provus_smartdate', time(), '>=')
+    ->condition('field_provus_smartdate', strtotime('+30 days'), '<')
+    ->accessCheck(TRUE);
+  
+  $nids = $query->execute();
+  $nodes = \Drupal::entityTypeManager()
+    ->getStorage('node')->loadMultiple($nids);
+
+  $group_events = [];  
+  foreach($nodes as $node) {
+    $start_date = date('l, M j', $node->field_provus_smartdate->value);
+    $start_time = date('g:ia', $node->field_provus_smartdate->value);
+    $end_date = date('l, M j', $node->field_provus_smartdate->end_value);
+    $end_time = date('g:ia', $node->field_provus_smartdate->end_value);
+
+    $group_events[$start_date][] = [
+      'id' => $node->id(),
+      'title' => $node->getTitle(),
+      'body' => $node->body->value,
+      'time' => $start_time . '-' . $end_time,
+    ];
+  }
+  $variables['content']['group_events'] = $group_events;
+}
