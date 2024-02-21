@@ -363,7 +363,7 @@ display:
           row_class: ''
           default_row_class: false
           uses_fields: false
-          col_xs: col-1
+          col_xs: col-12
           col_sm: none
           col_md: col-md-3
           col_lg: none

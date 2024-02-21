@@ -12022,6 +12022,12 @@ hr {
 a > .layout-builder__link-wrapped {
   position: initial !important; }
 
+.view {
+  padding: 0 1.875rem; }
+  @media (min-width: 87.5rem) {
+    .view {
+      padding: 0; } }
+
 /*
  * Generic header styles:
  * All arguments are optional. If not defined, the defaults below will be used
