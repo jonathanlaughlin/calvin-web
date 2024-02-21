@@ -1,0 +1,10 @@
+uuid: 42149185-4b46-43c3-825d-a6b7091396e5
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.faculty
+label: Faculty
+targetEntityType: node
+cache: true
