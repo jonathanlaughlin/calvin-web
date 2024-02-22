@@ -1,16 +1,16 @@
-uuid: 0691dda0-b679-4ee5-86ee-0b3d26397ffd
+uuid: 6ea40c3a-6d7a-4173-9882-4112e503d152
 langcode: en
 status: true
 dependencies:
   module:
+    - link
     - node
-    - text
-id: node.field_about_us_introduction
-field_name: field_about_us_introduction
+id: node.field_facebook_page
+field_name: field_facebook_page
 entity_type: node
-type: text_long
+type: link
 settings: {  }
-module: text
+module: link
 locked: false
 cardinality: 1
 translatable: true

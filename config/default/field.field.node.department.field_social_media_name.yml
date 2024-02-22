@@ -1,15 +1,15 @@
-uuid: c2a68170-db4b-4d55-a9fa-5a8c705985af
+uuid: f5e7b953-4174-4aef-9962-82078a7b8160
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_twitter_name
+    - field.storage.node.field_social_media_name
     - node.type.department
-id: node.department.field_twitter_name
-field_name: field_twitter_name
+id: node.department.field_social_media_name
+field_name: field_social_media_name
 entity_type: node
 bundle: department
-label: 'Twitter name'
+label: 'Social Media Name'
 description: ''
 required: false
 translatable: false

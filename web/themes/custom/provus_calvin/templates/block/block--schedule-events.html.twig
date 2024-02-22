@@ -1,0 +1,33 @@
+
+<div {{ attributes.addClass(classes) }}>
+  {{ title_prefix }}
+  {% if label %}
+    <h2{{ title_attributes }}>{{ label }}</h2>
+  {% endif %}
+  {% if content.field_provus_description|render %}
+    <div class="description">{{ content.field_provus_description.0 }}</div>
+  {% endif %}
+  {{ title_suffix }}
+  {% block content %}
+    <div class="events__wrapper">
+        <ul class="events__container">
+          {% for day, events in content.grouped_events %}
+          <li class="events-row">
+            <div class="events-group">
+              <div class="events-group__title">{{ day }}</div>
+              {% for event in events %}
+                <div class="events-group__item">
+                  <h3 class="time">{{ event.time }}</h3>
+                  <span class="title">{{ event.title }}</span>
+                  <div class="body">
+                    {{ event.body|raw }}
+                  </div>
+                </div>
+              {% endfor %}
+            </div>
+          </li>
+          {% endfor %}
+        </ul>
+    </div>
+  {% endblock %}
+</div>

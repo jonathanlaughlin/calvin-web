@@ -1,0 +1,21 @@
+uuid: 16208488-be08-4da8-ada6-95b2dcde8d24
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.schedule_events
+    - field.field.block_content.schedule_events.field_provus_description
+id: block_content.schedule_events.default
+targetEntityType: block_content
+bundle: schedule_events
+mode: default
+content:
+  field_provus_description:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden:
+  search_api_excerpt: true

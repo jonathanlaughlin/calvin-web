@@ -1,15 +1,17 @@
-uuid: 206327db-4e7a-44bf-83d2-3e07dd837f54
+uuid: 98fc0b4c-9671-431b-9109-d809526b68a3
 langcode: en
 status: true
 dependencies:
   module:
     - node
-id: node.field_people_stories
-field_name: field_people_stories
+id: node.field_social_media_name
+field_name: field_social_media_name
 entity_type: node
-type: entity_reference
+type: string
 settings:
-  target_type: node
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
 module: core
 locked: false
 cardinality: 1
