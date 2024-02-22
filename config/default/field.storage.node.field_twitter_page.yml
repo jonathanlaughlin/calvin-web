@@ -1,16 +1,16 @@
-uuid: 0442f76d-e1c7-4222-8c3f-7e626deb5f28
+uuid: fb610a12-4724-4ef3-a27e-6673dd32fcd7
 langcode: en
 status: true
 dependencies:
   module:
+    - link
     - node
-    - text
-id: node.field_faculty_excellence
-field_name: field_faculty_excellence
+id: node.field_twitter_page
+field_name: field_twitter_page
 entity_type: node
-type: text_long
+type: link
 settings: {  }
-module: text
+module: link
 locked: false
 cardinality: 1
 translatable: true
