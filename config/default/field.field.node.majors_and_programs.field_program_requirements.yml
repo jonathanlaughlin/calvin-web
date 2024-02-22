@@ -1,0 +1,19 @@
+uuid: cf9c6f25-55b1-41a5-ac89-0674a006f83c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_program_requirements
+    - node.type.majors_and_programs
+id: node.majors_and_programs.field_program_requirements
+field_name: field_program_requirements
+entity_type: node
+bundle: majors_and_programs
+label: 'Program Requirements'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,8 @@
+uuid: 38367a82-1061-4d21-8ece-b9cf78102475
+langcode: en
+status: true
+dependencies: {  }
+name: 'Delivery Mode'
+vid: delivery_mode
+description: ''
+weight: 0

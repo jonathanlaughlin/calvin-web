@@ -1,0 +1,29 @@
+uuid: 3da82bf2-3a0e-44d9-b373-a39badaa5695
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_delivery_mode
+    - node.type.majors_and_programs
+    - taxonomy.vocabulary.delivery_mode
+id: node.majors_and_programs.field_delivery_mode
+field_name: field_delivery_mode
+entity_type: node
+bundle: majors_and_programs
+label: 'Delivery Mode'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      delivery_mode: delivery_mode
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

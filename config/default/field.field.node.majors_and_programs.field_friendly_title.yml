@@ -1,0 +1,19 @@
+uuid: 052a31ee-0c0b-48c9-ac18-03dfe51e32fa
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_friendly_title
+    - node.type.majors_and_programs
+id: node.majors_and_programs.field_friendly_title
+field_name: field_friendly_title
+entity_type: node
+bundle: majors_and_programs
+label: 'Friendly title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string
