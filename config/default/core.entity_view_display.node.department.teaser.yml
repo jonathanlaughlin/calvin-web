@@ -15,7 +15,6 @@ dependencies:
     - field.field.node.department.field_department_phone
     - field.field.node.department.field_events
     - field.field.node.department.field_facebook_page
-    - field.field.node.department.field_honors_description
     - field.field.node.department.field_majors_and_programs
     - field.field.node.department.field_questions_contact
     - field.field.node.department.field_related_news
@@ -56,7 +55,6 @@ hidden:
   field_department_phone: true
   field_events: true
   field_facebook_page: true
-  field_honors_description: true
   field_majors_and_programs: true
   field_questions_contact: true
   field_related_news: true
