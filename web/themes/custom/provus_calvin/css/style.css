@@ -15574,6 +15574,98 @@ body.lg-on {
 .lg-outer .lg-thumb-item:hover {
   border: solid 2px #a90707 !important; }
 
+.block-schedule-events {
+  margin-bottom: 3.75rem; }
+  .block-schedule-events > h2, .block-schedule-events > .h2, .text-long .block-schedule-events > h2 {
+    text-align: center;
+    max-width: 42.375rem;
+    margin: 0 auto; }
+  .block-schedule-events > .description {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    max-width: 42.375rem;
+    margin: 0 auto;
+    color: #616161;
+    margin-top: 0.625rem; }
+  .block-schedule-events .events__wrapper .events__container {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    z-index: 12;
+    max-width: 56.9375rem;
+    margin: 0 auto;
+    margin-top: 3.75rem; }
+    .block-schedule-events .events__wrapper .events__container .events-row {
+      padding-bottom: 3.125rem;
+      border-left: 0.0625rem solid rgba(201, 201, 201, 0.5);
+      position: relative;
+      padding-left: 1.5625rem;
+      margin-left: 0.4375rem; }
+      .block-schedule-events .events__wrapper .events__container .events-row:last-child {
+        padding-bottom: 0; }
+      .block-schedule-events .events__wrapper .events__container .events-row:before {
+        content: '';
+        width: 0.75rem;
+        height: 0.75rem;
+        background: #F3CD01;
+        border: 0.0625rem solid #F3CD01;
+        border-radius: 50%;
+        position: absolute;
+        left: -0.4375rem;
+        top: 0; }
+      .block-schedule-events .events__wrapper .events__container .events-row .events-group {
+        bottom: 0; }
+        .block-schedule-events .events__wrapper .events__container .events-row .events-group__title {
+          background: #71B1C8;
+          width: -webkit-fit-content;
+          width: -moz-fit-content;
+          width: fit-content;
+          color: white;
+          padding: 0.625rem 0.9375rem;
+          margin-top: -0.625rem;
+          font-size: 1rem;
+          line-height: 1.6875rem;
+          font-weight: 500;
+          position: relative;
+          top: -1.25rem; }
+        .block-schedule-events .events__wrapper .events__container .events-row .events-group__item {
+          -webkit-box-shadow: 0 0 0.5rem 0 rgba(0, 0, 0, 0.15);
+                  box-shadow: 0 0 0.5rem 0 rgba(0, 0, 0, 0.15);
+          border-radius: 0.25rem;
+          padding: 1.5625rem;
+          margin-bottom: 0.9375rem; }
+          .block-schedule-events .events__wrapper .events__container .events-row .events-group__item .time {
+            font-size: 1.5rem;
+            line-height: 2.375rem;
+            font-weight: 400;
+            font-family: "Fjalla One", sans-serif;
+            color: #000000;
+            margin: 0; }
+          .block-schedule-events .events__wrapper .events__container .events-row .events-group__item .title {
+            font-size: 1.1875rem;
+            line-height: 1.75rem;
+            font-weight: 600;
+            font-family: "Montserrat", sans-serif;
+            color: #000000; }
+          .block-schedule-events .events__wrapper .events__container .events-row .events-group__item .body {
+            font-size: 1rem;
+            line-height: 1.5rem;
+            font-weight: 400;
+            color: #616161; }
+            .block-schedule-events .events__wrapper .events__container .events-row .events-group__item .body p a {
+              color: #000000;
+              position: relative;
+              padding-right: 1.5625rem; }
+              .block-schedule-events .events__wrapper .events__container .events-row .events-group__item .body p a::after {
+                content: '';
+                position: absolute;
+                height: 1.125rem;
+                width: 1.0625rem;
+                background-image: url("../images/event-body-link.svg");
+                right: 0;
+                bottom: 0.1875rem; }
+
 .search-bar-popup {
   position: fixed;
   top: 0;

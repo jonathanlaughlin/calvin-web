@@ -155,30 +155,51 @@ function provus_calvin_preprocess_block__provus_multi_image(&$variables) {
  * Implements hook_preprocess_HOOK() for block templates.
  */
 function provus_calvin_preprocess_block__schedule_events(&$variables) {
-  // Query Upcoming event the next 30days.
+  // Get the current time and calculate the end time for the next 30 days.
+  $current_time = time();
+  $end_time = strtotime('+30 days');
+
+  // Query upcoming events for the next 30 days.
   $query = \Drupal::entityQuery('node')
     ->condition('type', 'provus_event')
-    ->condition('field_provus_smartdate', time(), '>=')
-    ->condition('field_provus_smartdate', strtotime('+30 days'), '<')
+    ->condition('field_provus_smartdate', $current_time, '>=')
+    ->condition('field_provus_smartdate', $end_time, '<')
     ->accessCheck(TRUE);
   
   $nids = $query->execute();
   $nodes = \Drupal::entityTypeManager()
     ->getStorage('node')->loadMultiple($nids);
 
-  $group_events = [];  
-  foreach($nodes as $node) {
+  // Initialize an array to store grouped events.
+  $grouped_events = [];
+
+  foreach ($nodes as $node) {
+    // Format start and end date/time.
     $start_date = date('l, M j', $node->field_provus_smartdate->value);
     $start_time = date('g:ia', $node->field_provus_smartdate->value);
     $end_date = date('l, M j', $node->field_provus_smartdate->end_value);
     $end_time = date('g:ia', $node->field_provus_smartdate->end_value);
 
-    $group_events[$start_date][] = [
+    // Initialize time and day variables.
+    $time = $start_time . '-' . $end_time;
+    $day = $start_date;
+
+    // Adjust time and day if start and end dates are different.
+    if ($start_date !== $end_date) {
+      $time = $start_time;
+      $day = date('M j', $node->field_provus_smartdate->value) . ' - ' . date('M j', $node->field_provus_smartdate->end_value);
+    }
+
+    // Add event details to the grouped array.
+    $grouped_events[$day][] = [
+      'start_date' => $start_date,
       'id' => $node->id(),
       'title' => $node->getTitle(),
       'body' => $node->body->value,
-      'time' => $start_time . '-' . $end_time,
+      'time' => $time,
     ];
   }
-  $variables['content']['group_events'] = $group_events;
+
+  // Pass the grouped events array to the template.
+  $variables['content']['grouped_events'] = $grouped_events;
 }
