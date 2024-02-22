@@ -5,6 +5,7 @@ dependencies:
   config:
     - field.field.node.provus_person.body
     - field.field.node.provus_person.field_academic_interests
+    - field.field.node.provus_person.field_academic_title
     - field.field.node.provus_person.field_awards
     - field.field.node.provus_person.field_biography
     - field.field.node.provus_person.field_building
@@ -66,6 +67,14 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 121
+    region: content
+  field_academic_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 136
     region: content
   field_awards:
     type: basic_string

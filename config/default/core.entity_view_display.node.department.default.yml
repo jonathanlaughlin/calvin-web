@@ -14,7 +14,6 @@ dependencies:
     - field.field.node.department.field_department_phone
     - field.field.node.department.field_events
     - field.field.node.department.field_facebook_page
-    - field.field.node.department.field_honors_description
     - field.field.node.department.field_majors_and_programs
     - field.field.node.department.field_questions_contact
     - field.field.node.department.field_related_news
@@ -119,13 +118,6 @@ content:
       target: ''
     third_party_settings: {  }
     weight: 129
-    region: content
-  field_honors_description:
-    type: text_default
-    label: above
-    settings: {  }
-    third_party_settings: {  }
-    weight: 121
     region: content
   field_majors_and_programs:
     type: entity_reference_label
