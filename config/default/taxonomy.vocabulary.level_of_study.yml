@@ -1,0 +1,8 @@
+uuid: bead7749-e22c-4e45-8b93-67fa63c494e5
+langcode: en
+status: true
+dependencies: {  }
+name: 'Level of Study'
+vid: level_of_study
+description: ''
+weight: 0

@@ -1,0 +1,29 @@
+uuid: 9ce2111b-078a-4a0c-9219-6fe560bf6459
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_program_start
+    - node.type.majors_and_programs
+    - taxonomy.vocabulary.program
+id: node.majors_and_programs.field_program_start
+field_name: field_program_start
+entity_type: node
+bundle: majors_and_programs
+label: 'Program start (graduate only)'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      program: program
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

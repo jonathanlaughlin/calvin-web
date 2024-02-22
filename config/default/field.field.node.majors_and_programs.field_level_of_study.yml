@@ -1,0 +1,29 @@
+uuid: dfb7e42e-af16-41ff-92f1-17e099742375
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_level_of_study
+    - node.type.majors_and_programs
+    - taxonomy.vocabulary.level_of_study
+id: node.majors_and_programs.field_level_of_study
+field_name: field_level_of_study
+entity_type: node
+bundle: majors_and_programs
+label: 'Level of Study'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      level_of_study: level_of_study
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

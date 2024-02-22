@@ -1,0 +1,8 @@
+uuid: 000b62d3-4029-41d1-9ea6-6931a7181bfc
+langcode: en
+status: true
+dependencies: {  }
+name: 'Degree Options'
+vid: degree_options
+description: ''
+weight: 0

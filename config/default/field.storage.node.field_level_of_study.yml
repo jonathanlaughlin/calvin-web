@@ -1,0 +1,20 @@
+uuid: b20a53d2-5b8f-4db5-b12f-bd7f2fdf5f99
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - taxonomy
+id: node.field_level_of_study
+field_name: field_level_of_study
+entity_type: node
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,29 @@
+uuid: 4673d89e-609a-4303-87b5-d3550dcb686b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_degree_options
+    - node.type.majors_and_programs
+    - taxonomy.vocabulary.degree_options
+id: node.majors_and_programs.field_degree_options
+field_name: field_degree_options
+entity_type: node
+bundle: majors_and_programs
+label: 'Degree Options'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      degree_options: degree_options
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

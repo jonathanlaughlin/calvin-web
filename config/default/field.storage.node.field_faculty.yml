@@ -1,0 +1,19 @@
+uuid: dd86d38e-c388-4741-9f91-f6f3cb8b94b3
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_faculty
+field_name: field_faculty
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false
