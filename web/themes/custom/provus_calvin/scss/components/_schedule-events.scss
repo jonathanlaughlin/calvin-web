@@ -1,0 +1,121 @@
+.block-schedule-events {
+  margin-bottom: rem-calc(60);
+
+  > h2 {
+    text-align: center;
+    max-width: rem-calc(678);
+    margin: 0 auto;
+  }
+
+  > .description {
+    font-family: $font-body-secondary;
+    font-size: rem-calc(16);
+    line-height: rem-calc(24);
+    max-width: rem-calc(678);
+    margin: 0 auto;
+    color: $gray;
+    margin-top: rem-calc(10);
+  }
+
+  .events__wrapper {
+    .events__container {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      z-index: 12;
+      max-width: rem-calc(911);
+      margin: 0 auto;
+      margin-top: rem-calc(60);
+
+      .events-row {
+        padding-bottom: rem-calc(50);
+        border-left: rem-calc(1) solid rgba(201, 201, 201, 0.5);
+        position: relative;
+        padding-left: rem-calc(25);
+        margin-left: rem-calc(7);
+
+        &:last-child {
+          padding-bottom: 0;
+        }
+
+        &:before {
+          content: '';
+          width: rem-calc(12);
+          height: rem-calc(12);
+          background: $button-primary;
+          border: rem-calc(1) solid $button-primary;
+          border-radius: 50%;
+          position: absolute;
+          left: rem-calc(-7);
+          top: 0;
+        }
+
+        .events-group {
+          bottom: 0;
+
+          &__title {
+            background: $blue;
+            width: fit-content;
+            color: $white;
+            padding: rem-calc(10) rem-calc(15);
+            margin-top: rem-calc(-10);
+            font-size: rem-calc(16);
+            line-height: rem-calc(27);
+            font-weight: 500;
+            position: relative;
+            top: rem-calc(-20);
+          }
+
+          &__item {
+            box-shadow: rem-calc(0) rem-calc(0) rem-calc(8) rem-calc(0) rgba(0, 0, 0, 0.15);
+            border-radius: rem-calc(4);
+            padding: rem-calc(25);
+            margin-bottom: rem-calc(15);
+
+            .time {
+              font-size: rem-calc(24);
+              line-height: rem-calc(38);
+              font-weight: 400;
+              font-family: $font-heading;
+              color: $black;
+              margin: 0;
+            }
+
+            .title {
+              font-size: rem-calc(19);
+              line-height: rem-calc(28);
+              font-weight: 600;
+              font-family: $font-heading-secondary;
+              color: $black;
+            }
+
+            .body {
+              font-size: rem-calc(16);
+              line-height: rem-calc(24);
+              font-weight: 400;
+              color: $gray;
+
+              p {
+                a {
+                  color: $black;
+                  position: relative;
+                  padding-right: rem-calc(25);
+
+                  &::after {
+                    content: '';
+                    position: absolute;
+                    height: rem-calc(18);
+                    width: rem-calc(17);
+                    background-image: url('../images/event-body-link.svg');
+                    right: 0;
+                    bottom: rem-calc(3);
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

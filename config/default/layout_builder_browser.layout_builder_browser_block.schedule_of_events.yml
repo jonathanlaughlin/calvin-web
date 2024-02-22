@@ -1,0 +1,11 @@
+uuid: 2617b292-94af-4e36-845c-9c4621b9a0e8
+langcode: en
+status: true
+dependencies: {  }
+id: schedule_of_events
+block_id: 'inline_block:schedule_events'
+category: provus_views
+label: 'Schedule of Events'
+image_path: ''
+image_alt: ''
+weight: -100
