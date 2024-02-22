@@ -1,16 +1,17 @@
-uuid: 30c75828-86b8-4ee5-8e5c-43c14b98c4b1
+uuid: 45a430b4-eb05-4453-8203-50bf4e9f0857
 langcode: en
 status: true
 dependencies:
   module:
-    - media
     - node
-id: node.field_spark_cover_image
-field_name: field_spark_cover_image
+id: node.field_academic_title
+field_name: field_academic_title
 entity_type: node
-type: entity_reference
+type: string
 settings:
-  target_type: media
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
 module: core
 locked: false
 cardinality: 1

@@ -6,6 +6,8 @@ dependencies:
     - core.entity_view_mode.node.faculty
     - core.entity_view_mode.node.provus_card_tall
     - node.type.provus_person
+  content:
+    - 'block_content:provus_timeline_item:60b8bd5d-aaf8-46fa-9e2e-1a39c2cdc300'
   module:
     - node
     - user
@@ -394,6 +396,19 @@ display:
           empty: false
           content: '<h2 class="card-title text-center">Excellent [current-page:title] Faculty</h2>'
           tokenize: false
+        entity_block_content:
+          id: entity_block_content
+          table: views
+          field: entity_block_content
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: entity
+          empty: false
+          target: 60b8bd5d-aaf8-46fa-9e2e-1a39c2cdc300
+          view_mode: default
+          tokenize: true
+          bypass_access: false
       display_extenders: {  }
       block_description: Faculty
     cache_metadata:
