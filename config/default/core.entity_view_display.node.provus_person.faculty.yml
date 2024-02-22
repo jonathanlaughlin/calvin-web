@@ -4,8 +4,8 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.faculty
-    - field.field.node.provus_person.body
     - field.field.node.provus_person.field_academic_interests
+    - field.field.node.provus_person.field_academic_title
     - field.field.node.provus_person.field_awards
     - field.field.node.provus_person.field_biography
     - field.field.node.provus_person.field_building
@@ -41,7 +41,6 @@ dependencies:
     - name
     - options
     - phone_number
-    - text
     - user
 third_party_settings:
   layout_builder:
@@ -54,38 +53,39 @@ targetEntityType: node
 bundle: provus_person
 mode: faculty
 content:
-  body:
-    type: text_default
-    label: hidden
-    settings: {  }
-    third_party_settings: {  }
-    weight: 101
-    region: content
   content_moderation_control:
     settings: {  }
     third_party_settings: {  }
-    weight: -20
+    weight: 0
     region: content
   field_academic_interests:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 121
+    weight: 16
+    region: content
+  field_academic_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 30
     region: content
   field_awards:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 127
+    weight: 21
     region: content
   field_biography:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 118
+    weight: 13
     region: content
   field_building:
     type: string
@@ -93,21 +93,21 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 131
+    weight: 25
     region: content
   field_degrees:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 119
+    weight: 14
     region: content
   field_education:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 120
+    weight: 15
     region: content
   field_facebook_link:
     type: link
@@ -119,7 +119,7 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    weight: 103
+    weight: 4
     region: content
   field_id:
     type: string
@@ -127,7 +127,7 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 130
+    weight: 24
     region: content
   field_instagram_link:
     type: link
@@ -139,21 +139,21 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    weight: 105
+    weight: 7
     region: content
   field_job_function:
     type: list_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 111
+    weight: 11
     region: content
   field_metatag:
     type: metatag_empty_formatter
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 6
+    weight: 1
     region: content
   field_name:
     type: name_default
@@ -168,28 +168,28 @@ content:
       alternative_field_reference: ''
       alternative_field_reference_separator: ', '
     third_party_settings: {  }
-    weight: 109
+    weight: 9
     region: content
   field_pedagogy:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 128
+    weight: 22
     region: content
   field_performances_or_exhibition:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 124
+    weight: 18
     region: content
   field_person_address:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 133
+    weight: 27
     region: content
   field_person_publications:
     type: entity_reference_entity_view
@@ -198,7 +198,7 @@ content:
       view_mode: default
       link: false
     third_party_settings: {  }
-    weight: 134
+    weight: 28
     region: content
   field_personal_website:
     type: link
@@ -210,35 +210,35 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    weight: 129
+    weight: 23
     region: content
   field_professional_associations:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 126
+    weight: 20
     region: content
   field_professional_experience:
     type: basic_string
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 117
+    weight: 12
     region: content
   field_professional_services:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 125
+    weight: 19
     region: content
   field_provus_email:
     type: basic_string
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 106
+    weight: 8
     region: content
   field_provus_media_image:
     type: entity_reference_entity_view
@@ -247,14 +247,14 @@ content:
       view_mode: card_person
       link: false
     third_party_settings: {  }
-    weight: 104
+    weight: 5
     region: content
   field_research_and_scholarship:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 122
+    weight: 17
     region: content
   field_room:
     type: string
@@ -262,7 +262,7 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 132
+    weight: 26
     region: content
   field_telephone:
     type: phone_number_international
@@ -270,7 +270,7 @@ content:
     settings:
       as_link: false
     third_party_settings: {  }
-    weight: 135
+    weight: 29
     region: content
   field_twitter_link:
     type: link
@@ -282,7 +282,7 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    weight: 104
+    weight: 6
     region: content
   field_type_of_profile:
     type: entity_reference_label
@@ -290,12 +290,12 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 110
+    weight: 10
     region: content
   links:
     settings: {  }
     third_party_settings: {  }
-    weight: 100
+    weight: 2
     region: content
 hidden:
   addtoany: true

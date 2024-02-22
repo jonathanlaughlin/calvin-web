@@ -3,8 +3,8 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.field.node.provus_person.body
     - field.field.node.provus_person.field_academic_interests
+    - field.field.node.provus_person.field_academic_title
     - field.field.node.provus_person.field_awards
     - field.field.node.provus_person.field_biography
     - field.field.node.provus_person.field_building
@@ -43,7 +43,6 @@ dependencies:
     - name
     - path
     - phone_number
-    - text
 third_party_settings:
   field_group:
     group_campus_address:
@@ -69,16 +68,6 @@ targetEntityType: node
 bundle: provus_person
 mode: default
 content:
-  body:
-    type: text_textarea_with_summary
-    weight: 10
-    region: content
-    settings:
-      rows: 9
-      summary_rows: 3
-      placeholder: ''
-      show_summary: false
-    third_party_settings: {  }
   created:
     type: datetime_timestamp
     weight: 28
@@ -91,6 +80,14 @@ content:
     region: content
     settings:
       rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_academic_title:
+    type: string_textfield
+    weight: 37
+    region: content
+    settings:
+      size: 60
       placeholder: ''
     third_party_settings: {  }
   field_awards:
