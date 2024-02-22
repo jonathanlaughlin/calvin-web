@@ -9,7 +9,7 @@ id: node.provus_person.field_academic_title
 field_name: field_academic_title
 entity_type: node
 bundle: provus_person
-label: 'Academic title'
+label: 'Professional title'
 description: ''
 required: false
 translatable: false

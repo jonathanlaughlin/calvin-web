@@ -4,7 +4,6 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.teaser
-    - field.field.node.provus_person.body
     - field.field.node.provus_person.field_academic_interests
     - field.field.node.provus_person.field_academic_title
     - field.field.node.provus_person.field_awards
@@ -36,7 +35,6 @@ dependencies:
     - field.field.node.provus_person.field_type_of_profile
     - node.type.provus_person
   module:
-    - text
     - user
 _core:
   default_config_hash: lwFF7r3q6vyEDwPoyb-b_jq63f_W7Wgc4y3a52Z-9IQ
@@ -45,14 +43,6 @@ targetEntityType: node
 bundle: provus_person
 mode: teaser
 content:
-  body:
-    type: text_summary_or_trimmed
-    label: hidden
-    settings:
-      trim_length: 600
-    third_party_settings: {  }
-    weight: 101
-    region: content
   content_moderation_control:
     settings: {  }
     third_party_settings: {  }
