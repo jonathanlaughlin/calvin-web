@@ -1,16 +1,16 @@
-uuid: 7eba229f-2a7b-4e52-9aa5-e28f6d8b6b4d
+uuid: a76b5f00-96bc-405d-acd3-3c6ac586093f
 langcode: en
 status: true
 dependencies:
   module:
+    - link
     - node
-    - text
-id: node.field_research_overview
-field_name: field_research_overview
+id: node.field_social_media_url
+field_name: field_social_media_url
 entity_type: node
-type: text_long
+type: link
 settings: {  }
-module: text
+module: link
 locked: false
 cardinality: 1
 translatable: true
