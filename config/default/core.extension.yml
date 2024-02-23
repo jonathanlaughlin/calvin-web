@@ -84,6 +84,7 @@ module:
   mysql: 0
   name: 0
   node: 0
+  oauth_login_oauth2: 0
   options: 0
   path: 0
   path_alias: 0
@@ -101,6 +102,7 @@ module:
   redirect: 0
   responsive_image: 0
   rest: 0
+  samlauth: 0
   search: 0
   search_api: 0
   search_api_db: 0
@@ -130,6 +132,7 @@ module:
   workflows: 0
   bootstrap_styles: 1
   pathauto: 1
+  externalauth: 10
   views: 10
   provus: 1000
 theme:
