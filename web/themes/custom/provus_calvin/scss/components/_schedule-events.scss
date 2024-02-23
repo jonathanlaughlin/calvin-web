@@ -15,6 +15,7 @@
     margin: 0 auto;
     color: $gray;
     margin-top: rem-calc(10);
+    text-align: center;
   }
 
   .events__wrapper {
@@ -40,13 +41,13 @@
 
         &:before {
           content: '';
-          width: rem-calc(12);
-          height: rem-calc(12);
+          width: rem-calc(15);
+          height: rem-calc(15);
           background: $button-primary;
           border: rem-calc(1) solid $button-primary;
           border-radius: 50%;
           position: absolute;
-          left: rem-calc(-7);
+          left: rem-calc(-8);
           top: 0;
         }
 
@@ -57,7 +58,7 @@
             background: $blue;
             width: fit-content;
             color: $white;
-            padding: rem-calc(10) rem-calc(15);
+            padding: rem-calc(5.5) rem-calc(15);
             margin-top: rem-calc(-10);
             font-size: rem-calc(16);
             line-height: rem-calc(27);
@@ -69,7 +70,7 @@
           &__item {
             box-shadow: rem-calc(0) rem-calc(0) rem-calc(8) rem-calc(0) rgba(0, 0, 0, 0.15);
             border-radius: rem-calc(4);
-            padding: rem-calc(25);
+            padding: rem-calc(25 30);
             margin-bottom: rem-calc(15);
 
             .time {
@@ -87,25 +88,27 @@
               font-weight: 600;
               font-family: $font-heading-secondary;
               color: $black;
+              margin: 0;
             }
 
             .body {
-              font-size: rem-calc(16);
-              line-height: rem-calc(24);
-              font-weight: 400;
-              color: $gray;
-
+              margin-top: 7px;
               p {
+                font-size: rem-calc(16);
+                line-height: rem-calc(24);
+                font-weight: 400;
+                color: $gray;
                 a {
                   color: $black;
                   position: relative;
                   padding-right: rem-calc(25);
+                  display: inline-block;
 
                   &::after {
                     content: '';
                     position: absolute;
                     height: rem-calc(18);
-                    width: rem-calc(17);
+                    width: rem-calc(18);
                     background-image: url('../images/event-body-link.svg');
                     right: 0;
                     bottom: rem-calc(3);

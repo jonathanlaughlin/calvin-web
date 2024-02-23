@@ -167,39 +167,45 @@ function provus_calvin_preprocess_block__schedule_events(&$variables) {
     ->accessCheck(TRUE);
   
   $nids = $query->execute();
-  $nodes = \Drupal::entityTypeManager()
-    ->getStorage('node')->loadMultiple($nids);
+  if (!empty($nids)) {
+    $nodes = \Drupal::entityTypeManager()
+      ->getStorage('node')->loadMultiple($nids);
 
-  // Initialize an array to store grouped events.
-  $grouped_events = [];
+    // Initialize an array to store grouped events.
+    $grouped_events = [];
 
-  foreach ($nodes as $node) {
-    // Format start and end date/time.
-    $start_date = date('l, M j', $node->field_provus_smartdate->value);
-    $start_time = date('g:ia', $node->field_provus_smartdate->value);
-    $end_date = date('l, M j', $node->field_provus_smartdate->end_value);
-    $end_time = date('g:ia', $node->field_provus_smartdate->end_value);
+    foreach ($nodes as $node) {
+      // Format start and end date/time.
+      $start_date = date('l, M j', $node->field_provus_smartdate->value);
+      $start_time = date('g:ia', $node->field_provus_smartdate->value);
+      $end_date = date('l, M j', $node->field_provus_smartdate->end_value);
+      $end_time = date('g:ia', $node->field_provus_smartdate->end_value);
 
-    // Initialize time and day variables.
-    $time = $start_time . '-' . $end_time;
-    $day = $start_date;
+      // Initialize time and day variables.
+      $time = $start_time . '-' . $end_time;
+      $day = $start_date;
 
-    // Adjust time and day if start and end dates are different.
-    if ($start_date !== $end_date) {
-      $time = $start_time;
-      $day = date('M j', $node->field_provus_smartdate->value) . ' - ' . date('M j', $node->field_provus_smartdate->end_value);
+      // Adjust time and day if start and end dates are different.
+      if ($start_date !== $end_date) {
+        $day = date('M j', $node->field_provus_smartdate->value) . ' - ' . date('M j', $node->field_provus_smartdate->end_value);
+      }
+
+      // All day
+      if ($start_time === '12:00am' && $end_time === '11:59pm') {
+        $time = '';
+      }
+
+      // Add event details to the grouped array.
+      $grouped_events[$day][] = [
+        'start_date' => $start_date,
+        'id' => $node->id(),
+        'title' => $node->getTitle(),
+        'body' => $node->body->value,
+        'time' => $time,
+      ];
     }
 
-    // Add event details to the grouped array.
-    $grouped_events[$day][] = [
-      'start_date' => $start_date,
-      'id' => $node->id(),
-      'title' => $node->getTitle(),
-      'body' => $node->body->value,
-      'time' => $time,
-    ];
+    // Pass the grouped events array to the template.
+    $variables['content']['grouped_events'] = $grouped_events;
   }
-
-  // Pass the grouped events array to the template.
-  $variables['content']['grouped_events'] = $grouped_events;
 }
