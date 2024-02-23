@@ -14,4 +14,4 @@ _core:
 miniorange_oauth_client_username_attribute: ''
 miniorange_oauth_login_config_status: callback
 miniorange_oauth_login_config_application: azure
-miniorange_auth_client_callback_uri: 'http://calvin-web.docksal.site/mo_login'
+miniorange_auth_client_callback_uri: 'https://test-calvin-university.pantheonsite.io/mo_login'
