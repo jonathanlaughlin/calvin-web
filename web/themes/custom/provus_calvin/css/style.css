@@ -15599,7 +15599,8 @@ body.lg-on {
     max-width: 42.375rem;
     margin: 0 auto;
     color: #616161;
-    margin-top: 0.625rem; }
+    margin-top: 0.625rem;
+    text-align: center; }
   .block-schedule-events .events__wrapper .events__container {
     margin: 0;
     padding: 0;
@@ -15618,13 +15619,13 @@ body.lg-on {
         padding-bottom: 0; }
       .block-schedule-events .events__wrapper .events__container .events-row:before {
         content: '';
-        width: 0.75rem;
-        height: 0.75rem;
+        width: 0.9375rem;
+        height: 0.9375rem;
         background: #F3CD01;
         border: 0.0625rem solid #F3CD01;
         border-radius: 50%;
         position: absolute;
-        left: -0.4375rem;
+        left: -0.5rem;
         top: 0; }
       .block-schedule-events .events__wrapper .events__container .events-row .events-group {
         bottom: 0; }
@@ -15634,7 +15635,7 @@ body.lg-on {
           width: -moz-fit-content;
           width: fit-content;
           color: white;
-          padding: 0.625rem 0.9375rem;
+          padding: 0.34375rem 0.9375rem;
           margin-top: -0.625rem;
           font-size: 1rem;
           line-height: 1.6875rem;
@@ -15645,7 +15646,7 @@ body.lg-on {
           -webkit-box-shadow: 0 0 0.5rem 0 rgba(0, 0, 0, 0.15);
                   box-shadow: 0 0 0.5rem 0 rgba(0, 0, 0, 0.15);
           border-radius: 0.25rem;
-          padding: 1.5625rem;
+          padding: 1.5625rem 1.875rem;
           margin-bottom: 0.9375rem; }
           .block-schedule-events .events__wrapper .events__container .events-row .events-group__item .time {
             font-size: 1.5rem;
@@ -15659,24 +15660,28 @@ body.lg-on {
             line-height: 1.75rem;
             font-weight: 600;
             font-family: "Montserrat", sans-serif;
-            color: #000000; }
+            color: #000000;
+            margin: 0; }
           .block-schedule-events .events__wrapper .events__container .events-row .events-group__item .body {
-            font-size: 1rem;
-            line-height: 1.5rem;
-            font-weight: 400;
-            color: #616161; }
-            .block-schedule-events .events__wrapper .events__container .events-row .events-group__item .body p a {
-              color: #000000;
-              position: relative;
-              padding-right: 1.5625rem; }
-              .block-schedule-events .events__wrapper .events__container .events-row .events-group__item .body p a::after {
-                content: '';
-                position: absolute;
-                height: 1.125rem;
-                width: 1.0625rem;
-                background-image: url("../images/event-body-link.svg");
-                right: 0;
-                bottom: 0.1875rem; }
+            margin-top: 0.4375rem; }
+            .block-schedule-events .events__wrapper .events__container .events-row .events-group__item .body p {
+              font-size: 1rem;
+              line-height: 1.5rem;
+              font-weight: 400;
+              color: #616161; }
+              .block-schedule-events .events__wrapper .events__container .events-row .events-group__item .body p a {
+                color: #000000;
+                position: relative;
+                padding-right: 1.5625rem;
+                display: inline-block; }
+                .block-schedule-events .events__wrapper .events__container .events-row .events-group__item .body p a::after {
+                  content: '';
+                  position: absolute;
+                  height: 1.125rem;
+                  width: 1.125rem;
+                  background-image: url("../images/event-body-link.svg");
+                  right: 0;
+                  bottom: 0.1875rem; }
 
 .search-bar-popup {
   position: fixed;
