@@ -15636,12 +15636,11 @@ body.lg-on {
           width: fit-content;
           color: white;
           padding: 0.34375rem 0.9375rem;
-          margin-top: -0.625rem;
           font-size: 1rem;
           line-height: 1.6875rem;
           font-weight: 500;
           position: relative;
-          top: -1.25rem; }
+          top: -0.875rem; }
         .block-schedule-events .events__wrapper .events__container .events-row .events-group__item {
           -webkit-box-shadow: 0 0 0.5rem 0 rgba(0, 0, 0, 0.15);
                   box-shadow: 0 0 0.5rem 0 rgba(0, 0, 0, 0.15);
