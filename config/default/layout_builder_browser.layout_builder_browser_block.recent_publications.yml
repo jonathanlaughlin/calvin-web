@@ -1,0 +1,11 @@
+uuid: 63670b87-691d-4bb9-a47d-ebe6b0e32adf
+langcode: en
+status: true
+dependencies: {  }
+id: recent_publications
+block_id: 'views_block:provus_news-recent_publications'
+category: provus_views
+label: 'Recent Publications'
+image_path: /themes/custom/provus_calvin/images/components/group.svg
+image_alt: ''
+weight: -100

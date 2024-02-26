@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
-    - core.entity_view_mode.node.provus_card
+    - core.entity_view_mode.node.recent_publications
     - node.type.provus_news
   module:
     - datetime
@@ -176,17 +176,18 @@ display:
         type: views_bootstrap_grid
         options:
           row_class: ''
-          default_row_class: true
+          default_row_class: false
           uses_fields: false
-          col_xs: none
-          col_sm: col-sm-12
-          col_md: col-md-4
+          col_xs: col-12
+          col_sm: none
+          col_md: none
           col_lg: none
           col_xl: none
       row:
         type: 'entity:node'
         options:
-          view_mode: provus_card
+          relationship: none
+          view_mode: recent_publications
       query:
         type: views_query
         options:
@@ -222,6 +223,60 @@ display:
         - 'languages:language_content'
         - 'languages:language_interface'
         - url.query_args
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }
+  recent_publications:
+    id: recent_publications
+    display_title: 'Recent Publications'
+    display_plugin: block
+    position: 2
+    display_options:
+      title: ''
+      pager:
+        type: some
+        options:
+          offset: 0
+          items_per_page: 5
+      defaults:
+        title: false
+        css_class: false
+        pager: false
+        header: false
+        footer: false
+      css_class: container
+      display_description: ''
+      header:
+        area_text_custom:
+          id: area_text_custom
+          table: views
+          field: area_text_custom
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text_custom
+          empty: false
+          content: '<h2 class="card-title text-center">Recent Publications</h2>'
+          tokenize: false
+      footer:
+        area_text_custom:
+          id: area_text_custom
+          table: views
+          field: area_text_custom
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text_custom
+          empty: false
+          content: '<a href="#" class="btn btn-primary">See all Publications</a>'
+          tokenize: false
+      display_extenders: {  }
+      block_description: 'Recent Publications'
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
         - 'user.node_grants:view'
         - user.permissions
       tags: {  }
