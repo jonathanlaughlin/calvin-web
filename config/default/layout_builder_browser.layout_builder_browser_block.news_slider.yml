@@ -1,0 +1,11 @@
+uuid: cfade859-bcf8-4c4e-861f-15a354cb2abf
+langcode: en
+status: true
+dependencies: {  }
+id: news_slider
+block_id: 'views_block:provus_news-news_slider'
+category: provus_views
+label: 'News Slider'
+image_path: /themes/custom/provus_calvin/images/components/images-solid.svg
+image_alt: ''
+weight: -100

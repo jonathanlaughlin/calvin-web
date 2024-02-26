@@ -761,3 +761,14 @@
     }
   }
 }
+
+.node--type-provus-news {
+  .card-body {
+    time {
+      font-family: $font-body-secondary;
+      color: $gray-time;
+      font-size: rem-calc(14);
+      line-height: rem-calc(27);
+    }
+  }
+}

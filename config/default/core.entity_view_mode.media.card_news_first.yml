@@ -1,0 +1,10 @@
+uuid: e23641a8-797a-4830-bcb0-bd3664c467ed
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.card_news_first
+label: 'Card News first'
+targetEntityType: media
+cache: true

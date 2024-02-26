@@ -1,0 +1,35 @@
+{#
+/**
+ * @file views-bootstrap-grid.html.twig
+ * Default simple view template to display Bootstrap Grids.
+ *
+ *
+ * - columns: Contains rows grouped by columns.
+ * - rows: Contains a nested array of rows. Each row contains an array of
+ *   columns.
+ * - column_type: Contains a number (default Bootstrap grid system column type).
+ *
+ * @ingroup views_templates
+ */
+#}
+{%
+  set classes = [
+    'views-news-slider',
+  ]
+%}
+{% if title %}
+  <h3>{{ title }}</h3>
+{% endif %}
+<div id="{{ id }}" {{ attributes.addClass(classes) }}>
+  <div class="view-content row">
+    {% for row in rows %}
+      {{ row }}
+    {% endfor %}
+  </div>
+  {% if more %}
+    {% set more_url = more['#url'] %}
+    <div class="more-link">
+      <a href="{{ more_url }}">See All News</a>
+    </div>
+  {% endif %}
+</div>

@@ -1,0 +1,40 @@
+uuid: eda53e38-82f4-4d60-bce1-06e1603c51ad
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.card_news_first
+    - field.field.media.image.field_media_image
+    - media.type.image
+    - responsive_image.styles.card_news_first
+  module:
+    - layout_builder
+    - responsive_image
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+_core:
+  default_config_hash: EzzyXWnj7j1XCfWgJIrdRyMSSotw92N0_l70u2n-O14
+id: media.image.card_news_first
+targetEntityType: media
+bundle: image
+mode: card_news_first
+content:
+  field_media_image:
+    type: responsive_image
+    label: visually_hidden
+    settings:
+      responsive_image_style: card_news_first
+      image_link: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  created: true
+  name: true
+  search_api_excerpt: true
+  thumbnail: true
+  uid: true

@@ -20,6 +20,7 @@ dependencies:
     - field.field.node.department.field_social_media_name
     - field.field.node.department.field_social_media_url
     - field.field.node.department.field_twitter_page
+    - field.field.node.department.layout_builder__layout
     - node.type.department
   module:
     - content_moderation
@@ -264,4 +265,5 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-hidden: {  }
+hidden:
+  layout_builder__layout: true

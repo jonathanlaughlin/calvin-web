@@ -1,0 +1,10 @@
+uuid: ad74a3ec-dc2b-4cbf-99ff-9b9306b6f4f0
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.provus_card_news
+label: 'Card News'
+targetEntityType: node
+cache: true

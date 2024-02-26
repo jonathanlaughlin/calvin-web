@@ -101,3 +101,9 @@ timeline:
 inline-anchor-menu:
   js:
     js/inline-anchor-menu.js : { minified: true }
+
+news-slider:
+  js:
+    js/news-slider.js : { minified: true }
+  dependencies:
+    - provus_calvin/slick
