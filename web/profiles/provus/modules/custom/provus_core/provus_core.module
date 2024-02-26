@@ -5,8 +5,10 @@
  * Contains provus_core.module.
  */
 
-use Drupal\Core\Routing\RouteMatchInterface;
+use Drupal\Core\Entity\ContentEntityInterface;
 use Drupal\Core\Entity\Display\EntityViewDisplayInterface;
+use Drupal\Core\Routing\RouteMatchInterface;
+use Drupal\field\Entity\FieldStorageConfig;
 
 /**
  * Implements hook_help().
@@ -160,4 +162,29 @@ function provus_core_get_provus_displays($bundle, $view_mode) {
   }
 
   return $provus_display_config['content'];
+}
+
+/**
+ * Set dynamic allowed values for Issue Year field (field.storage.node.field_issue_year.yml).
+ *
+ * @param \Drupal\field\Entity\FieldStorageConfig $definition
+ *   The field definition.
+ * @param \Drupal\Core\Entity\ContentEntityInterface|null $entity
+ *   The entity being created if applicable.
+ * @param bool $cacheable
+ *   Boolean indicating if the results are cacheable.
+ *
+ * @return array
+ *   An array of possible key and value options.
+ *
+ * @see options_allowed_values()
+ */
+function provus_core_allowed_values_issue_year(FieldStorageConfig $definition, ContentEntityInterface $entity = NULL, $cacheable) {
+  $options = [];
+  $current_year = date('Y');
+  for ($i = 2010; $i <= $current_year; $i++) {
+    $options[$i] = $i;
+  }
+
+  return $options;
 }
