@@ -1,0 +1,21 @@
+uuid: 8b5f15b7-9715-4a64-9180-078fd589dde3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_issue_season
+    - node.type.issue
+  module:
+    - options
+id: node.issue.field_issue_season
+field_name: field_issue_season
+entity_type: node
+bundle: issue
+label: 'Issue Season'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

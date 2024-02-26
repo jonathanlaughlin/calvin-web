@@ -1,0 +1,44 @@
+uuid: ab85d6ec-aff9-4aef-9287-94457b261102
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.full
+    - field.field.node.issue.body
+    - field.field.node.issue.field_articles
+    - field.field.node.issue.field_banner_image
+    - field.field.node.issue.field_issue_season
+    - field.field.node.issue.field_issue_source
+    - field.field.node.issue.field_issue_year
+    - field.field.node.issue.field_link
+    - node.type.issue
+  module:
+    - user
+id: node.issue.full
+targetEntityType: node
+bundle: issue
+mode: full
+content:
+  field_banner_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  addtoany: true
+  body: true
+  field_articles: true
+  field_issue_season: true
+  field_issue_source: true
+  field_issue_year: true
+  field_link: true
+  search_api_excerpt: true

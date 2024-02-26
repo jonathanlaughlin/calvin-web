@@ -1,0 +1,33 @@
+uuid: ef23913e-b880-4470-bdfc-1fac96518f8a
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_issue_season
+field_name: field_issue_season
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: winter
+      label: Winter
+    -
+      value: spring
+      label: Spring
+    -
+      value: summer
+      label: Summer
+    -
+      value: fall
+      label: Fall
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false
