@@ -1,0 +1,10 @@
+uuid: aa030665-2c46-4884-87a8-312dd8de30f5
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.recent_publications
+label: 'Recent Publications'
+targetEntityType: node
+cache: true
