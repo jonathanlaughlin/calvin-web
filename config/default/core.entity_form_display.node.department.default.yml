@@ -14,6 +14,7 @@ dependencies:
     - field.field.node.department.field_department_phone
     - field.field.node.department.field_events
     - field.field.node.department.field_facebook_page
+    - field.field.node.department.field_faculty_view_description
     - field.field.node.department.field_majors_and_programs
     - field.field.node.department.field_questions_contact
     - field.field.node.department.field_related_news
@@ -148,6 +149,14 @@ content:
     settings:
       placeholder_url: ''
       placeholder_title: ''
+    third_party_settings: {  }
+  field_faculty_view_description:
+    type: string_textarea
+    weight: 29
+    region: content
+    settings:
+      rows: 3
+      placeholder: ''
     third_party_settings: {  }
   field_majors_and_programs:
     type: entity_reference_autocomplete

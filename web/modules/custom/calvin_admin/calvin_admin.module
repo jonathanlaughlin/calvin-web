@@ -98,3 +98,42 @@ function calvin_admin_inline_entity_form_entity_form_alter(array &$entity_form, 
     $entity_form['field_provus_item_display']['#access'] = FALSE;
   }
 }
+
+/**
+ * Implements hook_token_info().
+ */
+function calvin_admin_token_info() {
+  $type = [
+    'name' => t('Custom'),
+    'description' => t('Tokens for custom things.'),
+  ];
+  $node['field_faculty_view_description'] = [
+    'name' => t("Faculty view description"),
+  ];
+  return [
+    'types' => ['custom' => $type],
+    'tokens' => ['custom' => $node],
+  ];
+}
+
+/**
+ * Implements hook_tokens().
+ */
+function calvin_admin_tokens($type, $tokens, array $data = [], array $options = []) {
+  $replacements = [];
+
+  if ($type === 'custom') {
+    foreach ($tokens as $name => $original) {
+      switch ($name) {
+        case 'field_faculty_view_description':
+          $node = \Drupal::routeMatch()->getParameter('node');
+          if (!empty($node) && $node->hasField('field_faculty_view_description')) {
+            $replacements[$original] = $node->field_faculty_view_description->value;
+          }
+          break;
+      }
+    }
+  }
+
+  return $replacements;
+}
