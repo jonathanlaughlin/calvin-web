@@ -91,7 +91,7 @@
         {% endif %}
         {% if content.field_author|render %}
           <div class="card-subheader">
-            By {{ content.field_author }}
+            {{ 'By'|trans }} {{ content.field_author }}
           </div>
         {% endif %}
       </div>
