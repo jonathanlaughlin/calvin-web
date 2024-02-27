@@ -6,6 +6,6 @@ id: schedule_of_events
 block_id: 'inline_block:schedule_events'
 category: provus_views
 label: 'Schedule of Events'
-image_path: ''
+image_path: /themes/custom/provus_bootstrap/images/components/accordion.svg
 image_alt: ''
 weight: -100
