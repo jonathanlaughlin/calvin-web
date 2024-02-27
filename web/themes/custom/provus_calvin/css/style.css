@@ -17159,6 +17159,13 @@ blockquote,
     text-align: center;
     max-width: 34.1875rem;
     margin: 0 auto 0.6875rem auto; }
+  .views-blockprovus-news-recent-publications .view-header p {
+    text-align: center;
+    max-width: 100%;
+    margin: 0 auto 1rem auto; }
+    @media (min-width: 48rem) {
+      .views-blockprovus-news-recent-publications .view-header p {
+        max-width: 42.375rem; } }
 
 .views-blockprovus-news-recent-publications .view-footer {
   text-align: center;
@@ -17204,8 +17211,7 @@ blockquote,
   .views-blockprovus-news-recent-publications .card-body {
     padding: 0; }
   .views-blockprovus-news-recent-publications .card-title {
-    margin: 0 0 0.9375rem;
-    line-height: 1.5rem; }
+    margin: 0 0 0.9375rem; }
     .views-blockprovus-news-recent-publications .card-title * {
       font-family: "Montserrat", sans-serif;
       font-size: 1rem;
