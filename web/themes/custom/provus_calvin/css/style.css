@@ -15810,8 +15810,7 @@ body.lg-on {
               .block-schedule-events .events__wrapper .events__container .events-row .events-group__item .body p a {
                 color: #000000;
                 position: relative;
-                padding-right: 1.5625rem;
-                display: inline-block; }
+                padding-right: 1.5625rem; }
                 .block-schedule-events .events__wrapper .events__container .events-row .events-group__item .body p a::after {
                   content: '';
                   position: absolute;
