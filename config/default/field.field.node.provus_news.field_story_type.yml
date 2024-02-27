@@ -1,0 +1,21 @@
+uuid: 94d415d6-c995-48bd-a65b-2232ac3c3899
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_story_type
+    - node.type.provus_news
+  module:
+    - options
+id: node.provus_news.field_story_type
+field_name: field_story_type
+entity_type: node
+bundle: provus_news
+label: 'Story Type'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

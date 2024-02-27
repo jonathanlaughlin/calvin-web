@@ -107,3 +107,9 @@ news-slider:
     js/news-slider.js : { minified: true }
   dependencies:
     - provus_calvin/slick
+
+story-slider:
+  js:
+    js/story-slider.js : { minified: true }
+  dependencies:
+    - provus_calvin/slick

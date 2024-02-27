@@ -1,0 +1,33 @@
+<div {{ attributes.addClass(classes) }}>
+  {{ title_suffix }}
+  <div class="container call-out variant--left">
+  {% set firstname = '' %}
+  {% set lastname = '' %}
+  {% if content.field_person %}
+    {% set field_name = content.field_person[0]['#node'].field_name.value %}
+    {% set firstname = field_name[0]['given'] %}
+    {% set lastname = field_name[0]['family'] %}
+  {% endif %}
+    {# Image wrapper #}
+    <div class="call-out__image">
+      <div class="image-overlay"></div>
+      {{ content.field_feature_image }}
+    </div>
+    {# Content wrapper #}
+    <div class="call-out__content">
+      {% if content.field_story_type %}
+        <span class="story-type">{{ content.field_story_type.0 }}</span>
+      {% endif %}
+      {% if label %}
+        <h2>{{ firstname ~ ' ' ~ lastname }} '{{ elements['#node'].published_at.value|date('Y')|slice(2) }}</h2>
+      {% endif %}
+      {% if label %}
+        <p class="sub-title">{{ label.0 }}</p>
+      {% endif %}
+      <div class="call-out__content__description">{{ content.body }}</div>
+        <div class="call-out__content__ctas">
+            <a class="cta-link" href="url">{{ 'Read'|t }} {{ firstname }}'s {{ 'Story'|t }}</a>
+        </div>
+    </div>
+  </div>
+</div>

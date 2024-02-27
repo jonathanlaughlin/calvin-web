@@ -51,51 +51,35 @@ function calvin_admin_form_node_form_alter(&$form, FormStateInterface &$form_sta
       }
     }
   }
-}
 
-/**
- * Implements hook_form_BASE_FORM_ID_alter() for block forms.
- */
-function calvin_admin_form_block_content_form_alter(&$form, FormStateInterface $form_state, $form_id) {
-  
-  // Check if the block content type is what you're targeting.
-  if (in_array($form_id, ['block_content_provus_photo_gallery_form', 'block_content_provus_photo_gallery_edit_form'])) {
-    // Load the block entity being edited.
-    $block = $form_state->getFormObject()->getEntity();
-    
-    // Load the referenced blocks.
-    $referenced_blocks = $block->get('field_photo_gallery_items')->referencedEntities(); // Replace 'field_name' with your actual field name.
-    
-    // Render each referenced block.
-    foreach ($referenced_blocks as $delta => $block_entity) {
-      // dd(\Drupal::entityTypeManager()->getViewBuilder('block_content')->view($block_entity));
-      $form['field_photo_gallery_items'][$delta]['block_preview'] = [
-        // '#markup' => \Drupal::entityTypeManager()->getViewBuilder('block_content')->view($block_entity),
-        '#weight' => 10,
+  if (in_array($form_id, ['node_provus_news_form', 'node_provus_news_edit_form'])) {
+
+    // Query the  and story id.
+    $term_query = \Drupal::entityQuery('taxonomy_term')
+      ->accessCheck(TRUE)
+      ->condition('vid', 'news_type')
+      ->condition('name', 'story');
+    $result = $term_query->execute();
+    $story_id = null;
+
+    if (!empty($result)) {
+      $story_id = reset($result);
+
+      $fields = [
+        'field_story_type',
+        'field_person',
       ];
+
+      foreach($fields as $field) {
+        $form[$field]['#states'] = [
+          'visible' => [
+            '#edit-field-news-type' => [
+              'value' => $story_id
+            ]
+          ]
+        ];
+      }
     }
-
-    // If you want to add a label to the rendered blocks section.
-    // $form['field_photo_gallery_items']['#title'] = t('Referenced Blocks');
-
-    // Adjust the form layout if needed.
-    // $form['field_photo_gallery_items']['#type'] = 'container'; // Change the field type to container.
-  }
-}
-
-/**
- * Perform alterations before an entity form is included in the IEF widget.
- *
- * @param array $entity_form
- *   Nested array of form elements that comprise the entity form.
- * @param \Drupal\Core\Form\FormStateInterface $form_state
- *   The form state of the parent form.
- */
-function calvin_admin_inline_entity_form_entity_form_alter(array &$entity_form, FormStateInterface &$form_state) {
-  // Don't display the item display field when card is in group form.
-  dd($entity_form['#bundle']);
-  if ($entity_form['#entity_type'] == 'block_content' && $entity_form['#bundle'] == 'provus_card') {
-    $entity_form['field_provus_item_display']['#access'] = FALSE;
   }
 }
 
@@ -136,4 +120,25 @@ function calvin_admin_tokens($type, $tokens, array $data = [], array $options = 
   }
 
   return $replacements;
+}
+
+/**
+ * Implements hook_views_pre_view().
+ */
+function calvin_admin_views_pre_view($view, $display_id, &$args){
+  if ($display_id == 'story') {
+    $filters = $view->display_handler->getOption('filters'); // Get filters of view block
+    if (!empty($filters['field_news_type_target_id'])) { // loop through filters of view block
+      // Query the story id.
+      $term_query = \Drupal::entityQuery('taxonomy_term')
+        ->accessCheck(TRUE)
+        ->condition('vid', 'news_type')
+        ->condition('name', 'story');
+      $result = $term_query->execute();
+      if (!empty($result)) {
+        $filters['field_news_type_target_id']['value'][0] = reset($result);
+      }
+    }
+    $view->display_handler->overrideOption('filters', $filters); // override filter options.
+  }
 }

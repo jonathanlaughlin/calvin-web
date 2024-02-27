@@ -10,14 +10,17 @@ dependencies:
     - field.field.node.provus_news.field_featured
     - field.field.node.provus_news.field_metatag
     - field.field.node.provus_news.field_news_type
+    - field.field.node.provus_news.field_person
     - field.field.node.provus_news.field_podcast_link
     - field.field.node.provus_news.field_provus_publish_date
     - field.field.node.provus_news.field_related_news
+    - field.field.node.provus_news.field_story_type
     - node.type.provus_news
   module:
     - datetime
     - link
     - metatag
+    - options
     - text
     - user
 _core:
@@ -93,6 +96,14 @@ content:
     third_party_settings: {  }
     weight: 8
     region: content
+  field_person:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 18
+    region: content
   field_podcast_link:
     type: link
     label: above
@@ -121,6 +132,13 @@ content:
       link: true
     third_party_settings: {  }
     weight: 16
+    region: content
+  field_story_type:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 17
     region: content
 hidden:
   links: true

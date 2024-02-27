@@ -1,0 +1,29 @@
+uuid: 34bad1c4-c47f-4ee0-98fd-616379122cb8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_person
+    - node.type.provus_news
+    - node.type.provus_person
+id: node.provus_news.field_person
+field_name: field_person
+entity_type: node
+bundle: provus_news
+label: Person
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      provus_person: provus_person
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference
