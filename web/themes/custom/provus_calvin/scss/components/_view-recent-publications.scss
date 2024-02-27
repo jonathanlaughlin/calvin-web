@@ -1,13 +1,5 @@
 .views-blockprovus-news-recent-publications {
-  .view-header {
-    margin-bottom: rem-calc(50);
-
-    .card-title {
-      text-align: center;
-      max-width: rem-calc(547);
-      margin: 0 auto rem-calc(11) auto;
-    }
-  }
+  @include view-header;
 
   .view-footer {
     text-align: center;
@@ -70,7 +62,6 @@
 
     &-title {
       margin: 0 0 rem-calc(15);
-      line-height: rem-calc(24);
 
       * {
         font-family: $font-body-secondary;

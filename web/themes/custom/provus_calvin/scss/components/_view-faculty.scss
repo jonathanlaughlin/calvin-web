@@ -1,22 +1,5 @@
 .view-display-id-faculty {
-  .view-header {
-    margin-bottom: rem-calc(50);
-
-    .card-title {
-      text-align: center;
-      max-width: rem-calc(547);
-      margin: 0 auto rem-calc(11) auto;
-    }
-
-    p {
-      text-align: center;
-      max-width: 100%;
-      margin: 0 auto rem-calc(16) auto;
-      @include media-breakpoint-up(md) {
-        max-width: rem-calc(678);
-      }
-    }
-  }
+  @include view-header;
 
   .card {
     display: block;
