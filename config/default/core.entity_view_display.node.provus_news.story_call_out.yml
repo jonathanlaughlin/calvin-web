@@ -1,0 +1,111 @@
+uuid: 4e1a2ea1-cc10-4ec9-959c-23823cf23005
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.story_call_out
+    - field.field.node.provus_news.body
+    - field.field.node.provus_news.field_author
+    - field.field.node.provus_news.field_feature_image
+    - field.field.node.provus_news.field_feature_image_caption
+    - field.field.node.provus_news.field_featured
+    - field.field.node.provus_news.field_metatag
+    - field.field.node.provus_news.field_news_type
+    - field.field.node.provus_news.field_person
+    - field.field.node.provus_news.field_podcast_link
+    - field.field.node.provus_news.field_provus_publish_date
+    - field.field.node.provus_news.field_related_news
+    - field.field.node.provus_news.field_story_type
+    - node.type.provus_news
+  module:
+    - datetime
+    - layout_builder
+    - options
+    - smart_trim
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+_core:
+  default_config_hash: bXRXrsT4oe76cKZwWr2OO68X5Ex4SjyXuADgGJaL57Y
+id: node.provus_news.story_call_out
+targetEntityType: node
+bundle: provus_news
+mode: story_call_out
+content:
+  body:
+    type: smart_trim
+    label: hidden
+    settings:
+      trim_length: 100
+      trim_type: chars
+      trim_suffix: ...
+      wrap_output: false
+      wrap_class: trimmed
+      more:
+        display_link: false
+        target_blank: false
+        link_trim_only: false
+        class: more-link
+        text: More
+        aria_label: 'Read more about [node:title]'
+        token_browser: ''
+      summary_handler: full
+      trim_options:
+        text: false
+        trim_zero: false
+        replace_tokens: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_feature_image:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: call_out
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_person:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: true
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_provus_publish_date:
+    type: datetime_default
+    label: hidden
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_story_type:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+hidden:
+  addtoany: true
+  field_author: true
+  field_feature_image_caption: true
+  field_featured: true
+  field_metatag: true
+  field_news_type: true
+  field_podcast_link: true
+  field_related_news: true
+  links: true
+  search_api_excerpt: true

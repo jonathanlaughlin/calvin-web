@@ -1,0 +1,10 @@
+uuid: 4006477d-a84f-4210-b239-80ab312a3e61
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.story_call_out
+label: 'Story Call-out'
+targetEntityType: node
+cache: true

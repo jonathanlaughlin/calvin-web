@@ -11,9 +11,11 @@ dependencies:
     - field.field.node.provus_news.field_featured
     - field.field.node.provus_news.field_metatag
     - field.field.node.provus_news.field_news_type
+    - field.field.node.provus_news.field_person
     - field.field.node.provus_news.field_podcast_link
     - field.field.node.provus_news.field_provus_publish_date
     - field.field.node.provus_news.field_related_news
+    - field.field.node.provus_news.field_story_type
     - node.type.provus_news
   module:
     - datetime
@@ -82,7 +84,9 @@ hidden:
   field_featured: true
   field_metatag: true
   field_news_type: true
+  field_person: true
   field_podcast_link: true
   field_related_news: true
+  field_story_type: true
   links: true
   search_api_excerpt: true

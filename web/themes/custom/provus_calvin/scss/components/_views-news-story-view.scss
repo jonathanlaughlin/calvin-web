@@ -1,0 +1,143 @@
+.block-views-blockprovus-news-story {
+  > h2 {
+    text-align: center;
+  }
+  .views-news-story-view {
+    .story-call-out {
+      .call-out {
+        margin-bottom: rem-calc(40);
+        .story-type {
+          font-size: rem-calc(14);
+          line-height: rem-calc(27);
+          color: $gray-time;
+          margin-bottom: rem-calc(10);
+          text-transform: uppercase;
+        }
+
+        .sub-title {
+          font-size: rem-calc(17);
+          line-height: rem-calc(24);
+          font-weight: 500;
+          color: $black;
+          margin-top: rem-calc(-10);
+        }
+      }  
+    }
+
+    .story-slider {
+      display: flex;
+      gap: rem-calc(21);
+      flex-direction: column;
+      padding: 0 rem-calc(15);
+
+      @include media-breakpoint-up(md) {
+        flex-direction: row;
+        padding: 0;
+      }
+
+      .slick-track {
+        display: flex;
+        gap: rem-calc(21);
+        align-items: stretch;
+        justify-content: stretch;
+
+        .node--view-mode-card-story {
+          width: 100%;
+          height: auto;
+          max-width: rem-calc(315);
+
+          @include media-breakpoint-up(md) {
+            max-width: rem-calc(385);
+          }
+        }
+      }
+
+      ul.slick-dots {
+        display: block;
+        padding: 0;
+        margin: 0;
+        list-style: none;
+        text-align: center;
+        position: relative;
+        top: 0;
+        bottom: 0;
+
+        li {
+          position: relative;
+          cursor: pointer;
+          display: inline-block;
+          vertical-align: top;
+          padding: 0 !important;
+          width: auto;
+          height: auto;
+
+          &::before {
+            display: none;
+          }
+
+          button {
+            padding: 0;
+            height: rem-calc(16);
+            width: rem-calc(16);
+
+            &::before {
+              font-size: rem-calc(16);
+              height: rem-calc(16);
+              width: rem-calc(16);
+              left: 50%;
+              top: 50%;
+              transform: translate(-50%, -50%);
+              transition: all 0.3s;
+            }
+
+            &:focus,
+            &:hover {
+              &::before {
+                color: rgba(0, 0, 0, 0.25);
+              }
+            }
+          }
+
+          &.slick-active {
+            button {
+              &::before {
+                color: $primary;
+              }
+            }
+          }
+        }
+      }
+
+      .card-body {
+        time {
+          text-transform: uppercase;
+          display: block;
+          margin-bottom: rem-calc(5);
+        }
+
+        .sub-title {
+          font-size: rem-calc(17);
+          line-height: rem-calc(24);
+          font-weight: 500;
+          color: $black;
+          margin-top: rem-calc(-10);
+        }
+      }
+    }
+
+    .more-link {
+      margin-top: rem-calc(50);
+      text-align: center;
+      a {
+        font-size: rem-calc(15);
+        line-height: rem-calc(16);
+        background-color: $yellow;
+        color: $black;
+        padding: rem-calc(15 30);
+        margin:0;
+        text-transform: uppercase;
+        text-decoration: none;
+      }
+    } 
+  }
+}

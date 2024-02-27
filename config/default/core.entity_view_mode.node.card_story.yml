@@ -1,0 +1,10 @@
+uuid: a4665609-00f1-44c6-ab6e-6548ce8d2ded
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.card_story
+label: 'Card Story'
+targetEntityType: node
+cache: true
