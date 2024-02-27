@@ -6,12 +6,14 @@ dependencies:
     - field.field.node.issue.body
     - field.field.node.issue.field_articles
     - field.field.node.issue.field_banner_image
+    - field.field.node.issue.field_issue_link
     - field.field.node.issue.field_issue_season
     - field.field.node.issue.field_issue_source
     - field.field.node.issue.field_issue_year
-    - field.field.node.issue.field_link
+    - field.field.node.issue.field_provus_publish_date
     - node.type.issue
   module:
+    - datetime
     - link
     - options
     - text
@@ -45,6 +47,18 @@ content:
     third_party_settings: {  }
     weight: 12
     region: content
+  field_issue_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 110
+    region: content
   field_issue_season:
     type: list_default
     label: above
@@ -67,17 +81,14 @@ content:
     third_party_settings: {  }
     weight: 102
     region: content
-  field_link:
-    type: link
-    label: above
+  field_provus_publish_date:
+    type: datetime_default
+    label: hidden
     settings:
-      trim_length: 80
-      url_only: false
-      url_plain: false
-      rel: ''
-      target: ''
+      timezone_override: ''
+      format_type: medium
     third_party_settings: {  }
-    weight: 105
+    weight: 2
     region: content
   links:
     settings: {  }

@@ -1,12 +1,12 @@
-uuid: 769fc9e4-8fc2-4a54-8228-74f9e5fa47b0
+uuid: 62df74bd-399d-4633-9992-0916ca72b85e
 langcode: en
 status: true
 dependencies:
   module:
     - link
     - node
-id: node.field_link
-field_name: field_link
+id: node.field_issue_link
+field_name: field_issue_link
 entity_type: node
 type: link
 settings: {  }
