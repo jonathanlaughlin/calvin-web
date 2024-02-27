@@ -1,0 +1,110 @@
+.views-blockprovus-news-recent-publications {
+  .view-header {
+    margin-bottom: rem-calc(50);
+
+    .card-title {
+      text-align: center;
+      max-width: rem-calc(547);
+      margin: 0 auto rem-calc(11) auto;
+    }
+  }
+
+  .view-footer {
+    text-align: center;
+    margin-top: rem-calc(15);
+
+    .btn {
+      padding: rem-calc(17) rem-calc(5);
+      font-size: rem-calc(15);
+      line-height: rem-calc(16);
+      text-transform: uppercase;
+      font-weight: 400;
+      text-decoration: none;
+      border-radius: 0;
+    }
+  }
+
+  .views-view-grid {
+    > .row {
+      padding: 0 rem-calc(15);
+
+      > [class*="col"] {
+        @include media-breakpoint-up(md) {
+          width: 50%;
+          max-width: rem-calc(300);
+          margin: 0 auto;
+        }
+
+        @include media-breakpoint-up(lg) {
+          width: 20%;
+        }
+      }
+    }
+  }
+
+  .card {
+    box-shadow: none;
+    border-radius: 0;
+
+    &-img {
+      border-radius: 0;
+      position: relative;
+      margin-bottom: rem-calc(15);
+      text-align: center;
+
+      @include media-breakpoint-up(lg) {
+        text-align: left;
+      }
+
+      img {
+        object-fit: cover;
+        width: rem-calc(201);
+        margin: 0;
+        aspect-ratio: 9 / 14;
+      }
+    }
+
+    &-body {
+      padding: 0;
+    }
+
+    &-title {
+      margin: 0 0 rem-calc(15);
+      line-height: rem-calc(24);
+
+      * {
+        font-family: $font-body-secondary;
+        font-size: rem-calc(16);
+        font-weight: 600;
+        line-height: rem-calc(24);
+        text-decoration: underline;
+        color: $black;
+        text-decoration-color: $black;
+
+        &:hover {
+          color: $primary;
+          text-decoration-color: $primary;
+        }
+      }
+    }
+
+    &-subheader {
+      display: flex;
+      font-family: $font-body-secondary;
+      font-size: rem-calc(14);
+      font-style: italic;
+      font-weight: 400;
+      line-height: rem-calc(24);
+
+      a {
+        text-decoration: underline;
+        color: $black;
+        padding-left: rem-calc(5);
+
+        &:hover {
+          color: $primary;
+        }
+      }
+    }
+  }
+}

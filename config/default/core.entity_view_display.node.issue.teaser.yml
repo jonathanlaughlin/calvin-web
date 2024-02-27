@@ -1,0 +1,44 @@
+uuid: 292a84e1-8665-4601-8ae9-3a864635dbeb
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.issue.body
+    - field.field.node.issue.field_articles
+    - field.field.node.issue.field_banner_image
+    - field.field.node.issue.field_issue_season
+    - field.field.node.issue.field_issue_source
+    - field.field.node.issue.field_issue_year
+    - field.field.node.issue.field_link
+    - node.type.issue
+  module:
+    - text
+    - user
+id: node.issue.teaser
+targetEntityType: node
+bundle: issue
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  addtoany: true
+  field_articles: true
+  field_banner_image: true
+  field_issue_season: true
+  field_issue_source: true
+  field_issue_year: true
+  field_link: true
+  search_api_excerpt: true

@@ -1,0 +1,21 @@
+uuid: f55e7de0-a942-4b55-a528-4ca3fd5dc12c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_issue_year
+    - node.type.issue
+  module:
+    - options
+id: node.issue.field_issue_year
+field_name: field_issue_year
+entity_type: node
+bundle: issue
+label: 'Issue Year'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

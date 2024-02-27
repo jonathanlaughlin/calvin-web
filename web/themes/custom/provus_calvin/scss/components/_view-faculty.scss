@@ -7,6 +7,11 @@
       max-width: rem-calc(547);
       margin: 0 auto rem-calc(11) auto;
     }
+
+    .card-description {
+      font-size: rem-calc(16);
+      line-height: rem-calc(24);
+    }
   }
 
   .card {

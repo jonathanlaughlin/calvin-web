@@ -15,3 +15,10 @@ miniorange_oauth_client_username_attribute: ''
 miniorange_oauth_login_config_status: callback
 miniorange_oauth_login_config_application: azure
 miniorange_auth_client_callback_uri: 'https://test-calvin-university.pantheonsite.io/mo_login'
+miniorange_auth_client_display_link: 'Login using azure'
+miniorange_auth_client_client_id: 99abcf19-df54-4bbe-907a-afee7b3e14d2
+miniorange_auth_client_client_secret: 3CG8Q~aDWUvH9mB_TpCQtQimyoaaDQ3HIEOF1dAg
+miniorange_auth_client_scope: 'openid email profile'
+miniorange_auth_client_authorize_endpoint: 'https://login.microsoftonline.com/756349b9-0610-4b01-917b-2a4ac10df947/oauth2/v2.0/authorize'
+miniorange_auth_client_access_token_ep: 'https://login.microsoftonline.com/756349b9-0610-4b01-917b-2a4ac10df947/oauth2/v2.0/token'
+miniorange_auth_client_user_info_ep: 'https://graph.microsoft.com/oidc/userinfo'

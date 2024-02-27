@@ -1,0 +1,21 @@
+uuid: 3479450a-287d-41e5-a813-b948e0909438
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_issue_year
+field_name: field_issue_year
+entity_type: node
+type: list_string
+settings:
+  allowed_values: {  }
+  allowed_values_function: provus_core_allowed_values_issue_year
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false
