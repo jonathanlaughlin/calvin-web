@@ -1,0 +1,24 @@
+uuid: b91339dd-82f7-4fdd-b972-d39ba49adc71
+langcode: en
+status: true
+dependencies:
+  config:
+    - image.style.card_mobile
+    - image.style.card_news_first_desktop
+  theme:
+    - provus_calvin
+id: card_news_first
+label: 'Card News first'
+image_style_mappings:
+  -
+    image_mapping_type: image_style
+    image_mapping: card_news_first_desktop
+    breakpoint_id: provus_calvin.large
+    multiplier: 1x
+  -
+    image_mapping_type: image_style
+    image_mapping: card_mobile
+    breakpoint_id: provus_calvin.xs
+    multiplier: 1x
+breakpoint_group: provus_calvin
+fallback_image_style: '_original image_'

@@ -152,6 +152,43 @@ function provus_calvin_preprocess_block__provus_multi_image(&$variables) {
 }
 
 /**
+ * Implements hook_theme_suggestions_HOOK_alter() for views_view.
+ */
+function provus_calvin_theme_suggestions_views_view_alter(array &$suggestions, array $variables) {
+  $view = $variables['view'];
+  if ($view) {
+    $suggestions[] = 'views_view__' . $view->storage->id();
+    $suggestions[] = 'views_view__' . $view->current_display;
+  }
+}
+
+/**
+ * Implements hook_theme_preprocess_view() for views_view.
+ */
+function provus_calvin_preprocess_views_view(&$variables) {
+  $view = $variables['view'];
+
+  if ($view->current_display === 'news_slider') {
+    $variables['#attached']['library'][] = 'provus_calvin/news-slider';
+
+    if (!empty($view->result)) {
+      $variables['rows'][0]['#rows'][0]['#view_mode'] = 'card_news_first';
+    }
+  }
+}
+
+/**
+ * Implements template_preprocess_HOOK() for views-view-fields.html.twig.
+ */
+function provus_calvin_preprocess_views_view_fields(&$variables) {
+  // Check if it's the first row.
+  if ($variables['view']->result[0]->_entity->id() === $variables['row']->_entity->id()) {
+    // Change the view mode for the first row.
+    $variables['row']->_entity->setDisplayMode('card_news_first');
+  }
+}
+
+/**
  * Implements hook_preprocess_HOOK() for block templates.
  */
 function provus_calvin_preprocess_block__schedule_events(&$variables) {

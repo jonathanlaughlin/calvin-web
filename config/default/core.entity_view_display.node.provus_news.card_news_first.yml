@@ -1,0 +1,88 @@
+uuid: 355e255c-5643-49b7-89d4-4fc1ee287090
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.card_news_first
+    - field.field.node.provus_news.body
+    - field.field.node.provus_news.field_author
+    - field.field.node.provus_news.field_feature_image
+    - field.field.node.provus_news.field_feature_image_caption
+    - field.field.node.provus_news.field_featured
+    - field.field.node.provus_news.field_metatag
+    - field.field.node.provus_news.field_news_type
+    - field.field.node.provus_news.field_podcast_link
+    - field.field.node.provus_news.field_provus_publish_date
+    - field.field.node.provus_news.field_related_news
+    - node.type.provus_news
+  module:
+    - datetime
+    - layout_builder
+    - smart_trim
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+_core:
+  default_config_hash: bXRXrsT4oe76cKZwWr2OO68X5Ex4SjyXuADgGJaL57Y
+id: node.provus_news.card_news_first
+targetEntityType: node
+bundle: provus_news
+mode: card_news_first
+content:
+  body:
+    type: smart_trim
+    label: hidden
+    settings:
+      trim_length: 100
+      trim_type: chars
+      trim_suffix: ...
+      wrap_output: false
+      wrap_class: trimmed
+      more:
+        display_link: false
+        target_blank: false
+        link_trim_only: false
+        class: more-link
+        text: More
+        aria_label: 'Read more about [node:title]'
+        token_browser: ''
+      summary_handler: full
+      trim_options:
+        text: false
+        trim_zero: false
+        replace_tokens: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_feature_image:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: card_news_first
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_provus_publish_date:
+    type: datetime_default
+    label: hidden
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  addtoany: true
+  content_moderation_control: true
+  field_author: true
+  field_feature_image_caption: true
+  field_featured: true
+  field_metatag: true
+  field_news_type: true
+  field_podcast_link: true
+  field_related_news: true
+  links: true
+  search_api_excerpt: true

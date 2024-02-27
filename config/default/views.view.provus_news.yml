@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - core.entity_view_mode.node.provus_card_news
     - core.entity_view_mode.node.recent_publications
     - node.type.provus_news
   module:
@@ -206,6 +207,52 @@ display:
         - 'languages:language_content'
         - 'languages:language_interface'
         - url.query_args
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }
+  news_slider:
+    id: news_slider
+    display_title: 'News Slider'
+    display_plugin: block
+    position: 2
+    display_options:
+      title: 'News Slider'
+      pager:
+        type: some
+        options:
+          offset: 0
+          items_per_page: 9
+      style:
+        type: default
+        options:
+          row_class: ''
+          default_row_class: true
+          uses_fields: false
+      row:
+        type: 'entity:node'
+        options:
+          relationship: none
+          view_mode: provus_card_news
+      defaults:
+        title: false
+        pager: false
+        use_more: false
+        use_more_always: false
+        use_more_text: false
+        style: false
+        row: false
+      display_description: ''
+      use_more: true
+      use_more_always: true
+      use_more_text: more
+      display_extenders: {  }
+      allow:
+        items_per_page: false
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
         - 'user.node_grants:view'
         - user.permissions
       tags: {  }

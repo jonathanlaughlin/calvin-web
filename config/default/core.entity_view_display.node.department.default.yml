@@ -21,6 +21,7 @@ dependencies:
     - field.field.node.department.field_social_media_name
     - field.field.node.department.field_social_media_url
     - field.field.node.department.field_twitter_page
+    - field.field.node.department.layout_builder__layout
     - node.type.department
   module:
     - link
@@ -190,4 +191,5 @@ content:
     region: content
 hidden:
   addtoany: true
+  layout_builder__layout: true
   search_api_excerpt: true

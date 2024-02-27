@@ -63,34 +63,6 @@
   .slick-dotted.slick-slider {
     margin: 0;
   }
-  ul.slick-dots {
-    bottom: rem-calc(30);
-    right: rem-calc(30);
-    z-index: 99;
-    width: auto;
-    @include media-breakpoint-down(md) {
-      bottom: 0px;
-      right: 0;
-    }
-    li {
-      button {
-        border: 1px solid $white;
-        background: transparent;
-        width: rem-calc(10);
-        height: rem-calc(10);
-        border-radius: 0;
-        &:before {
-          display: none;
-        }
-      }
-      &.slick-active {
-        button {
-          background: $white;
-          border-color: $white;
-        }
-      }
-    }
-  }
 }
 
 .slick img.media__element {

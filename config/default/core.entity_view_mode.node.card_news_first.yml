@@ -1,0 +1,10 @@
+uuid: bf9efcad-4e87-4f42-8ca4-ed7ac2e9c93b
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.card_news_first
+label: 'Card News first'
+targetEntityType: node
+cache: true

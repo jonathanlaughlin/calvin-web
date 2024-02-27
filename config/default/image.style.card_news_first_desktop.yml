@@ -1,0 +1,17 @@
+uuid: 94085836-295b-49a7-9a27-34296607f3dd
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: card_news_first_desktop
+label: 'Card News First | Desktop'
+effects:
+  259ee8fc-d9f2-4b0f-b8a8-ab68ac8fb7b9:
+    uuid: 259ee8fc-d9f2-4b0f-b8a8-ab68ac8fb7b9
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 611
+      height: 289
+      crop_type: focal_point
