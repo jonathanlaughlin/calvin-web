@@ -17093,7 +17093,8 @@ blockquote,
     margin: 0 auto 0.6875rem auto; }
   .view-display-id-faculty .view-header p {
     text-align: center;
-    max-width: 100%; }
+    max-width: 100%;
+    margin: 0 auto 1rem auto; }
     @media (min-width: 48rem) {
       .view-display-id-faculty .view-header p {
         max-width: 42.375rem; } }
