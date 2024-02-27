@@ -101,15 +101,22 @@
                   color: $black;
                   position: relative;
                   padding-right: rem-calc(25);
+                  &:hover,
+                  &:focus {
+                    color: $primary-shade;
+                  }
 
                   &::after {
                     content: '';
-                    position: absolute;
                     height: rem-calc(18);
                     width: rem-calc(18);
                     background-image: url('../images/event-body-link.svg');
                     right: 0;
                     bottom: rem-calc(3);
+                    position: relative;
+                    display: inline-block;
+                    margin-left: rem-calc(10);
+                    margin-bottom: rem-calc(-4);
                   }
                 }
               }

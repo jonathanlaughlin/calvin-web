@@ -15811,14 +15811,19 @@ body.lg-on {
                 color: #000000;
                 position: relative;
                 padding-right: 1.5625rem; }
+                .block-schedule-events .events__wrapper .events__container .events-row .events-group__item .body p a:hover, .block-schedule-events .events__wrapper .events__container .events-row .events-group__item .body p a:focus {
+                  color: #8C2131; }
                 .block-schedule-events .events__wrapper .events__container .events-row .events-group__item .body p a::after {
                   content: '';
-                  position: absolute;
                   height: 1.125rem;
                   width: 1.125rem;
                   background-image: url("../images/event-body-link.svg");
                   right: 0;
-                  bottom: 0.1875rem; }
+                  bottom: 0.1875rem;
+                  position: relative;
+                  display: inline-block;
+                  margin-left: 0.625rem;
+                  margin-bottom: -0.25rem; }
 
 .search-bar-popup {
   position: fixed;
