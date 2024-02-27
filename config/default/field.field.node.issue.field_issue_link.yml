@@ -1,23 +1,23 @@
-uuid: c463572f-df3e-4afd-8111-a52c6e9e9111
+uuid: cf225492-4fd4-4cc5-af1d-72f370ea42a4
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_link
+    - field.storage.node.field_issue_link
     - node.type.issue
   module:
     - link
-id: node.issue.field_link
-field_name: field_link
+id: node.issue.field_issue_link
+field_name: field_issue_link
 entity_type: node
 bundle: issue
-label: Link
+label: 'Issue link'
 description: ''
 required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
 settings:
-  title: 1
+  title: 0
   link_type: 17
 field_type: link

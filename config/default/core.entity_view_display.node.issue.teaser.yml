@@ -7,10 +7,11 @@ dependencies:
     - field.field.node.issue.body
     - field.field.node.issue.field_articles
     - field.field.node.issue.field_banner_image
+    - field.field.node.issue.field_issue_link
     - field.field.node.issue.field_issue_season
     - field.field.node.issue.field_issue_source
     - field.field.node.issue.field_issue_year
-    - field.field.node.issue.field_link
+    - field.field.node.issue.field_provus_publish_date
     - node.type.issue
   module:
     - text
@@ -37,8 +38,9 @@ hidden:
   addtoany: true
   field_articles: true
   field_banner_image: true
+  field_issue_link: true
   field_issue_season: true
   field_issue_source: true
   field_issue_year: true
-  field_link: true
+  field_provus_publish_date: true
   search_api_excerpt: true
