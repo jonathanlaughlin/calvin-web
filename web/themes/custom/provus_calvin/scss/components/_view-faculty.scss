@@ -8,9 +8,13 @@
       margin: 0 auto rem-calc(11) auto;
     }
 
-    .card-description {
-      font-size: rem-calc(16);
-      line-height: rem-calc(24);
+    p {
+      text-align: center;
+      max-width: 100%;
+      margin: 0 auto rem-calc(16) auto;
+      @include media-breakpoint-up(md) {
+        max-width: rem-calc(678);
+      }
     }
   }
 
