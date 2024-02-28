@@ -1,0 +1,8 @@
+uuid: 494ecf41-3f30-4f07-b212-5fcbda79385e
+langcode: en
+status: true
+dependencies: {  }
+id: news_card
+label: 'News card'
+locked: false
+pattern: 'M d, Y'
