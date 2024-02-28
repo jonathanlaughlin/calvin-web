@@ -1,7 +1,38 @@
 .block-views-blockprovus-news-news-slider {
-  padding: 0 rem-calc(25);
-  @include media-breakpoint-up(xl) {
-    padding: 0;
+  .content {
+    position: relative;
+    &:before {
+      content: '';
+      width: rem-calc(30);
+      height: 100%;
+      background: linear-gradient(270deg, rgba(255,255,255, .2), rgba(255,255,255,1));
+      position:absolute;
+      left: rem-calc(-12);
+      z-index: 9;
+      top: 0;
+    }
+    &:after {
+      content: '';
+      width: rem-calc(30);
+      height: 100%;
+      background: linear-gradient(90deg, rgba(255,255,255, .2), rgba(255,255,255,1));
+      position: absolute;
+      right: rem-calc(-12);
+      z-index: 9;
+      top: 0;
+    }
+    @include media-breakpoint-up(xl) {
+      &:before, 
+      &:after {
+        display: none;
+      }
+    }
+    #provus_news {
+      padding: 0 rem-calc(25);
+      @include media-breakpoint-up(xl) {
+        padding: 0;
+      }
+    }
   }
 
   > h2 {
@@ -12,16 +43,20 @@
     flex-wrap: nowrap;
     margin: 0;
 
+    .card-wrapper {
+      margin-bottom: 0;
+    }
+
     .slick-arrow {
       position: absolute;
-      top: 50%;
-      transform: translateY(-50%);
-      background: $primary;
-      padding: rem-calc(13) rem-calc(17);
-      width: rem-calc(55);
-      height: rem-calc(55);
+      top: 0;
+      height: 100%;
+      background: white;
+      box-shadow: white 0 0 20px 20px;
       z-index: 3;
       transition: all 0.3s;
+      transform: none;
+      width: rem-calc(100);
 
       &::before {
         color: $white;
@@ -30,19 +65,23 @@
         -webkit-text-stroke: rem-calc(1) $primary;
         position: relative;
         opacity: 1;
+        background: #8C2131;
+        padding: 18px 19px;
       }
 
       &.slick-prev {
-        left: -30px;
+        left: rem-calc(-15);
         &::before {
           content: '\f060';
+          float: right;
         }
       }
 
       &.slick-next {
-        right: -30px;
+        right: rem-calc(-15);
         &::before {
           content: '\f061';
+          float: left;
         }
       }
 
@@ -52,20 +91,15 @@
 
       &:focus,
       &:hover {
-        background: $primary-hover;
-
-        &::before {
-          -webkit-text-stroke: rem-calc(1) $primary-hover;
+        &:before {
+         background: $primary-hover;
+         -webkit-text-stroke: rem-calc(1) $primary-hover;
         }
       }
     }
 
     .slick-list {
       overflow: visible;
-
-      @include media-breakpoint-up(md) {
-        overflow: hidden;
-      }
 
       .slick-track {
         display: flex;
