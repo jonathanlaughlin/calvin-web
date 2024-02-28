@@ -28,13 +28,15 @@
         <div class="story-call-out">
           {{ row['#rows']|first }}
         </div>
-        <div class="story-slider">
-        {% for row_item in row['#rows'] %}
-          {% if not loop.first %}
-              {{ row_item }}
-          {% endif %}
-        {% endfor %}
-         </div>
+        <div class="container">
+          <div class="story-slider">
+          {% for row_item in row['#rows'] %}
+            {% if not loop.first %}
+                {{ row_item }}
+            {% endif %}
+          {% endfor %}
+          </div>
+        </div>
       {% endif %}
     {% endfor %}
   </div>
