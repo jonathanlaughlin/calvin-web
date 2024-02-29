@@ -1,0 +1,11 @@
+uuid: 5209f842-757d-4253-9345-218f7609ea3b
+langcode: en
+status: true
+dependencies: {  }
+id: stories
+block_id: 'views_block:provus_news-block_1'
+category: provus_views
+label: Stories
+image_path: ''
+image_alt: ''
+weight: null
