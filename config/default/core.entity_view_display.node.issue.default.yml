@@ -8,7 +8,6 @@ dependencies:
     - field.field.node.issue.field_banner_image
     - field.field.node.issue.field_issue_link
     - field.field.node.issue.field_issue_season
-    - field.field.node.issue.field_issue_source
     - field.field.node.issue.field_issue_year
     - field.field.node.issue.field_provus_publish_date
     - node.type.issue
@@ -65,14 +64,6 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 103
-    region: content
-  field_issue_source:
-    type: entity_reference_label
-    label: above
-    settings:
-      link: true
-    third_party_settings: {  }
-    weight: 104
     region: content
   field_issue_year:
     type: list_default

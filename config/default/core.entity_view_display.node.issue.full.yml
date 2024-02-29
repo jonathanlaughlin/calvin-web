@@ -9,7 +9,6 @@ dependencies:
     - field.field.node.issue.field_banner_image
     - field.field.node.issue.field_issue_link
     - field.field.node.issue.field_issue_season
-    - field.field.node.issue.field_issue_source
     - field.field.node.issue.field_issue_year
     - field.field.node.issue.field_provus_publish_date
     - node.type.issue
@@ -40,7 +39,6 @@ hidden:
   field_articles: true
   field_issue_link: true
   field_issue_season: true
-  field_issue_source: true
   field_issue_year: true
   field_provus_publish_date: true
   search_api_excerpt: true
