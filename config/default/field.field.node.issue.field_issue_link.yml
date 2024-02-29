@@ -11,7 +11,7 @@ id: node.issue.field_issue_link
 field_name: field_issue_link
 entity_type: node
 bundle: issue
-label: 'Issue link'
+label: 'ISSUU link'
 description: ''
 required: false
 translatable: false
