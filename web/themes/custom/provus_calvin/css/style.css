@@ -17240,7 +17240,7 @@ blockquote,
     .views-blockprovus-news-recent-publications .card-img img {
       -o-object-fit: cover;
          object-fit: cover;
-      width: 12.5625rem;
+      width: 100%;
       margin: 0;
       aspect-ratio: 9 / 14; }
   .views-blockprovus-news-recent-publications .card-body {
