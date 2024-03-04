@@ -14,6 +14,7 @@ dependencies:
     - field.field.node.provus_person.field_education
     - field.field.node.provus_person.field_facebook_link
     - field.field.node.provus_person.field_id
+    - field.field.node.provus_person.field_identifier
     - field.field.node.provus_person.field_instagram_link
     - field.field.node.provus_person.field_job_function
     - field.field.node.provus_person.field_metatag
@@ -28,6 +29,7 @@ dependencies:
     - field.field.node.provus_person.field_professional_services
     - field.field.node.provus_person.field_provus_email
     - field.field.node.provus_person.field_provus_media_image
+    - field.field.node.provus_person.field_research
     - field.field.node.provus_person.field_research_and_scholarship
     - field.field.node.provus_person.field_room
     - field.field.node.provus_person.field_telephone
@@ -40,7 +42,6 @@ dependencies:
     - metatag
     - name
     - options
-    - phone_number
     - user
 third_party_settings:
   layout_builder:
@@ -191,15 +192,6 @@ content:
     third_party_settings: {  }
     weight: 27
     region: content
-  field_person_publications:
-    type: entity_reference_entity_view
-    label: above
-    settings:
-      view_mode: default
-      link: false
-    third_party_settings: {  }
-    weight: 28
-    region: content
   field_personal_website:
     type: link
     label: above
@@ -249,13 +241,6 @@ content:
     third_party_settings: {  }
     weight: 5
     region: content
-  field_research_and_scholarship:
-    type: basic_string
-    label: above
-    settings: {  }
-    third_party_settings: {  }
-    weight: 17
-    region: content
   field_room:
     type: string
     label: above
@@ -263,14 +248,6 @@ content:
       link_to_entity: false
     third_party_settings: {  }
     weight: 26
-    region: content
-  field_telephone:
-    type: phone_number_international
-    label: hidden
-    settings:
-      as_link: false
-    third_party_settings: {  }
-    weight: 29
     region: content
   field_twitter_link:
     type: link
@@ -301,4 +278,9 @@ hidden:
   addtoany: true
   field_academic_title: true
   field_departments: true
+  field_identifier: true
+  field_person_publications: true
+  field_research: true
+  field_research_and_scholarship: true
+  field_telephone: true
   search_api_excerpt: true

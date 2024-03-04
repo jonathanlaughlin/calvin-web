@@ -1,0 +1,259 @@
+langcode: en
+status: true
+dependencies: {  }
+id: person_csv_import
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: person
+label: 'Import People'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/people/people.csv
+  delimiter: ','
+  enclosure: '"'
+  header_offset: 0
+  ids:
+    - id
+  fields:
+    -
+      name: id
+      label: 'Unique ID'
+    -
+      name: field_id
+      label: 'Person ID'
+    -
+      name: title
+      label: Title
+    -
+      name: prefix
+      label: Prefix
+    -
+      name: given
+      label: 'First Name'
+    -
+      name: middle
+      label: 'Middle Name'
+    -
+      name: family
+      label: 'Last Name'
+    -
+      name: suffix
+      label: Suffix
+    -
+      name: url_title
+      label: 'URL Title'
+    -
+      name: image
+      label: 'Image'
+    -
+      name: image_alt
+      label: 'Image Alt'
+    -
+      name: profile_type
+      label: 'Profile Type'
+    -
+      name: job_function
+      label: 'Job Function'
+    -
+      name: departments
+      label: Departments
+    -
+      name: academic_title
+      label: 'Academic Title'
+    -
+      name: email
+      label: Email
+    -
+      name: telephone
+      label: Telephone
+    -
+      name: address
+      label: 'Campus Address'
+    -
+      name: room_number
+      label: 'Room Number'
+    -
+      name: education
+      label: 'Educational Background'
+    -
+      name: degrees
+      label: Degrees
+    -
+      name: story
+      label: Story
+    -
+      name: biography
+      label: Biography
+    -
+      name: interests
+      label: Interests
+    -
+      name: research
+      label: Research
+    -
+      name: publications
+      label: Publications
+    -
+      name: performances_and_exhibitions
+      label: 'Performances and Exhibitions'
+    -
+      name: professional_services
+      label: 'Professional Services'
+    -
+      name: professional_associations
+      label: 'Professional Associations'
+    -
+      name: awards
+      label: 'Awards'
+    -
+      name: website
+      label: 'Personal Website'
+    -
+      name: social_media_links
+      label: 'Social Media Links'
+    -
+      name: pedagogy
+      label: 'Pedagogy'
+    -
+      name: research_and_scholarships
+      label: 'Research and Scholarships'
+process:
+  field_identifier: id
+  field_id: field_id
+  title: title
+  field_name/title: prefix
+  field_name/given: given
+  field_name/middle: middle
+  field_name/family: family
+  field_name/generational: suffix
+  field_provus_media_image/target_id:
+    plugin: migration_lookup
+    migration: person_media_csv_import
+    source: id
+  thumbnail/target_id:
+    plugin: migration_lookup
+    migration: person_media_csv_import
+    source: id
+  field_type_of_profile:
+    -
+      plugin: skip_on_empty
+      source: job_function
+      method: process
+      message: 'Row does not contain Profile Type.'
+    -
+      plugin: explode
+      delimiter: ','
+    -
+      plugin: migration_lookup
+      migration: profile_type_csv_import
+  field_job_function:
+    -
+      plugin: skip_on_empty
+      source: job_function
+      method: process
+      message: 'Row does not contain Job Function'
+    -
+      plugin: explode
+      delimiter: ','
+    -
+      plugin: single_value
+    -
+      plugin: multiple_values
+  field_departments:
+    -
+      plugin: calvin_get_department
+      source: departments
+  field_academic_title:
+    -
+      plugin: callback
+      callable: strip_tags
+      source: academic_title
+  field_provus_email: email
+  field_telephone: telephone
+  field_person_address: address
+  field_room: room_number
+  field_education:
+    -
+      plugin: callback
+      callable: strip_tags
+      source: education
+  field_degrees: degrees
+  field_professional_experience:
+    -
+      plugin: callback
+      callable: strip_tags
+      source: story
+  field_biography:
+    -
+      plugin: callback
+      callable: strip_tags
+      source: biography
+  field_academic_interests:
+    -
+      plugin: callback
+      callable: strip_tags
+      source: interests
+  field_research:
+    -
+      plugin: callback
+      callable: strip_tags
+      source: research
+  field_person_publications:
+    -
+      plugin: callback
+      callable: strip_tags
+      source: publications
+  field_performances_or_exhibition:
+    -
+      plugin: callback
+      callable: strip_tags
+      source: performances_and_exhibitions
+  field_professional_services:
+    -
+      plugin: callback
+      callable: strip_tags
+      source: professional_services
+  field_professional_associations:
+    -
+      plugin: callback
+      callable: strip_tags
+      source: professional_associations
+  field_awards:
+    -
+      plugin: callback
+      callable: strip_tags
+      source: awards
+  field_personal_website/uri: website
+  field_facebook_link/uri:
+    -
+      plugin: calvin_get_social_links
+      source: social_media_links
+      social_media: Facebook
+  field_twitter_link/uri:
+    -
+      plugin: calvin_get_social_links
+      source: social_media_links
+      social_media: Twitter
+  field_instagram_link/uri:
+    -
+      plugin: calvin_get_social_links
+      source: social_media_links
+      social_media: Instagram
+  field_pedagogy:
+    -
+      plugin: callback
+      callable: strip_tags
+      source: pedagogy
+  field_research_and_scholarship:
+    -
+      plugin: calvin_get_identifier_reference
+      source: research_and_scholarships
+destination:
+  plugin: 'entity:node'
+  default_bundle: provus_person
+migration_dependencies:
+  required:
+    - person_media_csv_import
+    - profile_type_csv_import

@@ -1,0 +1,163 @@
+langcode: en
+status: true
+dependencies: {  }
+id: person_media_csv_import
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: person
+label: 'Import People Media'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/people/people.csv
+  delimiter: ','
+  enclosure: '"'
+  header_offset: 0
+  ids:
+    - id
+  fields:
+    -
+      name: id
+      label: 'Unique ID'
+    -
+      name: field_id
+      label: 'Person ID'
+    -
+      name: title
+      label: Title
+    -
+      name: prefix
+      label: Prefix
+    -
+      name: given
+      label: 'First Name'
+    -
+      name: middle
+      label: 'Middle Name'
+    -
+      name: family
+      label: 'Last Name'
+    -
+      name: suffix
+      label: Suffix
+    -
+      name: url_title
+      label: 'URL Title'
+    -
+      name: image
+      label: 'Image'
+    -
+      name: image_alt
+      label: 'Image Alt'
+    -
+      name: profile_type
+      label: 'Profile Type'
+    -
+      name: job_function
+      label: 'Job Function'
+    -
+      name: departments
+      label: Departments
+    -
+      name: academic_title
+      label: 'Academic Title'
+    -
+      name: email
+      label: Email
+    -
+      name: telephone
+      label: Telephone
+    -
+      name: address
+      label: 'Campus Address'
+    -
+      name: room_number
+      label: 'Room Number'
+    -
+      name: education
+      label: 'Educational Background'
+    -
+      name: degrees
+      label: Degrees
+    -
+      name: story
+      label: Story
+    -
+      name: biography
+      label: Biography
+    -
+      name: interests
+      label: Interests
+    -
+      name: research
+      label: Research
+    -
+      name: publications
+      label: Publications
+    -
+      name: performances_and_exhibitions
+      label: 'Performances and Exhibitions'
+    -
+      name: professional_services
+      label: 'Professional Services'
+    -
+      name: professional_associations
+      label: 'Professional Associations'
+    -
+      name: awards
+      label: 'Awards'
+    -
+      name: website
+      label: 'Personal Website'
+    -
+      name: social_media_links
+      label: 'Social Media Links'
+    -
+      name: pedagogy
+      label: 'Pedagogy'
+    -
+      name: research_and_scholarships
+      label: 'Research and Scholarships'
+  constants:
+    DRUPAL_FILE_DIRECTORY: 'public://images/'
+process:
+  pseudo_destination_filename:
+    -
+      plugin: callback
+      callable: basename
+      source: image
+    -
+      plugin: skip_on_empty
+      method: row
+      message: 'Cannot import empty filename.'
+  pseudo_destination_path:
+    -
+      plugin: concat
+      source:
+        - '@pseudo_destination_filename'
+  name: '@pseudo_destination_filename'
+  field_media_image/target_id:
+    plugin: migration_lookup
+    migration: person_images_csv_import
+    source: id
+  thumbnail/target_id:
+    plugin: migration_lookup
+    migration: person_images_csv_import
+    source: id
+  field_media_image/alt: image_alt
+  uid:
+    -
+      plugin: skip_on_empty
+      method: process
+      message: 'No user for this file.'
+    -
+      plugin: migration_lookup
+      migration: users
+      source: author
+destination:
+  plugin: 'entity:media'
+  default_bundle: image
+migration_dependencies:
+  required:
+    - person_images_csv_import

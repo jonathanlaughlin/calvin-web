@@ -1,4 +1,4 @@
-uuid: 97b1cb34-9807-48bf-9ac0-1d7ce941a163
+uuid: 268852da-2f6f-4e5c-a4e4-396c4a429bd9
 langcode: en
 status: true
 dependencies:
@@ -7,12 +7,12 @@ dependencies:
 id: node.field_research_and_scholarship
 field_name: field_research_and_scholarship
 entity_type: node
-type: string_long
+type: entity_reference
 settings:
-  case_sensitive: false
+  target_type: node
 module: core
 locked: false
-cardinality: 1
+cardinality: -1
 translatable: true
 indexes: {  }
 persist_with_no_fields: false
