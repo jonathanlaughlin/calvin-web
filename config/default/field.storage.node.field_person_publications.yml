@@ -1,19 +1,18 @@
-uuid: 3d355e6e-f29f-429b-9737-77d536b101fa
+uuid: 0c696bdb-895c-415a-9ef6-e927e29e3db7
 langcode: en
 status: true
 dependencies:
   module:
-    - media
     - node
 id: node.field_person_publications
 field_name: field_person_publications
 entity_type: node
-type: entity_reference
+type: string_long
 settings:
-  target_type: media
+  case_sensitive: false
 module: core
 locked: false
-cardinality: -1
+cardinality: 1
 translatable: true
 indexes: {  }
 persist_with_no_fields: false

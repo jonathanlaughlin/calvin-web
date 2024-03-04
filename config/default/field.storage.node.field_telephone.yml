@@ -1,17 +1,18 @@
-uuid: 963cb103-83b2-4976-913d-ec66dacee1e5
+uuid: d0504b22-ea49-445a-8100-cabf6d771d78
 langcode: en
 status: true
 dependencies:
   module:
     - node
-    - phone_number
 id: node.field_telephone
 field_name: field_telephone
 entity_type: node
-type: phone_number
+type: string
 settings:
-  unique: 0
-module: phone_number
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
 locked: false
 cardinality: 1
 translatable: true
