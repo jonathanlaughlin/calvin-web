@@ -143,6 +143,10 @@ process:
       method: process
       source: image
     -
+      plugin: skip_on_404
+      method: row
+      source: image
+    -
       plugin: file_copy
       source:
         - image
