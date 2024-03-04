@@ -14,6 +14,7 @@ dependencies:
     - field.field.node.provus_person.field_education
     - field.field.node.provus_person.field_facebook_link
     - field.field.node.provus_person.field_id
+    - field.field.node.provus_person.field_identifier
     - field.field.node.provus_person.field_instagram_link
     - field.field.node.provus_person.field_job_function
     - field.field.node.provus_person.field_metatag
@@ -28,6 +29,7 @@ dependencies:
     - field.field.node.provus_person.field_professional_services
     - field.field.node.provus_person.field_provus_email
     - field.field.node.provus_person.field_provus_media_image
+    - field.field.node.provus_person.field_research
     - field.field.node.provus_person.field_research_and_scholarship
     - field.field.node.provus_person.field_room
     - field.field.node.provus_person.field_telephone
@@ -65,6 +67,7 @@ hidden:
   field_education: true
   field_facebook_link: true
   field_id: true
+  field_identifier: true
   field_instagram_link: true
   field_job_function: true
   field_metatag: true
@@ -79,6 +82,7 @@ hidden:
   field_professional_services: true
   field_provus_email: true
   field_provus_media_image: true
+  field_research: true
   field_research_and_scholarship: true
   field_room: true
   field_telephone: true

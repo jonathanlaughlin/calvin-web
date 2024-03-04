@@ -13,6 +13,7 @@ dependencies:
     - field.field.node.provus_person.field_education
     - field.field.node.provus_person.field_facebook_link
     - field.field.node.provus_person.field_id
+    - field.field.node.provus_person.field_identifier
     - field.field.node.provus_person.field_instagram_link
     - field.field.node.provus_person.field_job_function
     - field.field.node.provus_person.field_metatag
@@ -27,6 +28,7 @@ dependencies:
     - field.field.node.provus_person.field_professional_services
     - field.field.node.provus_person.field_provus_email
     - field.field.node.provus_person.field_provus_media_image
+    - field.field.node.provus_person.field_research
     - field.field.node.provus_person.field_research_and_scholarship
     - field.field.node.provus_person.field_room
     - field.field.node.provus_person.field_telephone
@@ -38,7 +40,6 @@ dependencies:
     - metatag
     - name
     - options
-    - phone_number
     - user
 _core:
   default_config_hash: U7yHWfJLDBftstqjSX252-luiD3Wn1SLTFUkuVjLHV8
@@ -131,6 +132,14 @@ content:
     third_party_settings: {  }
     weight: 130
     region: content
+  field_identifier:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 137
+    region: content
   field_instagram_link:
     type: link
     label: above
@@ -194,13 +203,11 @@ content:
     weight: 133
     region: content
   field_person_publications:
-    type: entity_reference_entity_view
+    type: basic_string
     label: above
-    settings:
-      view_mode: default
-      link: false
+    settings: {  }
     third_party_settings: {  }
-    weight: 134
+    weight: 139
     region: content
   field_personal_website:
     type: link
@@ -251,12 +258,20 @@ content:
     third_party_settings: {  }
     weight: 104
     region: content
-  field_research_and_scholarship:
+  field_research:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 122
+    weight: 140
+    region: content
+  field_research_and_scholarship:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 141
     region: content
   field_room:
     type: string
@@ -267,12 +282,12 @@ content:
     weight: 132
     region: content
   field_telephone:
-    type: phone_number_international
+    type: string
     label: above
     settings:
-      as_link: false
+      link_to_entity: false
     third_party_settings: {  }
-    weight: 135
+    weight: 138
     region: content
   field_twitter_link:
     type: link
