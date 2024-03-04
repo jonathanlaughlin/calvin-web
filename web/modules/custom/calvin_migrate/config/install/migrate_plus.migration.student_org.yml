@@ -45,9 +45,13 @@ source:
     -
       name: field_youtube_channel
       label: 'Youtube channel'
+    -
+      name: url_title
+      label: 'URL Title'
 process:
   title: title
   body: body
+  field_identifier: id
   field_facebook_link/uri: field_facebook_link
   field_instagram_link/uri: field_instagram_link
   field_twitter_link/uri: field_twitter_link
