@@ -6,6 +6,7 @@ dependencies:
     - core.entity_view_mode.node.card_story
     - core.entity_view_mode.node.provus_card_news
     - core.entity_view_mode.node.recent_publications
+    - core.entity_view_mode.node.story_call_out
     - field.storage.node.body
     - field.storage.node.field_feature_image
     - field.storage.node.field_story_type
@@ -632,7 +633,7 @@ display:
         type: 'entity:node'
         options:
           relationship: none
-          view_mode: card_story
+          view_mode: story_call_out
       defaults:
         title: false
         pager: false

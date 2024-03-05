@@ -24,22 +24,20 @@
 <div id="{{ id }}" {{ attributes.addClass(classes) }}>
   <div class="view-content ">
     {% for row in rows %}
-      {% if row['#rows']|length > 0  %}
-        <div class="story-call-out">
-          {% if attachment_before %}
-            <div class="attachment attachment-before">
-              {{ attachment_before }}
-            </div>
-          {% endif %}
-        </div>
-        <div class="container">
-          <div class="story-slider">
-            {% for row_item in row['#rows'] %}
-                {{ row_item }}
-            {% endfor %}
+      <div class="story-call-out">
+        {% if attachment_before %}
+          <div class="attachment attachment-before">
+            {{ attachment_before }}
           </div>
+        {% endif %}
+      </div>
+      <div class="container">
+        <div class="story-slider">
+          {% for row_item in row['#rows'] %}
+              {{ row_item }}
+          {% endfor %}
         </div>
-      {% endif %}
+      </div>
     {% endfor %}
   </div>
   {% if more %}

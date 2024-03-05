@@ -176,29 +176,8 @@ function provus_calvin_preprocess_views_view(&$variables) {
       $variables['rows'][0]['#rows'][0]['#view_mode'] = 'card_news_first';
     }
   }
-
-  if ($view->current_display === 'story') {
-    // Alter view mode of first item.
-    if (!empty($view->result)) {
-      $variables['rows'][0]['#rows'][0]['#view_mode'] = 'story_call_out';
-    }
-  }
 }
 
-/**
- * Implements hook_views_pre_view().
- */
-function provus_calvin_views_pre_view($view, $display_id, &$args){
-  dd('hihe');
-  if ($display_id == 'story') { // view block id I think.
-    dd('tae tae');
-    $filters = $view->display_handler->getOption('filters'); // Get filters of view block
-    if (!empty($filters['field_name'])) { // loop through filters of view block
-      $filters['field_name']['value'] = (array) \Drupal::service('calvin.service')->getTermByName('term_name', 'vocab') ?? [];
-    }
-    $view->display_handler->overrideOption('filters', $filters); // override filter options.
-  }
-}
 /**
  * Implements hook_preprocess_HOOK() for block templates.
  */

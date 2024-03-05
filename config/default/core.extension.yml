@@ -7,6 +7,7 @@ module:
   admin_toolbar_tools: 0
   ala: 0
   auto_entitylabel: 0
+  avif: 0
   better_exposed_filters: 0
   better_normalizers: 0
   blazy: 0
@@ -131,6 +132,7 @@ module:
   user: 0
   views_bootstrap: 0
   views_ui: 0
+  webp: 0
   workflows: 0
   bootstrap_styles: 1
   pathauto: 1

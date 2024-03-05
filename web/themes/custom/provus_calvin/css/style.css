@@ -13912,7 +13912,6 @@ body.js-off-canvas-dialog-open::after {
             clip-path: polygon(100% 20%, 20% 100%, 100% 100%); }
 
 .card-wrapper {
-  height: calc(100% - 20px);
   width: 100%;
   margin-bottom: 1.25rem; }
 
@@ -14380,11 +14379,16 @@ body.js-off-canvas-dialog-open::after {
       .provus-card .card-body .card-title span {
         font-size: 1.1875rem;
         line-height: 1.75rem; } }
-  .provus-card .card-body .card-text p, .provus-card .card-body .card-text span {
+  .provus-card .card-body .card-text {
     font-family: "Montserrat", sans-serif;
     font-size: 1rem;
     line-height: 1.5rem;
     color: #616161; }
+    .provus-card .card-body .card-text p, .provus-card .card-body .card-text span {
+      font-family: "Montserrat", sans-serif;
+      font-size: 1rem;
+      line-height: 1.5rem;
+      color: #616161; }
   .provus-card .card-body .field__item a {
     font-family: "Montserrat", sans-serif;
     font-size: 1rem;
@@ -15959,20 +15963,20 @@ body.lg-on {
           .search-bar-popup__body .popular-searches ul {
             grid-template-columns: repeat(3, 1fr);
             grid-template-rows: repeat(3, auto); } }
-        .search-bar-popup__body .popular-searches ul li a {
+        .search-bar-popup__body .popular-searches ul li a.nav-link {
           font-size: 0.8125rem;
           line-height: 2.375rem;
           font-family: "Montserrat", sans-serif;
           color: white;
           text-decoration: none; }
           @media (min-width: 48rem) {
-            .search-bar-popup__body .popular-searches ul li a {
+            .search-bar-popup__body .popular-searches ul li a.nav-link {
               font-size: 0.875rem;
               line-height: 2.5rem; } }
           @media (min-width: 62rem) {
-            .search-bar-popup__body .popular-searches ul li a {
+            .search-bar-popup__body .popular-searches ul li a.nav-link {
               text-decoration: underline; } }
-          .search-bar-popup__body .popular-searches ul li a:hover {
+          .search-bar-popup__body .popular-searches ul li a.nav-link:hover {
             text-decoration: underline; }
 
 .slideshow-with-items-container {
@@ -18302,7 +18306,7 @@ body[class*="layout"] .navbar-form {
   -webkit-align-items: center;
       -ms-flex-align: center;
           align-items: center; }
-  body[class*="layout"] .navbar-form .nav-link {
+  body[class*="layout"] .navbar-form #search-bar-toggle {
     padding: 0;
     color: #8C2131;
     font-size: 1.125rem;
@@ -18315,7 +18319,7 @@ body[class*="layout"] .navbar-form {
         -ms-flex-align: center;
             align-items: center; }
     @media (min-width: 62rem) {
-      body[class*="layout"] .navbar-form .nav-link {
+      body[class*="layout"] .navbar-form #search-bar-toggle {
         color: white;
         position: relative;
         z-index: 99;
@@ -18339,22 +18343,22 @@ body[class*="layout"] .navbar-form {
         background: -o-linear-gradient(bottom, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.1));
         background: linear-gradient(0deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.1));
         margin-left: 0.625rem; } }
-    body[class*="layout"] .navbar-form .nav-link > *:not(.fa-magnifying-glass) {
+    body[class*="layout"] .navbar-form #search-bar-toggle > *:not(.fa-magnifying-glass) {
       display: none; }
       @media (min-width: 62rem) {
-        body[class*="layout"] .navbar-form .nav-link > *:not(.fa-magnifying-glass) {
+        body[class*="layout"] .navbar-form #search-bar-toggle > *:not(.fa-magnifying-glass) {
           display: block; } }
-    body[class*="layout"] .navbar-form .nav-link .fa-magnifying-glass {
+    body[class*="layout"] .navbar-form #search-bar-toggle .fa-magnifying-glass {
       color: #8C2131; }
-    body[class*="layout"] .navbar-form .nav-link span {
+    body[class*="layout"] .navbar-form #search-bar-toggle span {
       font-size: 0.875rem;
       line-height: 1.0625rem;
       font-weight: 400; }
-    body[class*="layout"] .navbar-form .nav-link .fa-xmark {
+    body[class*="layout"] .navbar-form #search-bar-toggle .fa-xmark {
       display: none; }
-    body[class*="layout"] .navbar-form .nav-link[aria-expanded="true"] .fa-xmark {
+    body[class*="layout"] .navbar-form #search-bar-toggle[aria-expanded="true"] .fa-xmark {
       display: inline-block; }
-    body[class*="layout"] .navbar-form .nav-link[aria-expanded="true"] .fa-magnifying-glass {
+    body[class*="layout"] .navbar-form #search-bar-toggle[aria-expanded="true"] .fa-magnifying-glass {
       display: none; }
   @media (max-width: 61.99875rem) {
     body[class*="layout"] .navbar-form {
