@@ -1,0 +1,8 @@
+uuid: 2cc056dd-86f1-49c1-853c-cf4049bfed36
+langcode: en
+status: true
+dependencies: {  }
+id: popular-search
+label: 'Popular search'
+description: ''
+locked: false

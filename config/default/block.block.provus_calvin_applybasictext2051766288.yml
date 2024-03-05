@@ -2,10 +2,6 @@ uuid: d986892b-d430-4b79-acef-e52991ea4d5e
 langcode: en
 status: false
 dependencies:
-  content:
-    - 'block_content:provus_basic_text:3acbae62-64e7-4fcb-b522-3c4ce384c2f2'
-  module:
-    - block_content
   theme:
     - provus_calvin
 id: provus_calvin_applybasictext2051766288
