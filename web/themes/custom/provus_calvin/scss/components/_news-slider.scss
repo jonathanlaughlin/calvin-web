@@ -108,6 +108,7 @@
         .views-row {
           float: none;
           height: auto;
+          display: flex;
           max-width: calc(100vw - 100px);
 
           @include media-breakpoint-up(md) {
