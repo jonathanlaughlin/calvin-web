@@ -1,0 +1,10 @@
+uuid: a4d42103-d68e-4b68-92e8-5da53490500d
+langcode: en
+status: true
+dependencies: {  }
+id: off_campus_programs
+label: off_campus_programs
+description: ''
+source_type: null
+module: null
+shared_configuration: null

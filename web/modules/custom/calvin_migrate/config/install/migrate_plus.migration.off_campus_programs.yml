@@ -1,0 +1,181 @@
+uuid: e8468bf1-210c-4712-b73d-2ff79cfd7bf1
+langcode: en
+status: true
+dependencies: {  }
+id: off_campus_programs
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: off_campus_programs
+label: 'Import Off Campus program'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/off_campus_programs/off-campus-programs.csv
+  delimiter: ','
+  enclosure: '"'
+  header_offset: 0
+  ids:
+    - id
+  fields:
+    -
+      name: id
+      label: 'Unique ID'
+    -
+      name: title
+      label: Title
+    -
+      name: url_title
+      label: 'URL Title'
+    -
+      name: program_type
+      label: 'Type of program'
+    -
+      name: image
+      label: Image
+    -
+      name: short_description
+      label: 'Short Description'
+    -
+      name: long_description
+      label: 'Long Description'
+    -
+      name: location
+      label: Location
+    -
+      name: map_link
+      label: 'Map Link'
+    -
+      name: dates
+      label: Dates
+    -
+      name: class_level
+      label: 'Class Label'
+    -
+      name: gpa
+      label: GPA
+    -
+      name: application_link
+      label: 'Application Link'
+    -
+      name: application_deadline
+      label: 'Application Deadline'
+    -
+      name: application_description
+      label: 'Application Description'
+    -
+      name: location_description
+      label: 'Location Description'
+    -
+      name: cost
+      label: Cost
+    -
+      name: cost_estimate_or_exact
+      label: 'Cost Estimate or Exact'
+    -
+      name: cost_description
+      label: 'Cost Description'
+    -
+      name: profile_physical_expectations
+      label: 'Profile Physical Expectations'
+    -
+      name: profile_language_importance
+      label: 'Profile Language Importance'
+    -
+      name: profile_cultural_acclimation_difficulty
+      label: 'Profile Cultural Acclimation Difficulty'
+    -
+      name: profile_cultural_interaction
+      label: 'Profile Cultural Interaction'
+    -
+      name: profile_safety_and_security_concerns
+      label: 'Profile Safety And Security Concerns'
+    -
+      name: profile_health_considerations
+      label: 'Profile Health Considerations'
+    -
+      name: profile_mental_health_considerations
+      label: 'Profile Mental Health Considerations'
+    -
+      name: profile_Lodging
+      label: 'Profile Lodging'
+    -
+      name: profile_cost
+      label: 'profile Cost'
+  constants:
+    LOCATION_SEPARATOR: ' <br /> '
+process:
+  field_identifier: id
+  title: title
+  field_program_type:
+    -
+      plugin: calvin_get_programs_type
+      source: program_type
+  body/value: long_description
+  body/summary: short_description
+  field_banner_image/target_id:
+    plugin: migration_lookup
+    migration: off_campus_programs_media_images
+    source: id
+  field_off_campus_location/value:
+    -
+      plugin: concat
+      source:
+        - location
+        - constants/LOCATION_SEPARATOR
+        - map_link
+        - constants/LOCATION_SEPARATOR
+        - location_description
+  field_off_campus_dates: dates
+  field_class_level:
+    -
+      plugin: calvin_str_to_lower
+      source: class_level
+  field_gpa: gpa
+  field_application_link/uri: application_link
+  field_application_deadline: application_deadline
+  field_cost: cost
+  field_cost_estimate_or_exact:
+    -
+      plugin: calvin_cost_estimate_exact
+      source: cost_estimate_or_exact
+  field_cost_description: cost_description
+  field_physical_expectations:
+    -
+      plugin: calvin_str_to_lower
+      source: profile_physical_expectations
+  field_language_importance:
+    -
+      plugin: calvin_str_to_lower
+      source: profile_language_importance
+  field_cultural_acclimation_diffi:
+    -
+      plugin: calvin_str_to_lower
+      source: profile_cultural_acclimation_difficulty
+  field_cultural_interaction:
+    -
+      plugin: calvin_str_to_lower
+      source: profile_cultural_interaction
+  field_safety_and_security_concer:
+    -
+      plugin: calvin_str_to_lower
+      source: profile_safety_and_security_concerns
+  field_health_considerations:
+    -
+      plugin: calvin_str_to_lower
+      source: profile_health_considerations
+  field_mental_health_consideratio:
+    -
+      plugin: calvin_str_to_lower
+      source: profile_mental_health_considerations
+  field_lodging:
+    -
+      plugin: calvin_str_to_lower
+      source: profile_Lodging
+  field_profile_cost: profile_cost
+destination:
+  plugin: 'entity:node'
+  default_bundle: off_campus_programs
+migration_dependencies:
+  required:
+    - off_campus_programs_media_images_media_files

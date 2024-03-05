@@ -14,12 +14,12 @@ dependencies:
     - field.field.node.off_campus_programs.field_cost_estimate_or_exact
     - field.field.node.off_campus_programs.field_cultural_acclimation_diffi
     - field.field.node.off_campus_programs.field_cultural_interaction
-    - field.field.node.off_campus_programs.field_dates
     - field.field.node.off_campus_programs.field_gpa
     - field.field.node.off_campus_programs.field_health_considerations
     - field.field.node.off_campus_programs.field_language_importance
     - field.field.node.off_campus_programs.field_lodging
     - field.field.node.off_campus_programs.field_mental_health_consideratio
+    - field.field.node.off_campus_programs.field_off_campus_dates
     - field.field.node.off_campus_programs.field_off_campus_location
     - field.field.node.off_campus_programs.field_physical_expectations
     - field.field.node.off_campus_programs.field_profile_cost
@@ -58,12 +58,12 @@ hidden:
   field_cost_estimate_or_exact: true
   field_cultural_acclimation_diffi: true
   field_cultural_interaction: true
-  field_dates: true
   field_gpa: true
   field_health_considerations: true
   field_language_importance: true
   field_lodging: true
   field_mental_health_consideratio: true
+  field_off_campus_dates: true
   field_off_campus_location: true
   field_physical_expectations: true
   field_profile_cost: true

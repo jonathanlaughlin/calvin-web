@@ -1,0 +1,29 @@
+uuid: 460ce948-a30c-4c7a-88bf-3ad2f2fcdaf2
+langcode: en
+status: true
+dependencies: {  }
+id: off_campus_program_type
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: off_campus_programs
+label: 'Import Off Campus Program Type'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/off_campus_programs/program-type.csv
+  delimiter: ','
+  enclosure: '"'
+  header_offset: 0
+  ids:
+    - off_campus_program_type
+  fields:
+    -
+      name: off_campus_program_type
+      label: Name
+process:
+  name: off_campus_program_type
+destination:
+  plugin: 'entity:taxonomy_term'
+  default_bundle: off_campus_program_type
+migration_dependencies: null
