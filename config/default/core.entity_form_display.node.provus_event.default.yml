@@ -11,6 +11,7 @@ dependencies:
     - field.field.node.provus_event.field_departments
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_geolocation
+    - field.field.node.provus_event.field_identifier
     - field.field.node.provus_event.field_live_streaming
     - field.field.node.provus_event.field_live_video_embed
     - field.field.node.provus_event.field_metatag
@@ -48,12 +49,9 @@ third_party_settings:
       children:
         - field_video_expires
         - field_live_video_embed
-        - field_streaming_video
         - field_live_streaming
         - field_underwriters
         - field_partnership_with
-        - field_special_notes
-        - field_survey
       label: 'January Series'
       region: content
       parent_name: ''
@@ -607,7 +605,7 @@ content:
     third_party_settings: {  }
   field_student_organization:
     type: entity_reference_autocomplete
-    weight: 25
+    weight: 24
     region: content
     settings:
       match_operator: CONTAINS
@@ -724,9 +722,10 @@ content:
       placeholder: ''
     third_party_settings: {  }
   url_redirects:
-    weight: 26
+    weight: 25
     region: content
     settings: {  }
     third_party_settings: {  }
 hidden:
+  field_identifier: true
   field_metatags: true

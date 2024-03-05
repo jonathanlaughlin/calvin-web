@@ -1,2 +1,4 @@
 Migrate Person
 `fin drush migrate-import person_images_csv_import,person_media_csv_import,profile_type_csv_import,person_csv_import,person_redirect_csv_import`
+Migrate Events
+`fin drush migrate-import event_images_csv_import,event_media_csv_import,event_type_csv_import,event_series_csv_import,event_csv_import,event_redirect_csv_import`

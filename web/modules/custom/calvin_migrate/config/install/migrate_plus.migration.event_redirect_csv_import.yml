@@ -1,0 +1,135 @@
+langcode: en
+status: true
+dependencies: {  }
+id: event_redirect_csv_import
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: event
+label: 'Import Event Redirect'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/event/event.csv
+  ids:
+    - id
+  fields:
+    -
+      name: id
+      label: 'Unique ID'
+    -
+      name: title
+      label: Title
+    -
+      name: alt_title
+      label: 'Alternate Title'
+    -
+      name: start_date
+      label: 'Start Date'
+    -
+      name: end_date
+      label: 'End Date'
+    -
+      name: summary
+      label: 'Short Description'
+    -
+      name: body
+      label: Description
+    -
+      name: ticket_link
+      label: 'Ticket Link'
+    -
+      name: registration_link
+      label: 'Registration Link'
+    -
+      name: registration_deadline
+      label: 'Registration Deadline'
+    -
+      name: price
+      label: Price
+    -
+      name: image
+      label: Image
+    -
+      name: image_alt
+      label: 'Image Alt'
+    -
+      name: event_type
+      label: 'Event Type'
+    -
+      name: location
+      label: 'Off Campus Location'
+    -
+      name: country_code
+      label: 'Country Code'
+    -
+      name: location_name
+      label: 'Location Name'
+    -
+      name: street_address
+      label: 'Street Address'
+    -
+      name: city
+      label: City
+    -
+      name: state
+      label: State
+    -
+      name: zip
+      label: Zip
+    -
+      name: google_map_code
+      label: 'Google Map Code'
+    -
+      name: series
+      label: 'Event Series'
+    -
+      name: live_video_embed
+      label: 'Live Video Embed'
+    -
+      name: live_streaming
+      label: 'Live Streaming'
+    -
+      name: underwriters
+      label: Underwriters
+    -
+      name: departments
+      label: Departments
+    -
+      name: presenters
+      label: Presenters
+    -
+      name: student_orgs
+      label: 'Student Orgs'
+  constants:
+    source_prefix: calendar/event.html?id=
+    redirect_prefix: 'internal:/node/'
+    uid_admin: 1
+    status_code: 301
+process:
+  temp_nid:
+    plugin: migration_lookup
+    source: id
+    migration: event_csv_import
+  redirect_source:
+    -
+      plugin: skip_on_empty
+      source: id
+      method: row
+    -
+      plugin: concat
+      source:
+        - constants/source_prefix
+        - id
+  redirect_redirect:
+    plugin: concat
+    source:
+      - constants/redirect_prefix
+      - '@temp_nid'
+  uid: constants/uid_admin
+  status_code: constants/status_code
+destination:
+  plugin: 'entity:redirect'
+migration_dependencies:
+  required:
+    - event_csv_import

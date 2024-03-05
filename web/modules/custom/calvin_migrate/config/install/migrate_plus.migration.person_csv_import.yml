@@ -139,7 +139,7 @@ process:
   field_type_of_profile:
     -
       plugin: skip_on_empty
-      source: job_function
+      source: profile_type
       method: process
       message: 'Row does not contain Profile Type.'
     -
