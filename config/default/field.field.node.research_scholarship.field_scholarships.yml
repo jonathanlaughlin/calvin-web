@@ -5,7 +5,6 @@ dependencies:
   config:
     - field.storage.node.field_scholarships
     - node.type.research_scholarship
-    - node.type.scholarships
 id: node.research_scholarship.field_scholarships
 field_name: field_scholarships
 entity_type: node
@@ -20,10 +19,10 @@ settings:
   handler: 'default:node'
   handler_settings:
     target_bundles:
-      scholarships: scholarships
+      research_scholarship: research_scholarship
     sort:
       field: _none
       direction: ASC
     auto_create: false
-    auto_create_bundle: ''
+    auto_create_bundle: research_scholarship
 field_type: entity_reference

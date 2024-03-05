@@ -1,0 +1,120 @@
+uuid: 041dc60e-f89d-4b57-ab30-0175b68d2007
+langcode: en
+status: true
+dependencies: {  }
+id: research_and_scholarships_media_files
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: research_and_scholarships
+label: 'Research & Scholarships Media Files'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/research_and_scholarships/research-and-scholarships.csv
+  delimiter: ','
+  enclosure: '"'
+  header_offset: 0
+  ids:
+    - id
+  fields:
+    -
+      name: id
+      label: 'Unique ID'
+    -
+      name: title
+      label: Title
+    -
+      name: url_title
+      label: 'URL Title'
+    -
+      name: image
+      label: Image
+    -
+      name: image_alt
+      label: 'Image Alt'
+    -
+      name: short_description
+      label: 'Short Description'
+    -
+      name: file
+      label: File
+    -
+      name: file_name
+      label: 'File Name'
+    -
+      name: project_details
+      label: 'Project Details'
+    -
+      name: student_researchers
+      label: 'Student Researchers'
+    -
+      name: funded_by
+      label: 'Funded By'
+    -
+      name: facebook_url
+      label: 'Facebook URL'
+    -
+      name: twitter_feed
+      label: 'Twitter Feed'
+    -
+      name: linkedin_url
+      label: 'Linkedin URL'
+    -
+      name: youtube_channel
+      label: 'Youtube Channel'
+    -
+      name: departments
+      label: Departments
+    -
+      name: articles
+      label: Articles
+    -
+      name: profiles
+      label: Profiles
+    -
+      name: places
+      label: Places
+    -
+      name: scholarships
+      label: Scholarships
+process:
+  pseudo_destination_filename:
+    -
+      plugin: callback
+      callable: basename
+      source: file
+    -
+      plugin: skip_on_empty
+      method: row
+      message: 'Cannot import empty filename.'
+  pseudo_destination_path:
+    -
+      plugin: concat
+      source:
+        - '@pseudo_destination_filename'
+  name: '@pseudo_destination_filename'
+  field_media_document/target_id:
+    -
+      plugin: skip_on_empty
+      method: process
+      message: 'No user for this file.'
+    -
+      plugin: migration_lookup
+      migration: research_and_scholarships_files
+      source: id
+  uid:
+    -
+      plugin: skip_on_empty
+      method: process
+      message: 'No user for this file.'
+    -
+      plugin: migration_lookup
+      migration: users
+      source: author
+destination:
+  plugin: 'entity:media'
+  default_bundle: document
+migration_dependencies:
+  required:
+    - research_and_scholarships_files

@@ -1,0 +1,126 @@
+uuid: c267be45-76e0-4e17-8810-dac49e39ce17
+langcode: en
+status: true
+dependencies: {  }
+id: research_and_scholarships
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: research_and_scholarships
+label: 'Research & Scholarships'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/research_and_scholarships/research-and-scholarships.csv
+  delimiter: ','
+  enclosure: '"'
+  header_offset: 0
+  ids:
+    - id
+  fields:
+    -
+      name: id
+      label: 'Unique ID'
+    -
+      name: title
+      label: Title
+    -
+      name: url_title
+      label: 'URL Title'
+    -
+      name: image
+      label: Image
+    -
+      name: image_alt
+      label: 'Image Alt'
+    -
+      name: short_description
+      label: 'Short Description'
+    -
+      name: file
+      label: file
+    -
+      name: file_name
+      label: 'File Name'
+    -
+      name: project_details
+      label: 'Project Details'
+    -
+      name: student_researchers
+      label: 'Student Researchers'
+    -
+      name: funded_by
+      label: 'Funded By'
+    -
+      name: facebook_url
+      label: 'Facebook URL'
+    -
+      name: twitter_feed
+      label: 'Twitter Feed'
+    -
+      name: linkedin_url
+      label: 'Linkedin URL'
+    -
+      name: youtube_channel
+      label: 'Youtube Channel'
+    -
+      name: departments
+      label: Departments
+    -
+      name: articles
+      label: Articles
+    -
+      name: profiles
+      label: Profiles
+    -
+      name: places
+      label: Places
+    -
+      name: scholarships
+      label: Scholarships
+process:
+  field_identifier: id
+  title: title
+  body/value: project_details
+  body/summary: short_description
+  field_banner_image/target_id:
+    plugin: migration_lookup
+    migration: research_and_scholarships_media_images
+    source: id
+  field_provus_media_files/target_id:
+    plugin: migration_lookup
+    migration: research_and_scholarships_media_files
+    source: id
+  field_student_researchers: student_researchers
+  field_funded_by: funded_by
+  field_facebook_link/uri: facebook_url
+  field_twitter_link/uri: twitter_feed
+  field_youtube_channel/uri: youtube_channel
+  field_linkedin/uri: linkedin_url
+  field_articles:
+    -
+      plugin: calvin_get_identifier_reference
+      source: articles
+  field_departments:
+    -
+      plugin: calvin_get_identifier_reference
+      source: departments
+  field_location:
+    -
+      plugin: calvin_get_identifier_reference
+      source: places
+  field_profiles:
+    -
+      plugin: calvin_get_identifier_reference
+      source: profiles
+  field_scholarships:
+    -
+      plugin: calvin_get_identifier_reference
+      source: scholarships
+destination:
+  plugin: 'entity:node'
+  default_bundle: research_scholarship
+migration_dependencies:
+  required:
+    - research_and_scholarships_media_files
+    - research_and_scholarships_media_images
