@@ -1,0 +1,109 @@
+uuid: 790e8951-6a6c-4a7c-a1c3-771050b18eb8
+langcode: en
+status: true
+dependencies: {  }
+id: research_and_scholarships_redirects
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: research_and_scholarship
+label: 'Import Research & Scholarships Redirects'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/research_and_scholarships/research-and-scholarships.csv
+  ids:
+    - id
+  fields:
+    -
+      name: id
+      label: 'Unique ID'
+    -
+      name: title
+      label: Title
+    -
+      name: url_title
+      label: 'URL Title'
+    -
+      name: image
+      label: Image
+    -
+      name: image_alt
+      label: 'Image Alt'
+    -
+      name: short_description
+      label: 'Short Description'
+    -
+      name: file
+      label: file
+    -
+      name: file_name
+      label: 'File Name'
+    -
+      name: project_details
+      label: 'Project Details'
+    -
+      name: student_researchers
+      label: 'Student Researchers'
+    -
+      name: funded_by
+      label: 'Funded By'
+    -
+      name: facebook_url
+      label: 'Facebook URL'
+    -
+      name: twitter_feed
+      label: 'Twitter Feed'
+    -
+      name: linkedin_url
+      label: 'Linkedin URL'
+    -
+      name: youtube_channel
+      label: 'Youtube Channel'
+    -
+      name: departments
+      label: Departments
+    -
+      name: articles
+      label: Articles
+    -
+      name: profiles
+      label: Profiles
+    -
+      name: places
+      label: Places
+    -
+      name: scholarships
+      label: Scholarships
+  constants:
+    source_prefix: academics/research-scholarship/
+    redirect_prefix: 'internal:/node/'
+    uid_admin: 1
+    status_code: 301
+process:
+  temp_nid:
+    plugin: migration_lookup
+    source: id
+    migration: research_and_scholarships
+  redirect_source:
+    -
+      plugin: skip_on_empty
+      source: url_title
+      method: row
+    -
+      plugin: concat
+      source:
+        - constants/source_prefix
+        - url_title
+  redirect_redirect:
+    plugin: concat
+    source:
+      - constants/redirect_prefix
+      - '@temp_nid'
+  uid: constants/uid_admin
+  status_code: constants/status_code
+destination:
+  plugin: 'entity:redirect'
+migration_dependencies:
+  required:
+    - research_and_scholarships

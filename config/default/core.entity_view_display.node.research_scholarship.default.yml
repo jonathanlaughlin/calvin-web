@@ -9,6 +9,7 @@ dependencies:
     - field.field.node.research_scholarship.field_departments
     - field.field.node.research_scholarship.field_facebook_link
     - field.field.node.research_scholarship.field_funded_by
+    - field.field.node.research_scholarship.field_identifier
     - field.field.node.research_scholarship.field_linkedin
     - field.field.node.research_scholarship.field_location
     - field.field.node.research_scholarship.field_profiles
@@ -32,7 +33,7 @@ content:
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 101
+    weight: 3
     region: content
   field_articles:
     type: entity_reference_label
@@ -40,7 +41,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 109
+    weight: 12
     region: content
   field_banner_image:
     type: entity_reference_entity_view
@@ -49,7 +50,7 @@ content:
       view_mode: default
       link: false
     third_party_settings: {  }
-    weight: 12
+    weight: 1
     region: content
   field_departments:
     type: entity_reference_label
@@ -57,7 +58,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 111
+    weight: 14
     region: content
   field_facebook_link:
     type: link
@@ -69,14 +70,14 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    weight: 103
+    weight: 4
     region: content
   field_funded_by:
     type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 106
+    weight: 8
     region: content
   field_linkedin:
     type: link
@@ -88,7 +89,7 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    weight: 107
+    weight: 10
     region: content
   field_location:
     type: entity_reference_label
@@ -96,7 +97,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 103
+    weight: 5
     region: content
   field_profiles:
     type: entity_reference_label
@@ -104,7 +105,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 108
+    weight: 11
     region: content
   field_provus_media_files:
     type: entity_reference_entity_view
@@ -113,7 +114,7 @@ content:
       view_mode: default
       link: false
     third_party_settings: {  }
-    weight: 3
+    weight: 0
     region: content
   field_scholarships:
     type: entity_reference_label
@@ -121,14 +122,14 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 110
+    weight: 13
     region: content
   field_student_researchers:
     type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 105
+    weight: 7
     region: content
   field_twitter_link:
     type: link
@@ -140,7 +141,7 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    weight: 104
+    weight: 6
     region: content
   field_youtube_channel:
     type: link
@@ -152,13 +153,14 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    weight: 106
+    weight: 9
     region: content
   links:
     settings: {  }
     third_party_settings: {  }
-    weight: 100
+    weight: 2
     region: content
 hidden:
   addtoany: true
+  field_identifier: true
   search_api_excerpt: true

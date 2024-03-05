@@ -10,6 +10,7 @@ dependencies:
     - field.field.node.research_scholarship.field_departments
     - field.field.node.research_scholarship.field_facebook_link
     - field.field.node.research_scholarship.field_funded_by
+    - field.field.node.research_scholarship.field_identifier
     - field.field.node.research_scholarship.field_linkedin
     - field.field.node.research_scholarship.field_location
     - field.field.node.research_scholarship.field_profiles
@@ -47,6 +48,7 @@ hidden:
   field_departments: true
   field_facebook_link: true
   field_funded_by: true
+  field_identifier: true
   field_linkedin: true
   field_location: true
   field_profiles: true

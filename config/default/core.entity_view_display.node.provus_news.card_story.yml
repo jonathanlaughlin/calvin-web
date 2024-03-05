@@ -9,6 +9,7 @@ dependencies:
     - field.field.node.provus_news.field_feature_image
     - field.field.node.provus_news.field_feature_image_caption
     - field.field.node.provus_news.field_featured
+    - field.field.node.provus_news.field_identifier
     - field.field.node.provus_news.field_metatag
     - field.field.node.provus_news.field_news_type
     - field.field.node.provus_news.field_person
@@ -107,6 +108,7 @@ hidden:
   field_author: true
   field_feature_image_caption: true
   field_featured: true
+  field_identifier: true
   field_metatag: true
   field_podcast_link: true
   field_related_news: true
