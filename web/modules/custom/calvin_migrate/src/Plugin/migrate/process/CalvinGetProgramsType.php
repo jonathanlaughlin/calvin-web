@@ -5,7 +5,6 @@ namespace Drupal\calvin_migrate\Plugin\migrate\process;
 use Drupal\migrate\ProcessPluginBase;
 use Drupal\migrate\MigrateExecutableInterface;
 use Drupal\migrate\Row;
-use Drupal\media_entity\Entity\Media;
 
 /**
  * Perform custom value transformations.

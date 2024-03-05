@@ -16,7 +16,7 @@ use Drupal\migrate\Row;
  * @code
  * bundle:
  *   plugin: calvin_cost_estimate_exact
- *   source: codes
+ *   source: cost_estimate_exact
  * @endcode
  */
 class CalvinCostEstimateExact extends ProcessPluginBase {
