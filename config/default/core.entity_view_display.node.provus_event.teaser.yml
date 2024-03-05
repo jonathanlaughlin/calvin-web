@@ -12,6 +12,7 @@ dependencies:
     - field.field.node.provus_event.field_departments
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_geolocation
+    - field.field.node.provus_event.field_identifier
     - field.field.node.provus_event.field_live_streaming
     - field.field.node.provus_event.field_live_video_embed
     - field.field.node.provus_event.field_metatag
@@ -65,6 +66,7 @@ hidden:
   field_departments: true
   field_event_type: true
   field_geolocation: true
+  field_identifier: true
   field_live_streaming: true
   field_live_video_embed: true
   field_metatag: true

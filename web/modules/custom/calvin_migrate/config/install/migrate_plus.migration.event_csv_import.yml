@@ -1,0 +1,202 @@
+langcode: en
+status: true
+dependencies: {  }
+id: event_csv_import
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: event
+label: 'Import Events'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/event/event.csv
+  delimiter: ','
+  enclosure: '"'
+  header_offset: 0
+  ids:
+    - id
+  fields:
+    -
+      name: id
+      label: 'Unique ID'
+    -
+      name: title
+      label: Title
+    -
+      name: alt_title
+      label: 'Alternate Title'
+    -
+      name: start_date
+      label: 'Start Date'
+    -
+      name: end_date
+      label: 'End Date'
+    -
+      name: summary
+      label: 'Short Description'
+    -
+      name: body
+      label: Description
+    -
+      name: ticket_link
+      label: 'Ticket Link'
+    -
+      name: registration_link
+      label: 'Registration Link'
+    -
+      name: registration_deadline
+      label: 'Registration Deadline'
+    -
+      name: price
+      label: Price
+    -
+      name: image
+      label: Image
+    -
+      name: image_alt
+      label: 'Image Alt'
+    -
+      name: event_type
+      label: 'Event Type'
+    -
+      name: location
+      label: 'Off Campus Location'
+    -
+      name: country_code
+      label: 'Country Code'
+    -
+      name: location_name
+      label: 'Location Name'
+    -
+      name: street_address
+      label: 'Street Address'
+    -
+      name: city
+      label: City
+    -
+      name: state
+      label: State
+    -
+      name: zip
+      label: Zip
+    -
+      name: google_map_code
+      label: 'Google Map Code'
+    -
+      name: series
+      label: 'Event Series'
+    -
+      name: live_video_embed
+      label: 'Live Video Embed'
+    -
+      name: live_streaming
+      label: 'Live Streaming'
+    -
+      name: underwriters
+      label: Underwriters
+    -
+      name: departments
+      label: Departments
+    -
+      name: presenters
+      label: Presenters
+    -
+      name: student_orgs
+      label: 'Student Orgs'
+process:
+  field_identifier: id
+  title: title
+  field_alternate_title: alt_title
+  field_provus_smartdate/value: start_date
+  field_provus_smartdate/end_value: end_date
+  body/summary: summary
+  body/value: body
+  field_buy_tickets/uri: ticket_link
+  field_register/uri: registration_link
+  field_register_deadline:
+    -
+      plugin: format_date
+      source: registration_deadline
+      from_format: 'n/j/Y G:i:s'
+      to_format: 'Y-m-d\TH:i:s'
+  field_price: price
+  field_banner_image/target_id:
+    plugin: migration_lookup
+    migration: event_media_csv_import
+    source: id
+  thumbnail/target_id:
+    plugin: migration_lookup
+    migration: event_media_csv_import
+    source: id
+  field_event_type:
+    -
+      plugin: skip_on_empty
+      source: event_type
+      method: process
+    -
+      plugin: explode
+      delimiter: ','
+    -
+      plugin: migration_lookup
+      migration: event_type_csv_import
+  field_on_campus_location: location
+  field_address/country_code:
+    -
+      plugin: skip_on_empty
+      source: country_code
+      method: process
+  field_address/address_line1: location_name
+  field_address/address_line2: street_address
+  field_address/locality: city
+  field_address/administrative_area: state
+  field_address/postal_code: zip
+  field_geolocation/lat:
+    -
+      plugin: skip_on_empty
+      source: google_map_code
+      method: process
+    -
+      plugin: calvin_get_geolocation
+      source: google_map_code
+      type: lat
+  field_geolocation/lng:
+    -
+      plugin: skip_on_empty
+      source: google_map_code
+      method: process
+    -
+      plugin: calvin_get_geolocation
+      source: google_map_code
+      type: lng
+  field_series:
+    -
+      plugin: skip_on_empty
+      source: series
+      method: process
+    -
+      plugin: migration_lookup
+      migration: event_series_csv_import
+  field_live_video_embed/uri: live_video_embed
+  field_live_streaming/uri: live_streaming
+  field_underwriters: underwriters
+  field_departments:
+    -
+      plugin: calvin_get_identifier_reference
+      source: departments
+  field_presenters:
+    -
+      plugin: calvin_get_identifier_reference
+      source: presenters
+  field_student_organization:
+    -
+      plugin: calvin_get_identifier_reference
+      source: student_orgs
+destination:
+  plugin: 'entity:node'
+  default_bundle: provus_event
+migration_dependencies:
+  required:
+    - event_media_csv_import
+    - event_type_csv_import
+    - event_series_csv_import

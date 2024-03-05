@@ -1,0 +1,143 @@
+langcode: en
+status: true
+dependencies: {  }
+id: event_images_csv_import
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: event
+label: 'Import Event Images'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/event/event.csv
+  delimiter: ','
+  enclosure: '"'
+  header_offset: 0
+  ids:
+    - id
+  fields:
+    -
+      name: id
+      label: 'Unique ID'
+    -
+      name: title
+      label: Title
+    -
+      name: alt_title
+      label: 'Alternate Title'
+    -
+      name: start_date
+      label: 'Start Date'
+    -
+      name: end_date
+      label: 'End Date'
+    -
+      name: summary
+      label: 'Short Description'
+    -
+      name: body
+      label: Description
+    -
+      name: ticket_link
+      label: 'Ticket Link'
+    -
+      name: registration_link
+      label: 'Registration Link'
+    -
+      name: registration_deadline
+      label: 'Registration Deadline'
+    -
+      name: price
+      label: Price
+    -
+      name: image
+      label: Image
+    -
+      name: image_alt
+      label: 'Image Alt'
+    -
+      name: event_type
+      label: 'Event Type'
+    -
+      name: location
+      label: 'Off Campus Location'
+    -
+      name: country_code
+      label: 'Country Code'
+    -
+      name: location_name
+      label: 'Location Name'
+    -
+      name: street_address
+      label: 'Street Address'
+    -
+      name: city
+      label: City
+    -
+      name: state
+      label: State
+    -
+      name: zip
+      label: Zip
+    -
+      name: google_map_code
+      label: 'Google Map Code'
+    -
+      name: series
+      label: 'Event Series'
+    -
+      name: live_video_embed
+      label: 'Live Video Embed'
+    -
+      name: live_streaming
+      label: 'Live Streaming'
+    -
+      name: underwriters
+      label: Underwriters
+    -
+      name: departments
+      label: Departments
+    -
+      name: presenters
+      label: Presenters
+    -
+      name: student_orgs
+      label: 'Student Orgs'
+  constants:
+    DRUPAL_FILE_DIRECTORY: 'public://events/'
+process:
+  pseudo_destination_filename:
+    -
+      plugin: callback
+      callable: basename
+      source: image
+    -
+      plugin: skip_on_empty
+      method: row
+      message: 'Cannot import empty image filename.'
+  pseudo_destination_path:
+    -
+      plugin: concat
+      source:
+        - constants/DRUPAL_FILE_DIRECTORY
+        - '@pseudo_destination_filename'
+  uri:
+    -
+      plugin: skip_on_empty
+      method: process
+      source: image
+    -
+      plugin: skip_on_404
+      method: row
+      source: image
+    -
+      plugin: file_copy
+      source:
+        - image
+        - '@pseudo_destination_path'
+      file_exists: rename
+      move: false
+destination:
+  plugin: 'entity:file'
+migration_dependencies: null
