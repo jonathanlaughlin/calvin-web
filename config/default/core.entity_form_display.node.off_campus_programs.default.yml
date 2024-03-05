@@ -13,12 +13,12 @@ dependencies:
     - field.field.node.off_campus_programs.field_cost_estimate_or_exact
     - field.field.node.off_campus_programs.field_cultural_acclimation_diffi
     - field.field.node.off_campus_programs.field_cultural_interaction
-    - field.field.node.off_campus_programs.field_dates
     - field.field.node.off_campus_programs.field_gpa
     - field.field.node.off_campus_programs.field_health_considerations
     - field.field.node.off_campus_programs.field_language_importance
     - field.field.node.off_campus_programs.field_lodging
     - field.field.node.off_campus_programs.field_mental_health_consideratio
+    - field.field.node.off_campus_programs.field_off_campus_dates
     - field.field.node.off_campus_programs.field_off_campus_location
     - field.field.node.off_campus_programs.field_physical_expectations
     - field.field.node.off_campus_programs.field_profile_cost
@@ -27,7 +27,6 @@ dependencies:
     - node.type.off_campus_programs
   module:
     - content_moderation
-    - datetime
     - field_group
     - link
     - media_library
@@ -49,7 +48,7 @@ third_party_settings:
       label: Profile
       region: content
       parent_name: ''
-      weight: 23
+      weight: 22
       format_type: details
       format_settings:
         classes: ''
@@ -82,7 +81,7 @@ content:
     third_party_settings: {  }
   field_application_deadline:
     type: text_textarea
-    weight: 17
+    weight: 18
     region: content
     settings:
       rows: 5
@@ -90,7 +89,7 @@ content:
     third_party_settings: {  }
   field_application_link:
     type: link_default
-    weight: 16
+    weight: 17
     region: content
     settings:
       placeholder_url: ''
@@ -105,13 +104,13 @@ content:
     third_party_settings: {  }
   field_class_level:
     type: options_select
-    weight: 14
+    weight: 15
     region: content
     settings: {  }
     third_party_settings: {  }
   field_cost:
     type: string_textfield
-    weight: 18
+    weight: 19
     region: content
     settings:
       size: 60
@@ -119,7 +118,7 @@ content:
     third_party_settings: {  }
   field_cost_description:
     type: text_textarea
-    weight: 19
+    weight: 20
     region: content
     settings:
       rows: 5
@@ -127,32 +126,26 @@ content:
     third_party_settings: {  }
   field_cost_estimate_or_exact:
     type: boolean_checkbox
-    weight: 20
+    weight: 21
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   field_cultural_acclimation_diffi:
     type: options_select
-    weight: 23
+    weight: 24
     region: content
     settings: {  }
     third_party_settings: {  }
   field_cultural_interaction:
     type: options_select
-    weight: 24
-    region: content
-    settings: {  }
-    third_party_settings: {  }
-  field_dates:
-    type: datetime_default
-    weight: 13
+    weight: 25
     region: content
     settings: {  }
     third_party_settings: {  }
   field_gpa:
     type: string_textfield
-    weight: 15
+    weight: 16
     region: content
     settings:
       size: 60
@@ -160,7 +153,7 @@ content:
     third_party_settings: {  }
   field_health_considerations:
     type: options_select
-    weight: 26
+    weight: 27
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -172,15 +165,23 @@ content:
     third_party_settings: {  }
   field_lodging:
     type: options_select
-    weight: 28
+    weight: 29
     region: content
     settings: {  }
     third_party_settings: {  }
   field_mental_health_consideratio:
     type: options_select
-    weight: 27
+    weight: 28
     region: content
     settings: {  }
+    third_party_settings: {  }
+  field_off_campus_dates:
+    type: string_textfield
+    weight: 14
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   field_off_campus_location:
     type: text_textarea
@@ -198,7 +199,7 @@ content:
     third_party_settings: {  }
   field_profile_cost:
     type: options_select
-    weight: 29
+    weight: 30
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -214,7 +215,7 @@ content:
     third_party_settings: {  }
   field_safety_and_security_concer:
     type: options_select
-    weight: 25
+    weight: 26
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -273,5 +274,10 @@ content:
       match_limit: 10
       size: 60
       placeholder: ''
+    third_party_settings: {  }
+  url_redirects:
+    weight: 23
+    region: content
+    settings: {  }
     third_party_settings: {  }
 hidden: {  }

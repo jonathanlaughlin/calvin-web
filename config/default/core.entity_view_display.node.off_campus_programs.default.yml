@@ -13,12 +13,12 @@ dependencies:
     - field.field.node.off_campus_programs.field_cost_estimate_or_exact
     - field.field.node.off_campus_programs.field_cultural_acclimation_diffi
     - field.field.node.off_campus_programs.field_cultural_interaction
-    - field.field.node.off_campus_programs.field_dates
     - field.field.node.off_campus_programs.field_gpa
     - field.field.node.off_campus_programs.field_health_considerations
     - field.field.node.off_campus_programs.field_language_importance
     - field.field.node.off_campus_programs.field_lodging
     - field.field.node.off_campus_programs.field_mental_health_consideratio
+    - field.field.node.off_campus_programs.field_off_campus_dates
     - field.field.node.off_campus_programs.field_off_campus_location
     - field.field.node.off_campus_programs.field_physical_expectations
     - field.field.node.off_campus_programs.field_profile_cost
@@ -26,7 +26,6 @@ dependencies:
     - field.field.node.off_campus_programs.field_safety_and_security_concer
     - node.type.off_campus_programs
   module:
-    - datetime
     - link
     - options
     - text
@@ -117,15 +116,6 @@ content:
     third_party_settings: {  }
     weight: 115
     region: content
-  field_dates:
-    type: datetime_default
-    label: above
-    settings:
-      timezone_override: ''
-      format_type: medium
-    third_party_settings: {  }
-    weight: 104
-    region: content
   field_gpa:
     type: string
     label: above
@@ -161,6 +151,14 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 118
+    region: content
+  field_off_campus_dates:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 121
     region: content
   field_off_campus_location:
     type: text_default
