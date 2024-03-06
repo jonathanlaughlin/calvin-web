@@ -39,6 +39,7 @@ dependencies:
     - address
     - geolocation
     - link
+    - phone_number
     - text
     - user
 id: node.place.default
@@ -51,21 +52,21 @@ content:
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 101
+    weight: 2
     region: content
   field_accessibility_info:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 111
+    weight: 15
     region: content
   field_address:
     type: address_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 104
+    weight: 5
     region: content
   field_articles:
     type: entity_reference_label
@@ -73,7 +74,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 109
+    weight: 12
     region: content
   field_banner_image:
     type: entity_reference_entity_view
@@ -82,7 +83,7 @@ content:
       view_mode: default
       link: false
     third_party_settings: {  }
-    weight: 12
+    weight: 0
     region: content
   field_code:
     type: string
@@ -90,64 +91,58 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 102
+    weight: 3
     region: content
   field_contact_email:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 109
+    weight: 13
     region: content
   field_contact_fax:
-    type: basic_string
+    type: phone_number_international
     label: above
-    settings: {  }
+    settings:
+      as_link: false
     third_party_settings: {  }
-    weight: 108
+    weight: 11
     region: content
   field_contact_phone:
-    type: basic_string
+    type: phone_number_international
     label: above
-    settings: {  }
+    settings:
+      as_link: false
     third_party_settings: {  }
-    weight: 107
+    weight: 10
     region: content
   field_facebook_feed:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 120
+    weight: 24
     region: content
   field_geolocation:
     type: geolocation_latlng
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 105
+    weight: 7
     region: content
   field_hours_description:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 114
-    region: content
-  field_identifier:
-    type: string
-    label: above
-    settings:
-      link_to_entity: false
-    third_party_settings: {  }
-    weight: 137
+    weight: 18
     region: content
   field_instagram_feed:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 122
+    weight: 26
     region: content
   field_linkedin_feed:
     type: link
@@ -159,14 +154,14 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    weight: 123
+    weight: 27
     region: content
   field_location_description:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 118
+    weight: 22
     region: content
   field_logo:
     type: entity_reference_entity_view
@@ -175,7 +170,7 @@ content:
       view_mode: default
       link: false
     third_party_settings: {  }
-    weight: 117
+    weight: 21
     region: content
   field_nickname:
     type: string
@@ -183,21 +178,21 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 116
+    weight: 20
     region: content
   field_office_hours:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 113
+    weight: 17
     region: content
   field_parking_info:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 112
+    weight: 16
     region: content
   field_places:
     type: entity_reference_label
@@ -205,7 +200,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 127
+    weight: 30
     region: content
   field_primary_function:
     type: entity_reference_label
@@ -213,7 +208,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 105
+    weight: 8
     region: content
   field_room_number:
     type: string
@@ -221,7 +216,7 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 106
+    weight: 9
     region: content
   field_short_name:
     type: string
@@ -229,7 +224,7 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 103
+    weight: 4
     region: content
   field_staff:
     type: entity_reference_label
@@ -237,7 +232,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 119
+    weight: 23
     region: content
   field_streaming_video:
     type: link
@@ -249,21 +244,21 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    weight: 109
+    weight: 14
     region: content
   field_sub_name:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 115
+    weight: 19
     region: content
   field_twitter_feed:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 121
+    weight: 25
     region: content
   field_type:
     type: entity_reference_label
@@ -271,7 +266,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 104
+    weight: 6
     region: content
   field_vimeo_page:
     type: link
@@ -283,7 +278,7 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    weight: 125
+    weight: 29
     region: content
   field_youtube_page:
     type: link
@@ -295,13 +290,14 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    weight: 124
+    weight: 28
     region: content
   links:
     settings: {  }
     third_party_settings: {  }
-    weight: 100
+    weight: 1
     region: content
 hidden:
   addtoany: true
+  field_identifier: true
   search_api_excerpt: true

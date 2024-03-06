@@ -1,0 +1,28 @@
+langcode: en
+status: true
+dependencies: {  }
+id: place_type_csv_import
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: place
+label: 'Import Place Type'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/place/place_type.csv
+  delimiter: ','
+  enclosure: '"'
+  header_offset: 0
+  ids:
+    - type
+  fields:
+    -
+      name: type
+      label: Name
+process:
+  name: type
+destination:
+  plugin: 'entity:taxonomy_term'
+  default_bundle: place_type
+migration_dependencies: null

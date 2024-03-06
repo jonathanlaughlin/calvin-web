@@ -1,0 +1,126 @@
+langcode: en
+status: true
+dependencies: {  }
+id: place_media_csv_import
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: place
+label: 'Import Place Media'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/place/place.csv
+  delimiter: ','
+  enclosure: '"'
+  header_offset: 0
+  ids:
+    - id
+  fields:
+    -
+      name: id
+      label: 'Unique ID'
+    -
+      name: code
+      label: Code
+    -
+      name: title
+      label: Title
+    -
+      name: url_title
+      label: 'URL Title'
+    -
+      name: short_name
+      label: 'Short Name'
+    -
+      name: type
+      label: 'Place Type'
+    -
+      name: primary_function
+      label: 'Primary Function'
+    -
+      name: room_number
+      label: 'Room Number'
+    -
+      name: country_code
+      label: 'Country Code'
+    -
+      name: address
+      label: 'Address'
+    -
+      name: zip
+      label: 'Zip Code'
+    -
+      name: latitude
+      label: 'Latitude'
+    -
+      name: longitude
+      label: 'Longitude'
+    -
+      name: phone
+      label: 'Phone Number'
+    -
+      name: fax
+      label: Fax
+    -
+      name: email
+      label: Email
+    -
+      name: image
+      label: Image
+    -
+      name: video
+      label: Video
+    -
+      name: short_description
+      label: 'Short Description'
+    -
+      name: long_description
+      label: 'Long Description'
+    -
+      name: accessibility_information
+      label: 'Accessibility Information'
+    -
+      name: parking_information
+      label: 'Parking Information'
+    -
+      name: office_hours
+      label: 'Office Hours'
+    -
+      name: hours_description
+      label: 'Hours Description'
+    -
+      name: places
+      label: Places
+  constants:
+    DRUPAL_FILE_DIRECTORY: 'public://events/'
+process:
+  pseudo_destination_filename:
+    -
+      plugin: callback
+      callable: basename
+      source: image
+    -
+      plugin: skip_on_empty
+      method: row
+      message: 'Cannot import empty filename.'
+  pseudo_destination_path:
+    -
+      plugin: concat
+      source:
+        - '@pseudo_destination_filename'
+  name: '@pseudo_destination_filename'
+  field_media_image/target_id:
+    plugin: migration_lookup
+    migration: place_images_csv_import
+    source: id
+  thumbnail/target_id:
+    plugin: migration_lookup
+    migration: place_images_csv_import
+    source: id
+destination:
+  plugin: 'entity:media'
+  default_bundle: image
+migration_dependencies:
+  required:
+    - place_images_csv_import
