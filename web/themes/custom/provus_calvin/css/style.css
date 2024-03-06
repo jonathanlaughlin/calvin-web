@@ -88,7 +88,7 @@ body {
 
 hr {
   margin: 1rem 0;
-  color: #000000;
+  color: #DCDCDC;
   background-color: currentColor;
   border: 0;
   opacity: 0.25; }
@@ -11965,7 +11965,7 @@ html {
 
 body {
   overflow-x: hidden;
-  font-family: "Fjalla One", sans-serif; }
+  font-family: "Montserrat", sans-serif; }
 
 .main {
   display: block; }
@@ -11998,8 +11998,8 @@ body {
 
 hr {
   height: 1px;
-  color: #8C2131;
-  margin: 5rem 0;
+  color: #DCDCDC;
+  margin: 2.5rem 0;
   opacity: 1; }
 
 .container {
@@ -12218,7 +12218,7 @@ a:hover h2, a:hover .h2, a:hover h3, a:hover .h3, a:hover h4, a:hover .h4, a:hov
   color: #C2002F; }
 
 .btn, .layout-builder-active .button--primary, .layout-builder-active #edit-discard-changes, .layout-builder-active #edit-revert {
-  font-family: "Fjalla One", sans-serif; }
+  font-family: "Montserrat", sans-serif; }
   .btn-primary, .layout-builder-active .button--primary {
     background: #F3CD01;
     color: #000000;
@@ -13679,7 +13679,7 @@ body.js-off-canvas-dialog-open::after {
   .component__large-banner-content {
     max-width: 28.4375rem; }
     .component__large-banner-content .large-banner-eyebrow {
-      font-family: "Fjalla One", sans-serif;
+      font-family: "Montserrat", sans-serif;
       font-size: 1.125rem;
       line-height: 1.4375rem;
       color: white;
@@ -14194,7 +14194,7 @@ body.js-off-canvas-dialog-open::after {
     .card-testimonial .row .testimonial-body {
       margin-bottom: 1.875rem; }
       .card-testimonial .row .testimonial-body p {
-        font-family: "Fjalla One", sans-serif;
+        font-family: "Montserrat", sans-serif;
         position: relative;
         display: inline;
         font-weight: 400;
@@ -15641,7 +15641,11 @@ a.list-group-item {
 
 /* Node */
 .node__content {
-  margin-top: 0; }
+  margin-top: 0;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  color: #616161;
+  font-family: "Montserrat", sans-serif; }
 
 .exclude-node-title .block-page-title-block {
   display: none; }
@@ -15649,6 +15653,15 @@ a.list-group-item {
 .node .field--type-image {
   float: none;
   margin: 0; }
+
+.node-body {
+  border-right: 1px solid #DCDCDC; }
+  @media (min-width: 62rem) {
+    .node-body {
+      padding-right: 2.5rem; } }
+
+.node-sidebar {
+  padding-left: 2.5rem; }
 
 .node--view-mode-full.node--type-provus-blog, .node--view-mode-full.node--type-provus-news, .node--view-mode-full.node--type-provus-event {
   margin-bottom: 3rem; }
@@ -16719,7 +16732,7 @@ blockquote,
   blockquote:after,
   .blockquote:after {
     content: '"';
-    font-family: "Fjalla One", sans-serif;
+    font-family: "Montserrat", sans-serif;
     font-size: 1.5rem;
     font-weight: 400;
     line-height: 2.1875rem;
@@ -16728,7 +16741,7 @@ blockquote,
     top: 1.625rem; }
   blockquote *,
   .blockquote * {
-    font-family: "Fjalla One", sans-serif;
+    font-family: "Montserrat", sans-serif;
     font-style: normal;
     margin: 0 0 1.375rem 0;
     color: #000000;
@@ -17791,6 +17804,9 @@ footer.site-footer {
       footer.site-footer .block-provus-button .field--name-field-provus-links a:hover {
         color: #8C2131; }
 
+body.node--type-provus-page footer {
+  margin-top: 6.25rem; }
+
 body[class*="layout"] .navbar-brand img {
   max-width: 8.875rem; }
   @media (min-width: 62rem) {
@@ -18158,7 +18174,7 @@ body[class*="layout"] .header {
         padding: 1.03125rem 0.9375rem;
         min-width: 10.75rem; }
         body[class*="layout"] .header .tbm-block .btn *, body[class*="layout"] .header .tbm-block .layout-builder-active .button--primary *, .layout-builder-active body[class*="layout"] .header .tbm-block .button--primary *, body[class*="layout"] .header .tbm-block .layout-builder-active #edit-discard-changes *, .layout-builder-active body[class*="layout"] .header .tbm-block #edit-discard-changes *, body[class*="layout"] .header .tbm-block .layout-builder-active #edit-revert *, .layout-builder-active body[class*="layout"] .header .tbm-block #edit-revert * {
-          font-family: "Fjalla One", sans-serif;
+          font-family: "Montserrat", sans-serif;
           font-weight: 400;
           text-transform: uppercase;
           font-size: 0.9375rem;
@@ -18428,6 +18444,13 @@ body[class*="layout"] #navbar-main {
       height: 100%;
       background: rgba(0, 0, 0, 0.4);
       z-index: 102; }
+
+body.node--type-provus-page #navbar-main {
+  position: relative;
+  background: -webkit-gradient(linear, left bottom, left top, from(#892131), to(#28090e));
+  background: -webkit-linear-gradient(bottom, #892131, #28090e);
+  background: -o-linear-gradient(bottom, #892131, #28090e);
+  background: linear-gradient(0deg, #892131, #28090e); }
 
 #navbar-main .navbar-nav .nav-item {
   display: -webkit-box;
