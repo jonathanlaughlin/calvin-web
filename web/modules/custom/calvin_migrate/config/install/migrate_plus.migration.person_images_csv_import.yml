@@ -124,6 +124,10 @@ source:
 process:
   pseudo_destination_filename:
     -
+      plugin: skip_on_empty
+      method: row
+      source: image
+    -
       plugin: callback
       callable: basename
       source: image
@@ -140,7 +144,7 @@ process:
   uri:
     -
       plugin: skip_on_empty
-      method: process
+      method: row
       source: image
     -
       plugin: skip_on_404

@@ -1,0 +1,116 @@
+langcode: en
+status: true
+dependencies: {  }
+id: place_relationship_csv_import
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: place
+label: 'Import Places Relationship'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/place/place.csv
+  delimiter: ','
+  enclosure: '"'
+  header_offset: 0
+  ids:
+    - id
+  fields:
+    -
+      name: id
+      label: 'Unique ID'
+    -
+      name: code
+      label: Code
+    -
+      name: title
+      label: Title
+    -
+      name: url_title
+      label: 'URL Title'
+    -
+      name: short_name
+      label: 'Short Name'
+    -
+      name: type
+      label: 'Place Type'
+    -
+      name: primary_function
+      label: 'Primary Function'
+    -
+      name: room_number
+      label: 'Room Number'
+    -
+      name: country_code
+      label: 'Country Code'
+    -
+      name: address
+      label: 'Address'
+    -
+      name: zip
+      label: 'Zip Code'
+    -
+      name: latitude
+      label: 'Latitude'
+    -
+      name: longitude
+      label: 'Longitude'
+    -
+      name: phone
+      label: 'Phone Number'
+    -
+      name: fax
+      label: Fax
+    -
+      name: email
+      label: Email
+    -
+      name: image
+      label: Image
+    -
+      name: video
+      label: Video
+    -
+      name: short_description
+      label: 'Short Description'
+    -
+      name: long_description
+      label: 'Long Description'
+    -
+      name: accessibility_information
+      label: 'Accessibility Information'
+    -
+      name: parking_information
+      label: 'Parking Information'
+    -
+      name: office_hours
+      label: 'Office Hours'
+    -
+      name: hours_description
+      label: 'Hours Description'
+    -
+      name: places
+      label: Places
+process:
+  nid:
+    -
+      plugin: entity_lookup
+      source: id
+      entity_type: node
+      bundle: place
+      value_key: field_identifier
+      ignore_case: true
+      access_check: 0
+  field_places:
+    -
+      plugin: calvin_get_identifier_reference
+      source: places
+destination:
+  plugin: 'entity:node'
+  default_bundle: place
+  overwrite_properties:
+    - field_places
+migration_dependencies:
+  required:
+    - place_csv_import
