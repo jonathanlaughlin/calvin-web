@@ -104,7 +104,26 @@ content:
       match_limit: 10
       size: 60
       placeholder: ''
-    third_party_settings: {  }
+    third_party_settings:
+      conditional_fields:
+        0ec6dace-d13e-45ac-9f71-193a328813e9:
+          entity_type: node
+          bundle: provus_news
+          dependee: field_story_type
+          settings:
+            state: required
+            reset: false
+            condition: value
+            grouping: OR
+            values_set: 3
+            value: ''
+            values: "student_story\r\nfaculty_story\r\nstaff_story\r\nalumni_story\r\ndonor_story\r\nparent_story"
+            value_form:
+              -
+                value: student_story
+            effect: show
+            effect_options: {  }
+            selector: ''
   field_podcast_link:
     type: link_default
     weight: 16
