@@ -551,6 +551,10 @@ display:
           value:
             student_story: student_story
             faculty_story: faculty_story
+            staff_story: staff_story
+            alumni_story: alumni_story
+            donor_story: donor_story
+            parent_story: parent_story
           group: 1
           exposed: false
           expose:
@@ -1166,6 +1170,10 @@ display:
           value:
             student_story: student_story
             faculty_story: faculty_story
+            staff_story: staff_story
+            alumni_story: alumni_story
+            donor_story: donor_story
+            parent_story: parent_story
           group: 1
           exposed: false
           expose:

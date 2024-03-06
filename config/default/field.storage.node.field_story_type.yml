@@ -17,6 +17,18 @@ settings:
     -
       value: faculty_story
       label: 'Faculty story'
+    -
+      value: staff_story
+      label: 'Staff story'
+    -
+      value: alumni_story
+      label: 'Alumni story'
+    -
+      value: donor_story
+      label: 'Donor story'
+    -
+      value: parent_story
+      label: 'Parent story'
   allowed_values_function: ''
 module: options
 locked: false
