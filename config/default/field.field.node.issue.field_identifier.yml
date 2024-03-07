@@ -1,0 +1,19 @@
+uuid: 0d593a31-3b5b-4c41-8476-db6c8e71f4a8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_identifier
+    - node.type.issue
+id: node.issue.field_identifier
+field_name: field_identifier
+entity_type: node
+bundle: issue
+label: Identifier
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

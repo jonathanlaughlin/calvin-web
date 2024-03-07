@@ -6,6 +6,7 @@ dependencies:
     - field.field.node.issue.body
     - field.field.node.issue.field_articles
     - field.field.node.issue.field_banner_image
+    - field.field.node.issue.field_identifier
     - field.field.node.issue.field_issue_link
     - field.field.node.issue.field_issue_season
     - field.field.node.issue.field_issue_year
@@ -45,6 +46,14 @@ content:
       link: false
     third_party_settings: {  }
     weight: 12
+    region: content
+  field_identifier:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 137
     region: content
   field_issue_link:
     type: link
