@@ -1,0 +1,110 @@
+langcode: en
+status: true
+dependencies: {  }
+id: departments_images
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: departments
+label: 'Import Departments Images'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/departments/departments.csv
+  delimiter: ','
+  enclosure: '"'
+  header_offset: 0
+  ids:
+    - id
+  fields:
+    -
+      name: id
+      label: Identifier
+    -
+      name: code
+      label: Code
+    -
+      name: title
+      label: Title
+    -
+      name: division
+      label: Division
+    -
+      name: url
+      label: URL
+    -
+      name: department_phone
+      label: 'Department Phone'
+    -
+      name: department_fax
+      label: 'Department Fax'
+    -
+      name: department_email
+      label: 'Department Email'
+    -
+      name: homepage_banner
+      label: 'Homepage Banner'
+    -
+      name: banner_title
+      label: 'Banner Title'
+    -
+      name: banner_subtitle
+      label: 'Banner Subtitle'
+    -
+      name: description
+      label: Description
+    -
+      name: contact_person
+      label: 'Contact Person'
+    -
+      name: facebook_page_name
+      label: 'Facebook Page Name'
+    -
+      name: twitter_feed
+      label: 'Twitter Feed'
+    -
+      name: articles
+      label: Articles
+    -
+      name: major_and_programs
+      label: 'Major and Programs'
+    -
+      name: events
+      label: Events
+  constants:
+    DRUPAL_FILE_DIRECTORY: 'public://images/'
+process:
+  pseudo_destination_filename:
+    -
+      plugin: callback
+      callable: basename
+      source: homepage_banner
+    -
+      plugin: skip_on_empty
+      method: row
+      message: 'Cannot import empty image filename.'
+  pseudo_destination_path:
+    -
+      plugin: concat
+      source:
+        - constants/DRUPAL_FILE_DIRECTORY
+        - '@pseudo_destination_filename'
+  uri:
+    -
+      plugin: skip_on_empty
+      method: process
+      source: homepage_banner
+    -
+      plugin: skip_on_404
+      method: row
+      source: homepage_banner
+    -
+      plugin: file_copy
+      source:
+        - homepage_banner
+        - '@pseudo_destination_path'
+      file_exists: rename
+      move: false
+destination:
+  plugin: 'entity:file'
+migration_dependencies: null
