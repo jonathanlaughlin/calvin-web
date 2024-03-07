@@ -106,6 +106,7 @@
         "drupal/menu_item_extras": "^3.0",
         "drupal/metatag": "^2.0",
         "drupal/metatag_ai": "^1.0",
+        "drupal/migrate_conditions": "^2.1",
         "drupal/migrate_file": "^2.1",
         "drupal/migrate_plus": "^6.0",
         "drupal/migrate_skip_on_404": "^1.1",

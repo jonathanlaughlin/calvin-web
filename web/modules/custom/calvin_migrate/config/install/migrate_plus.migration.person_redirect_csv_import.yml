@@ -132,6 +132,10 @@ process:
       source: url_title
       method: row
     -
+      plugin: skip_on_empty
+      source: field_id
+      method: row
+    -
       plugin: concat
       source:
         - constants/source_prefix

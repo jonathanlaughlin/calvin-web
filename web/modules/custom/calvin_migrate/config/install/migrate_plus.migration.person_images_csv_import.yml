@@ -124,7 +124,7 @@ source:
 process:
   pseudo_destination_filename:
     -
-      plugin: skip_on_empty
+      plugin: skip_on_404
       method: row
       source: image
     -
@@ -134,7 +134,7 @@ process:
     -
       plugin: skip_on_empty
       method: row
-      message: 'Cannot import empty image filename.'
+      source: image
   pseudo_destination_path:
     -
       plugin: concat
