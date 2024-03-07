@@ -13,6 +13,7 @@ dependencies:
     - field.field.node.majors_and_programs.field_duration
     - field.field.node.majors_and_programs.field_faculty
     - field.field.node.majors_and_programs.field_friendly_title
+    - field.field.node.majors_and_programs.field_identifier
     - field.field.node.majors_and_programs.field_introduction
     - field.field.node.majors_and_programs.field_level_of_study
     - field.field.node.majors_and_programs.field_metatag
@@ -105,6 +106,14 @@ content:
       link_to_entity: false
     third_party_settings: {  }
     weight: 102
+    region: content
+  field_identifier:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 137
     region: content
   field_introduction:
     type: basic_string

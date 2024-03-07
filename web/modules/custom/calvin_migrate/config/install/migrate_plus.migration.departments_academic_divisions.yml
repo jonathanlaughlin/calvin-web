@@ -1,0 +1,28 @@
+langcode: en
+status: true
+dependencies: {  }
+id: departments_academic_divisions
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: departments
+label: 'Import Departments Academic divisions'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/departments/academic-division.csv
+  delimiter: ','
+  enclosure: '"'
+  header_offset: 0
+  ids:
+    - departments_academic_divisions
+  fields:
+    -
+      name: departments_academic_divisions
+      label: Name
+process:
+  name: departments_academic_divisions
+destination:
+  plugin: 'entity:taxonomy_term'
+  default_bundle: academic_division
+migration_dependencies: null
