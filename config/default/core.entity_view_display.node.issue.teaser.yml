@@ -7,6 +7,7 @@ dependencies:
     - field.field.node.issue.body
     - field.field.node.issue.field_articles
     - field.field.node.issue.field_banner_image
+    - field.field.node.issue.field_identifier
     - field.field.node.issue.field_issue_link
     - field.field.node.issue.field_issue_season
     - field.field.node.issue.field_issue_year
@@ -37,6 +38,7 @@ hidden:
   addtoany: true
   field_articles: true
   field_banner_image: true
+  field_identifier: true
   field_issue_link: true
   field_issue_season: true
   field_issue_year: true
