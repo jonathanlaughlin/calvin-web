@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "2f6169829e043a4624ffd2a111b175c8",
+    "content-hash": "6716b41d5d8ab011a9e7f7080752aa29",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -5767,6 +5767,50 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/metatag_ai",
                 "issues": "https://www.drupal.org/project/issues/metatag_ai"
+            }
+        },
+        {
+            "name": "drupal/migrate_conditions",
+            "version": "2.1.1",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/migrate_conditions.git",
+                "reference": "2.1.1"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/migrate_conditions-2.1.1.zip",
+                "reference": "2.1.1",
+                "shasum": "67b7e00cf4c831b24a082f934b4d042304908909"
+            },
+            "require": {
+                "drupal/core": "^9.3 || ^10"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "2.1.1",
+                    "datestamp": "1708362919",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "danflanagan8",
+                    "homepage": "https://www.drupal.org/user/3615359"
+                }
+            ],
+            "description": "Provides framework of conditions plugins and process plugins that use them",
+            "homepage": "https://www.drupal.org/project/migrate_conditions",
+            "support": {
+                "source": "https://git.drupalcode.org/project/migrate_conditions"
             }
         },
         {
