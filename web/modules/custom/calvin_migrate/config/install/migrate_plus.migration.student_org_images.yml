@@ -11,7 +11,7 @@ migration_group: student_org
 label: 'Student Organization Images'
 source:
   plugin: csv
-  path: 'modules/custom/calvin_migrate/import/student-org.csv'
+  path: 'modules/custom/calvin_migrate/import/student_organization/student-org.csv'
   delimiter: ','
   enclosure: '"'
   header_offset: 0
@@ -28,20 +28,23 @@ source:
       name: image
       label: 'Banner image'
     -
-      name: body
-      label: Body
+      name: short_description
+      label: 'Short Description'
+    -
+      name: long_description
+      label: 'Long Description'
+    -
+      name: field_website
+      label: Website
     -
       name: field_facebook_link
       label: 'Facebook Link'
     -
-      name: field_instagram_link
-      label: 'Instagram Link'
-    -
       name: field_twitter_link
       label: 'Twitter Link'
     -
-      name: field_website
-      label: Website
+      name: field_instagram_link
+      label: 'Instagram Link'
     -
       name: field_youtube_channel
       label: 'Youtube channel'
@@ -70,6 +73,10 @@ process:
     -
       plugin: skip_on_empty
       method: process
+      source: image
+    -
+      plugin: skip_on_404
+      method: row
       source: image
     -
       plugin: file_copy
