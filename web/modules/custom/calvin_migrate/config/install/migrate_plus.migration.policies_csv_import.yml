@@ -1,0 +1,79 @@
+uuid: 740b611a-0f8c-4260-b9f2-92bf01b4056c
+langcode: en
+status: true
+dependencies: {  }
+id: policies_csv_import
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: csv_main
+migration_group: policies
+label: 'Import policies'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/policies/policies.csv
+  delimiter: ','
+  enclosure: '"'
+  header_offset: 0
+  ids:
+    - id
+  fields:
+    -
+      name: id
+      label: 'Unique ID'
+    -
+      name: title
+      label: Title
+    -
+      name: body
+      label: Body
+    -
+      name: contact_description
+      label: 'Contact Description'
+    -
+      name: featured_image
+      label: 'Featured Image'
+    -
+      name: approval
+      label: Approval
+    -
+      name: last_update
+      label: 'Last Update'
+    -
+      name: url_title
+      label: URL
+    -
+      name: department
+      label: Department
+process:
+  field_identifier:
+    -
+      plugin: get
+      source: id
+  title:
+    -
+      plugin: get
+      source: title
+  body/value: body
+  body/format:
+    plugin: default_value
+    default_value: full_html
+  field_contact_description: contact_description
+  field_approved_by: approval
+  field_last_updated:
+    -
+      plugin: format_date
+      source: last_update
+      from_format: 'm/d/Y G:i:s'
+      to_format: 'Y-m-d\TH:i:s'
+  field_banner_image/target_id:
+    plugin: migration_lookup
+    migration: policies_media_csv_import
+    source: id
+destination:
+  plugin: 'entity:node'
+  default_bundle: policies
+migration_dependencies:
+    required:
+    - policies_media_csv_import
+    - policies_images_csv_import
