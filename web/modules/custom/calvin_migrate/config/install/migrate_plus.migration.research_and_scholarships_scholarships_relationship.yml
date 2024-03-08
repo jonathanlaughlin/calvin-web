@@ -1,0 +1,101 @@
+langcode: en
+status: true
+dependencies: {  }
+id: research_and_scholarships_scholarships_relationship
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: research_and_scholarships
+label: 'Import Research and Scholarships Relationship'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/research_and_scholarships/research-and-scholarships.csv
+  delimiter: ','
+  enclosure: '"'
+  header_offset: 0
+  ids:
+    - id
+  fields:
+    -
+      name: id
+      label: 'Unique ID'
+    -
+      name: title
+      label: Title
+    -
+      name: url_title
+      label: 'URL Title'
+    -
+      name: image
+      label: Image
+    -
+      name: image_alt
+      label: 'Image Alt'
+    -
+      name: short_description
+      label: 'Short Description'
+    -
+      name: file
+      label: file
+    -
+      name: file_name
+      label: 'File Name'
+    -
+      name: project_details
+      label: 'Project Details'
+    -
+      name: student_researchers
+      label: 'Student Researchers'
+    -
+      name: funded_by
+      label: 'Funded By'
+    -
+      name: facebook_url
+      label: 'Facebook URL'
+    -
+      name: twitter_feed
+      label: 'Twitter Feed'
+    -
+      name: linkedin_url
+      label: 'Linkedin URL'
+    -
+      name: youtube_channel
+      label: 'Youtube Channel'
+    -
+      name: departments
+      label: Departments
+    -
+      name: articles
+      label: Articles
+    -
+      name: profiles
+      label: Profiles
+    -
+      name: places
+      label: Places
+    -
+      name: scholarships
+      label: Scholarships
+process:
+  nid:
+    -
+      plugin: entity_lookup
+      source: id
+      entity_type: node
+      bundle: research_scholarship
+      value_key: field_identifier
+      ignore_case: true
+      access_check: 0
+  field_scholarships:
+    -
+      plugin: calvin_get_identifier_reference
+      source: scholarships
+destination:
+  plugin: 'entity:node'
+  default_bundle: research_scholarship
+  overwrite_properties:
+    - field_scholarships
+migration_dependencies:
+  required:
+    - research_and_scholarships
