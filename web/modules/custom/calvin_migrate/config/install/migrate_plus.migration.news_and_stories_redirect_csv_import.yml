@@ -1,0 +1,77 @@
+uuid: 7a09696c-3923-400c-8260-1e11282a30bb
+langcode: en
+status: true
+dependencies: {  }
+id: news_and_stories_redirect_csv_import
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: csv_redirect
+migration_group: news_and_stories
+label: 'Import News and Stories Redirect'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/news_stories/news_stories.csv
+  delimiter: ','
+  enclosure: '"'
+  header_offset: 0
+  ids:
+    - id
+  fields:
+    -
+      name: id
+      label: 'Unique ID'
+    -
+      name: title
+      label: Title
+    -
+      name: url_title
+      label: URL
+    -
+      name: publish_date
+      label: 'Publish date'
+    -
+      name: body
+      label: Body
+    -
+      name: featured_image
+      label: 'Featured Image'
+    -
+      name: featured_image_alt
+      label: 'Featured Image Alt'
+    -
+      name: featured_image_title
+      label: 'Featured Image Title'
+    -
+      name: featured_image_caption
+      label: 'Featured Image Caption'
+    -
+      name: author
+      label: Author
+  constants:
+    source_prefix: news/archive/
+    redirect_prefix: 'internal:/node/'
+    uid_admin: 1
+    status_code: 301
+process:
+  temp_nid:
+    plugin: migration_lookup
+    source: id
+    migration: news_and_stories_csv_import
+  redirect_source:
+    plugin: concat
+    source:
+      - constants/source_prefix
+      - url_title
+  redirect_redirect:
+    plugin: concat
+    source:
+      - constants/redirect_prefix
+      - '@temp_nid'
+  uid: constants/uid_admin
+  status_code: constants/status_code
+destination:
+  plugin: 'entity:redirect'
+migration_dependencies:
+  required:
+    - news_and_stories_csv_import

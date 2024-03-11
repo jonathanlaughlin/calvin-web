@@ -1,0 +1,10 @@
+uuid: de1a0cf4-2ed1-4290-8d83-b2df7706c7a8
+langcode: en
+status: true
+dependencies: {  }
+id: news_and_stories
+label: news_and_stories
+description: ''
+source_type: null
+module: null
+shared_configuration: null
