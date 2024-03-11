@@ -59,13 +59,6 @@ content:
     third_party_settings: {  }
     weight: 0
     region: content
-  field_academic_interests:
-    type: basic_string
-    label: above
-    settings: {  }
-    third_party_settings: {  }
-    weight: 16
-    region: content
   field_academic_title:
     type: string
     label: hidden
@@ -73,20 +66,6 @@ content:
       link_to_entity: false
     third_party_settings: {  }
     weight: 30
-    region: content
-  field_awards:
-    type: basic_string
-    label: above
-    settings: {  }
-    third_party_settings: {  }
-    weight: 21
-    region: content
-  field_biography:
-    type: basic_string
-    label: above
-    settings: {  }
-    third_party_settings: {  }
-    weight: 13
     region: content
   field_building:
     type: string
@@ -102,13 +81,6 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 14
-    region: content
-  field_education:
-    type: basic_string
-    label: above
-    settings: {  }
-    third_party_settings: {  }
-    weight: 15
     region: content
   field_facebook_link:
     type: link
@@ -178,13 +150,6 @@ content:
     third_party_settings: {  }
     weight: 22
     region: content
-  field_performances_or_exhibition:
-    type: basic_string
-    label: above
-    settings: {  }
-    third_party_settings: {  }
-    weight: 18
-    region: content
   field_person_address:
     type: basic_string
     label: above
@@ -203,27 +168,6 @@ content:
       target: ''
     third_party_settings: {  }
     weight: 23
-    region: content
-  field_professional_associations:
-    type: basic_string
-    label: above
-    settings: {  }
-    third_party_settings: {  }
-    weight: 20
-    region: content
-  field_professional_experience:
-    type: basic_string
-    label: hidden
-    settings: {  }
-    third_party_settings: {  }
-    weight: 12
-    region: content
-  field_professional_services:
-    type: basic_string
-    label: above
-    settings: {  }
-    third_party_settings: {  }
-    weight: 19
     region: content
   field_provus_email:
     type: basic_string
@@ -276,10 +220,18 @@ content:
     region: content
 hidden:
   addtoany: true
+  field_academic_interests: true
   field_academic_title: true
+  field_awards: true
+  field_biography: true
   field_departments: true
+  field_education: true
   field_identifier: true
+  field_performances_or_exhibition: true
   field_person_publications: true
+  field_professional_associations: true
+  field_professional_experience: true
+  field_professional_services: true
   field_research: true
   field_research_and_scholarship: true
   field_telephone: true

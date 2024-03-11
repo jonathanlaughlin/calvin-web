@@ -1,16 +1,16 @@
-uuid: ce9898b3-8889-49e3-9a23-533e85004ab2
+uuid: 2dd08293-73de-460d-93a8-3f8253965dd9
 langcode: en
 status: true
 dependencies:
   module:
     - node
+    - text
 id: node.field_education
 field_name: field_education
 entity_type: node
-type: string_long
-settings:
-  case_sensitive: false
-module: core
+type: text_long
+settings: {  }
+module: text
 locked: false
 cardinality: 1
 translatable: true

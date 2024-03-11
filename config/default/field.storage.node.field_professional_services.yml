@@ -1,16 +1,16 @@
-uuid: 84b3ff12-9adc-4b60-b728-cfb4d1a83a1d
+uuid: 5532a91f-6652-4b76-a4a5-8a0282c1b1c1
 langcode: en
 status: true
 dependencies:
   module:
     - node
+    - text
 id: node.field_professional_services
 field_name: field_professional_services
 entity_type: node
-type: string_long
-settings:
-  case_sensitive: false
-module: core
+type: text_long
+settings: {  }
+module: text
 locked: false
 cardinality: 1
 translatable: true

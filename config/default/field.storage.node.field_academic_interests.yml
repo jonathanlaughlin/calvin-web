@@ -1,16 +1,16 @@
-uuid: 2e62dc1b-62d0-4e0a-9d29-afbb3d9c314a
+uuid: 7dda2bd6-95da-48db-acd3-15fdf6f9ab8c
 langcode: en
 status: true
 dependencies:
   module:
     - node
+    - text
 id: node.field_academic_interests
 field_name: field_academic_interests
 entity_type: node
-type: string_long
-settings:
-  case_sensitive: false
-module: core
+type: text_long
+settings: {  }
+module: text
 locked: false
 cardinality: 1
 translatable: true

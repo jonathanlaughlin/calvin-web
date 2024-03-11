@@ -1,16 +1,16 @@
-uuid: 95a1f4f1-d07d-459f-b371-d7c50202b459
+uuid: 7da5b65d-2b02-4911-aec7-f8b2ed19ef00
 langcode: en
 status: true
 dependencies:
   module:
     - node
+    - text
 id: node.field_performances_or_exhibition
 field_name: field_performances_or_exhibition
 entity_type: node
-type: string_long
-settings:
-  case_sensitive: false
-module: core
+type: text_long
+settings: {  }
+module: text
 locked: false
 cardinality: 1
 translatable: true

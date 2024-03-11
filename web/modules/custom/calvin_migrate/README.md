@@ -14,3 +14,5 @@ Migrate Off Campus programs
 `fin drush migrate-import --group=off_campus_programs`
 Migrate Departments
 `fin drush migrate-import --group=departments`
+Migrate Departments
+`fin drush migrate-import --group=majors_programs`

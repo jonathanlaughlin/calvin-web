@@ -1,10 +1,12 @@
-uuid: 37adde61-16cf-4f56-8a7c-247f0644966d
+uuid: 92da3c91-dea0-4c1d-86ca-9cce1cc9d359
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.node.field_professional_experience
     - node.type.provus_person
+  module:
+    - text
 id: node.provus_person.field_professional_experience
 field_name: field_professional_experience
 entity_type: node
@@ -15,5 +17,6 @@ required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
-settings: {  }
-field_type: string_long
+settings:
+  allowed_formats: {  }
+field_type: text_long

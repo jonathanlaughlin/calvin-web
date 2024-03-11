@@ -79,11 +79,7 @@ process:
     -
       plugin: calvin_get_identifier_reference
       source: faculty
-  field_program_requirements:
-    -
-      plugin: callback
-      callable: strip_tags
-      source: requirements
+  field_program_requirements/value: requirements
 destination:
   plugin: 'entity:node'
   default_bundle: majors_and_programs

@@ -44,6 +44,7 @@ dependencies:
     - metatag
     - name
     - path
+    - text
 third_party_settings:
   field_group:
     group_campus_address:
@@ -76,8 +77,8 @@ content:
     settings: {  }
     third_party_settings: {  }
   field_academic_interests:
-    type: string_textarea
-    weight: 14
+    type: text_textarea
+    weight: 41
     region: content
     settings:
       rows: 5
@@ -92,16 +93,16 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_awards:
-    type: string_textarea
-    weight: 20
+    type: text_textarea
+    weight: 47
     region: content
     settings:
       rows: 5
       placeholder: ''
     third_party_settings: {  }
   field_biography:
-    type: string_textarea
-    weight: 12
+    type: text_textarea
+    weight: 40
     region: content
     settings:
       rows: 5
@@ -134,8 +135,8 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_education:
-    type: string_textarea
-    weight: 9
+    type: text_textarea
+    weight: 38
     region: content
     settings:
       rows: 5
@@ -220,8 +221,8 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_performances_or_exhibition:
-    type: string_textarea
-    weight: 17
+    type: text_textarea
+    weight: 44
     region: content
     settings:
       rows: 5
@@ -236,8 +237,8 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_person_publications:
-    type: string_textarea
-    weight: 16
+    type: text_textarea
+    weight: 43
     region: content
     settings:
       rows: 5
@@ -252,24 +253,24 @@ content:
       placeholder_title: ''
     third_party_settings: {  }
   field_professional_associations:
-    type: string_textarea
-    weight: 19
+    type: text_textarea
+    weight: 46
     region: content
     settings:
       rows: 5
       placeholder: ''
     third_party_settings: {  }
   field_professional_experience:
-    type: string_textarea
-    weight: 13
+    type: text_textarea
+    weight: 39
     region: content
     settings:
       rows: 5
       placeholder: ''
     third_party_settings: {  }
   field_professional_services:
-    type: string_textarea
-    weight: 18
+    type: text_textarea
+    weight: 45
     region: content
     settings:
       rows: 5
@@ -291,8 +292,8 @@ content:
       media_types: {  }
     third_party_settings: {  }
   field_research:
-    type: string_textarea
-    weight: 15
+    type: text_textarea
+    weight: 42
     region: content
     settings:
       rows: 5
