@@ -1,0 +1,87 @@
+langcode: en
+status: true
+dependencies: {  }
+id: issue_media_csv_import
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: issue
+label: 'Import Issue Media'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/issue/issue.csv
+  delimiter: ','
+  enclosure: '"'
+  header_offset: 0
+  ids:
+    - id
+  fields:
+    -
+      name: id
+      label: 'Unique ID'
+    -
+      name: title
+      label: Title
+    -
+      name: year
+      label: Year
+    -
+      name: season
+      label: Season
+    -
+      name: url_title
+      label: 'URL Title'
+    -
+      name: publish_date
+      label: 'Publish Date'
+    -
+      name: image
+      label: Image
+    -
+      name: issue_link
+      label: 'Issue Link'
+    -
+      name: articles
+      label: 'Related Articles'
+  constants:
+    DRUPAL_FILE_DIRECTORY: 'public://events/'
+process:
+  pseudo_destination_filename:
+    -
+      plugin: callback
+      callable: basename
+      source: image
+    -
+      plugin: skip_on_empty
+      method: row
+      message: 'Cannot import empty filename.'
+  pseudo_destination_path:
+    -
+      plugin: concat
+      source:
+        - '@pseudo_destination_filename'
+  name: '@pseudo_destination_filename'
+  field_media_image/target_id:
+    plugin: migration_lookup
+    migration: issue_images_csv_import
+    source: id
+  thumbnail/target_id:
+    plugin: migration_lookup
+    migration: issue_images_csv_import
+    source: id
+  uid:
+    -
+      plugin: skip_on_empty
+      method: process
+      message: 'No user for this file.'
+    -
+      plugin: migration_lookup
+      migration: users
+      source: author
+destination:
+  plugin: 'entity:media'
+  default_bundle: image
+migration_dependencies:
+  required:
+    - issue_images_csv_import

@@ -32,7 +32,9 @@ class CalvinGetIdentifierReference extends ProcessPluginBase {
       foreach ($values as $identifier) {
         $node = \Drupal::entityTypeManager()->getStorage('node')->loadByProperties(['field_identifier' => $identifier]);
         $node = reset($node);
-        $nids[] = !empty($node) ? $node->id() : '';
+        if (!empty($node)) {
+          $nids[] = $node->id();
+        }
       }
     }
 

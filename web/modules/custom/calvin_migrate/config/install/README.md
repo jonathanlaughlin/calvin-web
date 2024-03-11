@@ -1,2 +1,0 @@
-Person
-`fin drush migrate-import person_images_csv_import,person_media_csv_import,profile_type_csv_import,person_csv_import,person_redirect_csv_import`

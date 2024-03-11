@@ -1,0 +1,19 @@
+uuid: a2cf0e0c-e6d2-45b2-b889-6c11d38c5bf1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_identifier
+    - node.type.majors_and_programs
+id: node.majors_and_programs.field_identifier
+field_name: field_identifier
+entity_type: node
+bundle: majors_and_programs
+label: Identifier
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

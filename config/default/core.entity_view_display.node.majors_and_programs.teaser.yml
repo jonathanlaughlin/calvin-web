@@ -14,6 +14,7 @@ dependencies:
     - field.field.node.majors_and_programs.field_duration
     - field.field.node.majors_and_programs.field_faculty
     - field.field.node.majors_and_programs.field_friendly_title
+    - field.field.node.majors_and_programs.field_identifier
     - field.field.node.majors_and_programs.field_introduction
     - field.field.node.majors_and_programs.field_level_of_study
     - field.field.node.majors_and_programs.field_metatag
@@ -45,6 +46,7 @@ hidden:
   field_duration: true
   field_faculty: true
   field_friendly_title: true
+  field_identifier: true
   field_introduction: true
   field_level_of_study: true
   field_metatag: true

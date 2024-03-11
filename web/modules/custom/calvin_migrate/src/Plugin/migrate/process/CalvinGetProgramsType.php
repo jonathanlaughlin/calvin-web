@@ -27,19 +27,22 @@ class CalvinGetProgramsType extends ProcessPluginBase {
   public function transform($value, MigrateExecutableInterface $migrate_executable, Row $row, $destination_property) {
     
     if (empty($value)) {
-      return $value;
+      return null;
     }
 
     $term = \Drupal::entityTypeManager()
       ->getStorage('taxonomy_term')
-      ->loadByProperties(['name' => $value]);
+      ->loadByProperties([
+        'name' => $value,
+        'vid' => 'off_campus_program_type',
+      ]);
 
     if (!empty($term)) {
       $term = reset($term);
       return $term->id();
     }
 
-    return $value;
+    return null;
   }
 
 }
