@@ -23,6 +23,7 @@ dependencies:
     - node.type.majors_and_programs
   module:
     - metatag
+    - text
     - user
 id: node.majors_and_programs.default
 targetEntityType: node
@@ -78,11 +79,11 @@ content:
     weight: 108
     region: content
   field_distinctives:
-    type: basic_string
+    type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 114
+    weight: 138
     region: content
   field_duration:
     type: basic_string
@@ -116,11 +117,11 @@ content:
     weight: 137
     region: content
   field_introduction:
-    type: basic_string
+    type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 113
+    weight: 140
     region: content
   field_level_of_study:
     type: entity_reference_label
@@ -138,12 +139,11 @@ content:
     weight: 6
     region: content
   field_program_requirements:
-    type: string
+    type: basic_string
     label: above
-    settings:
-      link_to_entity: false
+    settings: {  }
     third_party_settings: {  }
-    weight: 115
+    weight: 139
     region: content
   field_program_start:
     type: entity_reference_label
