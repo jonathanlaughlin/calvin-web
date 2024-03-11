@@ -40,6 +40,7 @@ dependencies:
     - metatag
     - name
     - options
+    - text
     - user
 _core:
   default_config_hash: U7yHWfJLDBftstqjSX252-luiD3Wn1SLTFUkuVjLHV8
@@ -54,11 +55,11 @@ content:
     weight: -20
     region: content
   field_academic_interests:
-    type: basic_string
+    type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 121
+    weight: 145
     region: content
   field_academic_title:
     type: string
@@ -69,18 +70,18 @@ content:
     weight: 136
     region: content
   field_awards:
-    type: basic_string
+    type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 127
+    weight: 151
     region: content
   field_biography:
-    type: basic_string
+    type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 118
+    weight: 144
     region: content
   field_building:
     type: string
@@ -106,11 +107,11 @@ content:
     weight: 111
     region: content
   field_education:
-    type: basic_string
+    type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 120
+    weight: 142
     region: content
   field_facebook_link:
     type: link
@@ -189,11 +190,11 @@ content:
     weight: 128
     region: content
   field_performances_or_exhibition:
-    type: basic_string
+    type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 124
+    weight: 148
     region: content
   field_person_address:
     type: basic_string
@@ -203,11 +204,11 @@ content:
     weight: 133
     region: content
   field_person_publications:
-    type: basic_string
+    type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 139
+    weight: 147
     region: content
   field_personal_website:
     type: link
@@ -222,25 +223,25 @@ content:
     weight: 129
     region: content
   field_professional_associations:
-    type: basic_string
+    type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 126
+    weight: 150
     region: content
   field_professional_experience:
-    type: basic_string
+    type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 117
+    weight: 143
     region: content
   field_professional_services:
-    type: basic_string
+    type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 125
+    weight: 149
     region: content
   field_provus_email:
     type: basic_string
@@ -259,11 +260,11 @@ content:
     weight: 104
     region: content
   field_research:
-    type: basic_string
+    type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 140
+    weight: 146
     region: content
   field_research_and_scholarship:
     type: entity_reference_label

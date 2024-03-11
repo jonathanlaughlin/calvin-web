@@ -1,16 +1,16 @@
-uuid: d2c768da-6173-45ff-91e3-5bb7e2dd5a9b
+uuid: 771b26d9-ddc3-46b8-882a-3af512e98afd
 langcode: en
 status: true
 dependencies:
   module:
     - node
+    - text
 id: node.field_distinctives
 field_name: field_distinctives
 entity_type: node
-type: string_long
-settings:
-  case_sensitive: false
-module: core
+type: text_long
+settings: {  }
+module: text
 locked: false
 cardinality: 1
 translatable: true

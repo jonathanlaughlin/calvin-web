@@ -1,10 +1,12 @@
-uuid: 702a66c4-aa7a-4ef0-b002-fa0236d2412c
+uuid: 47dbc56e-addd-4a19-8ecc-53125b88bff2
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.node.field_awards
     - node.type.provus_person
+  module:
+    - text
 id: node.provus_person.field_awards
 field_name: field_awards
 entity_type: node
@@ -15,5 +17,6 @@ required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
-settings: {  }
-field_type: string_long
+settings:
+  allowed_formats: {  }
+field_type: text_long

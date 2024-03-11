@@ -1,10 +1,12 @@
-uuid: ca39a616-33e0-44de-b0b7-bcae8f3e4b97
+uuid: be8b406f-d467-45ae-9a06-e5be6b888010
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.node.field_education
     - node.type.provus_person
+  module:
+    - text
 id: node.provus_person.field_education
 field_name: field_education
 entity_type: node
@@ -15,5 +17,6 @@ required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
-settings: {  }
-field_type: string_long
+settings:
+  allowed_formats: {  }
+field_type: text_long

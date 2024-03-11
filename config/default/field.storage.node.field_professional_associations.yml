@@ -1,16 +1,16 @@
-uuid: fc8dc247-7561-4323-978d-4c5a56e12eef
+uuid: 5b93fdf5-1dca-483e-ba04-9f0687940fa6
 langcode: en
 status: true
 dependencies:
   module:
     - node
+    - text
 id: node.field_professional_associations
 field_name: field_professional_associations
 entity_type: node
-type: string_long
-settings:
-  case_sensitive: false
-module: core
+type: text_long
+settings: {  }
+module: text
 locked: false
 cardinality: 1
 translatable: true

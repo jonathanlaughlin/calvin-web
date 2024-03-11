@@ -1,4 +1,4 @@
-uuid: a9c7f8be-1cdb-4101-8e3d-da9470e63813
+uuid: 04c9201a-73ba-48fe-bc35-0d2f02e9dbd1
 langcode: en
 status: true
 dependencies:
@@ -7,11 +7,9 @@ dependencies:
 id: node.field_program_requirements
 field_name: field_program_requirements
 entity_type: node
-type: string
+type: string_long
 settings:
-  max_length: 255
   case_sensitive: false
-  is_ascii: false
 module: core
 locked: false
 cardinality: 1

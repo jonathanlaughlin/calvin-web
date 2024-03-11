@@ -174,57 +174,17 @@ process:
   field_telephone: telephone
   field_person_address: address
   field_room: room_number
-  field_education:
-    -
-      plugin: callback
-      callable: strip_tags
-      source: education
+  field_education/value: education
   field_degrees: degrees
-  field_professional_experience:
-    -
-      plugin: callback
-      callable: strip_tags
-      source: story
-  field_biography:
-    -
-      plugin: callback
-      callable: strip_tags
-      source: biography
-  field_academic_interests:
-    -
-      plugin: callback
-      callable: strip_tags
-      source: interests
-  field_research:
-    -
-      plugin: callback
-      callable: strip_tags
-      source: research
-  field_person_publications:
-    -
-      plugin: callback
-      callable: strip_tags
-      source: publications
-  field_performances_or_exhibition:
-    -
-      plugin: callback
-      callable: strip_tags
-      source: performances_and_exhibitions
-  field_professional_services:
-    -
-      plugin: callback
-      callable: strip_tags
-      source: professional_services
-  field_professional_associations:
-    -
-      plugin: callback
-      callable: strip_tags
-      source: professional_associations
-  field_awards:
-    -
-      plugin: callback
-      callable: strip_tags
-      source: awards
+  field_professional_experience/value: story
+  field_biography/value: biography
+  field_academic_interests/value: interests
+  field_research/value: research
+  field_person_publications/value: publications
+  field_performances_or_exhibition/value: performances_and_exhibitions
+  field_professional_services/value: professional_services
+  field_professional_associations/value: professional_associations
+  field_awards/value: awards
   field_personal_website/uri: website
   field_facebook_link/uri:
     -
