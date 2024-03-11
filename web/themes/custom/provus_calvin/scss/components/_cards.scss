@@ -11,7 +11,8 @@
     height: auto;
     margin-bottom: 0;
   }
-  .field--type-image {
+  .field--type-image,
+  .field--type-entity-reference {
     transition: all 0.3s ease-in-out;
   }
 }
@@ -535,7 +536,8 @@
     &:hover,
     &:focus {
       .card-img-top {
-        .field--type-image {
+        .field--type-image,
+        .field--type-entity-reference {
           transform: scale(1.05);
         }
       }

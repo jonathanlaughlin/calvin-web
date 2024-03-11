@@ -1,0 +1,10 @@
+uuid: a7cb5696-8302-4675-afd8-95860e816acc
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.card_events_first
+label: 'Card Events first'
+targetEntityType: node
+cache: true

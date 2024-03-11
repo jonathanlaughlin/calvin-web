@@ -176,6 +176,14 @@ function provus_calvin_preprocess_views_view(&$variables) {
       $variables['rows'][0]['#rows'][0]['#view_mode'] = 'card_news_first';
     }
   }
+
+  if ($view->current_display === 'admission_events_slider') {
+    $variables['#attached']['library'][] = 'provus_calvin/events-slider';
+
+    if (!empty($view->result)) {
+      $variables['rows'][0]['#rows'][0]['#view_mode'] = 'card_events_first';
+    }
+  }
 }
 
 /**
