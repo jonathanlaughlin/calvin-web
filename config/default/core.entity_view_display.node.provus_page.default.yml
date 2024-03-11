@@ -3,6 +3,8 @@ langcode: en
 status: true
 dependencies:
   config:
+    - block_content.type.provus_button
+    - block_content.type.provus_divider_line
     - block_content.type.provus_heading
     - field.field.node.provus_page.body
     - field.field.node.provus_page.field_approved_by
@@ -108,9 +110,9 @@ third_party_settings:
                 type: entity_reference_entity_view
                 label: hidden
                 settings:
-                  view_mode: default
+                  view_mode: location_sidebar
                 third_party_settings: {  }
-            weight: 4
+            weight: 8
             additional: {  }
           -
             uuid: b02bc306-a896-4526-92dc-a7bc4d346624
@@ -127,9 +129,9 @@ third_party_settings:
                 type: entity_reference_entity_view
                 label: hidden
                 settings:
-                  view_mode: default
+                  view_mode: sidebar_contact
                 third_party_settings: {  }
-            weight: 3
+            weight: 6
             additional: {  }
           -
             uuid: 30e9bb1a-7d04-464a-b4cf-128691921974
@@ -144,7 +146,7 @@ third_party_settings:
                 label: above
                 settings: {  }
                 third_party_settings: {  }
-            weight: 2
+            weight: 3
             additional: {  }
           -
             uuid: d709ad57-dcc1-48f5-afe6-3059d106425f
@@ -219,7 +221,7 @@ third_party_settings:
                 label: hidden
                 settings: {  }
                 third_party_settings: {  }
-            weight: 2
+            weight: 3
             additional: {  }
           -
             uuid: 6f3a6046-a14f-4842-9b26-ed59f78cf815
@@ -236,6 +238,70 @@ third_party_settings:
               type: provus_heading
               uuid: 6bf752f6-b0c0-4a23-a331-b149703f744a
             weight: 0
+            additional: {  }
+          -
+            uuid: 5a4329bd-49b2-4f8d-96a6-63b43fd52064
+            region: blb_region_col_2
+            configuration:
+              id: 'inline_block:provus_divider_line'
+              label: '%AutoEntityLabel%'
+              label_display: ''
+              provider: layout_builder
+              view_mode: full
+              context_mapping: {  }
+              block_revision_id: 125
+              block_serialized: null
+              type: provus_divider_line
+              uuid: 29015f65-d10b-48f3-b117-1f92773b2e5c
+            weight: 7
+            additional: {  }
+          -
+            uuid: e8268cbf-21b8-44a3-94b2-86c629ab1219
+            region: blb_region_col_2
+            configuration:
+              id: 'inline_block:provus_divider_line'
+              label: '%AutoEntityLabel%'
+              label_display: ''
+              provider: layout_builder
+              view_mode: full
+              context_mapping: {  }
+              block_revision_id: 126
+              block_serialized: null
+              type: provus_divider_line
+              uuid: 44cb429b-2e83-4bde-b8cd-e6b813372a44
+            weight: 5
+            additional: {  }
+          -
+            uuid: 1eb47b17-792d-438d-8230-891f1482ced1
+            region: blb_region_col_1
+            configuration:
+              id: 'inline_block:provus_divider_line'
+              label: '%AutoEntityLabel%'
+              label_display: ''
+              provider: layout_builder
+              view_mode: full
+              context_mapping: {  }
+              block_revision_id: 127
+              block_serialized: null
+              type: provus_divider_line
+              uuid: a64a2d4c-1272-453e-9a6c-f4af5238cd65
+            weight: 2
+            additional: {  }
+          -
+            uuid: 4318b6fa-1196-4c3f-89c4-d8e23ef51136
+            region: blb_region_col_2
+            configuration:
+              id: 'inline_block:provus_button'
+              label: '%AutoEntityLabel%'
+              label_display: ''
+              provider: layout_builder
+              view_mode: full
+              context_mapping: {  }
+              block_revision_id: 128
+              block_serialized: null
+              type: provus_button
+              uuid: 8529839a-b8ce-4904-803e-a7eb36ab4a51
+            weight: 4
             additional: {  }
         third_party_settings: {  }
 id: node.provus_page.default

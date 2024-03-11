@@ -102,8 +102,7 @@ ol, ul, ul:not(.nav):not(.contextual-links) {
   }
 }
 
-span,
-p {
+body, p {
   font-family: $font-body-secondary;
   font-size: rem-calc(16);
   line-height: rem-calc(24);

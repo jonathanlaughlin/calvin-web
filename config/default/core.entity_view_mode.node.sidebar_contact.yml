@@ -1,0 +1,10 @@
+uuid: 875f2c7c-7946-48ed-931d-9ad704b461d4
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.sidebar_contact
+label: 'Sidebar Contact'
+targetEntityType: node
+cache: true

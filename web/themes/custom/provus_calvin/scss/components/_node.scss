@@ -24,5 +24,18 @@
 }
 
 .node-sidebar {
-  padding-left: rem-calc(40);
+  .btn {
+    display: block;
+    width: 100%;
+  }
+  .field__label {
+    font-weight: bold;
+  }
+  @include media-breakpoint-up(lg) {
+    padding-left: rem-calc(40);
+    hr {
+      margin-left: rem-calc(-40);
+      width: calc(100% + 40);
+    }
+  }
 }
