@@ -775,3 +775,61 @@
     }
   }
 }
+
+.contact-card {
+  .field--type-entity-reference {
+    margin: 0;
+  }
+  .card-body {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  h3 {
+    font-family: $font-body;
+    font-size: rem-calc(16);
+    font-style: normal;
+    font-weight: 600;
+    line-height: rem-calc(28);
+    text-decoration: underline;
+    margin: 0;
+  }
+  h4 {
+    font-family: $font-body;
+    font-size: rem-calc(14);
+    font-style: italic;
+    font-weight: 500;
+    line-height: rem-calc(24);
+    margin: 0;
+  }
+  .address {
+    font-family: $font-body;
+    color: $gray;
+    font-size: rem-calc(14);
+    font-weight: 400;
+    line-height: rem-calc(21);
+  }
+  .phone-email {
+    display: flex;
+    margin-top: rem-calc(15);
+    .phone a {
+      border-right: rem-calc(2) solid $hr-color;
+      padding-right: rem-calc(15);
+      margin-right: rem-calc(15);
+    }
+    svg {
+      color: $black;
+      margin-right: rem-calc(5);
+    }
+  }
+}
+
+.location-sidebar {
+  h3.card-title {
+    font-family: $font-body;
+    font-size: rem-calc(16);
+    font-style: normal;
+    font-weight: normal;
+    margin: 0;
+    color: $primary;
+  }
+}

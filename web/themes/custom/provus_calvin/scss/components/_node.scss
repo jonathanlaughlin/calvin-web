@@ -1,6 +1,10 @@
 /* Node */
 .node__content {
   margin-top: 0;
+  font-size: rem-calc(16);
+  line-height: rem-calc(24);
+  color: $gray;
+  font-family: $font-body;
 }
 .exclude-node-title {
   .block-page-title-block {
@@ -10,4 +14,28 @@
 .node .field--type-image {
   float: none;
   margin: 0;
+}
+
+.node-body {
+  border-right: 1px solid $hr-color;
+  @include media-breakpoint-up(lg) {
+    padding-right: rem-calc(40);
+  }
+}
+
+.node-sidebar {
+  .btn {
+    display: block;
+    width: 100%;
+  }
+  .field__label {
+    font-weight: bold;
+  }
+  @include media-breakpoint-up(lg) {
+    padding-left: rem-calc(40);
+    hr {
+      margin-left: rem-calc(-40);
+      width: calc(100% + 40);
+    }
+  }
 }

@@ -1,8 +1,9 @@
 uuid: 2d033354-ccea-4fd0-8b45-2adc1ebb9261
 langcode: en
-status: false
+status: true
 dependencies:
   module:
+    - node
     - system
   theme:
     - provus_calvin
@@ -19,4 +20,11 @@ settings:
   label: Breadcrumbs
   label_display: '0'
   provider: system
-visibility: {  }
+visibility:
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'
+    bundles:
+      provus_page: provus_page

@@ -1,0 +1,329 @@
+uuid: a06a39ce-d12e-4574-b99d-032754b15d62
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.sidebar_contact
+    - field.field.node.provus_person.field_academic_interests
+    - field.field.node.provus_person.field_academic_title
+    - field.field.node.provus_person.field_awards
+    - field.field.node.provus_person.field_biography
+    - field.field.node.provus_person.field_building
+    - field.field.node.provus_person.field_degrees
+    - field.field.node.provus_person.field_departments
+    - field.field.node.provus_person.field_education
+    - field.field.node.provus_person.field_facebook_link
+    - field.field.node.provus_person.field_id
+    - field.field.node.provus_person.field_identifier
+    - field.field.node.provus_person.field_instagram_link
+    - field.field.node.provus_person.field_job_function
+    - field.field.node.provus_person.field_metatag
+    - field.field.node.provus_person.field_name
+    - field.field.node.provus_person.field_pedagogy
+    - field.field.node.provus_person.field_performances_or_exhibition
+    - field.field.node.provus_person.field_person_address
+    - field.field.node.provus_person.field_person_publications
+    - field.field.node.provus_person.field_personal_website
+    - field.field.node.provus_person.field_professional_associations
+    - field.field.node.provus_person.field_professional_experience
+    - field.field.node.provus_person.field_professional_services
+    - field.field.node.provus_person.field_provus_email
+    - field.field.node.provus_person.field_provus_media_image
+    - field.field.node.provus_person.field_research
+    - field.field.node.provus_person.field_research_and_scholarship
+    - field.field.node.provus_person.field_room
+    - field.field.node.provus_person.field_telephone
+    - field.field.node.provus_person.field_twitter_link
+    - field.field.node.provus_person.field_type_of_profile
+    - image.style.thumbnail
+    - node.type.provus_person
+  module:
+    - layout_builder
+    - link
+    - media
+    - metatag
+    - name
+    - options
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+_core:
+  default_config_hash: U7yHWfJLDBftstqjSX252-luiD3Wn1SLTFUkuVjLHV8
+id: node.provus_person.sidebar_contact
+targetEntityType: node
+bundle: provus_person
+mode: sidebar_contact
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
+  field_academic_interests:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 121
+    region: content
+  field_academic_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 136
+    region: content
+  field_awards:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 127
+    region: content
+  field_biography:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 118
+    region: content
+  field_building:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 131
+    region: content
+  field_degrees:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 119
+    region: content
+  field_departments:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 111
+    region: content
+  field_education:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 120
+    region: content
+  field_facebook_link:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_id:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 130
+    region: content
+  field_identifier:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 137
+    region: content
+  field_instagram_link:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_job_function:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 111
+    region: content
+  field_metatag:
+    type: metatag_empty_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_name:
+    type: name_default
+    label: hidden
+    settings:
+      format: default
+      markup: none
+      list_format: ''
+      link_target: ''
+      preferred_field_reference: ''
+      preferred_field_reference_separator: ', '
+      alternative_field_reference: ''
+      alternative_field_reference_separator: ', '
+    third_party_settings: {  }
+    weight: 109
+    region: content
+  field_pedagogy:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 128
+    region: content
+  field_performances_or_exhibition:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 124
+    region: content
+  field_person_address:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 133
+    region: content
+  field_person_publications:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 139
+    region: content
+  field_personal_website:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 129
+    region: content
+  field_professional_associations:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 126
+    region: content
+  field_professional_experience:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 117
+    region: content
+  field_professional_services:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 125
+    region: content
+  field_provus_email:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 106
+    region: content
+  field_provus_media_image:
+    type: media_thumbnail
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: thumbnail
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_research:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 140
+    region: content
+  field_research_and_scholarship:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 141
+    region: content
+  field_room:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 132
+    region: content
+  field_telephone:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 138
+    region: content
+  field_twitter_link:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_type_of_profile:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 110
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  addtoany: true
+  search_api_excerpt: true

@@ -1,0 +1,14 @@
+uuid: a97b9300-43fb-4f43-91aa-ed79037fd030
+langcode: en
+status: true
+dependencies: {  }
+id: '33_66_'
+layout_id: blb_col_2
+label: '33% 66%'
+structure: '4 8'
+breakpoints:
+  desktop: desktop
+  tablet: tablet
+  mobile: mobile
+default_breakpoints: {  }
+weight: 0
