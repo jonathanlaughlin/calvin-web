@@ -1,0 +1,7 @@
+provus_core.news_hub:
+  path: '/news-hub'
+  defaults:
+    _controller: '\Drupal\provus_core\Controller\NewsHub::page'
+    _title: 'Calvin News'
+  requirements:
+    _permission: 'access content'

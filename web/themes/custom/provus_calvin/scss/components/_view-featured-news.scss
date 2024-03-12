@@ -1,0 +1,22 @@
+.view-id-provus_news.view-display-id-featured_news {
+  margin-bottom: rem-calc(60);
+
+  #views-bootstrap-provus-news-featured-news {
+    > .row {
+      > [class*="col-"] {
+        &:first-child {
+          width: 100%;
+          .card-img-top {
+            img {
+              height: rem-calc(325);
+
+              @include media-breakpoint-up(lg) {
+                height: rem-calc(485);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

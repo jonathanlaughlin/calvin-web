@@ -767,11 +767,49 @@
 
 .node--type-provus-news {
   .card-body {
+    .card-subtitle *,
     time {
       font-family: $font-body-secondary;
       color: $gray-time;
       font-size: rem-calc(14);
       line-height: rem-calc(27);
+    }
+  }
+}
+
+// News.
+.node--view-mode-provus-card-news {
+  .card {
+    &-img-top {
+      img {
+        object-fit: cover;
+        height: rem-calc(289);
+
+        @include media-breakpoint-up(lg) {
+          height: rem-calc(325);
+        }
+      }
+    }
+    &-subtitle {
+      margin: 0;
+      display: flex;
+      align-items: center;
+
+      &__type {
+        padding-left: rem-calc(10);
+        margin-left: rem-calc(10);
+        position: relative;
+
+        &::before {
+          content: '';
+          left: 0;
+          top: rem-calc(6);
+          width: rem-calc(1);
+          height: rem-calc(15);
+          background: $gray-time;
+          position: absolute;
+        }
+      }
     }
   }
 }

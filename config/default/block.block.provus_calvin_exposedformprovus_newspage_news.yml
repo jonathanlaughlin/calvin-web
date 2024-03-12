@@ -1,0 +1,28 @@
+uuid: 9e66d58d-c54b-4fee-b593-f7c38abf2cc6
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.provus_news
+  module:
+    - system
+    - views
+  theme:
+    - provus_calvin
+id: provus_calvin_exposedformprovus_newspage_news
+theme: provus_calvin
+region: content
+weight: 0
+provider: null
+plugin: 'views_exposed_filter_block:provus_news-page_news'
+settings:
+  id: 'views_exposed_filter_block:provus_news-page_news'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/news\r\n/news?*\r\n/news-hub\r\n/news-hub?*"
