@@ -1,0 +1,10 @@
+uuid: 091834e0-d8a3-4554-8f72-99979e3e4d01
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.location_sidebar
+label: 'Location sidebar'
+targetEntityType: node
+cache: true

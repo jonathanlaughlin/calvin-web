@@ -112,7 +112,10 @@ process:
       plugin: calvin_get_programs_type
       source: program_type
   body/value: long_description
-  body/summary: short_description
+  body/summary:
+    -
+      plugin: calvin_strip_tags
+      source: short_description
   field_banner_image/target_id:
     plugin: migration_lookup
     migration: off_campus_programs_media_images
@@ -170,7 +173,7 @@ process:
       source: profile_mental_health_considerations
   field_lodging:
     -
-      plugin: calvin_str_to_lower
+      plugin: calvin_replace_spaces_to_dash
       source: profile_Lodging
   field_profile_cost: profile_cost
 destination:
