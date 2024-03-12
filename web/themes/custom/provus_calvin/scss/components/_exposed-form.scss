@@ -1,0 +1,109 @@
+// News
+#block-provus-calvin-exposedformprovus-newspage-news {
+  width: 100vw;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: $background-grey-v2;
+  margin-bottom: rem-calc(30);
+  padding: 0 rem-calc(30);
+
+  @include media-breakpoint-up(xl) {
+    padding: 0;
+  }
+
+  form {
+    max-width: rem-calc(1220);
+    width: 100%;
+    margin: auto;
+
+    select,
+    input {
+      height: rem-calc(40);
+      width: 100%;
+      font-family: $font-body-secondary;
+      font-size: rem-calc(14);
+      font-weight: 400;
+      line-height: rem-calc(17);
+      color: $text-grey;
+    }
+    select {
+      @include media-breakpoint-up(md) {
+        max-width: rem-calc(319);
+      }
+    }
+    input {
+      padding-right: rem-calc(50);
+    }
+    .js-form-item {
+      margin: 0 !important;
+
+      @include media-breakpoint-down(md) {
+        width: 100%;
+      }
+    }
+    .flex-wrap {
+      @include media-breakpoint-up(md) {
+        flex-wrap: nowrap !important;
+      }
+    }
+    .js-form-item label,
+    .form-actions {
+      display: none;
+    }
+    .js-form-item-keys {
+      position: relative;
+      padding: rem-calc(30) 0 rem-calc(15);
+
+      @include media-breakpoint-up(md) {
+        width: 50%;
+        padding: rem-calc(40) rem-calc(40) rem-calc(40) 0;
+      }
+
+      @include media-breakpoint-up(xl) {
+        width: 62.4%;
+      }
+
+      &::before {
+        content: "\f002";
+        font-family: "Font Awesome 5 Free";
+        font-weight: 900;
+        font-size: rem-calc(18);
+        color: $primary;
+        position: absolute;
+        top: rem-calc(35);
+        right: rem-calc(10);
+        -webkit-text-stroke: rem-calc(1) $white;
+
+        @include media-breakpoint-up(md) {
+          top: rem-calc(47);
+          right: rem-calc(60);
+        }
+      }
+    }
+    .js-form-item-news-type {
+      position: relative;
+      display: flex;
+      align-items: center;
+      padding: rem-calc(15) 0 rem-calc(30);
+
+      @include media-breakpoint-up(md) {
+        width: 50%;
+        padding: rem-calc(40) 0 rem-calc(40) rem-calc(40);
+        border-left: rem-calc(1) solid $gray-lightest2;
+
+        &::before {
+          content: 'Filter by:';
+          font-family: $font-body-secondary;
+          font-size: rem-calc(16);
+          font-weight: 500;
+          line-height: rem-calc(31);
+          margin: 0 rem-calc(10) 0;
+        }
+      }
+
+      @include media-breakpoint-up(xl) {
+        width: 37.6%;
+      }
+    }
+  }
+}

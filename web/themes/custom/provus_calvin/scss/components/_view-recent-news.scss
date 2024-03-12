@@ -1,0 +1,26 @@
+.view-id-provus_news.view-display-id-recent_news {
+  margin-bottom: rem-calc(60);
+
+  .card {
+    &-img-top {
+      img {
+        height: rem-calc(289);
+      }
+    }
+  }
+
+  .view-footer {
+    text-align: center;
+    margin-top: rem-calc(45);
+
+    .btn {
+      padding: rem-calc(17) rem-calc(5);
+      font-size: rem-calc(15);
+      line-height: rem-calc(16);
+      text-transform: uppercase;
+      font-weight: 400;
+      text-decoration: none;
+      border-radius: 0;
+    }
+  }
+}

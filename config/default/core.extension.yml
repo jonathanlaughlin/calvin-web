@@ -120,6 +120,7 @@ module:
   smart_date: 0
   smart_date_recur: 0
   smart_trim: 0
+  statistics: 0
   summary_only: 0
   svg_image: 0
   svg_image_responsive: 0
