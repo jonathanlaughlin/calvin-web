@@ -10,7 +10,7 @@ migration_group: majors_programs
 label: 'Import Majors and Programs Redirect'
 source:
   plugin: csv
-  path: modules/custom/calvin_migrate/import/majors-programs/majors-programs.csv
+  path: modules/custom/calvin_migrate/import/majors_programs/majors_programs.csv
   ids:
     - id
   fields:

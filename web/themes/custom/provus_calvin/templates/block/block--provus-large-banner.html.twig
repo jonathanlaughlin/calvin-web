@@ -93,7 +93,7 @@
       </div>
       {% if content.field_badge_image|render %}
         <div class="component__large-banner-badge">
-          <img src="{{ file_url(content.field_badge_image[0]['#media'].field_media_image.entity.uri.value | image_style('large_banner_badge')) }}" alt="badge"> 
+          <img src="{{ file_url(content.field_badge_image[0]['#media'].field_media_image.entity.uri.value | image_style('large_banner_badge')) }}" alt="badge">
         </div>
       {% endif %}
     </div>

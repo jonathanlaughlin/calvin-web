@@ -103,6 +103,7 @@
         "drupal/layout_builder_restrictions": "2.19",
         "drupal/link_description": "^1.0",
         "drupal/linkit": "6.1.0",
+        "drupal/media_library_form_element": "^2.0",
         "drupal/menu_block": "dev-1.x",
         "drupal/menu_item_extras": "^3.0",
         "drupal/metatag": "^2.0",

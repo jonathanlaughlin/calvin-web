@@ -10,7 +10,7 @@ migration_group: majors_programs
 label: 'Import Degree Options'
 source:
   plugin: csv
-  path: modules/custom/calvin_migrate/import/majors-programs/degree_options.csv
+  path: modules/custom/calvin_migrate/import/majors_programs/degree_options.csv
   delimiter: ','
   enclosure: '"'
   header_offset: 0

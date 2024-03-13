@@ -1,0 +1,28 @@
+uuid: 56ce1e51-b436-4b30-a0c3-4a903082bce4
+langcode: en
+status: true
+dependencies:
+  module:
+    - provus_core
+    - system
+  theme:
+    - provus_calvin
+id: provus_calvin_majors_programs_banner
+theme: provus_calvin
+region: title
+weight: -8
+provider: null
+plugin: calvin_custom_banner
+settings:
+  id: calvin_custom_banner
+  label: 'Majors and Programs Banner'
+  label_display: '0'
+  provider: provus_core
+  title: 'Majors & Programs'
+  subtitle: "100+ Bachelor's and Master's programs that span the humanities, sciences, and everything in between."
+  image: null
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/majors-and-programs\r\n/majors-and-programs?*"
