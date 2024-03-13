@@ -1,0 +1,17 @@
+uuid: 7e304c01-502c-4ccb-b663-da4cb01edc0f
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: persons_events
+label: 'Persons Events'
+effects:
+  8feb5f91-5983-4fe4-8ac7-5055e0d2a955:
+    uuid: 8feb5f91-5983-4fe4-8ac7-5055e0d2a955
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 260
+      height: 195
+      crop_type: focal_point

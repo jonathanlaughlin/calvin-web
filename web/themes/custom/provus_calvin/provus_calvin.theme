@@ -6,6 +6,7 @@
  */
 
 use Drupal\Core\Form\FormStateInterface;
+use Drupal\image\Entity\ImageStyle;
 
 /**
  * Implements hook_form_system_theme_settings_alter() for settings form.
@@ -152,6 +153,21 @@ function provus_calvin_preprocess_block__provus_multi_image(&$variables) {
 }
 
 /**
+ * Implements hook_preprocess_HOOK() for block templates.
+ */
+function provus_calvin_preprocess_block__page_title_block(&$variables) {
+  $node = \Drupal::routeMatch()->getParameter('node');
+
+  // Alter the page title for the provus person content.
+  if (!empty($node) && $node->bundle() === 'provus_person') {
+    $type_of_profile = $node->field_type_of_profile->entity;
+    if (!empty($type_of_profile)) {
+      $variables['content']['#title'] = $type_of_profile->getName();
+    }
+  }
+}
+
+/**
  * Implements hook_theme_suggestions_HOOK_alter() for views_view.
  */
 function provus_calvin_theme_suggestions_views_view_alter(array &$suggestions, array $variables) {
@@ -235,7 +251,7 @@ function provus_calvin_preprocess_block__schedule_events(&$variables) {
         'start_date' => $start_date,
         'id' => $node->id(),
         'title' => $node->getTitle(),
-        'body' => $node->body->value,
+        'body' => $node->body->summary,
         'time' => $time,
       ];
     }
@@ -243,4 +259,108 @@ function provus_calvin_preprocess_block__schedule_events(&$variables) {
     // Pass the grouped events array to the template.
     $variables['content']['grouped_events'] = $grouped_events;
   }
+}
+
+/**
+ * Implements hook_preprocess_node__article().
+ */
+function provus_calvin_preprocess_node__provus_person(&$variables) {
+
+  // Get person's publications.
+  // Get news type id of publications.
+  $term = \Drupal::entityTypeManager()
+    ->getStorage('taxonomy_term')
+    ->loadByProperties([
+      'name' => 'publications',
+      'vid' => 'news_type',
+    ]);
+
+  $person_id = $variables['node']->id();
+
+  
+  if (!empty($term)) {
+    $term = reset($term);
+    // Query publications associated with the current user.
+    $query = \Drupal::entityQuery('node')
+      ->condition('type', 'provus_news')
+      ->condition('field_news_type', $term->id())
+      ->condition('field_author', $person_id)
+      ->sort('field_provus_publish_date', 'DESC')
+      ->range(0, 2)
+      ->accessCheck(TRUE);
+    
+    $nids = $query->execute();
+    $variables['content']['publications'] = [];
+    if (!empty($nids)) {
+      $nodes = \Drupal::entityTypeManager()
+        ->getStorage('node')->loadMultiple($nids);
+
+      foreach($nodes as $node) {
+        $variables['content']['publications'][] = [
+          'title' => $node->getTitle(),
+          'publish_date' => $node->field_provus_publish_date->value,
+          'image_url' => get_media_image_url($node->field_feature_image, 'recent_publications'),
+          'path' => $node->toUrl()->toString(),
+        ];
+      }
+    }
+  }
+
+  // Get Person's events.
+  $query = \Drupal::entityQuery('node')
+    ->condition('type', 'provus_event')
+    ->condition('field_presenters', $person_id)
+    ->sort('field_provus_smartdate', 'DESC')
+    ->range(0, 2)
+    ->accessCheck(TRUE);
+  
+  $nids = $query->execute();
+  $variables['content']['events'] = [];
+  if (!empty($nids)) {
+    $nodes = \Drupal::entityTypeManager()
+      ->getStorage('node')->loadMultiple($nids);
+    $variables['content']['events'] = [];
+
+    foreach($nodes as $node) {
+      $start_time = date('g:ia',$node->field_provus_smartdate->value);
+      $end_time = date('g:ia',$node->field_provus_smartdate->end_value);
+
+      $variables['content']['events'][] = [
+        'title' => $node->getTitle(),
+        'published_date' => $node->field_provus_smartdate->value,
+        'time' => $start_time . '-' . $end_time,
+        'image_url' => get_media_image_url($node->field_banner_image, 'persons_events'),
+        'location' => $node->field_on_campus_location->value,
+        'description' => $node->body->summary
+      ];
+    }
+  }
+}
+
+/**
+ * Gets the URL of the media image with optional image style.
+ *
+ * @param \Drupal\Core\Field\FieldItemListInterface $field
+ *   The field containing the media entity.
+ * @param string $image_style
+ *   (optional) The image style to apply. Defaults to 'default'.
+ *
+ * @return string|null
+ *   The URL of the media image or NULL if not found.
+ */
+function get_media_image_url(\Drupal\Core\Field\FieldItemListInterface $field, $image_style = 'default') {
+  $media_entity = $field->entity;
+  $image_url = null;
+
+  if (!empty($media_entity)) {
+    $image_entity = $media_entity->get('field_media_image')->entity;
+    if ($image_style !== 'default') {
+      $image_url = \Drupal\image\Entity\ImageStyle::load($image_style)
+        ->buildUrl($image_entity->getFileUri());
+    } else {
+      $image_url = $image_entity->createFileUrl();
+    }
+  }
+  
+  return $image_url;
 }
