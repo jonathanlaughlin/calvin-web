@@ -66,7 +66,7 @@
           color: $text-grey;
         }
       }
-      svg {
+      .search-bar-popup__icon {
         position: absolute;
         z-index : 15;
         right: rem-calc(21);
@@ -74,6 +74,8 @@
         width: rem-calc(19);
         height: rem-calc(21);
         top: rem-calc(18);
+        cursor: pointer;
+        pointer-events: all;
       }
     }
 

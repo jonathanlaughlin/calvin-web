@@ -1,0 +1,54 @@
+.google-cse {
+  .js-form-type-search {
+    width: 100%;
+    padding-right: rem-calc(30);
+    margin: 0 !important;
+    label {
+      display: none;
+    }
+    input[type="search"] {
+      border-radius: none;
+      padding: rem-calc(15);
+      font-size: rem-calc(16);
+    }
+  }
+
+  #edit-basic {
+    display: flex;
+  }
+
+  .form-submit {
+    font-family: $font-heading;
+    background: $button-primary;
+    color: $black;
+    border: rem-calc(1) solid $button-primary;
+    padding: rem-calc(15 30);
+    margin:0;
+    text-transform: uppercase;
+    text-decoration: none;
+    min-width: initial;
+
+    &:hover,
+    &:focus {
+      background: $button-primary-hover;
+      color: $black;
+      border-color: $button-primary-hover;
+    }
+  }
+}
+
+#google-cse-results {
+  margin-bottom: rem-calc(60);
+  .gsc-control-cse {
+    padding: 0;
+  }
+}
+
+.path-search {
+  #block-provus-calvin-content {
+    padding: 0 rem-calc(30);
+    @include media-breakpoint-up(xxl) {
+      padding: 0;
+    }
+  }
+}

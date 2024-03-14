@@ -175,6 +175,11 @@
         }
       });
 
+      // Search popup.
+      $('.search-bar-popup .search-bar-popup__icon').click(function (e) {
+        $(this).parents('form').submit();
+      });
+
       $(window).resize(function(){
         if ($(this).width() > 991) {
           $('.header__primary-menu').insertAfter($('.region-header'));
