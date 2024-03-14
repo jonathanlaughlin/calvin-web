@@ -1,0 +1,22 @@
+uuid: 06ade94a-7d84-4c29-b584-5b16c121f218
+langcode: en
+status: true
+dependencies:
+  module:
+    - google_cse
+id: google_programmable_search
+label: 'Google Programmable Search'
+path: google
+weight: 0
+plugin: google_cse_search
+configuration:
+  cx: '018048405667004147961:iim8wfnedio'
+  results_prefix: ''
+  results_suffix: ''
+  results_searchbox_width: 40
+  results_display: here
+  custom_css: ''
+  custom_results_display: results-only
+  watermark: 0
+  display_drupal_search: 1
+  data_attributes: {  }
