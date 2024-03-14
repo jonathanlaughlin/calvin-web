@@ -107,6 +107,7 @@ hidden:
   field_event_type: true
   field_featured: true
   field_geolocation: true
+  field_identifier: true
   field_live_streaming: true
   field_live_video_embed: true
   field_metatag: true
