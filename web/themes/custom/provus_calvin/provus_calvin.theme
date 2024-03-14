@@ -299,7 +299,7 @@ function provus_calvin_preprocess_node__provus_person(&$variables) {
         $variables['content']['publications'][] = [
           'title' => $node->getTitle(),
           'publish_date' => $node->field_provus_publish_date->value,
-          'image_url' => get_media_image_url($node->field_feature_image, 'recent_publications'),
+          'image_url' => _provus_calvin_get_media_image_url($node->field_feature_image, 'recent_publications'),
           'path' => $node->toUrl()->toString(),
         ];
       }
@@ -329,7 +329,7 @@ function provus_calvin_preprocess_node__provus_person(&$variables) {
         'title' => $node->getTitle(),
         'published_date' => $node->field_provus_smartdate->value,
         'time' => $start_time . '-' . $end_time,
-        'image_url' => get_media_image_url($node->field_banner_image, 'persons_events'),
+        'image_url' => _provus_calvin_get_media_image_url($node->field_banner_image, 'persons_events'),
         'location' => $node->field_on_campus_location->value,
         'description' => $node->body->summary
       ];
@@ -348,7 +348,7 @@ function provus_calvin_preprocess_node__provus_person(&$variables) {
  * @return string|null
  *   The URL of the media image or NULL if not found.
  */
-function get_media_image_url(\Drupal\Core\Field\FieldItemListInterface $field, $image_style = 'default') {
+function _provus_calvin_get_media_image_url(\Drupal\Core\Field\FieldItemListInterface $field, $image_style = 'default') {
   $media_entity = $field->entity;
   $image_url = null;
 
