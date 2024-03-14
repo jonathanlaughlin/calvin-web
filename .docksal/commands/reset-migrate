@@ -1,0 +1,1 @@
+fin drush cim -y && fin drush pmu calvin_migrate && fin drush en calvin_migrate
