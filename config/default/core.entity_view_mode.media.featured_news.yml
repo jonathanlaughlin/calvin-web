@@ -1,0 +1,10 @@
+uuid: d93fb66b-252c-4ce2-92d1-a8e28d25c1fd
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.featured_news
+label: 'Featured News'
+targetEntityType: media
+cache: true
