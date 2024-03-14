@@ -48,6 +48,9 @@ source:
     -
       name: author
       label: Author
+    -
+      name: news_type
+      label: 'News Type'
 process:
   field_identifier:
     -
@@ -79,6 +82,17 @@ process:
     -
       plugin: calvin_get_author_by_title
       source: author
+  field_news_type:
+    -
+      plugin: entity_generate
+      source: news_type
+      value_key: name
+      bundle_key: vid
+      bundle: news_type
+      entity_type: taxonomy_term
+      ignore_case: true
+      default_values:
+        status: 1
 destination:
   plugin: 'entity:node'
   default_bundle: provus_news
