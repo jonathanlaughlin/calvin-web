@@ -1,0 +1,13 @@
+uuid: 11727061-baea-4c33-9e70-f96fbd89f15d
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.body_with_sidebar_menu
+id: block_content.body_with_sidebar_menu.default
+targetEntityType: block_content
+bundle: body_with_sidebar_menu
+mode: default
+content: {  }
+hidden:
+  search_api_excerpt: true

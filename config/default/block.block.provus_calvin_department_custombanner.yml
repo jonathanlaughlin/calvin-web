@@ -1,0 +1,42 @@
+uuid: 128fab02-273a-46f0-a0b4-32f40e7ccc2c
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - provus_core
+  theme:
+    - provus_calvin
+id: provus_calvin_department_custombanner
+theme: provus_calvin
+region: title
+weight: -7
+provider: null
+plugin: calvin_custom_banner
+settings:
+  id: calvin_custom_banner
+  label: 'Department Custom Banner'
+  label_display: '0'
+  provider: provus_core
+  title: 'Banner Title'
+  subtitle: ''
+  image: '4733'
+  links:
+    -
+      url: '#'
+      link_text: 'Request info'
+    -
+      url: '#'
+      link_text: Apply
+    -
+      url: '#'
+      link_text: Visit
+  eyebrow: 'Calvin University'
+visibility:
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'
+    bundles:
+      department: department

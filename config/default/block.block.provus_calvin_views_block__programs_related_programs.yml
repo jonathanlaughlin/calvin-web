@@ -30,4 +30,4 @@ visibility:
     context_mapping:
       node: '@node.node_route_context:node'
     bundles:
-      department: department
+      majors_and_programs: majors_and_programs

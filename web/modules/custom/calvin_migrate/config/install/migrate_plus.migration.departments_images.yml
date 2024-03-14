@@ -71,6 +71,9 @@ source:
     -
       name: events
       label: Events
+    -
+      name: homepage_copy
+      label: 'Homepage Copy'
   constants:
     DRUPAL_FILE_DIRECTORY: 'public://images/'
 process:

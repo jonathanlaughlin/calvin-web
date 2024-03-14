@@ -115,6 +115,7 @@
         "drupal/migrate_source_csv": "^3.6",
         "drupal/migrate_source_directory": "^2.1",
         "drupal/migrate_tools": "^6.0",
+        "drupal/multivalue_form_element": "^1.0@beta",
         "drupal/name": "^1.0@RC",
         "drupal/oauth_login_oauth2": "^3.0",
         "drupal/openapi": "^2.1",
