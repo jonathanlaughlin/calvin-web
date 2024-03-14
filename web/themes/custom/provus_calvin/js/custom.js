@@ -165,6 +165,9 @@
         });
       });
 
+      // Majors and Programs Search.
+      $('#views-exposed-form-majors-and-programs-majors-and-programs .js-form-item-title').wrap("<div class='majors-programs__search'></div>");
+
       $(window).resize(function(){
         if ($(this).width() > 991) {
           $('.header__primary-menu').insertAfter($('.region-header'));

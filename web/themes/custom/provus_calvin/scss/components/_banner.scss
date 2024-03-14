@@ -69,6 +69,8 @@
   position: relative;
   overflow: hidden;
   margin-bottom: rem-calc(60);
+  max-width: inherit;
+  padding: 0;
 
   @include media-breakpoint-up(md) {
     height: rem-calc(680);
@@ -281,5 +283,22 @@
         margin-right: -10px;
       }
     }
+  }
+}
+
+.block-calvin-custom-banner {
+  .large-banner {
+    &-body {
+      p {
+        font-size: rem-calc(16);
+        font-weight: 400;
+      }
+    }
+  }
+}
+
+.path-majors-and-programs {
+  .component__large-banner {
+    margin-bottom: 0;
   }
 }

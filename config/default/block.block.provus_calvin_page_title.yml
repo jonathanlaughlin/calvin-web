@@ -11,7 +11,7 @@ _core:
 id: provus_calvin_page_title
 theme: provus_calvin
 region: title
-weight: -11
+weight: -12
 provider: null
 plugin: page_title_block
 settings:
@@ -35,7 +35,6 @@ visibility:
       provus_blog: provus_blog
       provus_event: provus_event
       provus_faq_page: provus_faq_page
-      provus_landing_page: provus_landing_page
       provus_news: provus_news
       provus_person: provus_person
       research_scholarship: research_scholarship

@@ -2,7 +2,6 @@
 1. [Install Docksal](https://docs.docksal.io/getting-started/setup/)
 2. Run
     ```
-    fin init
     fin start
     fin composer install
     ```
@@ -23,5 +22,5 @@
 ## Front-End Setup
 1. Run
     ```
-    fin build-theme provus_calvin`
+    fin build-theme provus_calvin
     ```
