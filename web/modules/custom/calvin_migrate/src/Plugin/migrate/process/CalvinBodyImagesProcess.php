@@ -101,7 +101,7 @@ class CalvinBodyImagesProcess extends ProcessPluginBase implements ContainerFact
         }
       }
     }
-    return $value;
+    return mb_convert_encoding($value, 'UTF-8', 'UTF-8');
   }
 
 }

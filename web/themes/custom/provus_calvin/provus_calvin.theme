@@ -6,7 +6,7 @@
  */
 
 use Drupal\Core\Form\FormStateInterface;
-use Drupal\image\Entity\ImageStyle;
+use Drupal\node\NodeInterface;
 
 /**
  * Implements hook_form_system_theme_settings_alter() for settings form.
@@ -234,15 +234,24 @@ function provus_calvin_preprocess_block__provus_multi_image(&$variables) {
  */
 function provus_calvin_preprocess_block__page_title_block(&$variables) {
   $node = \Drupal::routeMatch()->getParameter('node');
-
-  // Alter the page title for the provus person content.
-  if (!empty($node) && $node->bundle() === 'provus_person') {
-    $type_of_profile = $node->field_type_of_profile->entity;
-    if (!empty($type_of_profile)) {
-      $variables['content']['#title'] = $type_of_profile->getName();
-    }
+  $variables['type'] = '';
+  // Early bail if not node.
+  if (empty($node)) {
+    return;
   }
-  $variables['type'] = !empty($node) ? $node->bundle() : '';
+  // Alter the page title.
+  switch ($node->bundle()) {
+    case 'provus_person':
+      $type_of_profile = $node->field_type_of_profile->entity;
+      if (!empty($type_of_profile)) {
+        $variables['content']['#title'] = $type_of_profile->getName();
+      }
+      break;
+    case 'provus_news':
+      $variables['content']['#title'] = t('Calvin News');
+      break;
+  }
+  $variables['type'] = $node->bundle();
 }
 
 /**
@@ -271,7 +280,7 @@ function provus_calvin_preprocess_views_view(&$variables) {
     }
   }
 
-  if ($view->current_display === 'admission_events_slider') {
+  elseif ($view->current_display === 'admission_events_slider') {
     $variables['#attached']['library'][] = 'provus_calvin/events-slider';
 
     if (!empty($view->result)) {
@@ -337,6 +346,27 @@ function provus_calvin_preprocess_block__schedule_events(&$variables) {
     // Pass the grouped events array to the template.
     $variables['content']['grouped_events'] = $grouped_events;
   }
+}
+
+/**
+ * Implements hook_preprocess_page().
+ */
+function provus_calvin_preprocess_page(&$variables) {
+    // Get the entity or node object of the current page if available.
+    $node = \Drupal::routeMatch()->getParameter('entity');
+    if (\Drupal::routeMatch()->getParameter('node')) {
+      $node = \Drupal::routeMatch()->getParameter('node');
+    }
+    elseif (\Drupal::routeMatch()->getParameter('node_preview')) {
+      $node = \Drupal::routeMatch()->getParameter('node_preview');
+    }
+  
+    if ($node && $node instanceof NodeInterface) {
+      $bundle = $node->bundle();
+      if ($bundle == 'provus_news') {
+        $variables['calvin_section'] = 'section-provus-news' ;
+      }
+    }
 }
 
 /**
@@ -407,6 +437,19 @@ function provus_calvin_preprocess_node__provus_person(&$variables) {
     'node_type:provus_news',
     'node_type:provus_event',
   ];
+}
+
+/**
+ * Implements hook_preprocess_node__provus_peson().
+ */
+function provus_calvin_preprocess_node__provus_news(&$variables) {
+  if ($variables['view_mode'] == 'provus_card_news' && !empty($variables['content']['field_provus_tags'][0])) {
+    $variables['news_tags'] = $variables['content']['field_provus_tags'][0];
+  }
+  // Pass the URL.
+  if (!empty($variables['elements']['#node']) && $variables['elements']['#node']->id()) {
+    $variables['url'] = $variables['elements']['#node']->toUrl()->toString();
+  }
 }
 
 /**

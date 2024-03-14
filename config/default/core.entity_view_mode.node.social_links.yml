@@ -1,0 +1,10 @@
+uuid: d1c0073e-503f-47fb-88ae-d30464de52a2
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.social_links
+label: 'Social Links'
+targetEntityType: node
+cache: true

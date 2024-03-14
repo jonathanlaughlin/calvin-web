@@ -13,5 +13,5 @@ effects:
     weight: 1
     data:
       width: 385
-      height: 289
+      height: 325
       crop_type: focal_point

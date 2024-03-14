@@ -89,9 +89,9 @@
         {% if label is not empty %}
           <h3 class="card-title"><a href="{{ url }}">{{ label }}</a></h3>
         {% endif %}
-        {% if content.field_author|render %}
+        {% if content.field_person|render %}
           <div class="card-subheader">
-            {{ 'By'|trans }} {{ content.field_author }}
+            {{ 'By'|trans }} {{ content.field_person }}
           </div>
         {% endif %}
       </div>

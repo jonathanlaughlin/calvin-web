@@ -113,29 +113,23 @@ process:
       plugin: calvin_transform_to_timestamp
       source: start_date
       from_format: 'n/j/Y G:i:s'
-      to_format: 'Y-m-d\TH:i:s'
-      from_timezone: 'GMT'
-      to_timezone: 'GMT'
+      to_format: 'U'
   field_provus_smartdate/end_value:
     -
       plugin: calvin_transform_to_timestamp
       source: end_date
       from_format: 'n/j/Y G:i:s'
-      to_format: 'Y-m-d\TH:i:s'
-      from_timezone: 'GMT'
-      to_timezone: 'GMT'
+      to_format: 'U'
   body/summary: summary
   body/value: body
   field_buy_tickets/uri: ticket_link
   field_register/uri: registration_link
   field_register_deadline:
     -
-      plugin: format_date
+      plugin: calvin_transform_to_timestamp
       source: registration_deadline
       from_format: 'n/j/Y G:i:s'
       to_format: 'Y-m-d\TH:i:s'
-      from_timezone: 'GMT'
-      to_timezone: 'GMT'
   field_price: price
   field_banner_image/target_id:
     plugin: migration_lookup
