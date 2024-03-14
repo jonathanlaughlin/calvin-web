@@ -45,6 +45,54 @@ source:
     -
       name: department
       label: Department
+    -
+      name: file1
+      label: File1
+    -
+      name: filename1
+      label: 'Filename 1'
+    -
+      name: file2
+      label: File2
+    -
+      name: filename2
+      label: 'Filename 2'
+    -
+      name: file3
+      label: File3
+    -
+      name: filename3
+      label: 'Filename 3'
+    -
+      name: file4
+      label: File4
+    -
+      name: filename4
+      label: 'Filename 4'
+    -
+      name: file5
+      label: File5
+    -
+      name: filename5
+      label: 'Filename 5'
+    -
+      name: file6
+      label: File6
+    -
+      name: filename6
+      label: 'Filename 6'
+    -
+      name: file7
+      label: File7
+    -
+      name: filename7
+      label: 'Filename 7'
+    -
+      name: file8
+      label: File8
+    -
+      name: filename8
+      label: 'Filename 8'
 process:
   field_identifier:
     -
@@ -70,6 +118,38 @@ process:
     plugin: migration_lookup
     migration: policies_media_csv_import
     source: id
+  field_provus_media_files/0/target_id:
+    plugin: migration_lookup
+    migration: policies_media_files1_csv_import
+    source: id
+  field_provus_media_files/1/target_id:
+    plugin: migration_lookup
+    migration: policies_media_files2_csv_import
+    source: id
+  field_provus_media_files/2/target_id:
+    plugin: migration_lookup
+    migration: policies_media_files3_csv_import
+    source: id
+  field_provus_media_files/3/target_id:
+    plugin: migration_lookup
+    migration: policies_media_files4_csv_import
+    source: id
+  field_provus_media_files/4/target_id:
+    plugin: migration_lookup
+    migration: policies_media_files5_csv_import
+    source: id
+  field_provus_media_files/5/target_id:
+    plugin: migration_lookup
+    migration: policies_media_files6_csv_import
+    source: id
+  field_provus_media_files/6/target_id:
+    plugin: migration_lookup
+    migration: policies_media_files7_csv_import
+    source: id
+  field_provus_media_files/7/target_id:
+    plugin: migration_lookup
+    migration: policies_media_files8_csv_import
+    source: id
 destination:
   plugin: 'entity:node'
   default_bundle: policies
@@ -77,3 +157,19 @@ migration_dependencies:
     required:
     - policies_media_csv_import
     - policies_images_csv_import
+    - policies_files1_csv_import
+    - policies_files2_csv_import
+    - policies_files3_csv_import
+    - policies_files4_csv_import
+    - policies_files5_csv_import
+    - policies_files6_csv_import
+    - policies_files7_csv_import
+    - policies_files8_csv_import
+    - policies_media_files1_csv_import
+    - policies_media_files2_csv_import
+    - policies_media_files3_csv_import
+    - policies_media_files4_csv_import
+    - policies_media_files5_csv_import
+    - policies_media_files6_csv_import
+    - policies_media_files7_csv_import
+    - policies_media_files8_csv_import

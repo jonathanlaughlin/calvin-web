@@ -1,14 +1,14 @@
 _core:
   default_config_hash: DvEA7qDrbIK2mfmKIFerzdW9yNPa7y4zwQUKTNSVVVs
-name: 'Calvin University'
-mail: sysadmin@prometsource.com
+name: PROVUS
+mail: admin@example.com
 slogan: 'Drupal kickstarter by Promet Source'
 page:
   403: ''
   404: ''
-  front: /node/9
+  front: /node
 admin_compact_mode: false
 weight_select_max: 100
-uuid: 2142926b-4145-40a1-82a8-e8fe63a94040
+uuid: 45e4af08-fefa-4969-8293-7e0ea5a02498
 langcode: en
 default_langcode: en

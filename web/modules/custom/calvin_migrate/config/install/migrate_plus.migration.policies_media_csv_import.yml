@@ -45,6 +45,82 @@ source:
     -
       name: department
       label: Department
+      fields:
+    -
+      name: id
+      label: 'Unique ID'
+    -
+      name: title
+      label: Title
+    -
+      name: body
+      label: Body
+    -
+      name: contact_description
+      label: 'Contact Description'
+    -
+      name: featured_image
+      label: 'Featured Image'
+    -
+      name: approval
+      label: Approval
+    -
+      name: last_update
+      label: 'Last Update'
+    -
+      name: url_title
+      label: URL
+    -
+      name: department
+      label: Department
+    -
+      name: file1
+      label: File1
+    -
+      name: filename1
+      label: 'Filename 1'
+    -
+      name: file2
+      label: File2
+    -
+      name: filename2
+      label: 'Filename 2'
+    -
+      name: file3
+      label: File3
+    -
+      name: filename3
+      label: 'Filename 3'
+    -
+      name: file4
+      label: File4
+    -
+      name: filename4
+      label: 'Filename 4'
+    -
+      name: file5
+      label: File5
+    -
+      name: filename5
+      label: 'Filename 5'
+    -
+      name: file6
+      label: File6
+    -
+      name: filename6
+      label: 'Filename 6'
+    -
+      name: file7
+      label: File7
+    -
+      name: filename7
+      label: 'Filename 7'
+    -
+      name: file8
+      label: File8
+    -
+      name: filename8
+      label: 'Filename 8'
   constants:
     DRUPAL_FILE_DIRECTORY: 'public://events/'
 process:
