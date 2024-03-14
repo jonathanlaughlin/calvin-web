@@ -92,7 +92,7 @@ function provus_calvin_preprocess_block(&$variables) {
 
     $variables['social_media_links'] = [];
     if (!empty($menu['#items'])) {
-      foreach($menu['#items'] as $item) {
+      foreach ($menu['#items'] as $item) {
         $entity = \Drupal::service('menu_item_extras.menu_link_tree_handler')
           ->getMenuLinkItemEntity($item['original_link']);
         if ($entity->hasField('field_icon')) {
@@ -122,7 +122,7 @@ function provus_calvin_preprocess_block(&$variables) {
         $variables['content']['photo_gallery_items'] = [];
         $variables['content']['field_provus_body'] = $block->get('field_provus_body')->value;
         $variables['content']['field_grid'] = $block->get('field_grid')->value;
-        foreach($variables['blocks'] as $block) {
+        foreach ($variables['blocks'] as $block) {
           $field_provus_media_image = $block['content']['field_provus_media_image'][0]['#media'];
           $variables['content']['photo_gallery_items'][] = [
             'media' => $block['content']['field_provus_media_image'],
@@ -295,7 +295,7 @@ function provus_calvin_preprocess_node__provus_person(&$variables) {
       $nodes = \Drupal::entityTypeManager()
         ->getStorage('node')->loadMultiple($nids);
 
-      foreach($nodes as $node) {
+      foreach ($nodes as $node) {
         $variables['content']['publications'][] = [
           'title' => $node->getTitle(),
           'publish_date' => $node->field_provus_publish_date->value,
@@ -321,9 +321,9 @@ function provus_calvin_preprocess_node__provus_person(&$variables) {
       ->getStorage('node')->loadMultiple($nids);
     $variables['content']['events'] = [];
 
-    foreach($nodes as $node) {
-      $start_time = date('g:ia',$node->field_provus_smartdate->value);
-      $end_time = date('g:ia',$node->field_provus_smartdate->end_value);
+    foreach ($nodes as $node) {
+      $start_time = date('g:ia', $node->field_provus_smartdate->value);
+      $end_time = date('g:ia', $node->field_provus_smartdate->end_value);
 
       $variables['content']['events'][] = [
         'title' => $node->getTitle(),
@@ -350,7 +350,7 @@ function provus_calvin_preprocess_node__provus_person(&$variables) {
  */
 function _provus_calvin_get_media_image_url(\Drupal\Core\Field\FieldItemListInterface $field, $image_style = 'default') {
   $media_entity = $field->entity;
-  $image_url = null;
+  $image_url = NULL;
 
   if (!empty($media_entity)) {
     $image_entity = $media_entity->get('field_media_image')->entity;

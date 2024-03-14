@@ -237,7 +237,6 @@
             <h3>{{ 'Where to Find Me'|t }}</h3>
             <ul class="social-media">
               {% if content.field_instagram_link|render %}
-              
               <li>
                 <a href="{{ content.field_instagram_link[0]['#url'] }}"><i class="fa-brands fa-instagram"></i></a>
               </li>
@@ -254,7 +253,7 @@
               {% endif %}
             </ul>
             {% if content.field_personal_website|render %}
-              <a href="{{ content.field_personal_website[0]['#url'] }}" class="btn btn-primary personal-website">Visit personal website</a>
+              <a href="{{ content.field_personal_website[0]['#url'] }}" class="btn btn-primary personal-website">{{ 'Visit personal website'|t }}</a>
             {% endif %}
           </div>
           <hr>
