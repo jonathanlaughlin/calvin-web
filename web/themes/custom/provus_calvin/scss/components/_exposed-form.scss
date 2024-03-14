@@ -64,6 +64,8 @@
         top: rem-calc(35);
         right: rem-calc(10);
         -webkit-text-stroke: rem-calc(1) $white;
+        pointer-events: all;
+        cursor: pointer;
 
         @include media-breakpoint-up(md) {
           top: rem-calc(47);
