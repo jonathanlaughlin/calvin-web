@@ -101,9 +101,9 @@ class CustomBanner extends BlockBase implements ContainerFactoryPluginInterface 
     $form['image'] = [
       '#type' => 'media_library',
       '#allowed_bundles' => ['image'],
-      '#title' => t('Upload your image'),
+      '#title' => $this->t('Upload your image'),
       '#default_value' => $this->configuration['image'],
-      '#description' => t('Upload or select your image.'),
+      '#description' => $this->t('Upload or select your image.'),
     ];
 
     return $form;
