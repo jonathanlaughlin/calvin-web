@@ -94,7 +94,7 @@ process:
   field_banner_title: banner_title
   field_banner_subtitle: banner_subtitle
   body/sumarry: description
-  body/value: description
+  body/value: homepage_copy
   field_questions_contact/target_id:
     plugin: calvin_get_person_by_id
     source: contact_person
