@@ -20,3 +20,11 @@
     }
   }
 }
+
+.views-exposed-filter-blockprovus-news-page-news {
+  select {
+    @include media-breakpoint-up(md) {
+      max-width: rem-calc(319);
+    }
+  }
+}

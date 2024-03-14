@@ -1,0 +1,24 @@
+uuid: 17c6ddd6-b2f4-4ed9-8e43-de4ada539ba0
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - provus_calvin
+id: provus_calvin_pagetitle
+theme: provus_calvin
+region: title
+weight: -11
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/news\r\n/news?*\r\n/news-hub\r\n/news-hub?*"

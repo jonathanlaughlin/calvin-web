@@ -16,7 +16,6 @@ dependencies:
     - datetime
     - node
     - options
-    - search
     - smart_trim
     - statistics
     - taxonomy
@@ -1690,6 +1689,12 @@ display:
                     filter_rewrite_values: '- Any -|Select a Category'
                   collapsible: false
                   is_secondary: false
+              title:
+                plugin_id: default
+                advanced:
+                  placeholder_text: 'Search News'
+                  collapsible: false
+                  is_secondary: false
       filters:
         status:
           id: status
@@ -1713,30 +1718,33 @@ display:
           plugin_id: bundle
           value:
             provus_news: provus_news
+          group: 1
           expose:
             operator_limit_selection: false
             operator_list: {  }
-        keys:
-          id: keys
-          table: node_search_index
-          field: keys
+        title:
+          id: title
+          table: node_field_data
+          field: title
           relationship: none
           group_type: group
           admin_label: ''
-          plugin_id: search_keywords
-          operator: optional
+          entity_type: node
+          entity_field: title
+          plugin_id: string
+          operator: word
           value: ''
           group: 1
           exposed: true
           expose:
-            operator_id: keys_op
-            label: 'Search News'
+            operator_id: title_op
+            label: ''
             description: ''
             use_operator: false
-            operator: keys_op
+            operator: title_op
             operator_limit_selection: false
             operator_list: {  }
-            identifier: keys
+            identifier: title
             required: false
             remember: false
             multiple: false
@@ -1746,6 +1754,7 @@ display:
               administrator: '0'
               content_writer: '0'
               content_approver: '0'
+            placeholder: ''
           is_grouped: false
           group_info:
             label: ''
@@ -1835,7 +1844,9 @@ display:
         row: false
         filters: false
         filter_groups: false
+        header: false
       use_ajax: false
+      header: {  }
       exposed_block: true
       display_extenders: {  }
       path: news

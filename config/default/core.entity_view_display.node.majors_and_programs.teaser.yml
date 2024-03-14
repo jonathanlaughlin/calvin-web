@@ -29,18 +29,32 @@ targetEntityType: node
 bundle: majors_and_programs
 mode: teaser
 content:
+  field_degree_options:
+    type: entity_reference_label
+    label: visually_hidden
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_delivery_mode:
+    type: entity_reference_label
+    label: visually_hidden
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
   links:
     settings: {  }
     third_party_settings: {  }
-    weight: 100
+    weight: 0
     region: content
 hidden:
   addtoany: true
   field_catalog_code_api: true
   field_cost_per_credit: true
   field_credit_hours: true
-  field_degree_options: true
-  field_delivery_mode: true
   field_department: true
   field_distinctives: true
   field_duration: true
