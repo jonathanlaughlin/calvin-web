@@ -1,0 +1,730 @@
+uuid: 10e24949-38a5-4da9-bb27-f6a59d2adb31
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_divider_line
+    - core.entity_view_mode.node.full
+    - field.field.node.research_scholarship.body
+    - field.field.node.research_scholarship.field_articles
+    - field.field.node.research_scholarship.field_banner_image
+    - field.field.node.research_scholarship.field_departments
+    - field.field.node.research_scholarship.field_facebook_link
+    - field.field.node.research_scholarship.field_funded_by
+    - field.field.node.research_scholarship.field_identifier
+    - field.field.node.research_scholarship.field_linkedin
+    - field.field.node.research_scholarship.field_location
+    - field.field.node.research_scholarship.field_profiles
+    - field.field.node.research_scholarship.field_provus_media_files
+    - field.field.node.research_scholarship.field_scholarships
+    - field.field.node.research_scholarship.field_student_researchers
+    - field.field.node.research_scholarship.field_twitter_link
+    - field.field.node.research_scholarship.field_youtube_channel
+    - field.field.node.research_scholarship.layout_builder__layout
+    - node.type.research_scholarship
+  module:
+    - bootstrap_layout_builder
+    - layout_builder
+    - layout_builder_restrictions
+    - link
+    - text
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: true
+    allow_custom: true
+    sections:
+      -
+        layout_id: 'bootstrap_layout_builder:blb_col_2'
+        layout_settings:
+          label: ''
+          container_wrapper_classes: ''
+          container_wrapper_attributes: null
+          container_wrapper:
+            bootstrap_styles:
+              background:
+                background_type: null
+              background_color:
+                class: null
+              background_media:
+                image:
+                  media_id: null
+                video:
+                  media_id: null
+                background_options:
+                  background_position: center
+                  background_repeat: no-repeat
+                  background_attachment: not_fixed
+                  background_size: cover
+              padding:
+                class: _none
+              padding_left:
+                class: _none
+              padding_top:
+                class: _none
+              padding_right:
+                class: _none
+              padding_bottom:
+                class: _none
+              margin:
+                class: _none
+              margin_left:
+                class: _none
+              margin_top:
+                class: _none
+              margin_right:
+                class: _none
+              margin_bottom:
+                class: _none
+          container_wrapper_bg_color_class: ''
+          container_wrapper_bg_media: null
+          container: container
+          section_classes: ''
+          section_attributes: null
+          regions_classes:
+            blb_region_col_1: node-body
+            blb_region_col_2: node-sidebar
+          regions_attributes:
+            blb_region_col_1: null
+            blb_region_col_2: null
+          breakpoints:
+            desktop: blb_col_8_4
+            tablet: blb_col_8_4
+            mobile: blb_col_12
+          layout_regions_classes:
+            blb_region_col_1:
+              - col-lg-8
+              - col-md-8
+              - col-12
+            blb_region_col_2:
+              - col-lg-4
+              - col-md-4
+              - col-12
+          remove_gutters: '0'
+          context_mapping: {  }
+        components:
+          -
+            uuid: bf922c8b-82d9-4c6c-a011-0871c647f66f
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:research_scholarship:field_banner_image'
+              label: 'Banner image'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: media_thumbnail
+                label: hidden
+                settings:
+                  image_link: ''
+                  image_style: provus_large_banner
+                  image_loading:
+                    attribute: lazy
+                third_party_settings: {  }
+            weight: 1
+            additional: {  }
+          -
+            uuid: 5fa06080-78db-4951-9b45-dfe7ebad2cef
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:research_scholarship:body'
+              label: Body
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: text_summary_only
+                label: hidden
+                settings:
+                  trim_summary: 0
+                  trim_length: '600'
+                third_party_settings: {  }
+            weight: 2
+            additional: {  }
+          -
+            uuid: b3318d7c-57d7-493f-b8df-ce7a6d2d3f28
+            region: blb_region_col_1
+            configuration:
+              id: 'inline_block:provus_divider_line'
+              label: '%AutoEntityLabel%'
+              label_display: ''
+              provider: layout_builder
+              view_mode: full
+              context_mapping: {  }
+              block_revision_id: 135
+              block_serialized: null
+              type: provus_divider_line
+              uuid: 642c46ac-2975-4b70-8d1f-f170362631ca
+            weight: 3
+            additional: {  }
+          -
+            uuid: 463ca1be-feaa-4edf-8da0-4ed3a3a3390f
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:research_scholarship:body'
+              label: Body
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: text_default
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 4
+            additional: {  }
+          -
+            uuid: 8a2aaf76-990c-463b-ba40-d50fa6829a44
+            region: blb_region_col_1
+            configuration:
+              id: 'inline_block:provus_divider_line'
+              label: '%AutoEntityLabel%'
+              label_display: ''
+              provider: layout_builder
+              view_mode: full
+              context_mapping: {  }
+              block_revision_id: 136
+              block_serialized: null
+              type: provus_divider_line
+              uuid: bb86cc16-857f-4823-9034-f1e7916a0188
+            weight: 5
+            additional: {  }
+          -
+            uuid: fb0effd6-f1bd-4b61-8681-6ec12133b232
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:research_scholarship:field_student_researchers'
+              label: 'Student researchers'
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: text_default
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 6
+            additional: {  }
+          -
+            uuid: 4e4cb9a1-b8af-444b-be90-5142d0a7e8d4
+            region: blb_region_col_2
+            configuration:
+              id: 'field_block:node:research_scholarship:field_funded_by'
+              label: 'Funded by'
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: text_default
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+          -
+            uuid: 0d0e45ac-492c-412b-aa6f-5e5deb072fbb
+            region: blb_region_col_2
+            configuration:
+              id: 'inline_block:provus_divider_line'
+              label: '%AutoEntityLabel%'
+              label_display: ''
+              provider: layout_builder
+              view_mode: full
+              context_mapping: {  }
+              block_revision_id: 137
+              block_serialized: null
+              type: provus_divider_line
+              uuid: 3fe29ae6-eca2-47c7-82e5-c223cd2a3aa2
+            weight: 1
+            additional: {  }
+          -
+            uuid: 38576625-50f3-4810-a82d-32d701d8b66a
+            region: blb_region_col_2
+            configuration:
+              id: 'field_block:node:research_scholarship:field_provus_media_files'
+              label: Files
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_entity_view
+                label: hidden
+                settings:
+                  view_mode: default
+                third_party_settings: {  }
+            weight: 2
+            additional: {  }
+          -
+            uuid: 0a47dfd1-9c4e-4ccf-8bc3-ec18c261998b
+            region: blb_region_col_2
+            configuration:
+              id: 'inline_block:provus_divider_line'
+              label: '%AutoEntityLabel%'
+              label_display: ''
+              provider: layout_builder
+              view_mode: full
+              context_mapping: {  }
+              block_revision_id: 138
+              block_serialized: null
+              type: provus_divider_line
+              uuid: ec75b01e-b793-49a7-bedd-e02578a868d0
+            weight: 3
+            additional: {  }
+          -
+            uuid: f3e5b644-b5f9-49e7-802e-54739cc77690
+            region: blb_region_col_2
+            configuration:
+              id: 'field_block:node:research_scholarship:field_facebook_link'
+              label: Socials
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: link
+                label: hidden
+                settings:
+                  trim_length: null
+                  url_only: true
+                  url_plain: false
+                  rel: '0'
+                  target: _blank
+                third_party_settings: {  }
+            weight: 4
+            additional: {  }
+          -
+            uuid: 7b0e42f2-cba5-4384-8941-632f721afbd8
+            region: blb_region_col_2
+            configuration:
+              id: 'field_block:node:research_scholarship:field_twitter_link'
+              label: 'Twitter Link'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: link
+                label: hidden
+                settings:
+                  trim_length: null
+                  url_only: true
+                  url_plain: false
+                  rel: '0'
+                  target: _blank
+                third_party_settings: {  }
+            weight: 5
+            additional: {  }
+          -
+            uuid: 5c5ccb56-5d33-42f5-99dc-7b1da1d8c05f
+            region: blb_region_col_2
+            configuration:
+              id: 'field_block:node:research_scholarship:field_youtube_channel'
+              label: 'Youtube Link'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: link
+                label: hidden
+                settings:
+                  trim_length: null
+                  url_only: true
+                  url_plain: false
+                  rel: '0'
+                  target: _blank
+                third_party_settings: {  }
+            weight: 6
+            additional: {  }
+          -
+            uuid: 2ab8b9d2-cc1c-4bf5-b589-b304a906c30c
+            region: blb_region_col_2
+            configuration:
+              id: 'field_block:node:research_scholarship:field_linkedin'
+              label: 'LinkedIn Link'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: link
+                label: hidden
+                settings:
+                  trim_length: null
+                  url_only: true
+                  url_plain: false
+                  rel: '0'
+                  target: _blank
+                third_party_settings: {  }
+            weight: 7
+            additional: {  }
+          -
+            uuid: c01d0439-a63b-442b-b62f-d9d65913f83c
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:research_scholarship:title'
+              label: Title
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: string
+                label: hidden
+                settings:
+                  link_to_entity: false
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+        third_party_settings: {  }
+      -
+        layout_id: 'bootstrap_layout_builder:blb_col_1'
+        layout_settings:
+          label: ''
+          container_wrapper_classes: ''
+          container_wrapper_attributes: null
+          container_wrapper:
+            bootstrap_styles:
+              background:
+                background_type: null
+              background_color:
+                class: null
+              background_media:
+                image:
+                  media_id: null
+                video:
+                  media_id: null
+                background_options:
+                  background_position: center
+                  background_repeat: no-repeat
+                  background_attachment: not_fixed
+                  background_size: cover
+              padding:
+                class: _none
+              padding_left:
+                class: _none
+              padding_top:
+                class: _none
+              padding_right:
+                class: _none
+              padding_bottom:
+                class: _none
+              margin:
+                class: _none
+              margin_left:
+                class: _none
+              margin_top:
+                class: _none
+              margin_right:
+                class: _none
+              margin_bottom:
+                class: _none
+          container_wrapper_bg_color_class: ''
+          container_wrapper_bg_media: null
+          container: container
+          section_classes: ''
+          section_attributes: null
+          regions_classes:
+            blb_region_col_1: ''
+          regions_attributes:
+            blb_region_col_1: null
+          breakpoints: {  }
+          layout_regions_classes: {  }
+          remove_gutters: '0'
+          context_mapping: {  }
+        components:
+          -
+            uuid: 31384343-c5b0-4f0d-8539-3f9a75a3cfe4
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:research_scholarship:field_location'
+              label: Places
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_entity_view
+                label: hidden
+                settings:
+                  view_mode: provus_card
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+          -
+            uuid: b15419cc-7626-4052-9c01-ce1e58c457a6
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:research_scholarship:field_articles'
+              label: Articles
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_entity_view
+                label: hidden
+                settings:
+                  view_mode: provus_card
+                third_party_settings: {  }
+            weight: 2
+            additional: {  }
+          -
+            uuid: 0e458b25-d900-4d95-a16e-f7cb52f153ab
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:research_scholarship:field_scholarships'
+              label: Scholarships
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_entity_view
+                label: hidden
+                settings:
+                  view_mode: provus_card
+                third_party_settings: {  }
+            weight: 4
+            additional: {  }
+          -
+            uuid: 525b7ea9-f63c-4440-9f70-93eb05215621
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:research_scholarship:field_departments'
+              label: Departments
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_entity_view
+                label: hidden
+                settings:
+                  view_mode: provus_card
+                third_party_settings: {  }
+            weight: 6
+            additional: {  }
+          -
+            uuid: 0cabcda4-f613-44dd-8b9a-5c13542217b6
+            region: blb_region_col_1
+            configuration:
+              id: 'inline_block:provus_divider_line'
+              label: '%AutoEntityLabel%'
+              label_display: ''
+              provider: layout_builder
+              view_mode: full
+              context_mapping: {  }
+              block_revision_id: 139
+              block_serialized: null
+              type: provus_divider_line
+              uuid: a0115019-26f6-412a-a242-d717612d5682
+            weight: 1
+            additional: {  }
+          -
+            uuid: 96651f87-948f-4aa8-a024-6d5046be0b6a
+            region: blb_region_col_1
+            configuration:
+              id: 'inline_block:provus_divider_line'
+              label: '%AutoEntityLabel%'
+              label_display: ''
+              provider: layout_builder
+              view_mode: full
+              context_mapping: {  }
+              block_revision_id: 140
+              block_serialized: null
+              type: provus_divider_line
+              uuid: 620a3536-090e-421d-9d54-cb2589cba7af
+            weight: 3
+            additional: {  }
+          -
+            uuid: 2684184c-9748-4d55-8b88-fc2b7ea33396
+            region: blb_region_col_1
+            configuration:
+              id: 'inline_block:provus_divider_line'
+              label: '%AutoEntityLabel%'
+              label_display: ''
+              provider: layout_builder
+              view_mode: full
+              context_mapping: {  }
+              block_revision_id: 141
+              block_serialized: null
+              type: provus_divider_line
+              uuid: bb3d9c6a-b38b-448c-9f08-ee5c6de200ad
+            weight: 5
+            additional: {  }
+        third_party_settings: {  }
+  layout_builder_restrictions:
+    allowed_block_categories: {  }
+    entity_view_mode_restriction:
+      allowed_layouts:
+        - 'bootstrap_layout_builder:blb_col_1'
+        - 'bootstrap_layout_builder:blb_col_2'
+        - 'bootstrap_layout_builder:blb_col_3'
+        - 'bootstrap_layout_builder:blb_col_4'
+      denylisted_blocks: {  }
+      allowlisted_blocks: {  }
+      restricted_categories: {  }
+id: node.research_scholarship.full
+targetEntityType: node
+bundle: research_scholarship
+mode: full
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_articles:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_banner_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_departments:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 14
+    region: content
+  field_facebook_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_funded_by:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_linkedin:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  field_location:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_profiles:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 11
+    region: content
+  field_provus_media_files:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_scholarships:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 13
+    region: content
+  field_student_researchers:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_twitter_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_youtube_channel:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  addtoany: true
+  field_identifier: true
+  layout_builder__layout: true
+  search_api_excerpt: true

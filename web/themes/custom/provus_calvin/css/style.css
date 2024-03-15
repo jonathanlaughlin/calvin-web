@@ -16296,6 +16296,21 @@ a.list-group-item {
       margin-left: -2.5rem;
       width: calc(100% + 40); } }
 
+.node--type-research-scholarship .field--name-field-location.field--type-entity-reference,
+.node--type-research-scholarship .field--name-field-articles.field--type-entity-reference,
+.node--type-research-scholarship .field--name-field-scholarships.field--type-entity-reference,
+.node--type-research-scholarship .field--name-field-departments.field--type-entity-reference {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 1.875rem; }
+  .node--type-research-scholarship .field--name-field-location.field--type-entity-reference > .field__item,
+  .node--type-research-scholarship .field--name-field-articles.field--type-entity-reference > .field__item,
+  .node--type-research-scholarship .field--name-field-scholarships.field--type-entity-reference > .field__item,
+  .node--type-research-scholarship .field--name-field-departments.field--type-entity-reference > .field__item {
+    width: 33.333%; }
+
 .node--view-mode-full.node--type-provus-blog, .node--view-mode-full.node--type-provus-news, .node--view-mode-full.node--type-provus-event {
   margin-bottom: 3rem; }
 
@@ -18567,7 +18582,8 @@ footer.site-footer {
         color: #8C2131; }
 
 body.node--type-provus-page footer,
-body.node--type-policies footer {
+body.node--type-policies footer,
+body.node--type-research-scholarship footer {
   margin-top: 6.25rem; }
 
 body[class*="layout"] .navbar-brand img {
@@ -19209,7 +19225,8 @@ body[class*="layout"] #navbar-main {
       z-index: 102; }
 
 body.node--type-provus-page #navbar-main,
-body.node--type-policies #navbar-main {
+body.node--type-policies #navbar-main,
+body.node--type-research-scholarship #navbar-main {
   position: relative;
   background: -webkit-gradient(linear, left bottom, left top, from(#892131), to(#28090e));
   background: -webkit-linear-gradient(bottom, #892131, #28090e);

@@ -39,3 +39,17 @@
     }
   }
 }
+
+// Research & Scholarship
+.node--type-research-scholarship {
+  .field--name-field-location.field--type-entity-reference,
+  .field--name-field-articles.field--type-entity-reference,
+  .field--name-field-scholarships.field--type-entity-reference,
+  .field--name-field-departments.field--type-entity-reference {
+    display: flex;
+    gap: rem-calc(30);
+    & >.field__item {
+      width: 33.333%;
+      }
+  }
+}

@@ -1,0 +1,21 @@
+uuid: f3995cd4-6369-4fa1-badb-c66b10e90ea7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.layout_builder__layout
+    - node.type.research_scholarship
+  module:
+    - layout_builder
+id: node.research_scholarship.layout_builder__layout
+field_name: layout_builder__layout
+entity_type: node
+bundle: research_scholarship
+label: Layout
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: layout_section
