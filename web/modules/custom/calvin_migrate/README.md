@@ -16,3 +16,6 @@ Migrate Departments
 `fin drush migrate-import --group=departments`
 Migrate Departments
 `fin drush migrate-import --group=majors_programs`
+`fin drush migrate-import event_images_csv_import,event_media_csv_import,event_type_csv_import,event_series_csv_import,event_csv_import,event_redirect_csv_import`
+Migrate Policies
+`fin drush migrate:import --group policies`

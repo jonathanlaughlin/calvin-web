@@ -1,4 +1,4 @@
-main ul:not(.nav):not(.contextual-links) {
+main ul:not(.nav):not(.contextual-links):not(.list-group) {
   list-style: none;
   padding-left: 0;
 

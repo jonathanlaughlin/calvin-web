@@ -6,12 +6,22 @@
       > [class*="col-"] {
         &:first-child {
           width: 100%;
-          .card-img-top {
-            img {
-              height: rem-calc(325);
+          .card {
+            &-img-top {
+              img {
+                height: rem-calc(325);
 
-              @include media-breakpoint-up(lg) {
-                height: rem-calc(485);
+                @include media-breakpoint-up(lg) {
+                  height: rem-calc(485);
+                }
+              }
+            }
+
+            &-title {
+              * {
+                @include media-breakpoint-up(lg) {
+                  font-size: rem-calc(28);
+                }
               }
             }
           }

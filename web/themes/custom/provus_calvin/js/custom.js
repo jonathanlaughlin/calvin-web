@@ -168,6 +168,18 @@
       // Majors and Programs Search.
       $('#views-exposed-form-majors-and-programs-majors-and-programs .js-form-item-title').wrap("<div class='majors-programs__search'></div>");
 
+      // Exposed Form Search submit.
+      $('.views-exposed-form .js-form-item-title').click(function (e) {
+        if (e.currentTarget == e.target) {
+          $(this).parents('form').submit();
+        }
+      });
+
+      // Search popup.
+      $('.search-bar-popup .search-bar-popup__icon').click(function (e) {
+        $(this).parents('form').submit();
+      });
+
       $(window).resize(function(){
         if ($(this).width() > 991) {
           $('.header__primary-menu').insertAfter($('.region-header'));

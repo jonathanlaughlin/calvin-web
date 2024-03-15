@@ -1,0 +1,24 @@
+uuid: 928ad336-a58f-4f73-9cbe-cc31b4fb2ee3
+langcode: en
+status: true
+dependencies:
+  config:
+    - image.style.card_mobile
+    - image.style.provus_large_banner
+  theme:
+    - provus_calvin
+id: featured_news
+label: 'Featured News'
+image_style_mappings:
+  -
+    image_mapping_type: image_style
+    image_mapping: provus_large_banner
+    breakpoint_id: provus_calvin.medium
+    multiplier: 1x
+  -
+    image_mapping_type: image_style
+    image_mapping: card_mobile
+    breakpoint_id: provus_calvin.xs
+    multiplier: 1x
+breakpoint_group: provus_calvin
+fallback_image_style: '_original image_'
