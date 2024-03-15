@@ -68,6 +68,9 @@ source:
     -
       name: events
       label: Events
+    -
+      name: homepage_copy
+      label: 'Homepage Copy'
   constants:
     source_prefix: academics/departments-programs/
     redirect_prefix: 'internal:/node/'
