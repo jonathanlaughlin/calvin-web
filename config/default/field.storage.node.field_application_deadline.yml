@@ -1,16 +1,17 @@
-uuid: d5ec79dc-93c8-4af2-a2db-ae39de9706aa
+uuid: e04aa4af-a3db-400d-87ce-8738c8eb2edf
 langcode: en
 status: true
 dependencies:
   module:
+    - datetime
     - node
-    - text
 id: node.field_application_deadline
 field_name: field_application_deadline
 entity_type: node
-type: text_long
-settings: {  }
-module: text
+type: datetime
+settings:
+  datetime_type: date
+module: datetime
 locked: false
 cardinality: 1
 translatable: true
