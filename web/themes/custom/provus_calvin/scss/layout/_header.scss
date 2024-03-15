@@ -825,7 +825,8 @@ body[class*="layout"] {
 }
 
 // Header change on certain node types.
-body.node--type-provus-page {
+body.node--type-provus-page,
+body.node--type-policies {
   #navbar-main {
     position: relative;
     background: linear-gradient(0deg, #892131, #28090e);

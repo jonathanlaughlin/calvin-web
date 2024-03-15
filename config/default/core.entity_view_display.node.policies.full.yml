@@ -1,0 +1,484 @@
+uuid: e39a06a3-773a-408c-8ca7-96b80350561c
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_divider_line
+    - core.entity_view_mode.node.full
+    - field.field.node.policies.body
+    - field.field.node.policies.field_approved_by
+    - field.field.node.policies.field_audience
+    - field.field.node.policies.field_banner_image
+    - field.field.node.policies.field_contact_description
+    - field.field.node.policies.field_date_issues
+    - field.field.node.policies.field_departments
+    - field.field.node.policies.field_last_updated
+    - field.field.node.policies.field_provus_media_files
+    - field.field.node.policies.layout_builder__layout
+    - node.type.policies
+  module:
+    - bootstrap_layout_builder
+    - datetime
+    - layout_builder
+    - layout_builder_restrictions
+    - text
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: true
+    allow_custom: true
+    sections:
+      -
+        layout_id: 'bootstrap_layout_builder:blb_col_2'
+        layout_settings:
+          label: ''
+          container_wrapper_classes: ''
+          container_wrapper_attributes: null
+          container_wrapper:
+            bootstrap_styles:
+              background:
+                background_type: null
+              background_color:
+                class: null
+              background_media:
+                image:
+                  media_id: null
+                video:
+                  media_id: null
+                background_options:
+                  background_position: center
+                  background_repeat: no-repeat
+                  background_attachment: not_fixed
+                  background_size: cover
+              padding:
+                class: _none
+              padding_left:
+                class: _none
+              padding_top:
+                class: _none
+              padding_right:
+                class: _none
+              padding_bottom:
+                class: _none
+              margin:
+                class: _none
+              margin_left:
+                class: _none
+              margin_top:
+                class: _none
+              margin_right:
+                class: _none
+              margin_bottom:
+                class: _none
+          container_wrapper_bg_color_class: ''
+          container_wrapper_bg_media: null
+          container: container
+          section_classes: ''
+          section_attributes: null
+          regions_classes:
+            blb_region_col_1: node-body
+            blb_region_col_2: node-sidebar
+          regions_attributes:
+            blb_region_col_1: null
+            blb_region_col_2: null
+          breakpoints:
+            desktop: blb_col_8_4
+            tablet: blb_col_8_4
+            mobile: blb_col_12
+          layout_regions_classes:
+            blb_region_col_1:
+              - col-lg-8
+              - col-md-8
+              - col-12
+            blb_region_col_2:
+              - col-lg-4
+              - col-md-4
+              - col-12
+          remove_gutters: '0'
+          context_mapping: {  }
+        components:
+          -
+            uuid: b777910b-9287-4926-bfba-67524cec9ff9
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:policies:body'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: text_default
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 4
+            additional: {  }
+          -
+            uuid: 45649cad-7589-4318-ba73-966532945a14
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:policies:body'
+              label: Body
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: text_summary_only
+                label: hidden
+                settings:
+                  trim_summary: 0
+                  trim_length: '600'
+                third_party_settings: {  }
+            weight: 2
+            additional: {  }
+          -
+            uuid: 5ee6b8ba-773d-4123-9e41-70e99122d2c1
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:policies:field_banner_image'
+              label: 'Banner image'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: media_thumbnail
+                label: hidden
+                settings:
+                  image_link: ''
+                  image_style: provus_large_banner
+                  image_loading:
+                    attribute: lazy
+                third_party_settings: {  }
+            weight: 1
+            additional: {  }
+          -
+            uuid: 482619e8-c5b8-45a2-9d54-1ff4125c3716
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:policies:title'
+              label: Title
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: string
+                label: hidden
+                settings:
+                  link_to_entity: false
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+          -
+            uuid: 2f321b49-7896-46cd-8236-800b15a667ae
+            region: blb_region_col_2
+            configuration:
+              id: 'field_block:node:policies:field_provus_media_files'
+              label: Files
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_entity_view
+                label: hidden
+                settings:
+                  view_mode: default
+                third_party_settings: {  }
+            weight: 8
+            additional: {  }
+          -
+            uuid: bf5478d0-8397-4ed0-ac95-02027c7aabe7
+            region: blb_region_col_2
+            configuration:
+              id: 'field_block:node:policies:field_approved_by'
+              label: 'Approved by'
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: text_default
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 6
+            additional: {  }
+          -
+            uuid: a5aeed12-e83a-412b-8f17-9ba92da924cf
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:policies:field_contact_description'
+              label: 'Contact description'
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: text_default
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 6
+            additional: {  }
+          -
+            uuid: 731f7dec-cd54-482a-9cfa-a1e1a7c89744
+            region: blb_region_col_2
+            configuration:
+              id: 'field_block:node:policies:field_date_issues'
+              label: 'Date issued'
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: datetime_default
+                label: hidden
+                settings:
+                  timezone_override: ''
+                  format_type: medium
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+          -
+            uuid: 9ebb8903-c79a-49d0-be33-0817b9ee3c35
+            region: blb_region_col_2
+            configuration:
+              id: 'field_block:node:policies:field_last_updated'
+              label: 'Last updated'
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: datetime_default
+                label: hidden
+                settings:
+                  timezone_override: ''
+                  format_type: medium
+                third_party_settings: {  }
+            weight: 2
+            additional: {  }
+          -
+            uuid: 934ed060-a8ca-494b-aa7e-ea78a833e13a
+            region: blb_region_col_2
+            configuration:
+              id: 'field_block:node:policies:field_audience'
+              label: Audience
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_label
+                label: hidden
+                settings:
+                  link: false
+                third_party_settings: {  }
+            weight: 4
+            additional: {  }
+          -
+            uuid: 296f6710-f79b-4c09-9255-454da1733f3b
+            region: blb_region_col_2
+            configuration:
+              id: 'inline_block:provus_divider_line'
+              label: '%AutoEntityLabel%'
+              label_display: ''
+              provider: layout_builder
+              view_mode: full
+              context_mapping: {  }
+              block_revision_id: 129
+              block_serialized: null
+              type: provus_divider_line
+              uuid: 9258cfd1-e6a3-42d7-bcac-c3428f91028f
+            weight: 1
+            additional: {  }
+          -
+            uuid: b321189f-ef26-4990-aa7a-e2f420ba7be5
+            region: blb_region_col_2
+            configuration:
+              id: 'inline_block:provus_divider_line'
+              label: '%AutoEntityLabel%'
+              label_display: ''
+              provider: layout_builder
+              view_mode: full
+              context_mapping: {  }
+              block_revision_id: 130
+              block_serialized: null
+              type: provus_divider_line
+              uuid: 84b88602-f578-4ef7-9bb6-882b5167605c
+            weight: 5
+            additional: {  }
+          -
+            uuid: 1eff3c32-3ba0-4e15-9c3c-3561d610f82b
+            region: blb_region_col_2
+            configuration:
+              id: 'inline_block:provus_divider_line'
+              label: '%AutoEntityLabel%'
+              label_display: ''
+              provider: layout_builder
+              view_mode: full
+              context_mapping: {  }
+              block_revision_id: 131
+              block_serialized: null
+              type: provus_divider_line
+              uuid: 39c9e3b8-a357-4b38-91b3-30cf7f691bc4
+            weight: 7
+            additional: {  }
+          -
+            uuid: f935e85f-15bb-4cab-8be3-672050bde252
+            region: blb_region_col_2
+            configuration:
+              id: 'inline_block:provus_divider_line'
+              label: '%AutoEntityLabel%'
+              label_display: ''
+              provider: layout_builder
+              view_mode: full
+              context_mapping: {  }
+              block_revision_id: 132
+              block_serialized: null
+              type: provus_divider_line
+              uuid: 6e397259-27d6-479c-ae7f-e5486b131c9d
+            weight: 3
+            additional: {  }
+          -
+            uuid: 7d1743f6-09db-4a64-89fe-36f89f438845
+            region: blb_region_col_1
+            configuration:
+              id: 'inline_block:provus_divider_line'
+              label: '%AutoEntityLabel%'
+              label_display: ''
+              provider: layout_builder
+              view_mode: full
+              context_mapping: {  }
+              block_revision_id: 134
+              block_serialized: null
+              type: provus_divider_line
+              uuid: 61399ea2-e5fc-4fab-a415-c08fb8dff05e
+            weight: 5
+            additional: {  }
+          -
+            uuid: 53c2adbd-a237-496f-a5dc-a744da976c60
+            region: blb_region_col_1
+            configuration:
+              id: 'inline_block:provus_divider_line'
+              label: '%AutoEntityLabel%'
+              label_display: ''
+              provider: layout_builder
+              view_mode: full
+              context_mapping: {  }
+              block_revision_id: 133
+              block_serialized: null
+              type: provus_divider_line
+              uuid: a48949ea-de0b-4128-a23b-c499cd2f4728
+            weight: 3
+            additional: {  }
+        third_party_settings: {  }
+  layout_builder_restrictions:
+    allowed_block_categories: {  }
+    entity_view_mode_restriction:
+      allowed_layouts:
+        - 'bootstrap_layout_builder:blb_col_1'
+        - 'bootstrap_layout_builder:blb_col_2'
+        - 'bootstrap_layout_builder:blb_col_3'
+        - 'bootstrap_layout_builder:blb_col_4'
+      denylisted_blocks: {  }
+      allowlisted_blocks: {  }
+      restricted_categories: {  }
+id: node.policies.full
+targetEntityType: node
+bundle: policies
+mode: full
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_approved_by:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_audience:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 106
+    region: content
+  field_banner_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_contact_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 109
+    region: content
+  field_date_issues:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_departments:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 111
+    region: content
+  field_last_updated:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 108
+    region: content
+  field_provus_media_files:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  addtoany: true
+  layout_builder__layout: true
+  search_api_excerpt: true

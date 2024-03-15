@@ -27,5 +27,6 @@ visibility:
     context_mapping:
       node: '@node.node_route_context:node'
     bundles:
+      policies: policies
       provus_page: provus_page
       provus_person: provus_person

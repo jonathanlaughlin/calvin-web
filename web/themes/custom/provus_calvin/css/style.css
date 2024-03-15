@@ -15599,6 +15599,9 @@ a.list-group-item {
   a.list-group-item:hover, a.list-group-item:focus {
     color: #8C2131; }
 
+.file {
+  padding-left: 0; }
+
 .list-wrapper .list-style.icon-left .list {
   -webkit-box-align: center;
   -webkit-align-items: center;
@@ -18563,7 +18566,8 @@ footer.site-footer {
       footer.site-footer .block-provus-button .field--name-field-provus-links a:hover {
         color: #8C2131; }
 
-body.node--type-provus-page footer {
+body.node--type-provus-page footer,
+body.node--type-policies footer {
   margin-top: 6.25rem; }
 
 body[class*="layout"] .navbar-brand img {
@@ -19204,7 +19208,8 @@ body[class*="layout"] #navbar-main {
       background: rgba(0, 0, 0, 0.4);
       z-index: 102; }
 
-body.node--type-provus-page #navbar-main {
+body.node--type-provus-page #navbar-main,
+body.node--type-policies #navbar-main {
   position: relative;
   background: -webkit-gradient(linear, left bottom, left top, from(#892131), to(#28090e));
   background: -webkit-linear-gradient(bottom, #892131, #28090e);
