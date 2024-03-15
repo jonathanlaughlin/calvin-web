@@ -26,6 +26,7 @@ dependencies:
     - field.field.node.off_campus_programs.field_safety_and_security_concer
     - node.type.off_campus_programs
   module:
+    - datetime
     - link
     - options
     - text
@@ -43,11 +44,13 @@ content:
     weight: 101
     region: content
   field_application_deadline:
-    type: text_default
+    type: datetime_default
     label: above
-    settings: {  }
+    settings:
+      timezone_override: ''
+      format_type: medium
     third_party_settings: {  }
-    weight: 108
+    weight: 122
     region: content
   field_application_link:
     type: link

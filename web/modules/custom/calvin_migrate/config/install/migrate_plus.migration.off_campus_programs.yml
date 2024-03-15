@@ -136,7 +136,9 @@ process:
       source: class_level
   field_gpa: gpa
   field_application_link/uri: application_link
-  field_application_deadline: application_deadline
+  field_application_deadline:
+    plugin: calvin_date_formatter
+    source: application_deadline  
   field_cost: cost
   field_cost_estimate_or_exact:
     -
