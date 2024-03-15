@@ -9,7 +9,7 @@ _core:
 id: provus_calvin_local_actions
 theme: provus_calvin
 region: title
-weight: -9
+weight: -11
 provider: null
 plugin: local_actions_block
 settings:

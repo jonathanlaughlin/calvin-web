@@ -1,10 +1,17 @@
 .calvin-body-with-sidebar-menu {
+  position: relative;
+  width: 100vw;
+  left: calc(-1*(100vw - 100%) / 2);
   margin-top: rem-calc(40);
-  padding: 0 rem-calc(15);
+  padding: rem-calc(0 20 60 20);
+  border-bottom: rem-calc(1) solid $hr-color;
+  padding-bottom: rem-calc(60);
+  margin-bottom: rem-calc(60);
 
   @include media-breakpoint-up(lg) {
-    padding: 0;
+    padding: rem-calc(0 0 60 0);
   }
+
   .body {
     p.mt5 {
       color: $black;
