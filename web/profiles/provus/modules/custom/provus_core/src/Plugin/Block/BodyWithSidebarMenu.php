@@ -161,6 +161,7 @@ class BodyWithSidebarMenu extends BlockBase implements ContainerFactoryPluginInt
     }
 
     return [
+      '#cache' => ['max-age' => 0],
       'body' => $build_body,
       'sidebar_label' => $sidebar_label,
       'sidebar_menu' => $sidebar_menu,
