@@ -27,6 +27,7 @@ dependencies:
     - node.type.off_campus_programs
   module:
     - content_moderation
+    - datetime
     - field_group
     - link
     - media_library
@@ -48,7 +49,7 @@ third_party_settings:
       label: Profile
       region: content
       parent_name: ''
-      weight: 22
+      weight: 21
       format_type: details
       format_settings:
         classes: ''
@@ -80,16 +81,14 @@ content:
     settings: {  }
     third_party_settings: {  }
   field_application_deadline:
-    type: text_textarea
-    weight: 18
+    type: datetime_default
+    weight: 17
     region: content
-    settings:
-      rows: 5
-      placeholder: ''
+    settings: {  }
     third_party_settings: {  }
   field_application_link:
     type: link_default
-    weight: 17
+    weight: 16
     region: content
     settings:
       placeholder_url: ''
@@ -104,13 +103,13 @@ content:
     third_party_settings: {  }
   field_class_level:
     type: options_select
-    weight: 15
+    weight: 14
     region: content
     settings: {  }
     third_party_settings: {  }
   field_cost:
     type: string_textfield
-    weight: 19
+    weight: 18
     region: content
     settings:
       size: 60
@@ -118,7 +117,7 @@ content:
     third_party_settings: {  }
   field_cost_description:
     type: text_textarea
-    weight: 20
+    weight: 19
     region: content
     settings:
       rows: 5
@@ -126,7 +125,7 @@ content:
     third_party_settings: {  }
   field_cost_estimate_or_exact:
     type: boolean_checkbox
-    weight: 21
+    weight: 20
     region: content
     settings:
       display_label: true
@@ -145,7 +144,7 @@ content:
     third_party_settings: {  }
   field_gpa:
     type: string_textfield
-    weight: 16
+    weight: 15
     region: content
     settings:
       size: 60
@@ -177,7 +176,7 @@ content:
     third_party_settings: {  }
   field_off_campus_dates:
     type: string_textfield
-    weight: 14
+    weight: 13
     region: content
     settings:
       size: 60
@@ -204,14 +203,10 @@ content:
     settings: {  }
     third_party_settings: {  }
   field_program_type:
-    type: entity_reference_autocomplete
+    type: options_select
     weight: 11
     region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+    settings: {  }
     third_party_settings: {  }
   field_safety_and_security_concer:
     type: options_select
@@ -276,7 +271,7 @@ content:
       placeholder: ''
     third_party_settings: {  }
   url_redirects:
-    weight: 23
+    weight: 22
     region: content
     settings: {  }
     third_party_settings: {  }
