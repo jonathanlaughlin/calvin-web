@@ -72,13 +72,13 @@ mode: default
 content:
   created:
     type: datetime_timestamp
-    weight: 27
+    weight: 17
     region: content
     settings: {  }
     third_party_settings: {  }
   field_academic_interests:
     type: text_textarea
-    weight: 41
+    weight: 32
     region: content
     settings:
       rows: 5
@@ -86,7 +86,7 @@ content:
     third_party_settings: {  }
   field_academic_title:
     type: string_textfield
-    weight: 36
+    weight: 26
     region: content
     settings:
       size: 60
@@ -94,7 +94,7 @@ content:
     third_party_settings: {  }
   field_awards:
     type: text_textarea
-    weight: 47
+    weight: 37
     region: content
     settings:
       rows: 5
@@ -102,7 +102,7 @@ content:
     third_party_settings: {  }
   field_biography:
     type: text_textarea
-    weight: 40
+    weight: 31
     region: content
     settings:
       rows: 5
@@ -118,7 +118,7 @@ content:
     third_party_settings: {  }
   field_degrees:
     type: string_textarea
-    weight: 10
+    weight: 9
     region: content
     settings:
       rows: 5
@@ -126,7 +126,7 @@ content:
     third_party_settings: {  }
   field_departments:
     type: entity_reference_autocomplete
-    weight: 11
+    weight: 10
     region: content
     settings:
       match_operator: CONTAINS
@@ -136,7 +136,7 @@ content:
     third_party_settings: {  }
   field_education:
     type: text_textarea
-    weight: 38
+    weight: 29
     region: content
     settings:
       rows: 5
@@ -144,7 +144,7 @@ content:
     third_party_settings: {  }
   field_facebook_link:
     type: link_default
-    weight: 23
+    weight: 13
     region: content
     settings:
       placeholder_url: ''
@@ -160,7 +160,7 @@ content:
     third_party_settings: {  }
   field_instagram_link:
     type: link_default
-    weight: 25
+    weight: 15
     region: content
     settings:
       placeholder_url: ''
@@ -174,7 +174,7 @@ content:
     third_party_settings: {  }
   field_metatag:
     type: metatag_firehose
-    weight: 33
+    weight: 23
     region: content
     settings:
       sidebar: true
@@ -214,7 +214,7 @@ content:
     third_party_settings: {  }
   field_pedagogy:
     type: string_textarea
-    weight: 21
+    weight: 11
     region: content
     settings:
       rows: 5
@@ -222,7 +222,7 @@ content:
     third_party_settings: {  }
   field_performances_or_exhibition:
     type: text_textarea
-    weight: 44
+    weight: 34
     region: content
     settings:
       rows: 5
@@ -237,16 +237,18 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_person_publications:
-    type: text_textarea
-    weight: 43
+    type: entity_reference_autocomplete
+    weight: 27
     region: content
     settings:
-      rows: 5
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
       placeholder: ''
     third_party_settings: {  }
   field_personal_website:
     type: link_default
-    weight: 22
+    weight: 12
     region: content
     settings:
       placeholder_url: ''
@@ -254,7 +256,7 @@ content:
     third_party_settings: {  }
   field_professional_associations:
     type: text_textarea
-    weight: 46
+    weight: 36
     region: content
     settings:
       rows: 5
@@ -262,7 +264,7 @@ content:
     third_party_settings: {  }
   field_professional_experience:
     type: text_textarea
-    weight: 39
+    weight: 30
     region: content
     settings:
       rows: 5
@@ -270,7 +272,7 @@ content:
     third_party_settings: {  }
   field_professional_services:
     type: text_textarea
-    weight: 45
+    weight: 35
     region: content
     settings:
       rows: 5
@@ -293,7 +295,7 @@ content:
     third_party_settings: {  }
   field_research:
     type: text_textarea
-    weight: 42
+    weight: 33
     region: content
     settings:
       rows: 5
@@ -301,7 +303,7 @@ content:
     third_party_settings: {  }
   field_research_and_scholarship:
     type: entity_reference_autocomplete
-    weight: 37
+    weight: 28
     region: content
     settings:
       match_operator: CONTAINS
@@ -327,7 +329,7 @@ content:
     third_party_settings: {  }
   field_twitter_link:
     type: link_default
-    weight: 24
+    weight: 14
     region: content
     settings:
       placeholder_url: ''
@@ -341,38 +343,38 @@ content:
     third_party_settings: {  }
   moderation_state:
     type: moderation_state_default
-    weight: 34
+    weight: 24
     region: content
     settings: {  }
     third_party_settings: {  }
   path:
     type: path
-    weight: 31
+    weight: 21
     region: content
     settings: {  }
     third_party_settings: {  }
   promote:
     type: boolean_checkbox
-    weight: 29
+    weight: 19
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   simple_sitemap:
-    weight: 28
+    weight: 18
     region: content
     settings: {  }
     third_party_settings: {  }
   status:
     type: boolean_checkbox
-    weight: 32
+    weight: 22
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   sticky:
     type: boolean_checkbox
-    weight: 30
+    weight: 20
     region: content
     settings:
       display_label: true
@@ -387,7 +389,7 @@ content:
     third_party_settings: {  }
   uid:
     type: entity_reference_autocomplete
-    weight: 26
+    weight: 16
     region: content
     settings:
       match_operator: CONTAINS
@@ -396,7 +398,7 @@ content:
       placeholder: ''
     third_party_settings: {  }
   url_redirects:
-    weight: 35
+    weight: 25
     region: content
     settings: {  }
     third_party_settings: {  }
