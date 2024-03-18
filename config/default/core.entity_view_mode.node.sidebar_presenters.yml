@@ -1,0 +1,10 @@
+uuid: 60ffa4fe-f454-486a-b4de-71d0ca212f98
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.sidebar_presenters
+label: 'Sidebar Presenters'
+targetEntityType: node
+cache: true

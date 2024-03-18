@@ -76,6 +76,7 @@
         "drupal/bootstrap_layout_builder": "2.1.2",
         "drupal/bootstrap_sass": "5.0.6",
         "drupal/bootstrap_site_alert": "2.0.0-beta11",
+        "drupal/calendar_link": "^3.0",
         "drupal/ckeditor_pastefromword": "^2.0",
         "drupal/conditional_fields": "^4.0@alpha",
         "drupal/config_pages": "^2.15",

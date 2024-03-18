@@ -136,6 +136,28 @@ function provus_calvin_preprocess_block(&$variables) {
   }
 }
 
+
+/**
+ * Implements hook_preprocess_HOOK() for block templates.
+ */
+function provus_calvin_preprocess_breadcrumb(&$variables) {
+  if (($node = \Drupal::routeMatch()->getParameter('node')) && $variables['breadcrumb']) {
+    // Events
+    if ($node->bundle() == 'provus_event') {
+      $variables['breadcrumb'][] = [
+        'text' => 'Calendar',
+        'url' => '/events'
+      ];
+    }
+
+    // Attach current page.
+    $variables['breadcrumb'][] = [
+      'text' => $node->getTitle()
+    ];
+    $variables['#cache']['contexts'][] = 'url.path';
+  }
+}
+
 /**
  * Implements hook_preprocess_HOOK() for block templates.
  */
@@ -165,6 +187,7 @@ function provus_calvin_preprocess_block__page_title_block(&$variables) {
       $variables['content']['#title'] = $type_of_profile->getName();
     }
   }
+  $variables['type'] = !empty($node) ? $node->bundle() : '';
 }
 
 /**
@@ -216,7 +239,7 @@ function provus_calvin_preprocess_block__schedule_events(&$variables) {
     ->condition('field_provus_smartdate', $current_time, '>=')
     ->condition('field_provus_smartdate', $end_time, '<')
     ->accessCheck(TRUE);
-  
+
   $nids = $query->execute();
   if (!empty($nids)) {
     $nodes = \Drupal::entityTypeManager()
@@ -277,7 +300,7 @@ function provus_calvin_preprocess_node__provus_person(&$variables) {
 
   $person_id = $variables['node']->id();
 
-  
+
   if (!empty($term)) {
     $term = reset($term);
     // Query publications associated with the current user.
@@ -288,7 +311,7 @@ function provus_calvin_preprocess_node__provus_person(&$variables) {
       ->sort('field_provus_publish_date', 'DESC')
       ->range(0, 2)
       ->accessCheck(TRUE);
-    
+
     $nids = $query->execute();
     $variables['content']['publications'] = [];
     if (!empty($nids)) {
@@ -313,7 +336,7 @@ function provus_calvin_preprocess_node__provus_person(&$variables) {
     ->sort('field_provus_smartdate', 'DESC')
     ->range(0, 2)
     ->accessCheck(TRUE);
-  
+
   $nids = $query->execute();
   $variables['content']['events'] = [];
   if (!empty($nids)) {
@@ -361,6 +384,6 @@ function _provus_calvin_get_media_image_url(\Drupal\Core\Field\FieldItemListInte
       $image_url = $image_entity->createFileUrl();
     }
   }
-  
+
   return $image_url;
 }

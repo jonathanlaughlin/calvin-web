@@ -12023,7 +12023,7 @@ a > .layout-builder__link-wrapped {
   position: initial !important; }
 
 .view {
-  padding: 0 1.875rem; }
+  padding: 0 0.9375rem; }
   @media (min-width: 87.5rem) {
     .view {
       padding: 0; } }
@@ -13848,20 +13848,24 @@ body.js-off-canvas-dialog-open::after {
 .breadcrumb {
   margin: 0 !important;
   padding: 0 !important;
-  margin-top: 0.625rem !important;
-  padding: 0 0.9375rem !important; }
+  margin: 1.25rem 0 2.8125rem 0 !important;
+  padding: 0 0.9375rem !important;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+      -ms-flex-align: center;
+          align-items: center; }
   @media (min-width: 62rem) {
     .breadcrumb {
       padding: 0 0.3125rem !important; } }
-  .breadcrumb .breadcrumb-item:not(:last-child)::after {
-    content: "/";
-    color: #C9C9C9;
-    margin-left: 0.25rem;
-    position: relative;
-    bottom: -0.1875rem; }
-  .breadcrumb .breadcrumb-item a {
+  .breadcrumb .breadcrumb-item {
     font-size: 0.6875rem;
     line-height: 0.8125rem; }
+    .breadcrumb .breadcrumb-item:not(:last-child)::after {
+      content: "/";
+      color: #C9C9C9;
+      margin-left: 0.25rem;
+      position: relative;
+      bottom: 0; }
 
 .call-out {
   position: relative;
@@ -14726,6 +14730,76 @@ body.js-off-canvas-dialog-open::after {
       height: 0.9375rem;
       background: #A1A1A1;
       position: absolute; }
+
+.sidebar-presenters .card {
+  -webkit-box-shadow: none;
+          box-shadow: none; }
+  .sidebar-presenters .card a:hover * {
+    color: #8C2131;
+    text-decoration: underline; }
+  .sidebar-presenters .card-img-top {
+    margin-bottom: 0.9375rem; }
+    .sidebar-presenters .card-img-top img {
+      width: 4.875rem;
+      aspect-ratio: 1/1; }
+  .sidebar-presenters .card-title {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.75rem;
+    text-decoration: underline; }
+  .sidebar-presenters .card-body {
+    padding: 0; }
+  .sidebar-presenters .card-subheader {
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.875rem;
+    font-style: italic;
+    font-weight: 500;
+    line-height: 1.5rem;
+    margin-bottom: 0.9375rem; }
+  .sidebar-presenters .card-contact {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -webkit-flex-direction: column;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-pack: justify;
+    -webkit-justify-content: space-between;
+        -ms-flex-pack: justify;
+            justify-content: space-between; }
+    .sidebar-presenters .card-contact > * {
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -ms-flexbox;
+      display: flex;
+      -webkit-box-align: start;
+      -webkit-align-items: flex-start;
+          -ms-flex-align: start;
+              align-items: flex-start;
+      font-size: 0.875rem;
+      line-height: 1.75rem;
+      font-weight: 400;
+      font-family: "Montserrat", sans-serif;
+      word-break: break-all;
+      color: #8C2131;
+      text-decoration: underline; }
+      .sidebar-presenters .card-contact > * svg {
+        margin: 0.5rem 0.3125rem 0 0;
+        height: 0.8125rem;
+        color: #000000; }
+    .sidebar-presenters .card-contact__email {
+      margin-top: 0.8125rem; }
+
+.sidebar-presenters__heading {
+  font-family: "Fjalla One", sans-serif;
+  font-size: 1.125rem;
+  font-weight: 400;
+  line-height: 1.9375rem;
+  margin: 0 0 0.9375rem; }
 
 /* Carousel 3 Items */
 .carousel-3-items-wrapper .carousel-3-items {
@@ -16342,7 +16416,7 @@ a.list-group-item {
   .page-title-block > .container {
     margin: 0 auto;
     z-index: 3;
-    padding: 0 1.875rem; }
+    padding: 0 0.9375rem; }
     @media (min-width: 87.5rem) {
       .page-title-block > .container {
         padding: 0; } }
@@ -16371,6 +16445,11 @@ a.list-group-item {
 .page-view-provus-news .page-title-block,
 .path-news-hub .page-title-block {
   margin-bottom: 0; }
+
+.node--type-provus-event .page-title-block {
+  margin-bottom: 0; }
+  .node--type-provus-event .page-title-block .title {
+    display: none; }
 
 .page-link {
   border: none;
@@ -19434,6 +19513,204 @@ body.node--type-provus-page #navbar-main {
 
 .sidebar .block {
   border: none; }
+
+.node--type-provus-event .layout--twocol-section {
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: reverse;
+  -webkit-flex-direction: column-reverse;
+      -ms-flex-direction: column-reverse;
+          flex-direction: column-reverse; }
+  @media (min-width: 48rem) {
+    .node--type-provus-event .layout--twocol-section {
+      -webkit-box-orient: horizontal;
+      -webkit-box-direction: normal;
+      -webkit-flex-direction: row;
+          -ms-flex-direction: row;
+              flex-direction: row; } }
+
+.node--type-provus-event .layout__region--first {
+  padding: 0 0.9375rem; }
+  @media (min-width: 48rem) {
+    .node--type-provus-event .layout__region--first {
+      max-width: 22.1875rem; } }
+  @media (min-width: 75rem) {
+    .node--type-provus-event .layout__region--first {
+      padding: 0 1.875rem 0 0; } }
+
+.node--type-provus-event .layout__region--second {
+  margin-bottom: 3.75rem; }
+  @media (min-width: 48rem) {
+    .node--type-provus-event .layout__region--second {
+      max-width: 50rem;
+      margin-bottom: 0; } }
+
+.node--type-provus-event .layout .block-views {
+  margin: 0; }
+
+.view-provus-events.view-display-id-event_presenters {
+  padding: 0 0 1.25rem;
+  border-bottom: 0.0625rem solid #DCDCDC;
+  margin: 0 0 2.5rem; }
+
+.view-provus-events.view-display-id-event_content {
+  margin-bottom: 0 0 1.875rem; }
+  .view-provus-events.view-display-id-event_content h2, .view-provus-events.view-display-id-event_content .h2 {
+    margin: 0 0 0.9375rem; }
+  .view-provus-events.view-display-id-event_content .event__date-time {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    margin: 0 0 0.9375rem; }
+    .view-provus-events.view-display-id-event_content .event__date-time__item {
+      font-family: "Montserrat", sans-serif;
+      font-weight: 400;
+      font-size: 1rem;
+      line-height: 1.5rem;
+      padding: 0.9375rem 1.25rem;
+      border-left: 0.0625rem solid #DCDCDC;
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -ms-flexbox;
+      display: flex;
+      -webkit-box-align: center;
+      -webkit-align-items: center;
+          -ms-flex-align: center;
+              align-items: center; }
+      .view-provus-events.view-display-id-event_content .event__date-time__item svg {
+        margin-right: 0.625rem; }
+        .view-provus-events.view-display-id-event_content .event__date-time__item svg:not(.fa-clock) {
+          color: #8C2131; }
+        .view-provus-events.view-display-id-event_content .event__date-time__item svg.fa-clock {
+          color: #000000; }
+      .view-provus-events.view-display-id-event_content .event__date-time__item:first-child {
+        padding-left: 0;
+        border: none; }
+  .view-provus-events.view-display-id-event_content .event__off-campus {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin: 0 0 1.875rem;
+    padding: 0 0 1.875rem;
+    border-bottom: 0.0625rem solid #DCDCDC;
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -webkit-align-items: center;
+        -ms-flex-align: center;
+            align-items: center; }
+    .view-provus-events.view-display-id-event_content .event__off-campus svg {
+      margin-right: 0.625rem;
+      color: #000000; }
+    .view-provus-events.view-display-id-event_content .event__off-campus p {
+      margin: 0;
+      text-decoration: underline;
+      color: #8C2131; }
+  .view-provus-events.view-display-id-event_content .event__deadline {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -webkit-align-items: center;
+        -ms-flex-align: center;
+            align-items: center;
+    margin: 0 0 1.875rem; }
+    .view-provus-events.view-display-id-event_content .event__deadline svg {
+      margin-right: 0.625rem;
+      color: #A2D683; }
+    .view-provus-events.view-display-id-event_content .event__deadline p {
+      margin: 0;
+      color: #000000;
+      text-decoration: underline; }
+    .view-provus-events.view-display-id-event_content .event__deadline span {
+      color: #616161; }
+  .view-provus-events.view-display-id-event_content .event__image {
+    margin-bottom: 1.875rem; }
+    .view-provus-events.view-display-id-event_content .event__image img {
+      height: 28.125rem;
+      margin: 0; }
+  .view-provus-events.view-display-id-event_content .event__body {
+    margin: 0 0 1.875rem; }
+    .view-provus-events.view-display-id-event_content .event__body * {
+      font-family: "Montserrat", sans-serif;
+      font-weight: 400;
+      font-size: 1rem;
+      line-height: 1.5rem;
+      color: #616161; }
+  .view-provus-events.view-display-id-event_content .event__location {
+    margin: 2.5rem 0 0;
+    padding: 2.5rem 0 0;
+    border-top: 0.0625rem solid #DCDCDC; }
+    .view-provus-events.view-display-id-event_content .event__location__address {
+      font-family: "Montserrat", sans-serif;
+      font-weight: 400;
+      font-size: 1rem;
+      line-height: 1.5rem; }
+      .view-provus-events.view-display-id-event_content .event__location__address * {
+        color: #616161; }
+      .view-provus-events.view-display-id-event_content .event__location__address h4, .view-provus-events.view-display-id-event_content .event__location__address .h4 {
+        color: #000000;
+        margin: 0 0 1.875rem; }
+  .view-provus-events.view-display-id-event_content .btn, .view-provus-events.view-display-id-event_content .layout-builder-active .button--primary, .layout-builder-active .view-provus-events.view-display-id-event_content .button--primary, .view-provus-events.view-display-id-event_content .layout-builder-active #edit-discard-changes, .layout-builder-active .view-provus-events.view-display-id-event_content #edit-discard-changes, .view-provus-events.view-display-id-event_content .layout-builder-active #edit-revert, .layout-builder-active .view-provus-events.view-display-id-event_content #edit-revert {
+    font-family: "Fjalla One", sans-serif;
+    font-size: 1rem;
+    padding: 1.03125rem 1.875rem; }
+
+.view-provus-events.view-display-id-event_share .event__share {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 0 0 2.5rem;
+  margin: 0 0 2.5rem;
+  border-bottom: 0.0625rem solid #DCDCDC; }
+  .view-provus-events.view-display-id-event_share .event__share h4, .view-provus-events.view-display-id-event_share .event__share .h4 {
+    margin: 0; }
+  .view-provus-events.view-display-id-event_share .event__share a {
+    margin: 0 0 0 1.25rem;
+    color: #000000; }
+    .view-provus-events.view-display-id-event_share .event__share a:hover {
+      color: #8C2131; }
+
+.calendar-links {
+  margin-bottom: 2.5rem; }
+  .calendar-links .event__add-calendar h4, .calendar-links .event__add-calendar .h4 {
+    margin: 0 0 1.875rem; }
+  .calendar-links .event__add-calendar__links {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-justify-content: space-around;
+        -ms-flex-pack: distribute;
+            justify-content: space-around; }
+    .calendar-links .event__add-calendar__links a {
+      text-transform: uppercase;
+      font-family: "Fjalla One", sans-serif;
+      font-size: 0.875rem;
+      font-weight: 400;
+      line-height: 0.875rem;
+      text-decoration: none;
+      color: #000000; }
+      .calendar-links .event__add-calendar__links a:hover {
+        color: #8C2131;
+        text-decoration: underline; }
 
 .node--type-provus-person #block-provus-calvin-page-title {
   margin-bottom: 0; }

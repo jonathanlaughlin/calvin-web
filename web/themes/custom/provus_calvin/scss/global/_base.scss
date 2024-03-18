@@ -76,7 +76,7 @@ a > .layout-builder__link-wrapped {
 }
 
 .view {
-  padding: 0 rem-calc(30);
+  padding: 0 rem-calc(15);
 
   @include media-breakpoint-up(xxl) {
     padding: 0;

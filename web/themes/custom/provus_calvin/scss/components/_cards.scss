@@ -879,3 +879,84 @@
     }
   }
 }
+
+// Presenters
+.sidebar-presenters {
+  .card {
+    box-shadow: none;
+
+    a {
+      &:hover {
+        * {
+          color: $primary;
+          text-decoration: underline;
+        }
+      }
+    }
+
+    &-img-top {
+      margin-bottom: rem-calc(15);
+      img {
+        width: rem-calc(78);
+        aspect-ratio: 1/1;
+      }
+    }
+
+    &-title {
+      font-family: $font-body-secondary;
+      font-size: rem-calc(16);
+      font-weight: 600;
+      line-height: rem-calc(28);
+      text-decoration: underline;
+    }
+
+    &-body {
+      padding: 0;
+    }
+
+    &-subheader {
+      font-family: $font-body-secondary;
+      font-size: rem-calc(14);
+      font-style: italic;
+      font-weight: 500;
+      line-height: rem-calc(24);
+      margin-bottom: rem-calc(15);
+    }
+
+    &-contact {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+
+      > * {
+        display: flex;
+        align-items: flex-start;
+        font-size: rem-calc(14);
+        line-height: rem-calc(28);
+        font-weight: 400;
+        font-family: $font-body-secondary;
+        word-break: break-all;
+        color: $primary;
+        text-decoration: underline;
+
+        svg {
+          margin: rem-calc(8) rem-calc(5) 0 0;
+          height: rem-calc(13);
+          color: $black;
+        }
+      }
+
+      &__email {
+        margin-top: rem-calc(13);
+      }
+    }
+  }
+
+  &__heading {
+    font-family: $font-heading;
+    font-size: rem-calc(18);
+    font-weight: 400;
+    line-height: rem-calc(31);
+    margin: 0 0 rem-calc(15);
+  }
+}
