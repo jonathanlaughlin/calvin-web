@@ -15388,14 +15388,15 @@ body.js-off-canvas-dialog-open::after {
             min-width: 10rem;
             display: inline-block;
             text-align: center;
-            color: #000000;
+            color: white;
             text-decoration: none;
             text-transform: uppercase;
             position: relative; }
-            .views-exposed-form .d-flex.flex-wrap .bef-links ul li a.bef-link--selected {
+            .views-exposed-form .d-flex.flex-wrap .bef-links ul li a.bef-link--selected, .views-exposed-form .d-flex.flex-wrap .bef-links ul li a:hover, .views-exposed-form .d-flex.flex-wrap .bef-links ul li a:focus {
               background-color: #F3CD01;
-              border-color: #8C2131; }
-              .views-exposed-form .d-flex.flex-wrap .bef-links ul li a.bef-link--selected::after {
+              border-color: #8C2131;
+              color: #000000; }
+              .views-exposed-form .d-flex.flex-wrap .bef-links ul li a.bef-link--selected::after, .views-exposed-form .d-flex.flex-wrap .bef-links ul li a:hover::after, .views-exposed-form .d-flex.flex-wrap .bef-links ul li a:focus::after {
                 content: "\f00c";
                 font-family: "Font Awesome 5 Free";
                 font-weight: 900;
