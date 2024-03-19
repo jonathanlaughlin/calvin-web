@@ -15812,6 +15812,9 @@ a.list-group-item {
     line-height: 2rem;
     letter-spacing: 0.0625rem; }
 
+.file {
+  padding-left: 0; }
+
 .majors-programs {
   display: table;
   width: 100%;
@@ -17710,6 +17713,12 @@ blockquote,
     font-weight: 400;
     line-height: 2.1875rem; }
 
+.node-sidebar .field--label-above {
+  margin-bottom: 0.9375rem; }
+  .node-sidebar .field--label-above .field__label,
+  .node-sidebar .field--label-above > div:first-child {
+    font-weight: bold; }
+
 .this-or-that {
   display: -webkit-box;
   display: -webkit-flex;
@@ -18830,7 +18839,9 @@ footer.site-footer {
       footer.site-footer .block-provus-button .field--name-field-provus-links a:hover {
         color: #8C2131; }
 
-body.node--type-provus-page footer {
+body.node--type-provus-page footer,
+body.node--type-policies footer,
+body.node--type-research-scholarship footer {
   margin-top: 6.25rem; }
 
 body[class*="layout"] .navbar-brand img {
@@ -19395,7 +19406,7 @@ body[class*="layout"] .navbar-form {
         body[class*="layout"] .navbar-form #search-bar-toggle > *:not(.fa-magnifying-glass) {
           display: block; } }
     body[class*="layout"] .navbar-form #search-bar-toggle .fa-magnifying-glass {
-      color: #8C2131; }
+      color: white; }
     body[class*="layout"] .navbar-form #search-bar-toggle span {
       font-size: 0.875rem;
       line-height: 1.0625rem;
@@ -19471,7 +19482,9 @@ body[class*="layout"] #navbar-main {
       background: rgba(0, 0, 0, 0.4);
       z-index: 102; }
 
-body.node--type-provus-page #navbar-main {
+body.node--type-provus-page #navbar-main,
+body.node--type-policies #navbar-main,
+body.node--type-research-scholarship #navbar-main {
   position: relative;
   background: -webkit-gradient(linear, left bottom, left top, from(#892131), to(#28090e));
   background: -webkit-linear-gradient(bottom, #892131, #28090e);

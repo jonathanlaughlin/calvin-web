@@ -1,0 +1,21 @@
+uuid: 7978e9d1-b137-447d-bcb1-96da3dbe546e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.layout_builder__layout
+    - node.type.policies
+  module:
+    - layout_builder
+id: node.policies.layout_builder__layout
+field_name: layout_builder__layout
+entity_type: node
+bundle: policies
+label: Layout
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: layout_section

@@ -150,3 +150,13 @@ blockquote,
     line-height: rem-calc(35);
   }
 }
+
+.node-sidebar {
+  .field--label-above {
+    margin-bottom: rem-calc(15);
+    .field__label,
+    & > div:first-child() {
+      font-weight: bold;
+    }
+  }
+}
