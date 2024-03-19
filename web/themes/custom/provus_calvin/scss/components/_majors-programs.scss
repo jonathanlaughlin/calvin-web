@@ -1,0 +1,378 @@
+.majors-programs {
+  display: table;
+  width: 100%;
+  border-bottom: rem-calc(1) solid $hr-color;
+  padding-bottom: rem-calc(30);
+  margin-bottom: rem-calc(30);
+
+  > * {
+    display: table-cell;
+    vertical-align: middle;
+  }
+
+  &__title {
+    padding-right: rem-calc(15);
+
+    a {
+      font-family: $font-heading-secondary;
+      font-size: rem-calc(19);
+      font-weight: 600;
+      color: $black;
+
+      &:hover {
+        color: $primary;
+      }
+    }
+  }
+
+  &__delivery {
+    width: 20%;
+    padding-right: rem-calc(15);
+    font-family: $font-body-secondary;
+    font-size: rem-calc(12);
+    font-weight: 400;
+    line-height: rem-calc(15);
+    color: $gray;
+
+    .field__items {
+      display: flex;
+    }
+
+    .field__item {
+      position: relative;
+      padding-left: rem-calc(15);
+      margin-right: rem-calc(15);
+
+      &::before {
+        content: '';
+        position: absolute;
+        width: rem-calc(8);
+        height: rem-calc(8);
+        border-radius: rem-calc(10);
+        left: 0;
+        top: 50%;
+        transform: translateY(-50%);
+      }
+      &.on-campus {
+        &::before {
+          background: $primary;
+        }
+      }
+      &.online {
+        &::before {
+          background: $blue;
+        }
+      }
+    }
+  }
+
+  &__degree {
+    width: 18%;
+    font-family: $font-body-secondary;
+    font-size: rem-calc(12);
+    font-weight: 400;
+    line-height: rem-calc(15);
+    color: $gray;
+  }
+
+  &__search {
+    width: 100vw;
+    left: 50%;
+    transform: translateX(-50%);
+    position: absolute;
+    bottom: 0;
+    background-color: $background-grey-v2;
+  }
+
+  &__header {
+    display: flex;
+    align-items: center;
+
+    &__item {
+      margin-right: rem-calc(15);
+
+      &:first-child {
+        padding-right: rem-calc(15);
+        border-right: rem-calc(1) solid $hr-color;
+      }
+
+      a,
+      svg {
+        color: $primary;
+        font-family: $font-body-secondary;
+        font-size: rem-calc(16);
+        font-weight: 500;
+        line-height: rem-calc(42);
+      }
+    }
+  }
+}
+
+.view-display-id-majors_and_programs {
+  .view-filters {
+    .views-exposed-form {
+      padding-bottom: rem-calc(150);
+      @include media-breakpoint-up(md) {
+        padding-bottom: rem-calc(120);
+      }
+      background-color: $primary;
+
+      .d-flex.flex-wrap {
+        > .js-form-item {
+          flex: 50%;
+          @include media-breakpoint-up(xl) {
+            flex: 1;
+          }
+        }
+        .js-form-item-title {
+          margin: auto !important;
+          width: 100%;
+          max-width: rem-calc(1220);
+          padding: rem-calc(40) rem-calc(30);
+
+          @include media-breakpoint-up(xl) {
+            padding: rem-calc(40) 0;
+          }
+
+          &::before {
+            right: rem-calc(45);
+            top: rem-calc(46);
+            @include media-breakpoint-up(xl) {
+              right: rem-calc(20)
+            }
+          }
+        }
+        .js-form-item-program-type {
+          padding: rem-calc(15) 0;
+          flex: 100%;
+          @include media-breakpoint-up(md) {
+            border-top: rem-calc(1) solid $white;
+            padding: rem-calc(40) rem-calc(40) rem-calc(40) 0;
+            flex: 50%;
+          }
+          @include media-breakpoint-up(xl) {
+            flex: 1;
+            border: none;
+            padding: rem-calc(40) rem-calc(15) rem-calc(40) 0;
+          }
+        }
+        .js-form-item-area-of-study {
+          padding: rem-calc(15) 0;
+          flex: 100%;
+          @include media-breakpoint-up(md) {
+            border-top: rem-calc(1) solid $white;
+            padding: rem-calc(40) 0 rem-calc(40) rem-calc(40);
+            flex: 50%;
+          }
+          @include media-breakpoint-up(xl) {
+            flex: 1;
+            border: none;
+            padding: rem-calc(40) 0;
+          }
+        }
+        .bef-links {
+          padding: rem-calc(40) 0 rem-calc(15) 0;
+          @include media-breakpoint-up(md) {
+            padding: rem-calc(40) rem-calc(40) rem-calc(40) 0;
+          }
+          @include media-breakpoint-up(xl) {
+            border-right: rem-calc(1) solid $white;
+          }
+          ul {
+            justify-content: center;
+            @include media-breakpoint-up(md) {
+              justify-content: flex-start;
+            }
+            li {
+              &:first-child {
+                display: none;
+              }
+              &:last-child {
+                padding: 0;
+              }
+            }
+          }
+        }
+        .js-form-type-radio {
+          label {
+            color: $white;
+          }
+        }
+        .form-composite {
+          min-width: rem-calc(400);
+          padding: rem-calc(15) 0;
+          justify-content: center;
+          @include media-breakpoint-up(md) {
+            justify-content: flex-start;
+            padding: rem-calc(40);
+          }
+          legend {
+            width: auto;
+            min-width: rem-calc(75);
+            margin: 0 rem-calc(10) 0 0;
+            * {
+              color: $white;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .view-content {
+    padding-top: rem-calc(30);
+    border-top: rem-calc(1) solid $hr-color;
+  }
+
+  .field--type-entity-reference {
+    margin: 0;
+  }
+}
+
+.view-id-programs.view-display-id-related_programs {
+  padding: 0;
+  .views-row {
+    margin-bottom: rem-calc(10);
+    a {
+      font-family: $font-body-secondary;
+      font-size: rem-calc(14);
+      font-weight: 400;
+      line-height: rem-calc(32);
+    }
+  }
+
+  .view-footer {
+    margin: rem-calc(30) 0;
+  }
+}
+
+.view-id-majors_and_programs.view-display-id-majors_and_programs_header {
+  padding: 0;
+}
+
+.view-id-programs.view-display-id-related_interests {
+  padding: 0 rem-calc(15);
+  margin-bottom: rem-calc(30);
+
+  @include media-breakpoint-up(lg) {
+    padding: 0;
+  }
+
+  .views-row {
+    &:first-child {
+      .majors-programs {
+        border-top: rem-calc(1) solid $gray-lightest2;
+        padding-top: rem-calc(30);
+      }
+    }
+  }
+}
+
+.node--type-majors-and-programs {
+  article {
+    &.node--view-mode-full {
+      > header {
+        display: none;
+      }
+    }
+  }
+
+  .layout {
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    margin: rem-calc(30) 0;
+
+    .layout__region {
+      &--first {
+        padding: 0 rem-calc(15);
+        @include media-breakpoint-up(lg) {
+          border-left: rem-calc(1) solid $gray-lightest2;
+          padding: 0 0 0 rem-calc(30);
+          max-width: rem-calc(350);
+        }
+      }
+
+      &--second {
+        padding: 0 rem-calc(15);
+        @include media-breakpoint-up(lg) {
+          padding: 0;
+          max-width: rem-calc(800);
+        }
+      }
+
+      .block-layout-builder {
+        margin-bottom: rem-calc(45);
+      }
+
+      .block-views-blockmajors-and-programs-majors-and-programs-header {
+        margin-bottom: rem-calc(45);
+      }
+
+      .block-field-blocknodemajors-and-programsfield-distinctives {
+        ul {
+          li {
+            list-style: none;
+            padding-left: 0;
+            display: flex;
+            &::before {
+              font-family: "Font Awesome 5 Free";
+              content: '\f00c' !important;
+              color: $button-primary;
+              position: initial !important;
+              background: none;
+              font-weight: 900;
+              -webkit-text-stroke: rem-calc(0.9) $white;
+              margin-right: rem-calc(20);
+              background: none !important;
+              width: initial !important;
+            }
+          }
+          .ck-list-bogus-paragraph {
+            display: inline;
+          }
+        }
+      }
+
+      .block-views-blockprovus-news-news-slider {
+        overflow: hidden;
+        padding-bottom: rem-calc(30);
+
+        > h2 {
+            margin: 0 auto rem-calc(45) auto;
+            text-align: center;
+            max-width: rem-calc(547);
+        }
+
+        .more-link {
+          display: none;
+        }
+      }
+
+      .block-views-blockprovus-people-faculty-majors-programs {
+        > h2 {
+          margin: 0 auto rem-calc(45) auto;
+          text-align: center;
+          max-width: rem-calc(547);
+        }
+      }
+
+      .views-blockprograms-related-programs {
+        h2 {
+          font-family: $font-heading;
+          font-size: rem-calc(18);
+          font-weight: 400;
+          line-height: rem-calc(31);
+          margin-top: 0;
+        }
+      }
+
+      .views-blockprograms-related-interests {
+        h2 {
+          margin: 0 auto rem-calc(45) auto;
+          text-align: center;
+          max-width: rem-calc(547);
+        }
+      }
+    }
+  }
+}

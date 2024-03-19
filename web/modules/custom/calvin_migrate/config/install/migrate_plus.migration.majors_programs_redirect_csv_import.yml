@@ -1,0 +1,87 @@
+langcode: en
+status: true
+dependencies: {  }
+id: majors_programs_redirect_csv_import
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: majors_programs
+label: 'Import Majors and Programs Redirect'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/majors_programs/majors_programs.csv
+  ids:
+    - id
+  fields:
+    -
+      name: id
+      label: 'Unique ID'
+    -
+      name: title
+      label: Title
+    -
+      name: friendly_name
+      label: 'Friendly Name'
+    -
+      name: parent_url_title
+      label: 'Parent URL Title'
+    -
+      name: url_title
+      label: 'URL Title'
+    -
+      name: program_code
+      label: 'Program Code'
+    -
+      name: program_type
+      label: 'Program Type'
+    -
+      name: department
+      label: Department
+    -
+      name: intro_text
+      label: 'Intro Text'
+    -
+      name: program_distinctives
+      label: 'Program Distinctives'
+    -
+      name: faculty
+      label: Faculty
+    -
+      name: requirements
+      label: Requirements
+  constants:
+    source_prefix: academics/departments-programs/
+    source_parent_prefix: /academics/
+    redirect_prefix: 'internal:/node/'
+    uid_admin: 1
+    status_code: 301
+process:
+  temp_nid:
+    plugin: migration_lookup
+    source: id
+    migration: majors_programs_csv_import
+  redirect_source:
+    -
+      plugin: skip_on_empty
+      source: url_title
+      method: row
+    -
+      plugin: concat
+      source:
+        - constants/source_prefix
+        - parent_url_title
+        - constants/source_parent_prefix
+        - url_title
+  redirect_redirect:
+    plugin: concat
+    source:
+      - constants/redirect_prefix
+      - '@temp_nid'
+  uid: constants/uid_admin
+  status_code: constants/status_code
+destination:
+  plugin: 'entity:redirect'
+migration_dependencies:
+  required:
+    - majors_programs_csv_import

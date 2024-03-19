@@ -10,8 +10,8 @@ dependencies:
     - field.field.node.provus_event.field_buy_tickets
     - field.field.node.provus_event.field_departments
     - field.field.node.provus_event.field_event_type
+    - field.field.node.provus_event.field_featured
     - field.field.node.provus_event.field_geolocation
-    - field.field.node.provus_event.field_identifier
     - field.field.node.provus_event.field_live_streaming
     - field.field.node.provus_event.field_live_video_embed
     - field.field.node.provus_event.field_metatag
@@ -143,14 +143,17 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_event_type:
-    type: entity_reference_autocomplete
+    type: options_select
     weight: 19
     region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_featured:
+    type: boolean_checkbox
+    weight: 18
+    region: content
     settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+      display_label: true
     third_party_settings: {  }
   field_geolocation:
     type: geolocation_googlegeocoder
@@ -605,7 +608,7 @@ content:
     third_party_settings: {  }
   field_student_organization:
     type: entity_reference_autocomplete
-    weight: 24
+    weight: 25
     region: content
     settings:
       match_operator: CONTAINS
@@ -722,7 +725,7 @@ content:
       placeholder: ''
     third_party_settings: {  }
   url_redirects:
-    weight: 25
+    weight: 26
     region: content
     settings: {  }
     third_party_settings: {  }

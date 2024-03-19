@@ -1,0 +1,11 @@
+uuid: d11ac2d0-6de6-4d3f-842f-1e1c1c598301
+langcode: en
+status: true
+dependencies: {  }
+id: admission_events
+block_id: 'views_block:provus_events-admission_events_slider'
+category: provus_views
+label: 'Admission events'
+image_path: ''
+image_alt: ''
+weight: -100

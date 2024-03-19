@@ -1,16 +1,16 @@
-uuid: bae8689b-6cf9-4545-9a6d-64a8d4b31a73
+uuid: 0833760d-5f0e-4d58-b718-cd4cb88f2e1c
 langcode: en
 status: true
 dependencies:
   module:
     - node
+    - text
 id: node.field_professional_experience
 field_name: field_professional_experience
 entity_type: node
-type: string_long
-settings:
-  case_sensitive: false
-module: core
+type: text_long
+settings: {  }
+module: text
 locked: false
 cardinality: 1
 translatable: true

@@ -116,3 +116,25 @@
     }
   }
 }
+
+.breadcrumb {
+  margin: rem-calc(15 0 30 15);
+  li {
+    &:before {
+      display: none;
+    }
+    a {
+      color: $gray;
+      font-family: $font-body;
+      font-size: rem-calc(12);
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      text-decoration: none;
+      &:hover,
+      &:focus {
+        text-decoration: underline;
+      }
+    }
+  }
+}

@@ -1,10 +1,12 @@
-uuid: a540c41c-6ffe-45f6-a727-4fc5e2ccf406
+uuid: 50f7b422-8423-4274-b44c-0447178031cb
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.node.field_academic_interests
     - node.type.provus_person
+  module:
+    - text
 id: node.provus_person.field_academic_interests
 field_name: field_academic_interests
 entity_type: node
@@ -15,5 +17,6 @@ required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
-settings: {  }
-field_type: string_long
+settings:
+  allowed_formats: {  }
+field_type: text_long

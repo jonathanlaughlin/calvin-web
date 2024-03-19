@@ -68,12 +68,12 @@
         {% if content.field_provus_title %}
           <h1 class="large-banner-title">{{ content.field_provus_title }}</h1>
         {% endif %}
-        {% if content.field_program|render or content.field_location|render %}
+        {% if content.field_program[0]['#title'] is not empty or content.field_location[0]['#title'] is not empty %}
           <div class="large-banner-tags">
-            {% if content.field_program|render %}
+            {% if content.field_program[0]['#title'] is not empty %}
               <span class="program">{{ content.field_program[0]['#title'] }}</span>
             {% endif %}
-            {% if content.field_location|render %}
+            {% if content.field_location[0]['#title'] is not empty %}
               <span class="location">{{ content.field_location[0]['#title'] }}</span>
             {% endif %}
           </div>
@@ -93,7 +93,7 @@
       </div>
       {% if content.field_badge_image|render %}
         <div class="component__large-banner-badge">
-          <img src="{{ file_url(content.field_badge_image[0]['#media'].field_media_image.entity.uri.value | image_style('large_banner_badge')) }}" alt="badge"> 
+          <img src="{{ file_url(content.field_badge_image[0]['#media'].field_media_image.entity.uri.value | image_style('large_banner_badge')) }}" alt="badge">
         </div>
       {% endif %}
     </div>

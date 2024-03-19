@@ -1,19 +1,22 @@
-uuid: d21f8173-cc6c-4ab3-b597-df116482e05d
+uuid: 837ee0a3-cab7-4a32-b582-ecd22477da93
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.node.field_professional_associations
     - node.type.provus_person
+  module:
+    - text
 id: node.provus_person.field_professional_associations
 field_name: field_professional_associations
 entity_type: node
 bundle: provus_person
-label: 'Professional associations'
+label: 'Professional Associations'
 description: ''
 required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
-settings: {  }
-field_type: string_long
+settings:
+  allowed_formats: {  }
+field_type: text_long

@@ -188,3 +188,52 @@ function provus_core_allowed_values_issue_year(FieldStorageConfig $definition, C
 
   return $options;
 }
+
+/**
+ * Implements hook_form_alter().
+ */
+function provus_core_form_alter(&$form, &$form_state, $form_id) {
+  if ($form_id == 'views_exposed_form') {
+    // Area of Study.
+    $nodes = \Drupal::entityTypeManager()->getStorage('node')
+      ->loadByProperties(['type' => 'department', 'status' => 1]);
+    $departments = [
+      'All' => 'Area of Interest',
+    ];
+    foreach ($nodes as $key => $node) {
+      $departments[$key] = $node->title->value ?? '';
+    }
+    $form['area_of_study']['#options'] = $departments;
+  }
+}
+
+/**
+ * Implements hook_views_pre_view().
+ */
+function provus_core_views_pre_view($view, $display_id, &$args) {
+  // Related Programs.
+  if ($display_id == 'related_programs') {
+    $filters = $view->display_handler->getOption('filters');
+    $node = \Drupal::routeMatch()->getParameter('node');
+    if (empty($node)) {
+      return;
+    }
+    if (!empty($filters['field_department_target_id'])) {
+      $filters['field_department_target_id']['value']['value'] = !empty($node->field_department->target_id) ? $node->field_department->target_id : '';
+    }
+    $view->display_handler->overrideOption('filters', $filters);
+  }
+
+  // Majors & Programs Faculty.
+  if ($display_id == 'faculty_majors_programs') {
+    $filters = $view->display_handler->getOption('filters');
+    $node = \Drupal::routeMatch()->getParameter('node');
+    if (empty($node)) {
+      return;
+    }
+    if (!empty($filters['field_departments_target_id'])) {
+      $filters['field_departments_target_id']['value']['value'] = !empty($node->field_department->target_id) ? $node->field_department->target_id : '';
+    }
+    $view->display_handler->overrideOption('filters', $filters);
+  }
+}

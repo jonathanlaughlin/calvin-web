@@ -1,9 +1,10 @@
-uuid: 8318c743-ae77-473f-b2a3-b40eedd6ef4d
+uuid: 2558b9a8-60ae-4833-9f88-e01678a8fe6a
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.node.field_person_publications
+    - node.type.provus_news
     - node.type.provus_person
 id: node.provus_person.field_person_publications
 field_name: field_person_publications
@@ -15,5 +16,14 @@ required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
-settings: {  }
-field_type: string_long
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      provus_news: provus_news
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -1,0 +1,30 @@
+.breadcrumb {
+  margin: 0 !important;
+  padding: 0 !important;
+  margin: rem-calc(20) 0 rem-calc(45) 0 !important;
+  padding: 0 rem-calc(15) !important;
+  align-items: center;
+
+  @include media-breakpoint-up(lg) {
+    padding: 0 rem-calc(5) !important;
+  }
+
+  .breadcrumb-item {
+    font-size: rem-calc(11);
+    line-height: rem-calc(13);
+
+    &:not(:last-child)::after {
+      content: "/";
+      color: $gray-separator;
+      margin-left: rem-calc(4);
+      position: relative;
+      bottom: 0;
+    }
+  }
+}
+
+.node--type-department {
+  .block-calvin-custom-banner {
+    margin-bottom: 0;
+  }
+}

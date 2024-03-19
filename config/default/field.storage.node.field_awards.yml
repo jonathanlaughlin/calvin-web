@@ -1,16 +1,16 @@
-uuid: f85444f6-27f1-4268-8fae-7afa8ef55fce
+uuid: 6e5cb243-7de8-4eac-9252-f20843f7fb3b
 langcode: en
 status: true
 dependencies:
   module:
     - node
+    - text
 id: node.field_awards
 field_name: field_awards
 entity_type: node
-type: string_long
-settings:
-  case_sensitive: false
-module: core
+type: text_long
+settings: {  }
+module: text
 locked: false
 cardinality: 1
 translatable: true

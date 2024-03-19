@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - field.field.node.majors_and_programs.field_banner_image
     - field.field.node.majors_and_programs.field_catalog_code_api
     - field.field.node.majors_and_programs.field_cost_per_credit
     - field.field.node.majors_and_programs.field_credit_hours
@@ -20,11 +21,14 @@ dependencies:
     - field.field.node.majors_and_programs.field_program_requirements
     - field.field.node.majors_and_programs.field_program_start
     - field.field.node.majors_and_programs.field_school
+    - field.field.node.majors_and_programs.layout_builder__layout
     - node.type.majors_and_programs
   module:
     - content_moderation
+    - media_library
     - metatag
     - path
+    - text
 id: node.majors_and_programs.default
 targetEntityType: node
 bundle: majors_and_programs
@@ -35,6 +39,13 @@ content:
     weight: 18
     region: content
     settings: {  }
+    third_party_settings: {  }
+  field_banner_image:
+    type: media_library_widget
+    weight: 7
+    region: content
+    settings:
+      media_types: {  }
     third_party_settings: {  }
   field_catalog_code_api:
     type: string_textfield
@@ -91,8 +102,8 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_distinctives:
-    type: string_textarea
-    weight: 13
+    type: text_textarea
+    weight: 26
     region: content
     settings:
       rows: 5
@@ -124,17 +135,9 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_identifier:
-    type: string_textfield
-    weight: 26
-    region: content
-    settings:
-      size: 60
-      placeholder: ''
-    third_party_settings: {  }
   field_introduction:
-    type: string_textarea
-    weight: 12
+    type: text_textarea
+    weight: 28
     region: content
     settings:
       rows: 5
@@ -159,11 +162,11 @@ content:
       use_details: true
     third_party_settings: {  }
   field_program_requirements:
-    type: string_textfield
-    weight: 14
+    type: string_textarea
+    weight: 27
     region: content
     settings:
-      size: 60
+      rows: 5
       placeholder: ''
     third_party_settings: {  }
   field_program_start:
@@ -247,4 +250,6 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-hidden: {  }
+hidden:
+  field_identifier: true
+  layout_builder__layout: true

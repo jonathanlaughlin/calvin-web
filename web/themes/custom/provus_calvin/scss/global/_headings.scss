@@ -278,3 +278,21 @@ a {
     color: $secondary-shade;
   }
 }
+
+// <h2 class="section-title"></h2>
+.section-title {
+  margin-bottom: 25px;
+  position: relative;
+  overflow: hidden;
+
+  &::after {
+    content: '';
+    height: rem-calc(2);
+    width: 100%;
+    background: $primary;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    margin-left: rem-calc(25);
+  }
+}

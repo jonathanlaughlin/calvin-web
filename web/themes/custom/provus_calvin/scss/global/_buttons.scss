@@ -3,9 +3,15 @@
   font-family: $font-body;
 
   &-primary {
+    font-family: $font-heading;
     background: $button-primary;
     color: $black;
     border: rem-calc(1) solid $button-primary;
+    padding: rem-calc(15 30);
+    margin:0;
+    text-transform: uppercase;
+    text-decoration: none;
+
     &:hover,
     &:focus {
       background: $button-primary-hover;
@@ -14,9 +20,15 @@
     }
   }
   &-secondary {
+    font-family: $font-heading;
     background: $white;
     color: $black;
     border: rem-calc(2) solid $black;
+    padding: rem-calc(15 30);
+    margin:0;
+    text-transform: uppercase;
+    text-decoration: none;
+
     &:hover,
     &:focus {
       background: $primary;
@@ -25,9 +37,15 @@
     }
   }
   &-tertiary {
+    font-family: $font-heading;
     background: $primary;
     color: $white;
     border: rem-calc(1) solid $primary;
+    padding: rem-calc(15 30);
+    margin:0;
+    text-transform: uppercase;
+    text-decoration: none;
+
     &:hover,
     &:focus {
       background: $button-tertiary-hover;

@@ -2,6 +2,8 @@ uuid: 1f1f61cd-9d68-4be6-bfea-ebe4aaef7122
 langcode: en
 status: true
 dependencies:
+  module:
+    - node
   theme:
     - provus_calvin
 _core:
@@ -9,7 +11,7 @@ _core:
 id: provus_calvin_page_title
 theme: provus_calvin
 region: title
-weight: -10
+weight: -14
 provider: null
 plugin: page_title_block
 settings:
@@ -17,4 +19,22 @@ settings:
   label: 'Page title'
   label_display: '0'
   provider: core
-visibility: {  }
+visibility:
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'
+    bundles:
+      issue: issue
+      off_campus_programs: off_campus_programs
+      place: place
+      policies: policies
+      provus_blog: provus_blog
+      provus_event: provus_event
+      provus_faq_page: provus_faq_page
+      provus_news: provus_news
+      provus_person: provus_person
+      research_scholarship: research_scholarship
+      scholarships: scholarships
+      student_organization: student_organization

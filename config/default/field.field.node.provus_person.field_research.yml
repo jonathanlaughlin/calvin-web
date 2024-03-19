@@ -1,10 +1,12 @@
-uuid: 54796c04-7edb-40ea-8db1-8338d4a45f72
+uuid: 483fb728-5d8b-4e81-ac57-1c3bc0919af2
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.node.field_research
     - node.type.provus_person
+  module:
+    - text
 id: node.provus_person.field_research
 field_name: field_research
 entity_type: node
@@ -15,5 +17,6 @@ required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
-settings: {  }
-field_type: string_long
+settings:
+  allowed_formats: {  }
+field_type: text_long

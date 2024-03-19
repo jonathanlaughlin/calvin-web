@@ -40,6 +40,7 @@ dependencies:
     - metatag
     - name
     - options
+    - text
     - user
 _core:
   default_config_hash: U7yHWfJLDBftstqjSX252-luiD3Wn1SLTFUkuVjLHV8
@@ -54,37 +55,37 @@ content:
     weight: -20
     region: content
   field_academic_interests:
-    type: basic_string
-    label: above
+    type: text_default
+    label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 121
+    weight: 145
     region: content
   field_academic_title:
     type: string
-    label: above
+    label: hidden
     settings:
       link_to_entity: false
     third_party_settings: {  }
     weight: 136
     region: content
   field_awards:
-    type: basic_string
-    label: above
+    type: text_default
+    label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 127
+    weight: 151
     region: content
   field_biography:
-    type: basic_string
-    label: above
+    type: text_default
+    label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 118
+    weight: 144
     region: content
   field_building:
     type: string
-    label: above
+    label: hidden
     settings:
       link_to_entity: false
     third_party_settings: {  }
@@ -92,29 +93,29 @@ content:
     region: content
   field_degrees:
     type: basic_string
-    label: above
+    label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 119
     region: content
   field_departments:
     type: entity_reference_label
-    label: above
+    label: hidden
     settings:
       link: true
     third_party_settings: {  }
     weight: 111
     region: content
   field_education:
-    type: basic_string
-    label: above
+    type: text_default
+    label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 120
+    weight: 142
     region: content
   field_facebook_link:
-    type: link
-    label: above
+    type: link_separate
+    label: hidden
     settings:
       trim_length: 80
       url_only: false
@@ -126,7 +127,7 @@ content:
     region: content
   field_id:
     type: string
-    label: above
+    label: hidden
     settings:
       link_to_entity: false
     third_party_settings: {  }
@@ -134,15 +135,15 @@ content:
     region: content
   field_identifier:
     type: string
-    label: above
+    label: hidden
     settings:
       link_to_entity: false
     third_party_settings: {  }
     weight: 137
     region: content
   field_instagram_link:
-    type: link
-    label: above
+    type: link_separate
+    label: hidden
     settings:
       trim_length: 80
       url_only: false
@@ -154,21 +155,21 @@ content:
     region: content
   field_job_function:
     type: list_default
-    label: above
+    label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 111
     region: content
   field_metatag:
     type: metatag_empty_formatter
-    label: above
+    label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 6
     region: content
   field_name:
     type: name_default
-    label: above
+    label: hidden
     settings:
       format: default
       markup: none
@@ -183,35 +184,36 @@ content:
     region: content
   field_pedagogy:
     type: basic_string
-    label: above
+    label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 128
     region: content
   field_performances_or_exhibition:
-    type: basic_string
-    label: above
+    type: text_default
+    label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 124
+    weight: 148
     region: content
   field_person_address:
     type: basic_string
-    label: above
+    label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 133
     region: content
   field_person_publications:
-    type: basic_string
+    type: entity_reference_label
     label: above
-    settings: {  }
+    settings:
+      link: true
     third_party_settings: {  }
-    weight: 139
+    weight: 152
     region: content
   field_personal_website:
-    type: link
-    label: above
+    type: link_separate
+    label: hidden
     settings:
       trim_length: 80
       url_only: false
@@ -222,25 +224,25 @@ content:
     weight: 129
     region: content
   field_professional_associations:
-    type: basic_string
-    label: above
+    type: text_default
+    label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 126
+    weight: 150
     region: content
   field_professional_experience:
-    type: basic_string
-    label: above
+    type: text_default
+    label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 117
+    weight: 143
     region: content
   field_professional_services:
-    type: basic_string
-    label: above
+    type: text_default
+    label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 125
+    weight: 149
     region: content
   field_provus_email:
     type: basic_string
@@ -253,21 +255,21 @@ content:
     type: entity_reference_entity_view
     label: hidden
     settings:
-      view_mode: default
+      view_mode: card_person
       link: false
     third_party_settings: {  }
     weight: 104
     region: content
   field_research:
-    type: basic_string
-    label: above
+    type: text_default
+    label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 140
+    weight: 146
     region: content
   field_research_and_scholarship:
     type: entity_reference_label
-    label: above
+    label: hidden
     settings:
       link: true
     third_party_settings: {  }
@@ -275,7 +277,7 @@ content:
     region: content
   field_room:
     type: string
-    label: above
+    label: hidden
     settings:
       link_to_entity: false
     third_party_settings: {  }
@@ -283,15 +285,15 @@ content:
     region: content
   field_telephone:
     type: string
-    label: above
+    label: hidden
     settings:
       link_to_entity: false
     third_party_settings: {  }
     weight: 138
     region: content
   field_twitter_link:
-    type: link
-    label: above
+    type: link_separate
+    label: hidden
     settings:
       trim_length: 80
       url_only: false
@@ -303,7 +305,7 @@ content:
     region: content
   field_type_of_profile:
     type: entity_reference_label
-    label: above
+    label: hidden
     settings:
       link: true
     third_party_settings: {  }

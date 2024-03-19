@@ -6,6 +6,7 @@
  */
 
 use Drupal\Core\Form\FormStateInterface;
+use Drupal\image\Entity\ImageStyle;
 
 /**
  * Implements hook_form_system_theme_settings_alter() for settings form.
@@ -91,7 +92,7 @@ function provus_calvin_preprocess_block(&$variables) {
 
     $variables['social_media_links'] = [];
     if (!empty($menu['#items'])) {
-      foreach($menu['#items'] as $item) {
+      foreach ($menu['#items'] as $item) {
         $entity = \Drupal::service('menu_item_extras.menu_link_tree_handler')
           ->getMenuLinkItemEntity($item['original_link']);
         if ($entity->hasField('field_icon')) {
@@ -111,6 +112,27 @@ function provus_calvin_preprocess_block(&$variables) {
     }
   }
 
+  if ($variables['base_plugin_id'] == 'calvin_custom_banner') {
+    $node = \Drupal::routeMatch()->getParameter('node');
+    if (!empty($node) && $node->bundle() === 'department') {
+      // Alter banner image data.
+      $banner_image_media_entity = $node->field_banner_image->entity;
+      $banner_image = NULL;
+      if (!empty($banner_image_media_entity)) {
+        $banner_image = \Drupal::entityTypeManager()
+        ->getViewBuilder('media')
+        ->view($banner_image_media_entity);
+      }
+
+      $variables['content']['#data'] = [
+        'image' => [$banner_image],
+        'title' => $node->getTitle(),
+        'links' => $variables['content']['#data']['links'],
+        'eyebrow' => $variables['content']['#data']['eyebrow'],
+      ];
+    }
+  }
+
   if (!empty($variables['elements']['content']['#block_content'])) {
     $block = $variables['elements']['content']['#block_content'];
     $block_type = $block->bundle();
@@ -121,7 +143,7 @@ function provus_calvin_preprocess_block(&$variables) {
         $variables['content']['photo_gallery_items'] = [];
         $variables['content']['field_provus_body'] = $block->get('field_provus_body')->value;
         $variables['content']['field_grid'] = $block->get('field_grid')->value;
-        foreach($variables['blocks'] as $block) {
+        foreach ($variables['blocks'] as $block) {
           $field_provus_media_image = $block['content']['field_provus_media_image'][0]['#media'];
           $variables['content']['photo_gallery_items'][] = [
             'media' => $block['content']['field_provus_media_image'],
@@ -132,6 +154,34 @@ function provus_calvin_preprocess_block(&$variables) {
         }
       }
     }
+  }
+}
+
+
+/**
+ * Implements hook_preprocess_HOOK() for block templates.
+ */
+function provus_calvin_preprocess_breadcrumb(&$variables) {
+  if (($node = \Drupal::routeMatch()->getParameter('node')) && $variables['breadcrumb']) {
+    // Marjors & Programs.
+    if ($node->bundle() == 'majors_and_programs') {
+      $variables['breadcrumb'][] = [
+        'text' => t('Majors & Programs'),
+        'url' => '/majors-and-programs'
+      ];
+    }
+
+    // Attach current page.
+    $variables['breadcrumb'][] = [
+      'text' => $node->getTitle()
+    ];
+
+    // Remove empty breadcrumbs.
+    $breadcrumbs = array_filter($variables['breadcrumb'], function($breadcrumb) {
+      return !empty($breadcrumb['text']);
+    });
+    $variables['breadcrumb'] = $breadcrumbs;
+    $variables['#cache']['contexts'][] = 'url.path';
   }
 }
 
@@ -148,6 +198,21 @@ function provus_calvin_preprocess_block__provus_multi_image(&$variables) {
   } else {
     $variables['content']['first_image'] = $variables['content']['field_landscape_image'][0];
     $variables['content']['second_image'] = $variables['content']['field_portrait_image'][0];
+  }
+}
+
+/**
+ * Implements hook_preprocess_HOOK() for block templates.
+ */
+function provus_calvin_preprocess_block__page_title_block(&$variables) {
+  $node = \Drupal::routeMatch()->getParameter('node');
+
+  // Alter the page title for the provus person content.
+  if (!empty($node) && $node->bundle() === 'provus_person') {
+    $type_of_profile = $node->field_type_of_profile->entity;
+    if (!empty($type_of_profile)) {
+      $variables['content']['#title'] = $type_of_profile->getName();
+    }
   }
 }
 
@@ -176,6 +241,14 @@ function provus_calvin_preprocess_views_view(&$variables) {
       $variables['rows'][0]['#rows'][0]['#view_mode'] = 'card_news_first';
     }
   }
+
+  if ($view->current_display === 'admission_events_slider') {
+    $variables['#attached']['library'][] = 'provus_calvin/events-slider';
+
+    if (!empty($view->result)) {
+      $variables['rows'][0]['#rows'][0]['#view_mode'] = 'card_events_first';
+    }
+  }
 }
 
 /**
@@ -192,7 +265,7 @@ function provus_calvin_preprocess_block__schedule_events(&$variables) {
     ->condition('field_provus_smartdate', $current_time, '>=')
     ->condition('field_provus_smartdate', $end_time, '<')
     ->accessCheck(TRUE);
-  
+
   $nids = $query->execute();
   if (!empty($nids)) {
     $nodes = \Drupal::entityTypeManager()
@@ -227,7 +300,7 @@ function provus_calvin_preprocess_block__schedule_events(&$variables) {
         'start_date' => $start_date,
         'id' => $node->id(),
         'title' => $node->getTitle(),
-        'body' => $node->body->value,
+        'body' => $node->body->summary,
         'time' => $time,
       ];
     }
@@ -235,4 +308,108 @@ function provus_calvin_preprocess_block__schedule_events(&$variables) {
     // Pass the grouped events array to the template.
     $variables['content']['grouped_events'] = $grouped_events;
   }
+}
+
+/**
+ * Implements hook_preprocess_node__provus_peson().
+ */
+function provus_calvin_preprocess_node__provus_person(&$variables) {
+
+  // Get person's publications.
+  // Get news type id of publications.
+  $term = \Drupal::entityTypeManager()
+    ->getStorage('taxonomy_term')
+    ->loadByProperties([
+      'name' => 'publications',
+      'vid' => 'news_type',
+    ]);
+
+  $person_id = $variables['node']->id();
+
+
+  if (!empty($term)) {
+    $term = reset($term);
+    // Query publications associated with the current user.
+    $query = \Drupal::entityQuery('node')
+      ->condition('type', 'provus_news')
+      ->condition('field_news_type', $term->id())
+      ->condition('field_author', $person_id)
+      ->sort('field_provus_publish_date', 'DESC')
+      ->range(0, 2)
+      ->accessCheck(TRUE);
+
+    $nids = $query->execute();
+    $variables['content']['publications'] = [];
+    if (!empty($nids)) {
+      $nodes = \Drupal::entityTypeManager()
+        ->getStorage('node')->loadMultiple($nids);
+
+      foreach ($nodes as $node) {
+        $variables['content']['publications'][] = [
+          'title' => $node->getTitle(),
+          'publish_date' => $node->field_provus_publish_date->value,
+          'image_url' => _provus_calvin_get_media_image_url($node->field_feature_image, 'recent_publications'),
+          'path' => $node->toUrl()->toString(),
+        ];
+      }
+    }
+  }
+
+  // Get Person's events.
+  $query = \Drupal::entityQuery('node')
+    ->condition('type', 'provus_event')
+    ->condition('field_presenters', $person_id)
+    ->sort('field_provus_smartdate', 'DESC')
+    ->range(0, 2)
+    ->accessCheck(TRUE);
+
+  $nids = $query->execute();
+  $variables['content']['events'] = [];
+  if (!empty($nids)) {
+    $nodes = \Drupal::entityTypeManager()
+      ->getStorage('node')->loadMultiple($nids);
+    $variables['content']['events'] = [];
+
+    foreach ($nodes as $node) {
+      $start_time = date('g:ia', $node->field_provus_smartdate->value);
+      $end_time = date('g:ia', $node->field_provus_smartdate->end_value);
+
+      $variables['content']['events'][] = [
+        'title' => $node->getTitle(),
+        'published_date' => $node->field_provus_smartdate->value,
+        'time' => $start_time . '-' . $end_time,
+        'image_url' => _provus_calvin_get_media_image_url($node->field_banner_image, 'persons_events'),
+        'location' => $node->field_on_campus_location->value,
+        'description' => $node->body->summary
+      ];
+    }
+  }
+}
+
+/**
+ * Gets the URL of the media image with optional image style.
+ *
+ * @param \Drupal\Core\Field\FieldItemListInterface $field
+ *   The field containing the media entity.
+ * @param string $image_style
+ *   (optional) The image style to apply. Defaults to 'default'.
+ *
+ * @return string|null
+ *   The URL of the media image or NULL if not found.
+ */
+function _provus_calvin_get_media_image_url(\Drupal\Core\Field\FieldItemListInterface $field, $image_style = 'default') {
+  $media_entity = $field->entity;
+  $image_url = NULL;
+
+  if (!empty($media_entity)) {
+    $image_entity = $media_entity->get('field_media_image')->entity;
+    if ($image_style !== 'default') {
+      $image_url = \Drupal\image\Entity\ImageStyle::load($image_style)
+        ->buildUrl($image_entity->getFileUri());
+    } else {
+      $image_url = $image_entity->createFileUrl();
+    }
+  }
+
+  return $image_url;
 }

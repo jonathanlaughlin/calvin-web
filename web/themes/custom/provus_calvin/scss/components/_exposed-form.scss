@@ -1,0 +1,223 @@
+.views-exposed-form {
+  width: 100vw;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: $background-grey-v2;
+  margin-bottom: rem-calc(30);
+  padding: 0 rem-calc(30);
+  position: relative;
+
+  @include media-breakpoint-up(xl) {
+    padding: 0;
+  }
+
+  .d-flex.flex-wrap {
+    max-width: rem-calc(1220);
+    width: 100%;
+    margin: auto;
+
+    select,
+    input[type="text"] {
+      height: rem-calc(40);
+      width: 100%;
+      font-family: $font-body-secondary;
+      font-size: rem-calc(14);
+      font-weight: 400;
+      line-height: rem-calc(17);
+      color: $text-grey;
+      border-radius: 0;
+    }
+    input[type="text"] {
+      padding-right: rem-calc(50);
+    }
+    .js-form-item {
+      margin: 0 !important;
+
+      @include media-breakpoint-down(md) {
+        width: 100%;
+      }
+    }
+    .js-form-item label,
+    .form-actions {
+      display: none;
+    }
+    .js-form-item-title {
+      position: relative;
+      padding: rem-calc(30) 0 rem-calc(15);
+
+      @include media-breakpoint-up(md) {
+        width: 50%;
+        padding: rem-calc(40) rem-calc(40) rem-calc(40) 0;
+      }
+
+      @include media-breakpoint-up(xl) {
+        width: 62.4%;
+      }
+
+      &::before {
+        content: "\f002";
+        font-family: "Font Awesome 5 Free";
+        font-weight: 900;
+        font-size: rem-calc(18);
+        color: $primary;
+        position: absolute;
+        top: rem-calc(35);
+        right: rem-calc(10);
+        -webkit-text-stroke: rem-calc(1) $white;
+        pointer-events: all;
+        cursor: pointer;
+
+        @include media-breakpoint-up(md) {
+          top: rem-calc(47);
+          right: rem-calc(60);
+        }
+      }
+    }
+    .js-form-item-news-type {
+      position: relative;
+      display: flex;
+      align-items: center;
+      padding: rem-calc(15) 0 rem-calc(30);
+
+      @include media-breakpoint-up(md) {
+        width: 50%;
+        padding: rem-calc(40) 0 rem-calc(40) rem-calc(40);
+        border-left: rem-calc(1) solid $gray-lightest2;
+
+        &::before {
+          content: 'Filter by:';
+          font-family: $font-body-secondary;
+          font-size: rem-calc(16);
+          font-weight: 500;
+          line-height: rem-calc(31);
+          margin: 0 rem-calc(10) 0;
+        }
+      }
+
+      @include media-breakpoint-up(xl) {
+        width: 37.6%;
+      }
+    }
+
+    .form-check-input:checked {
+      border-color: $white;
+    }
+
+    .js-form-type-radio {
+      label {
+        display: inline-block !important;
+        font-family: $font-body-secondary;
+        font-size: rem-calc(14);
+        font-weight: 500;
+        line-height: rem-calc(31);
+      }
+    }
+
+    .bef-links {
+      background: none;
+      border: none;
+      padding: rem-calc(40) 0;
+
+      ul {
+        display: flex;
+        margin: 0;
+
+        li {
+          padding: 0 rem-calc(15) 0 0;
+
+          &::before {
+            display: none;
+          }
+
+          a {
+            font-family: $font-heading;
+            font-size: rem-calc(14);
+            font-weight: 400;
+            line-height: rem-calc(14);
+            padding: rem-calc(12) rem-calc(20);
+            border: rem-calc(1) solid $white;
+            min-width: rem-calc(160);
+            display: inline-block;
+            text-align: center;
+            color: $black;
+            text-decoration: none;
+            text-transform: uppercase;
+            position: relative;
+
+            &.bef-link--selected {
+              background-color: $button-primary;
+              border-color: $primary;
+
+              &::after {
+                content: "\f00c";
+                font-family: "Font Awesome 5 Free";
+                font-weight: 900;
+                font-size: rem-calc(14);
+                color: $black;
+                position: absolute;
+                top: rem-calc(12);
+                right: rem-calc(15);
+              }
+            }
+          }
+        }
+      }
+    }
+    .form-composite {
+      display: flex;
+      align-items: center;
+      padding: rem-calc(40) 0;
+
+      legend {
+        margin: 0;
+        * {
+          font-family: $font-body-secondary;
+          font-size: rem-calc(16);
+          font-weight: 500;
+          line-height: rem-calc(31);
+        }
+      }
+
+      .form-radios {
+        display: flex;
+
+        > .js-form-item {
+          display: flex;
+          align-items: center;
+          padding-left: rem-calc(10);
+          min-width: rem-calc(130);
+          &:first-child() {
+            display: none;
+          }
+
+          input {
+            margin: 0 rem-calc(10) 0 0;
+          }
+        }
+      }
+    }
+  }
+}
+
+.view {
+  .js-pager__items {
+    justify-content: center;
+    margin: rem-calc(60) 0;
+
+    li {
+      &::before {
+        display: none;
+      }
+
+      .page-link {
+        border-radius: 0;
+      }
+
+      [rel="prev"],
+      [rel="next"] {
+        font-weight: 400;
+        color: $primary;
+      }
+    }
+  }
+}

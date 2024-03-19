@@ -267,3 +267,10 @@ footer.site-footer {
     }
   }
 }
+
+// Footer spacing on certain contnet types.
+body.node--type-provus-page {
+  footer {
+    margin-top: rem-calc(100);
+  }
+}

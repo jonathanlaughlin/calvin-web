@@ -1,0 +1,40 @@
+.view-id-provus_news.view-display-id-featured_news {
+  margin-bottom: rem-calc(60);
+
+  #views-bootstrap-provus-news-featured-news {
+    > .row {
+      > [class*="col-"] {
+        &:first-child {
+          width: 100%;
+          .card {
+            &-img-top {
+              img {
+                height: rem-calc(325);
+
+                @include media-breakpoint-up(lg) {
+                  height: rem-calc(485);
+                }
+              }
+            }
+
+            &-title {
+              * {
+                @include media-breakpoint-up(lg) {
+                  font-size: rem-calc(28);
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.views-exposed-filter-blockprovus-news-page-news {
+  select {
+    @include media-breakpoint-up(md) {
+      max-width: rem-calc(319);
+    }
+  }
+}

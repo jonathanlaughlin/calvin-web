@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - field.field.node.majors_and_programs.field_banner_image
     - field.field.node.majors_and_programs.field_catalog_code_api
     - field.field.node.majors_and_programs.field_cost_per_credit
     - field.field.node.majors_and_programs.field_credit_hours
@@ -20,15 +21,26 @@ dependencies:
     - field.field.node.majors_and_programs.field_program_requirements
     - field.field.node.majors_and_programs.field_program_start
     - field.field.node.majors_and_programs.field_school
+    - field.field.node.majors_and_programs.layout_builder__layout
     - node.type.majors_and_programs
   module:
     - metatag
+    - text
     - user
 id: node.majors_and_programs.default
 targetEntityType: node
 bundle: majors_and_programs
 mode: default
 content:
+  field_banner_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 12
+    region: content
   field_catalog_code_api:
     type: string
     label: above
@@ -78,11 +90,11 @@ content:
     weight: 108
     region: content
   field_distinctives:
-    type: basic_string
+    type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 114
+    weight: 138
     region: content
   field_duration:
     type: basic_string
@@ -116,11 +128,11 @@ content:
     weight: 137
     region: content
   field_introduction:
-    type: basic_string
+    type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 113
+    weight: 140
     region: content
   field_level_of_study:
     type: entity_reference_label
@@ -138,12 +150,11 @@ content:
     weight: 6
     region: content
   field_program_requirements:
-    type: string
+    type: basic_string
     label: above
-    settings:
-      link_to_entity: false
+    settings: {  }
     third_party_settings: {  }
-    weight: 115
+    weight: 139
     region: content
   field_program_start:
     type: entity_reference_label
@@ -168,4 +179,5 @@ content:
     region: content
 hidden:
   addtoany: true
+  layout_builder__layout: true
   search_api_excerpt: true

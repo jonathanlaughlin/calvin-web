@@ -1,10 +1,12 @@
-uuid: b880431a-b551-4c4b-8ff5-0e540c0fc078
+uuid: ac12c569-f6f2-4a3b-9f40-04e3df98422e
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.node.field_performances_or_exhibition
     - node.type.provus_person
+  module:
+    - text
 id: node.provus_person.field_performances_or_exhibition
 field_name: field_performances_or_exhibition
 entity_type: node
@@ -15,5 +17,6 @@ required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
-settings: {  }
-field_type: string_long
+settings:
+  allowed_formats: {  }
+field_type: text_long

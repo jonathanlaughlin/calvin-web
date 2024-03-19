@@ -88,7 +88,12 @@
           </div>
         {% endif %}
         <div class="card-body">
-          <time>{{ content.field_provus_publish_date }}</time>
+          <div class="card-subtitle">
+            <time>{{ content.field_provus_publish_date }}</time>
+              {% if content.field_news_type|render %}
+                <span class="card-subtitle__type">{{ content.field_news_type }}</span>
+              {% endif %}
+          </div>
           <h3 class="card-title">{{ label }}</h3>
           {% if content.body|render %}
             <div class="card-text">{{ content.body }}</div>

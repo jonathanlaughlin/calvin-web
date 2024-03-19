@@ -5,6 +5,7 @@ dependencies:
   module:
     - bootstrap_site_alert
     - exclude_node_title
+    - google_cse
     - media
     - search
     - system
@@ -16,6 +17,7 @@ weight: 0
 is_admin: false
 permissions:
   - 'access content'
+  - 'search Google CSE'
   - 'search content'
   - 'use exclude node title'
   - 'view bootstrap site alerts'

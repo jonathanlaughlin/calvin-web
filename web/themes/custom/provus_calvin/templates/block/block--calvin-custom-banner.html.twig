@@ -1,0 +1,16 @@
+{%
+  include '@provus_calvin/templates/block/block--provus-large-banner.html.twig' with {
+    content: {
+      field_eyebrow: content['#data'].eyebrow ?? '',
+      field_provus_title: content['#data'].title ?? '',
+      field_provus_media_image: content['#data'].image ?? '',
+      field_provus_large_banner_small: [
+        {
+          '#markup': 'True',
+        },
+      ],
+      field_provus_body: content['#data'].subtitle ?? '',
+      field_provus_links: content['#data'].links ?? [],
+    }
+  }
+%}
