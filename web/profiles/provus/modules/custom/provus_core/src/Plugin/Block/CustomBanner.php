@@ -86,6 +86,12 @@ class CustomBanner extends BlockBase implements ContainerFactoryPluginInterface 
    * {@inheritdoc}
    */
   public function blockForm($form, FormStateInterface $form_state) {
+    $form['eyebrow'] = [
+      '#type' => 'textfield',
+      '#title' => $this->t('Eyebrow'),
+      '#default_value' => !empty($this->configuration['eyebrow']) ? $this->configuration['eyebrow'] : '',
+      '#maxlength' => 255,
+    ];
     $form['title'] = [
       '#type' => 'textfield',
       '#title' => $this->t('Banner Title'),
@@ -97,6 +103,19 @@ class CustomBanner extends BlockBase implements ContainerFactoryPluginInterface 
       '#title' => $this->t('Banner Subtitle'),
       '#default_value' => !empty($this->configuration['subtitle']) ? $this->configuration['subtitle'] : '',
       '#maxlength' => 1024,
+    ];
+    $form['links'] = [
+      '#type' => 'multivalue',
+      '#title' => $this->t('Links'),
+      '#default_value' => !empty($this->configuration['links']) ? $this->configuration['links'] : [],
+      'url' => [
+        '#type' => 'url',
+        '#title' => $this->t('URL'),
+      ],
+      'link_text' => [
+        '#type' => 'textfield',
+        '#title' => $this->t('Link Text'),
+      ],
     ];
     $form['image'] = [
       '#type' => 'media_library',
@@ -115,9 +134,13 @@ class CustomBanner extends BlockBase implements ContainerFactoryPluginInterface 
    */
   public function blockSubmit($form, FormStateInterface $form_state) {
     // Save configurations.
+    $this->configuration['eyebrow'] = $form_state->getValue('eyebrow');
     $this->configuration['title'] = $form_state->getValue('title');
     $this->configuration['subtitle'] = $form_state->getValue('subtitle');
     $this->configuration['image'] = $form_state->getValue('image');
+
+
+    $this->configuration['links'] = $form_state->getValue('links');
   }
 
   /**
@@ -127,14 +150,26 @@ class CustomBanner extends BlockBase implements ContainerFactoryPluginInterface 
     $media = !empty($this->configuration['image']) ? Media::load($this->configuration['image']) : '';
     $builder = $this->entityTypeManager->getViewBuilder('media');
     $build = !empty($media) ? [$builder->view($media, 'default')] : '';
+    
+    $links = [];
+    if (!empty($this->configuration['links'])) {
+      foreach ($this->configuration['links'] as $link) {
+        $links[] = [
+          '#url' => $link['url'],
+          '#title' => $link['link_text'],
+        ];
+      }
+    }
 
     return [
       '#data' => [
+        'eyebrow' => $this->configuration['eyebrow'] ?? '',
         'title' => $this->configuration['title'],
         'subtitle' => [
           '#markup' => '<p>' . $this->configuration['subtitle'] . '</p>',
         ],
         'image' => $build,
+        'links' => $links,
       ],
       '#contextual_links' => [
         'block' => [

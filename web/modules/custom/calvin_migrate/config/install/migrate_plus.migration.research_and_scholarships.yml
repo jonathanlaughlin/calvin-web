@@ -82,7 +82,9 @@ process:
   field_identifier: id
   title: title
   body/value: project_details
-  body/summary: short_description
+  body/summary:
+    plugin: calvin_strip_tags
+    source: short_description
   field_banner_image/target_id:
     plugin: migration_lookup
     migration: research_and_scholarships_media_images

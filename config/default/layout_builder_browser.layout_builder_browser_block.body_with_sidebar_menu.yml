@@ -1,0 +1,11 @@
+uuid: 3f5a1748-d538-489f-8596-88d9fb7cce0e
+langcode: en
+status: true
+dependencies: {  }
+id: body_with_sidebar_menu
+block_id: 'inline_block:body_with_sidebar_menu'
+category: provus_complex_content
+label: 'Body with Sidebar menu'
+image_path: ''
+image_alt: ''
+weight: null

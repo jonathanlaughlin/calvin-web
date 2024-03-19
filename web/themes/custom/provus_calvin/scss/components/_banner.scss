@@ -135,9 +135,9 @@
    &-content {
     max-width: rem-calc(455);
     .large-banner-eyebrow {
-      font-family: $font-body;
+      font-family: $font-heading;
       font-size: rem-calc(18);
-      line-height: rem-calc(23);
+      line-height: normal;
       color: $white;
       text-transform: uppercase;
     }
@@ -146,7 +146,7 @@
       @include heading-large;
       font-size: rem-calc(32);
       line-height: rem-calc(40);
-
+      margin-top: rem-calc(10);
       color: $white;
       margin-bottom: rem-calc(7);
 
@@ -271,9 +271,10 @@
   .large-banner-links {
     a {
       min-width: rem-calc(100);
-      padding: rem-calc(12 8);
-      font-size: rem-calc(14);
-      line-height: rem-calc(14);
+      padding: rem-calc(13 17);
+      font-size: rem-calc(15);
+      line-height: rem-calc(16);
+      font-family: $font-heading;
 
       @include media-breakpoint-up(md) {
         min-width: rem-calc(115);
@@ -297,6 +298,7 @@
   }
 }
 
+.node--type-majors-and-programs,
 .path-majors-and-programs {
   .component__large-banner {
     margin-bottom: 0;

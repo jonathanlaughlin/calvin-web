@@ -1,0 +1,8 @@
+uuid: ec423fc5-2643-48a8-9baf-19243136678b
+langcode: en
+status: true
+dependencies: {  }
+id: department-menu
+label: 'Department Menu'
+description: ''
+locked: false

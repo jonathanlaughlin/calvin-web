@@ -1,4 +1,4 @@
-main ul:not(.nav):not(.contextual-links):not(.list-group) {
+main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled) {
   list-style: none;
   padding-left: 0;
 
@@ -57,6 +57,7 @@ ol, ul, ul:not(.nav):not(.contextual-links) {
     li {
       list-style: none;
       padding-left: 0;
+      display: flex;
       &::before {
         font-family: "Font Awesome 5 Free";
         content: '\f00c';
