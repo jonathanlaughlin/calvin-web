@@ -11,8 +11,8 @@ _core:
   default_config_hash: _zhFK3PdElIJleDFgeDSKUjQlEgqgl5liOG4AD1q318
 id: provus_calvin_breadcrumbs
 theme: provus_calvin
-region: title
-weight: -8
+region: breadcrumb
+weight: -12
 provider: null
 plugin: system_breadcrumb_block
 settings:
@@ -27,6 +27,7 @@ visibility:
     context_mapping:
       node: '@node.node_route_context:node'
     bundles:
-      department: department
+      policies: policies
       provus_page: provus_page
       provus_person: provus_person
+      research_scholarship: research_scholarship

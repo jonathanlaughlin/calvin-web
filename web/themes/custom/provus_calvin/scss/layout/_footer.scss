@@ -269,7 +269,9 @@ footer.site-footer {
 }
 
 // Footer spacing on certain contnet types.
-body.node--type-provus-page {
+body.node--type-provus-page,
+body.node--type-policies, 
+body.node--type-research-scholarship {
   footer {
     margin-top: rem-calc(100);
   }
