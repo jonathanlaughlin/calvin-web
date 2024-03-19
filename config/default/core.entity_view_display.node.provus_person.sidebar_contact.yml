@@ -210,13 +210,6 @@ content:
     third_party_settings: {  }
     weight: 133
     region: content
-  field_person_publications:
-    type: basic_string
-    label: hidden
-    settings: {  }
-    third_party_settings: {  }
-    weight: 139
-    region: content
   field_personal_website:
     type: link
     label: hidden
@@ -326,4 +319,5 @@ content:
     region: content
 hidden:
   addtoany: true
+  field_person_publications: true
   search_api_excerpt: true
