@@ -12,7 +12,7 @@ dependencies:
 id: provus_calvin_exposedformprovus_newspage_news
 theme: provus_calvin
 region: content
-weight: 0
+weight: -13
 provider: null
 plugin: 'views_exposed_filter_block:provus_news-page_news'
 settings:

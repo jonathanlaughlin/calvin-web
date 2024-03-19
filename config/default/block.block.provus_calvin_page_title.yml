@@ -26,9 +26,7 @@ visibility:
     context_mapping:
       node: '@node.node_route_context:node'
     bundles:
-      department: department
       issue: issue
-      majors_and_programs: majors_and_programs
       off_campus_programs: off_campus_programs
       place: place
       provus_blog: provus_blog

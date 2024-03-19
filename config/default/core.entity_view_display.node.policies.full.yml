@@ -3,7 +3,6 @@ langcode: en
 status: true
 dependencies:
   config:
-    - block_content.type.provus_divider_line
     - core.entity_view_mode.node.full
     - field.field.node.policies.body
     - field.field.node.policies.field_approved_by
@@ -18,6 +17,7 @@ dependencies:
     - node.type.policies
   module:
     - bootstrap_layout_builder
+    - calvin_blocks
     - datetime
     - layout_builder
     - layout_builder_restrictions
@@ -190,7 +190,7 @@ third_party_settings:
                 settings:
                   view_mode: default
                 third_party_settings: {  }
-            weight: 8
+            weight: 11
             additional: {  }
           -
             uuid: bf5478d0-8397-4ed0-ac95-02027c7aabe7
@@ -198,17 +198,17 @@ third_party_settings:
             configuration:
               id: 'field_block:node:policies:field_approved_by'
               label: 'Approved by'
-              label_display: visible
+              label_display: '0'
               provider: layout_builder
               context_mapping:
                 entity: layout_builder.entity
                 view_mode: view_mode
               formatter:
                 type: text_default
-                label: hidden
+                label: above
                 settings: {  }
                 third_party_settings: {  }
-            weight: 6
+            weight: 8
             additional: {  }
           -
             uuid: a5aeed12-e83a-412b-8f17-9ba92da924cf
@@ -226,14 +226,14 @@ third_party_settings:
                 label: hidden
                 settings: {  }
                 third_party_settings: {  }
-            weight: 6
+            weight: 7
             additional: {  }
           -
             uuid: 731f7dec-cd54-482a-9cfa-a1e1a7c89744
             region: blb_region_col_2
             configuration:
               id: 'field_block:node:policies:field_date_issues'
-              label: 'Date issued'
+              label: 'Basic information'
               label_display: visible
               provider: layout_builder
               context_mapping:
@@ -241,7 +241,7 @@ third_party_settings:
                 view_mode: view_mode
               formatter:
                 type: datetime_default
-                label: hidden
+                label: above
                 settings:
                   timezone_override: ''
                   format_type: provus_event_date
@@ -254,14 +254,14 @@ third_party_settings:
             configuration:
               id: 'field_block:node:policies:field_last_updated'
               label: 'Last updated'
-              label_display: visible
+              label_display: '0'
               provider: layout_builder
               context_mapping:
                 entity: layout_builder.entity
                 view_mode: view_mode
               formatter:
                 type: datetime_default
-                label: hidden
+                label: above
                 settings:
                   timezone_override: ''
                   format_type: provus_event_date
@@ -274,114 +274,40 @@ third_party_settings:
             configuration:
               id: 'field_block:node:policies:field_audience'
               label: Audience
-              label_display: visible
+              label_display: '0'
               provider: layout_builder
               context_mapping:
                 entity: layout_builder.entity
                 view_mode: view_mode
               formatter:
                 type: entity_reference_label
-                label: hidden
+                label: above
                 settings:
                   link: false
                 third_party_settings: {  }
             weight: 4
             additional: {  }
           -
-            uuid: 296f6710-f79b-4c09-9255-454da1733f3b
+            uuid: e6d97df8-c82e-4aa8-ab1c-932a179abf41
             region: blb_region_col_2
             configuration:
-              id: 'inline_block:provus_divider_line'
-              label: '%AutoEntityLabel%'
-              label_display: ''
-              provider: layout_builder
-              view_mode: full
+              id: calvin_divider_blocks
+              label: 'Calvin Divider Block'
+              label_display: '0'
+              provider: calvin_blocks
               context_mapping: {  }
-              block_revision_id: 129
-              block_serialized: null
-              type: provus_divider_line
-              uuid: 9258cfd1-e6a3-42d7-bcac-c3428f91028f
-            weight: 1
+            weight: 10
             additional: {  }
           -
-            uuid: b321189f-ef26-4990-aa7a-e2f420ba7be5
-            region: blb_region_col_2
-            configuration:
-              id: 'inline_block:provus_divider_line'
-              label: '%AutoEntityLabel%'
-              label_display: ''
-              provider: layout_builder
-              view_mode: full
-              context_mapping: {  }
-              block_revision_id: 130
-              block_serialized: null
-              type: provus_divider_line
-              uuid: 84b88602-f578-4ef7-9bb6-882b5167605c
-            weight: 5
-            additional: {  }
-          -
-            uuid: 1eff3c32-3ba0-4e15-9c3c-3561d610f82b
-            region: blb_region_col_2
-            configuration:
-              id: 'inline_block:provus_divider_line'
-              label: '%AutoEntityLabel%'
-              label_display: ''
-              provider: layout_builder
-              view_mode: full
-              context_mapping: {  }
-              block_revision_id: 131
-              block_serialized: null
-              type: provus_divider_line
-              uuid: 39c9e3b8-a357-4b38-91b3-30cf7f691bc4
-            weight: 7
-            additional: {  }
-          -
-            uuid: f935e85f-15bb-4cab-8be3-672050bde252
-            region: blb_region_col_2
-            configuration:
-              id: 'inline_block:provus_divider_line'
-              label: '%AutoEntityLabel%'
-              label_display: ''
-              provider: layout_builder
-              view_mode: full
-              context_mapping: {  }
-              block_revision_id: 132
-              block_serialized: null
-              type: provus_divider_line
-              uuid: 6e397259-27d6-479c-ae7f-e5486b131c9d
-            weight: 3
-            additional: {  }
-          -
-            uuid: 7d1743f6-09db-4a64-89fe-36f89f438845
+            uuid: 051deaee-afc7-48d8-b93d-64ddd03c2e52
             region: blb_region_col_1
             configuration:
-              id: 'inline_block:provus_divider_line'
-              label: '%AutoEntityLabel%'
-              label_display: ''
-              provider: layout_builder
-              view_mode: full
+              id: calvin_divider_blocks
+              label: 'Calvin Divider Block'
+              label_display: '0'
+              provider: calvin_blocks
               context_mapping: {  }
-              block_revision_id: 134
-              block_serialized: null
-              type: provus_divider_line
-              uuid: 61399ea2-e5fc-4fab-a415-c08fb8dff05e
-            weight: 5
-            additional: {  }
-          -
-            uuid: 53c2adbd-a237-496f-a5dc-a744da976c60
-            region: blb_region_col_1
-            configuration:
-              id: 'inline_block:provus_divider_line'
-              label: '%AutoEntityLabel%'
-              label_display: ''
-              provider: layout_builder
-              view_mode: full
-              context_mapping: {  }
-              block_revision_id: 133
-              block_serialized: null
-              type: provus_divider_line
-              uuid: a48949ea-de0b-4128-a23b-c499cd2f4728
-            weight: 3
+            weight: 6
             additional: {  }
         third_party_settings: {  }
   layout_builder_restrictions:

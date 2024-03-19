@@ -1,22 +1,22 @@
-uuid: eb4409aa-2de7-4225-b1fa-3249313f2d0f
+uuid: f5b5f92d-6562-425d-9154-1fe7072b1311
 langcode: en
 status: true
 dependencies:
   config:
-    - views.view.programs
+    - views.view.majors_and_programs
   module:
     - node
     - views
   theme:
     - provus_calvin
-id: provus_calvin_views_block__programs_related_programs
+id: provus_calvin_departments_programs
 theme: provus_calvin
-region: sidebar_second
-weight: 0
+region: content
+weight: -11
 provider: null
-plugin: 'views_block:programs-related_programs'
+plugin: 'views_block:majors_and_programs-departments_programs'
 settings:
-  id: 'views_block:programs-related_programs'
+  id: 'views_block:majors_and_programs-departments_programs'
   label: ''
   label_display: visible
   provider: views

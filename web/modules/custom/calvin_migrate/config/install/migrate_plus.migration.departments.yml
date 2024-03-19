@@ -71,6 +71,9 @@ source:
     -
       name: events
       label: Events
+    -
+      name: homepage_copy
+      label: 'Homepage Copy'
   constants:
     DEFAULT_URI: '#'
 process:
@@ -90,7 +93,8 @@ process:
     source: id
   field_banner_title: banner_title
   field_banner_subtitle: banner_subtitle
-  body/value: description
+  body/sumarry: description
+  body/value: homepage_copy
   field_questions_contact/target_id:
     plugin: calvin_get_person_by_id
     source: contact_person

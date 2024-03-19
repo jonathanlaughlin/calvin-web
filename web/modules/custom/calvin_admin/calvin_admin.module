@@ -141,4 +141,19 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
     }
     $view->display_handler->overrideOption('filters', $filters); // override filter options.
   }
+
+  if ($display_id == 'departments_programs') {
+    $filters = $view->display_handler->getOption('filters'); // Get filters of view block
+    if (!empty($filters['field_level_of_study_target_id'])) { // loop through filters of view block
+      // Query the Undergraduate id.
+      $term_query = \Drupal::entityQuery('taxonomy_term')
+        ->accessCheck(TRUE)
+        ->condition('vid', 'level_of_study')
+        ->condition('name', 'Undergraduate');
+      $result = $term_query->execute();
+      if (!empty($result)) {
+        $filters['field_level_of_study_target_id']['value'][0] = reset($result);
+      }
+    }
+  }
 }

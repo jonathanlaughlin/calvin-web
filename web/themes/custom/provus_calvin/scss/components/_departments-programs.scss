@@ -1,0 +1,112 @@
+#block-provus-calvin-departments-programs {
+  margin-bottom: rem-calc(60);
+  h2 {
+    text-align: center;
+    max-width: rem-calc(678);
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  
+
+  .view-header {
+    p {
+      max-width: rem-calc(678);
+      margin: 0 auto;
+
+      a {
+        color: $black;
+      }
+    }
+  }
+
+  .view-filters {
+    margin: rem-calc(40 0);
+
+    form {
+      background: none !important;
+      width: 100%;
+      .flex-wrap {
+        justify-content: center;
+
+        .js-form-item {
+          padding:0;
+
+          &:last-child {
+            order: -1;
+          }
+
+          &:not(:last-child) {
+            padding-right: rem-calc(20);
+          }
+
+          label {
+            padding: rem-calc(18 0);
+            min-width: rem-calc(190);
+            font-family: $font-heading;
+            font-size: rem-calc(15);
+            line-height: rem-calc(14);
+            color: $black;
+            text-transform: uppercase;
+            text-align: center;
+            position: relative;
+            cursor: pointer;
+          }
+
+          .form-radio {
+            display: none;
+
+            &:checked + label {
+               background-color: $button-primary;
+
+               &::after {
+                content: '';
+                position: absolute;
+                height: rem-calc(11);
+                width: rem-calc(15);
+                background-image: url('../images/check.svg');
+                background-repeat: no-repeat;
+                background-size: contain;
+                margin-left: rem-calc(15);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .view-content {
+    .views-row {
+      &:first-child {
+        .majors-programs {
+          padding-top: rem-calc(30);
+          border-top: solid rem-calc(1) $gray-lightest2;
+        }
+      }
+    }
+  }
+
+  .view-footer {
+    margin-top: rem-calc(30);
+    .more-link {
+      text-align: center;
+
+      a {
+        display: inline-block;
+        background-color: $button-primary;
+        padding: rem-calc(18 30);
+        font-family: $font-heading;
+        font-size: rem-calc(15);
+        line-height: rem-calc(14);
+        color: $black;
+        text-transform: uppercase;
+        text-align: center;
+        position: relative;
+        text-decoration: none;
+      }
+    }
+  }
+
+  
+}

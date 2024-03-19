@@ -1,0 +1,8 @@
+uuid: 0d4cf53d-87a2-487c-9a1b-7a42109c0a82
+langcode: en
+status: true
+dependencies: {  }
+id: body_with_sidebar_menu
+label: 'Body with Sidebar menu'
+revision: 0
+description: ''

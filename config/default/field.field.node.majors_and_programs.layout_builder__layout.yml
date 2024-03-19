@@ -1,0 +1,21 @@
+uuid: f39b3d5c-0280-4191-9af0-e9126f9ca447
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.layout_builder__layout
+    - node.type.majors_and_programs
+  module:
+    - layout_builder
+id: node.majors_and_programs.layout_builder__layout
+field_name: layout_builder__layout
+entity_type: node
+bundle: majors_and_programs
+label: Layout
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: layout_section

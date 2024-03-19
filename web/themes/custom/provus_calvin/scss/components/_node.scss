@@ -50,6 +50,12 @@
     gap: rem-calc(30);
     & >.field__item {
       width: 33.333%;
-      }
+     }
+  }
+}
+
+.view-majors-and-programs {
+  .view-header {
+    text-align: center;
   }
 }

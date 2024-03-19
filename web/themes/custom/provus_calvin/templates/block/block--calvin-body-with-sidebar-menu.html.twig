@@ -1,0 +1,35 @@
+{%
+  set classes = [
+    'block',
+    'block-' ~ configuration.provider|clean_class,
+    'block-' ~ plugin_id|clean_class,
+    'component',
+  ]
+%}
+<div{{ attributes.addClass(classes) }}>
+  {{ title_prefix }}
+  {% if label %}
+    <h2{{ title_attributes }}>{{ label }}</h2>
+  {% endif %}
+  {{ title_suffix }}
+  {% block content %}
+  <div class="container">
+  <div class="row">
+    <div class="col-md-8">
+      <div class="body">
+        {{ content.body }}
+      </div>
+    </div>
+    <div class="col-md-4">
+      
+      <div class="right-sidebar-menu">
+        <h4>{{ content.sidebar_label }}</h4>
+        <div class="content">
+          {{ content.sidebar_menu }}
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+  {% endblock %}
+</div>

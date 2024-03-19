@@ -27,7 +27,13 @@ a.list-group-item {
   }
 }
 
-// Files.
-.file {
-  padding-left: 0;
+.view-footer {
+  margin-top: rem-calc(30);
+  .more-link {
+    text-align: center;
+    a {
+      @extend .btn;
+      @extend .btn-primary;
+    }
+  }
 }
