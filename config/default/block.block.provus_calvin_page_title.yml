@@ -27,7 +27,6 @@ visibility:
       node: '@node.node_route_context:node'
     bundles:
       issue: issue
-      majors_and_programs: majors_and_programs
       off_campus_programs: off_campus_programs
       place: place
       policies: policies

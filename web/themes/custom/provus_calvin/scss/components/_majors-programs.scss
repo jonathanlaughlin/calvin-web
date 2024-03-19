@@ -83,6 +83,29 @@
     bottom: 0;
     background-color: $background-grey-v2;
   }
+
+  &__header {
+    display: flex;
+    align-items: center;
+
+    &__item {
+      margin-right: rem-calc(15);
+
+      &:first-child {
+        padding-right: rem-calc(15);
+        border-right: rem-calc(1) solid $hr-color;
+      }
+
+      a,
+      svg {
+        color: $primary;
+        font-family: $font-body-secondary;
+        font-size: rem-calc(16);
+        font-weight: 500;
+        line-height: rem-calc(42);
+      }
+    }
+  }
 }
 
 .view-display-id-majors_and_programs {
@@ -203,5 +226,153 @@
 
   .field--type-entity-reference {
     margin: 0;
+  }
+}
+
+.view-id-programs.view-display-id-related_programs {
+  padding: 0;
+  .views-row {
+    margin-bottom: rem-calc(10);
+    a {
+      font-family: $font-body-secondary;
+      font-size: rem-calc(14);
+      font-weight: 400;
+      line-height: rem-calc(32);
+    }
+  }
+
+  .view-footer {
+    margin: rem-calc(30) 0;
+  }
+}
+
+.view-id-majors_and_programs.view-display-id-majors_and_programs_header {
+  padding: 0;
+}
+
+.view-id-programs.view-display-id-related_interests {
+  padding: 0 rem-calc(15);
+  margin-bottom: rem-calc(30);
+
+  @include media-breakpoint-up(lg) {
+    padding: 0;
+  }
+
+  .views-row {
+    &:first-child {
+      .majors-programs {
+        border-top: rem-calc(1) solid $gray-lightest2;
+        padding-top: rem-calc(30);
+      }
+    }
+  }
+}
+
+.node--type-majors-and-programs {
+  article {
+    &.node--view-mode-full {
+      > header {
+        display: none;
+      }
+    }
+  }
+
+  .layout {
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    margin: rem-calc(30) 0;
+
+    .layout__region {
+      &--first {
+        padding: 0 rem-calc(15);
+        @include media-breakpoint-up(lg) {
+          border-left: rem-calc(1) solid $gray-lightest2;
+          padding: 0 0 0 rem-calc(30);
+          max-width: rem-calc(350);
+        }
+      }
+
+      &--second {
+        padding: 0 rem-calc(15);
+        @include media-breakpoint-up(lg) {
+          padding: 0;
+          max-width: rem-calc(800);
+        }
+      }
+
+      .block-layout-builder {
+        margin-bottom: rem-calc(45);
+      }
+
+      .block-views-blockmajors-and-programs-majors-and-programs-header {
+        margin-bottom: rem-calc(45);
+      }
+
+      .block-field-blocknodemajors-and-programsfield-distinctives {
+        ul {
+          li {
+            list-style: none;
+            padding-left: 0;
+            display: flex;
+            &::before {
+              font-family: "Font Awesome 5 Free";
+              content: '\f00c' !important;
+              color: $button-primary;
+              position: initial !important;
+              background: none;
+              font-weight: 900;
+              -webkit-text-stroke: rem-calc(0.9) $white;
+              margin-right: rem-calc(20);
+              background: none !important;
+              width: initial !important;
+            }
+          }
+          .ck-list-bogus-paragraph {
+            display: inline;
+          }
+        }
+      }
+
+      .block-views-blockprovus-news-news-slider {
+        overflow: hidden;
+        padding-bottom: rem-calc(30);
+
+        > h2 {
+            margin: 0 auto rem-calc(45) auto;
+            text-align: center;
+            max-width: rem-calc(547);
+        }
+
+        .more-link {
+          display: none;
+        }
+      }
+
+      .block-views-blockprovus-people-faculty-majors-programs {
+        > h2 {
+          margin: 0 auto rem-calc(45) auto;
+          text-align: center;
+          max-width: rem-calc(547);
+        }
+      }
+
+      .views-blockprograms-related-programs {
+        h2 {
+          font-family: $font-heading;
+          font-size: rem-calc(18);
+          font-weight: 400;
+          line-height: rem-calc(31);
+          margin-top: 0;
+        }
+      }
+
+      .views-blockprograms-related-interests {
+        h2 {
+          margin: 0 auto rem-calc(45) auto;
+          text-align: center;
+          max-width: rem-calc(547);
+        }
+      }
+    }
   }
 }
