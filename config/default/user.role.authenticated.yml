@@ -6,6 +6,7 @@ dependencies:
     - bootstrap_site_alert
     - exclude_node_title
     - fontawesome
+    - google_cse
     - media
     - system
 _core:
@@ -17,6 +18,7 @@ is_admin: false
 permissions:
   - 'access content'
   - 'access fontawesome additional settings'
+  - 'search Google CSE'
   - 'use exclude node title'
   - 'view bootstrap site alerts'
   - 'view media'
