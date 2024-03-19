@@ -163,7 +163,7 @@ class CustomBanner extends BlockBase implements ContainerFactoryPluginInterface 
 
     return [
       '#data' => [
-        'eyebrow' => $this->configuration['eyebrow'],
+        'eyebrow' => $this->configuration['eyebrow'] ?? '',
         'title' => $this->configuration['title'],
         'subtitle' => [
           '#markup' => '<p>' . $this->configuration['subtitle'] . '</p>',
