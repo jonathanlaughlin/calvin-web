@@ -221,3 +221,4 @@ content:
     third_party_settings: {  }
 hidden:
   field_identifier: true
+  layout_builder__layout: true

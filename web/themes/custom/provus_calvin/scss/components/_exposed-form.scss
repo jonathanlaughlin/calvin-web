@@ -139,14 +139,18 @@
             min-width: rem-calc(160);
             display: inline-block;
             text-align: center;
-            color: $black;
+            color: $white;
             text-decoration: none;
             text-transform: uppercase;
             position: relative;
+            
 
-            &.bef-link--selected {
+            &.bef-link--selected,
+            &:hover,
+            &:focus {
               background-color: $button-primary;
               border-color: $primary;
+              color: $black;
 
               &::after {
                 content: "\f00c";

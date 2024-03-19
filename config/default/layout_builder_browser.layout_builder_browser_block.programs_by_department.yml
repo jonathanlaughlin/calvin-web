@@ -1,0 +1,11 @@
+uuid: 5aec8b83-65d5-4804-89c4-93e24f0cef2c
+langcode: en
+status: true
+dependencies: {  }
+id: programs_by_department
+block_id: 'views_block:majors_and_programs-block_1'
+category: provus_views
+label: 'Programs by Department'
+image_path: ''
+image_alt: ''
+weight: null

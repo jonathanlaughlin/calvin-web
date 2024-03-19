@@ -65,6 +65,7 @@ hidden:
   field_buy_tickets: true
   field_departments: true
   field_event_type: true
+  field_featured: true
   field_geolocation: true
   field_identifier: true
   field_live_streaming: true
