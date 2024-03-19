@@ -15,6 +15,7 @@ dependencies:
     - node
     - taxonomy
     - user
+    - views_bootstrap
 id: majors_and_programs
 label: 'Majors and Programs'
 module: views
@@ -742,11 +743,11 @@ display:
           1: AND
           2: OR
       style:
-        type: default
+        type: views_bootstrap_tab
         options:
-          row_class: ''
-          default_row_class: true
-          uses_fields: false
+          tab_field: field_level_of_study
+          tab_type: tabs
+          justified: 0
       row:
         type: 'entity:node'
         options:
