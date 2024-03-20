@@ -93,6 +93,14 @@ process:
       ignore_case: true
       default_values:
         status: 1
+  moderation_state:
+    -
+      plugin: static_map
+      source: status
+      default_value: published
+      map:
+        - draft
+        - published
 destination:
   plugin: 'entity:node'
   default_bundle: provus_news
