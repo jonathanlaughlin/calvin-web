@@ -1,0 +1,11 @@
+<div class="item">
+  {% if content.field_feature_image %}
+    {{ content.field_feature_image.0 }}
+  {% endif %}
+  <div class="content">
+    <a href="{{ url }}">{{ label }}</a>
+    {% if content.field_provus_publish_date %}
+      <p>Published: {{ content.field_provus_publish_date.0 }}</p>
+    {% endif %}
+  </div>
+</div>

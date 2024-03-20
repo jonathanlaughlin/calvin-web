@@ -1,0 +1,15 @@
+{% set start_date = content.field_provus_smartdate[0]['#value'] %}
+{% set end_date = content.field_provus_smartdate[0]['#end_value'] %}
+<div class="item">
+  <div class="content">
+    <div class="date">{{ start_date|date("M d, Y") }}</div>
+    <a  class="title" href="{{ url }}">{{ label }}</a>
+    {% if content.field_on_campus_location %}
+      <p class="location"><i class="fa-solid fa-clock"></i> <span>{{ content.field_on_campus_location.0 }} | {{ start_date|date("g:ia") }}-{{ end_date|date("g:ia") }} </span></p>
+    {% endif %}
+    <p class="description">{{ content.body.0 }}</p>
+  </div>
+  {% if content.field_banner_image %}
+    {{ content.field_banner_image.0 }}
+  {% endif %}
+</div>

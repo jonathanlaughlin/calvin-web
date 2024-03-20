@@ -35,7 +35,6 @@ dependencies:
     - datetime
     - geolocation
     - layout_builder
-    - layout_discovery
     - link
     - metatag
     - smart_date_recur

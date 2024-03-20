@@ -164,6 +164,9 @@
           }
 
           .content {
+            @include media-breakpoint-up(lg) {
+              margin-right: rem-calc(15);
+            }
             .date {
               background: $blue;
               width: fit-content;
@@ -201,9 +204,12 @@
               }
             }
           }
+          .field--name-field-media-image {
+            width: 100%;
 
-          img {
-            height: fit-content;
+            @include media-breakpoint-up(lg) {
+              width: rem-calc(260);
+            }
           }
         }
       }

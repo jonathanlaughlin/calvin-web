@@ -1,0 +1,10 @@
+uuid: c8842345-f193-4375-ab8f-ebdc43a9857a
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.persons_publications
+label: 'Persons Publications'
+targetEntityType: media
+cache: true

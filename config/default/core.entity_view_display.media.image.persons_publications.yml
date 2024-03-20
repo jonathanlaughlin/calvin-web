@@ -1,0 +1,44 @@
+uuid: a202652d-1688-4ff0-9cc7-e4a8048927cd
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.persons_publications
+    - field.field.media.image.field_media_image
+    - image.style.recent_publications
+    - media.type.image
+  module:
+    - layout_builder
+    - svg_image
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+_core:
+  default_config_hash: EzzyXWnj7j1XCfWgJIrdRyMSSotw92N0_l70u2n-O14
+id: media.image.persons_publications
+targetEntityType: media
+bundle: image
+mode: persons_publications
+content:
+  field_media_image:
+    type: image
+    label: visually_hidden
+    settings:
+      image_link: ''
+      image_style: recent_publications
+      image_loading:
+        attribute: lazy
+      svg_attributes:
+        width: null
+        height: null
+      svg_render_as_image: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  created: true
+  name: true
+  search_api_excerpt: true
+  thumbnail: true
+  uid: true
