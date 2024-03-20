@@ -209,7 +209,7 @@ function provus_core_form_alter(&$form, &$form_state, $form_id) {
   // Search form.
   if ($form_id == 'search_form') {
     $form['basic']['reset'] = [
-      '#markup' => '<div class="search-reset"><i class="fa-solid fa-x" tabindex="0"></i></div>'
+      '#markup' => '<div class="search-reset" role="button" tabindex="0"><i class="fa-solid fa-x"></i></div>'
     ];
   }
 }
