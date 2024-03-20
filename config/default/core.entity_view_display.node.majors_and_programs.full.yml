@@ -1,0 +1,350 @@
+uuid: e0c1bcf2-fb91-4410-991e-7798e80a5552
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.full
+    - field.field.node.majors_and_programs.field_banner_image
+    - field.field.node.majors_and_programs.field_catalog_code_api
+    - field.field.node.majors_and_programs.field_cost_per_credit
+    - field.field.node.majors_and_programs.field_credit_hours
+    - field.field.node.majors_and_programs.field_degree_options
+    - field.field.node.majors_and_programs.field_delivery_mode
+    - field.field.node.majors_and_programs.field_department
+    - field.field.node.majors_and_programs.field_distinctives
+    - field.field.node.majors_and_programs.field_duration
+    - field.field.node.majors_and_programs.field_faculty
+    - field.field.node.majors_and_programs.field_friendly_title
+    - field.field.node.majors_and_programs.field_identifier
+    - field.field.node.majors_and_programs.field_introduction
+    - field.field.node.majors_and_programs.field_level_of_study
+    - field.field.node.majors_and_programs.field_metatag
+    - field.field.node.majors_and_programs.field_program_requirements
+    - field.field.node.majors_and_programs.field_program_start
+    - field.field.node.majors_and_programs.field_school
+    - field.field.node.majors_and_programs.layout_builder__layout
+    - node.type.majors_and_programs
+    - views.view.majors_and_programs
+    - views.view.programs
+    - views.view.provus_news
+    - views.view.provus_people
+  module:
+    - layout_builder
+    - layout_builder_restrictions
+    - layout_discovery
+    - metatag
+    - provus_core
+    - system
+    - text
+    - user
+    - views
+third_party_settings:
+  layout_builder:
+    enabled: true
+    allow_custom: true
+    sections:
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: Header
+          context_mapping: {  }
+        components:
+          -
+            uuid: 3e4d32ec-2f3b-4171-8cc7-3aa4265b51c2
+            region: content
+            configuration:
+              id: system_breadcrumb_block
+              label: Breadcrumbs
+              label_display: '0'
+              provider: system
+              context_mapping: {  }
+            weight: 1
+            additional: {  }
+          -
+            uuid: 2fb0e467-9900-4b21-bef4-5755a94d0a03
+            region: content
+            configuration:
+              id: calvin_majors_and_programs_node_banner
+              label: 'Majors and Programs Node Banner'
+              label_display: '0'
+              provider: provus_core
+              context_mapping: {  }
+            weight: 0
+            additional: {  }
+        third_party_settings: {  }
+      -
+        layout_id: layout_twocol_section
+        layout_settings:
+          label: ''
+          context_mapping: {  }
+          column_widths: 33-67
+        components:
+          -
+            uuid: c3ab8322-3831-49a3-af80-bf332e5e72bc
+            region: first
+            configuration:
+              id: 'views_block:programs-related_programs'
+              label: ''
+              label_display: visible
+              provider: views
+              context_mapping: {  }
+              views_label: ''
+              items_per_page: none
+            weight: 0
+            additional: {  }
+          -
+            uuid: 4087c8d3-a4c9-4256-84f1-e2253b6213a4
+            region: second
+            configuration:
+              id: 'views_block:majors_and_programs-majors_and_programs_header'
+              label: ''
+              label_display: '0'
+              provider: views
+              context_mapping: {  }
+              views_label: ''
+              items_per_page: none
+            weight: 0
+            additional: {  }
+          -
+            uuid: 5e60b801-e747-43bc-932c-9425939ed2e3
+            region: second
+            configuration:
+              id: 'field_block:node:majors_and_programs:field_introduction'
+              label: "What You'll Learn"
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: text_default
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 1
+            additional: {  }
+          -
+            uuid: 4e8caeb0-f72c-4aa3-914c-eee052fbb111
+            region: second
+            configuration:
+              id: 'field_block:node:majors_and_programs:field_distinctives'
+              label: 'What Makes This Program Great'
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: text_default
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 2
+            additional: {  }
+        third_party_settings: {  }
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: Content
+          context_mapping: {  }
+        components:
+          -
+            uuid: 707f42d1-a107-49a6-9dc1-4914b544fac8
+            region: content
+            configuration:
+              id: 'views_block:provus_people-faculty_majors_programs'
+              label: 'Excellent Faculty'
+              label_display: visible
+              provider: views
+              context_mapping: {  }
+              views_label: 'Excellent Faculty'
+              items_per_page: none
+            weight: 0
+            additional: {  }
+        third_party_settings: {  }
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: Footer
+          context_mapping: {  }
+        components:
+          -
+            uuid: 6ca3790a-90cc-4504-b508-1bf59c243231
+            region: content
+            configuration:
+              id: 'views_block:programs-related_interests'
+              label: ''
+              label_display: visible
+              provider: views
+              context_mapping: {  }
+              views_label: ''
+              items_per_page: none
+            weight: 2
+            additional: {  }
+          -
+            uuid: cd85fc13-1483-4488-b432-bb0435ad4dae
+            region: content
+            configuration:
+              id: 'views_block:provus_news-news_slider'
+              label: 'Marketing News & Events'
+              label_display: visible
+              provider: views
+              context_mapping: {  }
+              views_label: 'Marketing News & Events'
+              items_per_page: none
+            weight: 1
+            additional: {  }
+        third_party_settings: {  }
+  layout_builder_restrictions:
+    allowed_block_categories: {  }
+    entity_view_mode_restriction:
+      allowed_layouts: {  }
+      denylisted_blocks: {  }
+      allowlisted_blocks: {  }
+      restricted_categories: {  }
+id: node.majors_and_programs.full
+targetEntityType: node
+bundle: majors_and_programs
+mode: full
+content:
+  field_catalog_code_api:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 106
+    region: content
+  field_cost_per_credit:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 111
+    region: content
+  field_credit_hours:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 112
+    region: content
+  field_degree_options:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_delivery_mode:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_department:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 108
+    region: content
+  field_distinctives:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 138
+    region: content
+  field_duration:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 110
+    region: content
+  field_faculty:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 116
+    region: content
+  field_friendly_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_identifier:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 137
+    region: content
+  field_introduction:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 140
+    region: content
+  field_level_of_study:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_metatag:
+    type: metatag_empty_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_program_requirements:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 139
+    region: content
+  field_program_start:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 109
+    region: content
+  field_school:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  addtoany: true
+  field_banner_image: true
+  layout_builder__layout: true
+  search_api_excerpt: true

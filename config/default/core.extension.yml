@@ -18,6 +18,7 @@ module:
   breakpoint: 0
   calendar_link: 0
   calvin_admin: 0
+  calvin_blocks: 0
   calvin_migrate: 0
   ckeditor5: 0
   comment: 0

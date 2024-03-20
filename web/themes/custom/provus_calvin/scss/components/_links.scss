@@ -26,3 +26,14 @@ a.list-group-item {
     color: $primary-shade;
   }
 }
+
+.view-footer {
+  margin-top: rem-calc(30);
+  .more-link {
+    text-align: center;
+    a {
+      @extend .btn;
+      @extend .btn-primary;
+    }
+  }
+}

@@ -11,7 +11,7 @@ _core:
 id: provus_calvin_page_title
 theme: provus_calvin
 region: title
-weight: -14
+weight: -11
 provider: null
 plugin: page_title_block
 settings:
@@ -27,15 +27,12 @@ visibility:
       node: '@node.node_route_context:node'
     bundles:
       issue: issue
-      majors_and_programs: majors_and_programs
       off_campus_programs: off_campus_programs
       place: place
-      policies: policies
       provus_blog: provus_blog
       provus_event: provus_event
       provus_faq_page: provus_faq_page
       provus_news: provus_news
       provus_person: provus_person
-      research_scholarship: research_scholarship
       scholarships: scholarships
       student_organization: student_organization

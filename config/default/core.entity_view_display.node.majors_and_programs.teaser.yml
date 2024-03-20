@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.teaser
+    - field.field.node.majors_and_programs.field_banner_image
     - field.field.node.majors_and_programs.field_catalog_code_api
     - field.field.node.majors_and_programs.field_cost_per_credit
     - field.field.node.majors_and_programs.field_credit_hours
@@ -21,6 +22,7 @@ dependencies:
     - field.field.node.majors_and_programs.field_program_requirements
     - field.field.node.majors_and_programs.field_program_start
     - field.field.node.majors_and_programs.field_school
+    - field.field.node.majors_and_programs.layout_builder__layout
     - node.type.majors_and_programs
   module:
     - user
@@ -52,6 +54,7 @@ content:
     region: content
 hidden:
   addtoany: true
+  field_banner_image: true
   field_catalog_code_api: true
   field_cost_per_credit: true
   field_credit_hours: true
@@ -67,4 +70,5 @@ hidden:
   field_program_requirements: true
   field_program_start: true
   field_school: true
+  layout_builder__layout: true
   search_api_excerpt: true

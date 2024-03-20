@@ -1,10 +1,14 @@
 .node--type-provus-person #block-provus-calvin-page-title {
   margin-bottom: 0;
 
+  > .container {
+    padding: 0;
+  }
+
   h1 {
     padding: 0 rem-calc(15);
 
-    @include media-breakpoint-up(lg) {
+    @include media-breakpoint-up(xl) {
       padding: 0;
     }
   }
@@ -43,14 +47,19 @@
       .departments {
         margin-top: rem-calc(30);
         display: flex;
-        align-items: center;
+        
 
         label {
-          font-size: rem-calc(16);
-          line-height: rem-calc(38);
+          font-size: rem-calc(13);
+          line-height: rem-calc(30);
           font-weight: 500;
           color: $black;
           margin-right: rem-calc(5);
+
+          @include media-breakpoint-up(lg) {
+            font-size: rem-calc(16);
+            line-height: rem-calc(38);
+          }
         }
 
         div.field  {
@@ -68,6 +77,13 @@
 
             a {
               color: $primary;
+              font-size: rem-calc(13);
+              line-height: rem-calc(30);
+
+              @include media-breakpoint-up(lg) {
+                font-size: rem-calc(16);
+                line-height: rem-calc(38);
+              }
             }
           }
         }
@@ -77,7 +93,14 @@
     .content-body {
 
       > div {
-        margin-bottom: rem-calc(20);
+        margin-bottom: rem-calc(50);
+
+        ul {
+          li {
+            line-height: rem-calc(24);
+            margin-bottom: rem-calc(15);
+          }
+        }
       }
 
       .publications {
@@ -201,15 +224,17 @@
     }
 
     &__group {
-      padding-left: rem-calc(20);
-
       @include media-breakpoint-up(lg) {
         padding-left: rem-calc(35);
       }
   
       img {
-        width: rem-calc(302);
+        width: 100%;
         aspect-ratio: 1 / 1;
+
+        @include media-breakpoint-up(md) {
+          width: rem-calc(302);
+        }
       }
 
       h3 {
@@ -236,7 +261,7 @@
         column-gap: rem-calc(25);
       
         li {
-          padding: 0;
+          padding: 0 !important;
           &::before {
             content: none !important;
           }

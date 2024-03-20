@@ -18,6 +18,7 @@ dependencies:
     - field.field.node.research_scholarship.field_student_researchers
     - field.field.node.research_scholarship.field_twitter_link
     - field.field.node.research_scholarship.field_youtube_channel
+    - field.field.node.research_scholarship.layout_builder__layout
     - node.type.research_scholarship
   module:
     - link
@@ -163,4 +164,5 @@ content:
 hidden:
   addtoany: true
   field_identifier: true
+  layout_builder__layout: true
   search_api_excerpt: true

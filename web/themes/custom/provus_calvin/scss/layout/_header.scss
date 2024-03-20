@@ -736,7 +736,7 @@ body[class*="layout"] {
       }
 
       .fa-magnifying-glass {
-        color: $primary;
+        color: $white;
       }
 
       span {
@@ -825,7 +825,9 @@ body[class*="layout"] {
 }
 
 // Header change on certain node types.
-body.node--type-provus-page {
+body.node--type-provus-page,
+body.node--type-policies, 
+body.node--type-research-scholarship {
   #navbar-main {
     position: relative;
     background: linear-gradient(0deg, #892131, #28090e);

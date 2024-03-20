@@ -170,11 +170,24 @@ function provus_calvin_preprocess_breadcrumb(&$variables) {
         'url' => '/events'
       ];
     }
+    // Marjors & Programs.
+    if ($node->bundle() == 'majors_and_programs') {
+      $variables['breadcrumb'][] = [
+        'text' => t('Majors & Programs'),
+        'url' => '/majors-and-programs'
+      ];
+    }
 
     // Attach current page.
     $variables['breadcrumb'][] = [
       'text' => $node->getTitle()
     ];
+
+    // Remove empty breadcrumbs.
+    $breadcrumbs = array_filter($variables['breadcrumb'], function($breadcrumb) {
+      return !empty($breadcrumb['text']);
+    });
+    $variables['breadcrumb'] = $breadcrumbs;
     $variables['#cache']['contexts'][] = 'url.path';
   }
 }

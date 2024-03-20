@@ -210,7 +210,7 @@
           </div>
         </div>
         <div class="sidebar-content">
-          <hr class="d-block d-md-none">
+          <hr class="d-block d-lg-none">
           <div class="sidebar-content__group">
             <div class="person-image">
               {{ content.field_provus_media_image }}
@@ -253,7 +253,7 @@
               {% endif %}
             </ul>
             {% if content.field_personal_website|render %}
-              <a href="{{ content.field_personal_website[0]['#url'] }}" class="btn btn-primary personal-website">{{ 'Visit personal website'|t }}</a>
+              <a href="{{ content.field_personal_website[0]['#url'] }}" target="_blank" class="btn btn-primary personal-website">{{ 'Visit personal website'|t }}</a>
             {% endif %}
           </div>
           <hr>
