@@ -388,10 +388,16 @@ function provus_calvin_preprocess_node__provus_person(&$variables) {
         'time' => $start_time . '-' . $end_time,
         'image_url' => _provus_calvin_get_media_image_url($node->field_banner_image, 'persons_events'),
         'location' => $node->field_on_campus_location->value,
-        'description' => $node->body->summary
+        'description' => $node->body->summary,
+        'path' => $node->toUrl()->toString(),
       ];
     }
   }
+
+  $variables['#cache']['tags'] = [
+    'node_type:provus_news',
+    'node_type:provus_event',
+  ];
 }
 
 /**

@@ -117,6 +117,8 @@
           a {
             color: $primary;
             position: relative;
+            display: block;
+            max-width: rem-calc(581);
 
             &:after {
               content: " ";
@@ -258,12 +260,15 @@
         list-style: none;
         width: 100%;
         display: flex;
-        column-gap: rem-calc(25);
       
         li {
           padding: 0 !important;
           &::before {
             content: none !important;
+          }
+
+          &:not(:last-child) {
+            margin-right: rem-calc(25);
           }
 
           svg {
