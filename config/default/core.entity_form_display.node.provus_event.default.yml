@@ -12,6 +12,7 @@ dependencies:
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_featured
     - field.field.node.provus_event.field_geolocation
+    - field.field.node.provus_event.field_identifier
     - field.field.node.provus_event.field_live_streaming
     - field.field.node.provus_event.field_live_video_embed
     - field.field.node.provus_event.field_metatag
@@ -27,6 +28,7 @@ dependencies:
     - field.field.node.provus_event.field_student_organization
     - field.field.node.provus_event.field_underwriters
     - field.field.node.provus_event.field_video_expires
+    - field.field.node.provus_event.layout_builder__layout
     - node.type.provus_event
     - workflows.workflow.basic
   module:
@@ -732,3 +734,4 @@ content:
 hidden:
   field_identifier: true
   field_metatags: true
+  layout_builder__layout: true

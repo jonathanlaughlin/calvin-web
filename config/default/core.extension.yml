@@ -16,6 +16,7 @@ module:
   bootstrap_layout_builder: 0
   bootstrap_site_alert: 0
   breakpoint: 0
+  calendar_link: 0
   calvin_admin: 0
   calvin_blocks: 0
   calvin_migrate: 0

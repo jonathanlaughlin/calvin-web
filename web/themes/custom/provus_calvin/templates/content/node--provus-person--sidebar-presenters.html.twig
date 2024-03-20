@@ -1,14 +1,21 @@
 {#
 /**
  * @file
- * Bootstrap Barrio's theme implementation to display a node.
+ * Default theme implementation to display a node.
  *
  * Available variables:
  * - node: The node entity with limited access to object properties and methods.
-     Only "getter" methods (method names starting with "get", "has", or "is")
-     and a few common methods such as "id" and "label" are available. Calling
-     other methods (such as node.delete) will result in an exception.
- * - label: The title of the node.
+ *   Only method names starting with "get", "has", or "is" and a few common
+ *   methods such as "id", "label", and "bundle" are available. For example:
+ *   - node.getCreatedTime() will return the node creation timestamp.
+ *   - node.hasField('field_example') returns TRUE if the node bundle includes
+ *     field_example. (This does not indicate the presence of a value in this
+ *     field.)
+ *   - node.isPublished() will return whether the node is published or not.
+ *   Calling other methods, such as node.delete(), will result in an exception.
+ *   See \Drupal\node\Entity\Node for a full list of public properties and
+ *   methods for the node object.
+ * - label: (optional) The title of the node.
  * - content: All node items. Use {{ content }} to print them all,
  *   or print a subset such as {{ content.field_example }}. Use
  *   {{ content|without('field_example') }} to temporarily suppress the printing
@@ -16,8 +23,8 @@
  * - author_picture: The node author user entity, rendered using the "compact"
  *   view mode.
  * - metadata: Metadata for this node.
- * - date: Themed creation date field.
- * - author_name: Themed author name field.
+ * - date: (optional) Themed creation date field.
+ * - author_name: (optional) Themed author name field.
  * - url: Direct URL of the current node.
  * - display_submitted: Whether submission information should be displayed.
  * - attributes: HTML attributes for the containing element.
@@ -59,48 +66,51 @@
  * @see template_preprocess_node()
  */
 #}
-{{ attach_library('bootstrap_barrio/node') }}
-
 {%
   set classes = [
-    'node',
-    'node--type-' ~ node.bundle|clean_class,
-    node.isPromoted() ? 'node--promoted',
-    node.isSticky() ? 'node--sticky',
-    not node.isPublished() ? 'node--unpublished',
-    view_mode ? 'node--view-mode-' ~ view_mode|clean_class,
-    'clearfix',
-  ]
+  'node',
+  'node--type-' ~ node.bundle|clean_class,
+  node.isPromoted() ? 'node--promoted',
+  node.isSticky() ? 'node--sticky',
+  not node.isPublished() ? 'node--unpublished',
+  view_mode ? 'node--view-mode-' ~ view_mode|clean_class,
+  'card-wrapper',
+  'provus-card',
+  'sidebar-presenters'
+]
 %}
-<article{{ attributes.addClass(classes) }}>
-  <header>
-    {{ title_prefix }}
-    {% if label and not page %}
-      <h2{{ title_attributes.addClass('node__title') }}>
-        <a href="{{ url }}" rel="bookmark">{{ label }}</a>
-      </h2>
-    {% endif %}
-    {{ title_suffix }}
-  </header>
-  <div{{ content_attributes.addClass('node__content', 'clearfix') }}>
-  <div class="row">
-    <div class="col-md-6">
-      {% if content.body['#object'].body.summary %}
-        <h2>{{ 'Event Summary'|t }}</h2>
-        {{ content.body['#object'].body.summary }}
+<div{{ attributes.addClass(classes) }}>
+  {% block content %}
+    <div{{ content_attributes.addClass('card') }}>
+      {% if content.field_provus_media_image|render %}
+        <div class="card-img-top">
+          <a href="{{ url }}">{{ content.field_provus_media_image }}</a>
+        </div>
       {% endif %}
+      <div class="card-body">
+        {% if label is not empty %}
+          <a href="{{ url }}"><h3 class="card-title">{{ label }}</h3></a>
+        {% endif %}
+        {% if content.field_academic_title|render %}
+          <div class="card-subheader">
+            {{ content.field_academic_title }}
+          </div>
+        {% endif %}
+        <div class="card-contact">
+          {% if content.field_telephone|render %}
+            <div class="card-contact__telephone">
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:{{content.field_telephone.0['#context'].value}}">{{ content.field_telephone }}</a>
+            </div>
+          {% endif %}
+          {% if content.field_provus_email|render %}
+            <div class="card-contact__email">
+              <i class="fa-solid fa-envelope"></i>
+              <a href="mailto:{{content.field_provus_email.0['#context'].value}}">{{ content.field_provus_email }}</a>
+            </div>
+          {% endif %}
+        </div>
+      </div>
     </div>
-    <div class="col-md-6">
-      {% if content.field_provus_dates %}
-        <h2>{{ 'Dates'|t }}</h2>
-        {{ content.field_provus_dates }}
-      {% endif %}
-    </div>
-  </div>
-  <div class="row mt-5">
-    <div class="col-md-12 mt-5">
-      <h2>{{ 'Event details'|t }}</h2>
-      {{ content.body }}
-    </div>
-  </div>
-</article>
+  {% endblock %}
+</div>

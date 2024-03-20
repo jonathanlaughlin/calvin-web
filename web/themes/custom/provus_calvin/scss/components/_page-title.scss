@@ -25,7 +25,7 @@
   > .container {
     margin: 0 auto;
     z-index: 3;
-    padding: 0 rem-calc(30);
+    padding: 0 rem-calc(15);
     @include media-breakpoint-up(xxl) {
       padding: 0;
     }
@@ -43,5 +43,14 @@
 .path-news-hub {
   .page-title-block {
     margin-bottom: 0;
+  }
+}
+
+.node--type-provus-event {
+  .page-title-block {
+    margin-bottom: 0;
+    .title {
+      display: none;
+    }
   }
 }

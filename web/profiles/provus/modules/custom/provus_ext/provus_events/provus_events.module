@@ -18,9 +18,5 @@
        'template' => 'node--provus-event-list',
        'base hook' => 'node'
      ],
-     'node__provus_event__full' => [
-       'template' => 'node--provus-event--full',
-       'base hook' => 'node'
-     ],
    ];
  }

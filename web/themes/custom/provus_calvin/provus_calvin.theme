@@ -163,6 +163,13 @@ function provus_calvin_preprocess_block(&$variables) {
  */
 function provus_calvin_preprocess_breadcrumb(&$variables) {
   if (($node = \Drupal::routeMatch()->getParameter('node')) && $variables['breadcrumb']) {
+    // Events
+    if ($node->bundle() == 'provus_event') {
+      $variables['breadcrumb'][] = [
+        'text' => 'Calendar',
+        'url' => '/events'
+      ];
+    }
     // Marjors & Programs.
     if ($node->bundle() == 'majors_and_programs') {
       $variables['breadcrumb'][] = [
@@ -214,6 +221,7 @@ function provus_calvin_preprocess_block__page_title_block(&$variables) {
       $variables['content']['#title'] = $type_of_profile->getName();
     }
   }
+  $variables['type'] = !empty($node) ? $node->bundle() : '';
 }
 
 /**
