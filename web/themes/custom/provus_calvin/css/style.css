@@ -15648,37 +15648,61 @@ body.js-off-canvas-dialog-open::after {
     .webform-submission-email-subscribe-form-form .form-actions .btn.form-control, .webform-submission-email-subscribe-form-form .form-actions .layout-builder-active .form-control.button--primary, .layout-builder-active .webform-submission-email-subscribe-form-form .form-actions .form-control.button--primary, .webform-submission-email-subscribe-form-form .form-actions .layout-builder-active .form-control#edit-discard-changes, .layout-builder-active .webform-submission-email-subscribe-form-form .form-actions .form-control#edit-discard-changes, .webform-submission-email-subscribe-form-form .form-actions .layout-builder-active .form-control#edit-revert, .layout-builder-active .webform-submission-email-subscribe-form-form .form-actions .form-control#edit-revert, .webform-submission-email-subscribe-form-form .form-actions .view-footer .more-link a.form-control, .view-footer .more-link .webform-submission-email-subscribe-form-form .form-actions a.form-control, .webform-submission-email-subscribe-form-form .form-actions .horizontal-tabs ul.nav.nav-tabs li.nav-item a.form-control.nav-link, .horizontal-tabs ul.nav.nav-tabs li.nav-item .webform-submission-email-subscribe-form-form .form-actions a.form-control.nav-link {
       margin-right: 0; }
 
-.google-cse .js-form-type-search {
-  width: 100%;
-  padding-right: 1.875rem;
-  margin: 0 !important; }
-  .google-cse .js-form-type-search label {
-    display: none; }
-  .google-cse .js-form-type-search input[type="search"] {
-    border-radius: none;
-    padding: 0.9375rem;
-    font-size: 1rem; }
-
-.google-cse #edit-basic {
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
-  display: flex; }
-
-.google-cse .form-submit {
-  font-family: "Fjalla One", sans-serif;
-  background: #F3CD01;
-  color: #000000;
-  border: 0.0625rem solid #F3CD01;
-  padding: 0.9375rem 1.875rem;
-  margin: 0;
-  text-transform: uppercase;
-  text-decoration: none;
-  min-width: initial; }
-  .google-cse .form-submit:hover, .google-cse .form-submit:focus {
-    background: #FFE141;
+.google-cse {
+  margin-bottom: 1.875rem; }
+  .google-cse .js-form-type-search {
+    width: 100%;
+    padding-right: 0.9375rem;
+    margin: 0 !important;
+    -webkit-box-ordinal-group: 2;
+    -webkit-order: 1;
+        -ms-flex-order: 1;
+            order: 1; }
+    .google-cse .js-form-type-search label {
+      display: none; }
+    .google-cse .js-form-type-search input[type="search"] {
+      border-radius: none;
+      padding: 0.9375rem;
+      font-size: 1rem; }
+      .google-cse .js-form-type-search input[type="search"]::-webkit-search-cancel-button {
+        -webkit-appearance: none; }
+  .google-cse .search-reset {
+    -webkit-box-ordinal-group: 3;
+    -webkit-order: 2;
+        -ms-flex-order: 2;
+            order: 2;
+    padding-right: 0.9375rem;
+    cursor: pointer;
+    pointer-events: all; }
+  .google-cse .form-submit {
+    -webkit-box-ordinal-group: 4;
+    -webkit-order: 3;
+        -ms-flex-order: 3;
+            order: 3;
+    margin: 0 !important; }
+  .google-cse #edit-basic {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -webkit-align-items: center;
+        -ms-flex-align: center;
+            align-items: center; }
+  .google-cse .form-submit {
+    font-family: "Fjalla One", sans-serif;
+    background: #F3CD01;
     color: #000000;
-    border-color: #FFE141; }
+    border: 0.0625rem solid #F3CD01;
+    padding: 0.9375rem 1.875rem;
+    margin: 0;
+    text-transform: uppercase;
+    text-decoration: none;
+    min-width: initial; }
+    .google-cse .form-submit:hover, .google-cse .form-submit:focus {
+      background: #FFE141;
+      color: #000000;
+      border-color: #FFE141; }
 
 #google-cse-results {
   margin-bottom: 3.75rem; }
@@ -15690,6 +15714,9 @@ body.js-off-canvas-dialog-open::after {
   @media (min-width: 87.5rem) {
     .path-search #block-provus-calvin-content {
       padding: 0; } }
+
+.path-search .region-alert-banner {
+  display: none; }
 
 .block-provus-stat-group {
   max-width: 76.25rem;
