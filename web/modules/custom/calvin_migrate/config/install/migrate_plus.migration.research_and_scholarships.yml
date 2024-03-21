@@ -81,7 +81,9 @@ source:
 process:
   field_identifier: id
   title: title
-  body/value: project_details
+  body/value:
+    plugin: calvin_body_images_process
+    source: project_details
   body/summary:
     plugin: calvin_strip_tags
     source: short_description
