@@ -1,0 +1,44 @@
+uuid: 266b2ced-9d42-4080-bf5b-50ef550c474d
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.events_appearances
+    - field.field.media.image.field_media_image
+    - image.style.persons_events
+    - media.type.image
+  module:
+    - layout_builder
+    - svg_image
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+_core:
+  default_config_hash: EzzyXWnj7j1XCfWgJIrdRyMSSotw92N0_l70u2n-O14
+id: media.image.events_appearances
+targetEntityType: media
+bundle: image
+mode: events_appearances
+content:
+  field_media_image:
+    type: image
+    label: visually_hidden
+    settings:
+      image_link: ''
+      image_style: persons_events
+      image_loading:
+        attribute: lazy
+      svg_attributes:
+        width: null
+        height: null
+      svg_render_as_image: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  created: true
+  name: true
+  search_api_excerpt: true
+  thumbnail: true
+  uid: true

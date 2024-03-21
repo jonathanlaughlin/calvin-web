@@ -353,12 +353,9 @@ function provus_calvin_preprocess_node__provus_person(&$variables) {
         ->getStorage('node')->loadMultiple($nids);
 
       foreach ($nodes as $node) {
-        $variables['content']['publications'][] = [
-          'title' => $node->getTitle(),
-          'publish_date' => $node->field_provus_publish_date->value,
-          'image_url' => _provus_calvin_get_media_image_url($node->field_feature_image, 'recent_publications'),
-          'path' => $node->toUrl()->toString(),
-        ];
+        $variables['content']['publications'][] = \Drupal::entityTypeManager()
+          ->getViewBuilder('node')
+          ->view($node, 'persons_publications');
       }
     }
   }
@@ -379,19 +376,16 @@ function provus_calvin_preprocess_node__provus_person(&$variables) {
     $variables['content']['events'] = [];
 
     foreach ($nodes as $node) {
-      $start_time = date('g:ia', $node->field_provus_smartdate->value);
-      $end_time = date('g:ia', $node->field_provus_smartdate->end_value);
-
-      $variables['content']['events'][] = [
-        'title' => $node->getTitle(),
-        'published_date' => $node->field_provus_smartdate->value,
-        'time' => $start_time . '-' . $end_time,
-        'image_url' => _provus_calvin_get_media_image_url($node->field_banner_image, 'persons_events'),
-        'location' => $node->field_on_campus_location->value,
-        'description' => $node->body->summary
-      ];
+      $variables['content']['events'][] = \Drupal::entityTypeManager()
+        ->getViewBuilder('node')
+        ->view($node, 'events_appearances');
     }
   }
+
+  $variables['#cache']['tags'] = [
+    'node_type:provus_news',
+    'node_type:provus_event',
+  ];
 }
 
 /**
