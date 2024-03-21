@@ -1,0 +1,229 @@
+.request-more-info-form {
+  background-color: $primary;
+  color: $white;
+  position: relative;
+  width: 100vw;
+  left: calc(-1*(100vw - 100%) / 2);
+  padding: rem-calc(60 0);
+
+  .container {
+    max-width: rem-calc(1280);
+    padding: rem-calc(0 35);
+    @include media-breakpoint-up(md) {
+      padding: rem-calc(0 80);
+    }
+
+    @include media-breakpoint-up(lg) {
+      display: flex;
+    }
+
+    @include media-breakpoint-up(xl) {
+      padding: rem-calc(0 30);
+    }
+
+    .header {
+      padding-right: rem-calc(30);
+      margin-bottom: rem-calc(35);
+
+      @include media-breakpoint-up(lg) {
+        width: 35%;
+      }
+
+      @include media-breakpoint-up(xl) {
+        width: 30%;
+      }
+
+      h3 {
+        font-size: rem-calc(28);
+        line-height: rem-calc(38);
+        color: $white;
+        margin-top: 0;
+      }
+
+      p {
+        color: $white;
+      }
+    }
+
+    .form-wrapper {
+      @include media-breakpoint-up(lg) {
+        width: 65%;
+      }
+
+      @include media-breakpoint-up(xl) {
+        width: 70%;
+      }
+
+      form {
+        display: block;
+        @include media-breakpoint-up(lg) {
+          display: grid;
+          grid-template-columns: repeat(2, 1fr); 
+          column-gap: rem-calc(30);
+        }
+        
+        div[data-drupal-messages] {
+          grid-column: 1 / -1;
+
+          h2 {
+            font-size: rem-calc(26);
+            display: none;
+          }
+
+          svg {
+            width: rem-calc(25);
+          }
+
+          hr {
+            margin: rem-calc(5 0);
+          }
+        }
+
+        .webform-confirmation{
+          a {
+            color: $white;
+
+            &:hover {
+              color: $white;
+            }
+          }
+        }
+
+        .mb-3 {
+          margin-bottom: rem-calc(18) ;
+
+          @include media-breakpoint-up(lg) {
+            margin-bottom: rem-calc(22) !important;
+          }
+        }
+        
+        label,
+        span.fieldset-legend {
+          font-size: rem-calc(14);
+          line-height: rem-calc(21);
+          font-weight: 600;
+          text-transform: capitalize;
+          margin-bottom: rem-calc(3);
+
+          &.js-form-required {
+            position: relative;
+            
+            &::after {
+              content: "*";
+              position: absolute;
+              margin: rem-calc(0 1);
+            }
+          }
+        }
+
+        input,
+        select {
+          border-radius: 0;
+          box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.50) inset;
+          height: rem-calc(40);
+          font-size: rem-calc(14);
+        }
+
+
+        
+        .form-select {
+          position: relative;
+          background-image: url('../images/components/Triangles.svg');
+        }
+        .form-check {
+          padding-left: 0;
+          grid-column: 1 / -1;
+          .form-check-input[type="checkbox"] {
+            position: absolute;
+            opacity: 0;
+            cursor: pointer;
+          }
+
+          .form-check-label {
+            position: relative;
+            padding-left: rem-calc(25);
+            cursor: pointer;
+            font-weight: 400;
+            font-style: italic;
+            text-transform: none;
+          }
+
+          .form-check-label:before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: rem-calc(2); 
+            width: rem-calc(16);
+            height: rem-calc(16);
+            border: rem-calc(1) solid $footer-hr-color;
+            border-radius: 0;
+            margin-right: rem-calc(10);
+          }
+
+          .form-check-input[type="checkbox"]:checked + .form-check-label:before {
+            background-color: $blue;
+            border-color: $blue;
+          }
+
+          .form-check-label:after {
+            content: "";
+            position: absolute;
+            display: none;
+            left: rem-calc(5);
+            top: rem-calc(3);
+            width: rem-calc(6);
+            height: rem-calc(10);
+            border: solid white;
+            border-width: 0 rem-calc(2) rem-calc(2) 0;
+            transform: rotate(45deg);
+          }
+
+          .form-check-input[type="checkbox"]:checked + .form-check-label:after {
+            display: block;
+          }
+        }
+        
+
+        fieldset[data-drupal-selector="edit-birthday"] {
+          width: 100% !important;
+          margin-top: rem-calc(-2);
+
+          legend {
+            margin-bottom: 0;
+          }
+
+          .fieldset-wrapper {
+            display: flex;
+            column-gap: rem-calc(11);
+            .js-form-item {
+              flex: 1;
+              
+              margin-bottom: 0 !important;
+            }
+          }
+        }
+
+        .form-actions {
+          grid-column: 1 / -1;
+
+          input[type="submit"] {
+            color: $black;
+            text-align: center;
+            font-family: $font-heading;
+            font-size: rem-calc(15);
+            line-height: rem-calc(16);
+            text-transform: uppercase;
+            background-color: $button-primary;
+            padding: rem-calc(15 0);
+            height: auto;
+            width: rem-calc(175);
+
+            &:hover {
+              background-color: $button-primary-hover;
+            }
+          }
+        }
+      }
+    }
+  }
+}

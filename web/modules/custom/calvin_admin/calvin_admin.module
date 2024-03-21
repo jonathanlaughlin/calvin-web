@@ -157,3 +157,17 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
     }
   }
 }
+
+function calvin_admin_form_alter(&$form, FormStateInterface &$form_state, $form_id) {
+  if (!empty($form['#webform_id']) && $form['#webform_id'] === 'request_more_info') {
+    $form['elements']['birthday']['year']['#options'] = [];
+    for ($i=1920; $i < date('Y'); $i++) {
+      $form['elements']['birthday']['year']['#options'][$i] = $i;
+    }
+
+    $form['elements']['birthday']['day']['#options'] = [];
+    for ($i=1; $i <= 31; $i++) {
+      $form['elements']['birthday']['day']['#options'][$i] = $i;
+    }
+  }
+}
