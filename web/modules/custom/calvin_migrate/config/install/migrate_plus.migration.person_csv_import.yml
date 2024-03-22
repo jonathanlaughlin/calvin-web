@@ -206,10 +206,6 @@ process:
       plugin: callback
       callable: strip_tags
       source: pedagogy
-  field_research_and_scholarship:
-    -
-      plugin: calvin_get_identifier_reference
-      source: research_and_scholarships
 destination:
   plugin: 'entity:node'
   default_bundle: provus_person

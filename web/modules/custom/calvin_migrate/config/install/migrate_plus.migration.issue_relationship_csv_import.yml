@@ -1,0 +1,68 @@
+langcode: en
+status: true
+dependencies: {  }
+id: issue_relationship_csv_import
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: issue
+label: 'Import Issue Relationships'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/issue/issue.csv
+  delimiter: ','
+  enclosure: '"'
+  header_offset: 0
+  ids:
+    - id
+  fields:
+    -
+      name: id
+      label: 'Unique ID'
+    -
+      name: title
+      label: Title
+    -
+      name: year
+      label: Year
+    -
+      name: season
+      label: Season
+    -
+      name: url_title
+      label: 'URL Title'
+    -
+      name: publish_date
+      label: 'Publish Date'
+    -
+      name: image
+      label: Image
+    -
+      name: issue_link
+      label: 'Issue Link'
+    -
+      name: articles
+      label: 'Related Articles'
+process:
+  nid:
+    -
+      plugin: entity_lookup
+      source: id
+      entity_type: node
+      bundle: issue
+      value_key: field_identifier
+      ignore_case: true
+      access_check: 0
+  field_articles:
+    -
+      plugin: calvin_get_identifier_reference
+      source: articles
+destination:
+  plugin: 'entity:node'
+  default_bundle: issue
+  overwrite_properties:
+    - field_articles
+migration_dependencies:
+  required:
+    - issue_csv_import
