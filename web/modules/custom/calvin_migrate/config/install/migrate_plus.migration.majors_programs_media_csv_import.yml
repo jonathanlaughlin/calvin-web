@@ -1,0 +1,103 @@
+langcode: en
+status: true
+dependencies: {  }
+id: majors_programs_media_csv_import
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: majors_programs
+label: 'Import Majors & Programs Media'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/majors_programs/majors_programs.csv
+  delimiter: ','
+  enclosure: '"'
+  header_offset: 0
+  ids:
+    - id
+  fields:
+    -
+      name: id
+      label: 'Unique ID'
+    -
+      name: title
+      label: Title
+    -
+      name: friendly_name
+      label: 'Friendly Name'
+    -
+      name: parent_url_title
+      label: 'Parent URL Title'
+    -
+      name: url_title
+      label: 'URL Title'
+    -
+      name: program_code
+      label: 'Program Code'
+    -
+      name: program_type
+      label: 'Program Type'
+    -
+      name: department
+      label: Department
+    -
+      name: intro_text
+      label: 'Intro Text'
+    -
+      name: program_distinctives
+      label: 'Program Distinctives'
+    -
+      name: faculty
+      label: Faculty
+    -
+      name: requirements
+      label: Requirements
+    -
+      name: image
+      label: Image
+    -
+      name: image_alt
+      label: 'Image Alt'
+  constants:
+    DRUPAL_FILE_DIRECTORY: 'public://events/'
+process:
+  pseudo_destination_filename:
+    -
+      plugin: callback
+      callable: basename
+      source: image
+    -
+      plugin: skip_on_empty
+      method: row
+      message: 'Cannot import empty filename.'
+  pseudo_destination_path:
+    -
+      plugin: concat
+      source:
+        - '@pseudo_destination_filename'
+  name: '@pseudo_destination_filename'
+  field_media_image/target_id:
+    plugin: migration_lookup
+    migration: majors_programs_images_csv_import
+    source: id
+  thumbnail/target_id:
+    plugin: migration_lookup
+    migration: majors_programs_images_csv_import
+    source: id
+  field_media_image/alt: image_alt
+  uid:
+    -
+      plugin: skip_on_empty
+      method: process
+      message: 'No user for this file.'
+    -
+      plugin: migration_lookup
+      migration: users
+      source: author
+destination:
+  plugin: 'entity:media'
+  default_bundle: image
+migration_dependencies:
+  required:
+    - majors_programs_images_csv_import

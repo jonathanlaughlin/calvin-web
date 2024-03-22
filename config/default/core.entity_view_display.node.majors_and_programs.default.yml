@@ -150,11 +150,11 @@ content:
     weight: 6
     region: content
   field_program_requirements:
-    type: basic_string
+    type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 139
+    weight: 141
     region: content
   field_program_start:
     type: entity_reference_label

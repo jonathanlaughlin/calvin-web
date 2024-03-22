@@ -53,6 +53,12 @@ source:
     -
       name: requirements
       label: Requirements
+    -
+      name: image
+      label: Image
+    -
+      name: image_alt
+      label: 'Image Alt'
 process:
   field_identifier: id
   title: title
@@ -76,9 +82,18 @@ process:
       plugin: calvin_get_program_distinctives
       source: program_distinctives
   field_program_requirements/value: requirements
+  field_banner_image/target_id:
+    plugin: migration_lookup
+    migration: majors_programs_media_csv_import
+    source: id
+  thumbnail/target_id:
+    plugin: migration_lookup
+    migration: majors_programs_media_csv_import
+    source: id
 destination:
   plugin: 'entity:node'
   default_bundle: majors_and_programs
 migration_dependencies:
   required:
     - degree_options_csv_import
+    - majors_programs_media_csv_import
