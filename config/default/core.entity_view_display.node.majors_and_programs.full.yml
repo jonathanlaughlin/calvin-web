@@ -315,13 +315,6 @@ content:
     third_party_settings: {  }
     weight: 6
     region: content
-  field_program_requirements:
-    type: basic_string
-    label: above
-    settings: {  }
-    third_party_settings: {  }
-    weight: 139
-    region: content
   field_program_start:
     type: entity_reference_label
     label: above
@@ -346,5 +339,6 @@ content:
 hidden:
   addtoany: true
   field_banner_image: true
+  field_program_requirements: true
   layout_builder__layout: true
   search_api_excerpt: true
