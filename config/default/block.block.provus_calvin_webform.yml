@@ -1,0 +1,26 @@
+uuid: 38c6d934-4b2e-4f6d-8b3d-207c508f5487
+langcode: en
+status: true
+dependencies:
+  config:
+    - webform.webform.request_more_info
+  module:
+    - webform
+  theme:
+    - provus_calvin
+id: provus_calvin_webform
+theme: provus_calvin
+region: featured_bottom_third
+weight: 0
+provider: null
+plugin: webform_block
+settings:
+  id: webform_block
+  label: Webform
+  label_display: '0'
+  provider: webform
+  webform_id: request_more_info
+  default_data: ''
+  redirect: false
+  lazy: false
+visibility: {  }
