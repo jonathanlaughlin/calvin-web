@@ -75,10 +75,6 @@ process:
     -
       plugin: calvin_get_program_distinctives
       source: program_distinctives
-  field_faculty:
-    -
-      plugin: calvin_get_identifier_reference
-      source: faculty
   field_program_requirements/value: requirements
 destination:
   plugin: 'entity:node'

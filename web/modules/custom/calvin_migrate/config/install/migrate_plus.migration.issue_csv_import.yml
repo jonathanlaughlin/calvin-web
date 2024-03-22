@@ -64,10 +64,6 @@ process:
     migration: issue_media_csv_import
     source: id
   field_issue_link/uri: issue_link
-  field_articles:
-    -
-      plugin: calvin_get_identifier_reference
-      source: articles
 destination:
   plugin: 'entity:node'
   default_bundle: issue
