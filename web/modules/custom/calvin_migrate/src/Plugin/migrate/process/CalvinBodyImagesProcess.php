@@ -34,7 +34,7 @@ class CalvinBodyImagesProcess extends ProcessPluginBase {
         $currentSrc = $matches[1][$index];
         // Check if the src is relative
         if (strpos($currentSrc, 'http') !== 0) {
-          $src = 'https://www.calvin.edu' . $currentSrc;
+          $src = 'https://calvin.edu' . $currentSrc;
           $fileName = basename($src);
           $imageTarget = 'public://images/' . $fileName;
           $imageData = file_get_contents($src);
