@@ -1,0 +1,8 @@
+uuid: 47338897-5cd4-41ef-a618-264325de7587
+langcode: en
+status: true
+dependencies: {  }
+id: oembed_iframe
+label: 'oEmbed iframe'
+revision: 0
+description: ''

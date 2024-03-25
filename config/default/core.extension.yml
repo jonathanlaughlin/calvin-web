@@ -93,6 +93,7 @@ module:
   name: 0
   node: 0
   oauth_login_oauth2: 0
+  oembed_lazyload: 0
   options: 0
   path: 0
   path_alias: 0
