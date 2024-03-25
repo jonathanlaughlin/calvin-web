@@ -1,5 +1,6 @@
 .node--type-provus-event {
   .layout {
+    flex-wrap: nowrap;
     &--twocol-section {
       justify-content: space-between;
       flex-direction: column-reverse;
@@ -33,10 +34,30 @@
   padding: 0 0 rem-calc(20);
   border-bottom: rem-calc(1) solid $gray-lightest2;
   margin: 0 0 rem-calc(40);
+
+  .card {
+    &-title {
+      font-size: rem-calc(16);
+      span {
+        font-size: rem-calc(16);
+      }
+    }
+
+    &-subheader {
+      color: $black;
+    }
+
+    &-contact {
+      a {
+        color: $primary;
+        font-size: rem-calc(16);
+      }
+    }
+  }
 }
 
 .view-provus-events.view-display-id-event_content {
-  margin-bottom: 0 0 rem-calc(30);
+  margin: 0 0 rem-calc(30);
 
   h2 {
     margin: 0 0 rem-calc(15);
@@ -45,14 +66,53 @@
   .event {
     &__date-time {
       display: flex;
+      flex-wrap: wrap;
       margin: 0 0 rem-calc(15);
+
+      > div {
+        border-left: rem-calc(1) solid $gray-lightest2;
+
+        &:first-child {
+          border: none;
+
+          .event__date-time__item {
+            padding-left: 0;
+          }
+        }
+
+        &:last-child {
+          border-left: none;
+          padding: rem-calc(15) 0;
+          order: 2;
+          flex: 0 0 100%;
+          @include media-breakpoint-up(md) {
+            order: 1;
+            flex: 1;
+            border-left: rem-calc(1) solid $gray-lightest2;
+            padding: rem-calc(15) rem-calc(20);
+          }
+        }
+      }
+
+      .item-list {
+        order: 1;
+      }
+
+      li {
+        padding: 0;
+        border: none;
+
+        &:hover {
+          background: white;
+        }
+      }
 
       &__item {
         @include p-large;
         padding: rem-calc(15) rem-calc(20);
-        border-left: rem-calc(1) solid $gray-lightest2;
         display: flex;
         align-items: center;
+        color: $gray;
 
         svg {
           margin-right: rem-calc(10);
@@ -64,9 +124,8 @@
           }
         }
 
-        &:first-child {
-          padding-left: 0;
-          border: none;
+        .datetime {
+          text-align: center;
         }
       }
     }
@@ -118,6 +177,8 @@
 
       img {
         height: rem-calc(450);
+        width: 100%;
+        object-fit: cover;
         margin: 0;
       }
     }
@@ -128,6 +189,14 @@
       * {
         @include p-large;
         color: $gray;
+      }
+
+      a {
+        color: $primary;
+
+        * {
+          color: $primary;
+        }
       }
     }
 
@@ -148,17 +217,30 @@
           margin: 0 0 rem-calc(30);
         }
       }
+
+      &__map {
+        .geolocation-map-wrapper {
+          max-width: rem-calc(480);
+          margin: auto;
+
+          @include media-breakpoint-up(md) {
+            margin: auto 0 auto auto;
+          }
+        }
+      }
     }
   }
 
   .btn {
     font-family: $font-heading;
-    font-size: rem-calc(16);
+    font-size: rem-calc(15);
     padding: rem-calc(16.5) rem-calc(30);
   }
 }
 
 .view-provus-events.view-display-id-event_share {
+  padding: 0;
+
   .event {
     &__share {
       display: flex;
@@ -169,6 +251,7 @@
 
       h4 {
         margin: 0;
+        font-size: rem-calc(18);
       }
 
       a {
@@ -189,11 +272,13 @@
     &__add-calendar {
       h4 {
         margin: 0 0 rem-calc(30);
+        font-size: rem-calc(18);
       }
 
       &__links {
         display: flex;
         justify-content: space-around;
+        flex-wrap: wrap;
 
         a {
           text-transform: uppercase;
