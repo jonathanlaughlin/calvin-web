@@ -8,4 +8,4 @@ category: provus_views
 label: 'Programs by Department'
 image_path: ''
 image_alt: ''
-weight: null
+weight: -100

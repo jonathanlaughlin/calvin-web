@@ -8,4 +8,4 @@ category: provus_views
 label: Stories
 image_path: ''
 image_alt: ''
-weight: null
+weight: -100
