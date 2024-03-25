@@ -1,0 +1,31 @@
+uuid: 123e0f92-2c63-41f8-9254-4a6d98321170
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.oembed_iframe
+    - field.field.block_content.oembed_iframe.field_embed_code
+    - field.field.block_content.oembed_iframe.field_provus_title
+id: block_content.oembed_iframe.default
+targetEntityType: block_content
+bundle: oembed_iframe
+mode: default
+content:
+  field_embed_code:
+    type: string_textarea
+    weight: 26
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_provus_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  info: true

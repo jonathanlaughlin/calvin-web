@@ -1,0 +1,19 @@
+<div {{ attributes.addClass(classes) }}>
+  {{ title_suffix }}
+  <div class="container oembed-iframe">
+    {# Content wrapper #}
+    <div class="oembed-iframe__content">
+      {% if content.field_provus_title %}
+        <h2>{{ content.field_provus_title }}</h2>
+      {% endif %}
+      {% if content.field_embed_code %}
+        {% set embed_code = {
+          '#type': 'processed_text',
+          '#text': content.field_embed_code[0]['#context']['value'],
+          '#format': 'full_html',
+        } %}
+        <div class="call-out__content__body">{{ embed_code }}</div>      
+      {% endif %}
+    </div>
+  </div>
+</div>

@@ -1,0 +1,11 @@
+uuid: d1a07cac-d357-419f-9566-8189e49b3e41
+langcode: en
+status: true
+dependencies: {  }
+id: oembed_iframe
+block_id: 'inline_block:oembed_iframe'
+category: provus_complex_content
+label: 'oEmbed iframe'
+image_path: /themes/custom/provus_calvin/images/components/card.svg
+image_alt: ''
+weight: -100
