@@ -131,6 +131,8 @@ function provus_calvin_preprocess_block(&$variables) {
         'eyebrow' => $variables['content']['#data']['eyebrow'],
       ];
     }
+    $variables['#cache']['contexts'][] = 'url.path';
+    $variables['#cache']['contexts'][] = 'url.query_args';
   }
 
   if (!empty($variables['elements']['content']['#block_content'])) {
