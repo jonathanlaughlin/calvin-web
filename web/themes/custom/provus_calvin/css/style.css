@@ -15431,59 +15431,6 @@ body.js-off-canvas-dialog-open::after {
 .path-majors-and-programs .component__large-banner {
   margin-bottom: 0; }
 
-.calvin-body-with-sidebar-menu {
-  position: relative;
-  width: 100vw;
-  left: calc(-1*(100vw - 100%) / 2);
-  margin-top: 2.5rem;
-  padding: 0 1.25rem 3.75rem 1.25rem;
-  border-bottom: 0.0625rem solid #DCDCDC;
-  padding-bottom: 3.75rem;
-  margin-bottom: 3.75rem; }
-  @media (min-width: 62rem) {
-    .calvin-body-with-sidebar-menu {
-      padding: 0 0 3.75rem 0; } }
-  .calvin-body-with-sidebar-menu .body p.mt5 {
-    color: #000000;
-    font-family: "Fjalla One", sans-serif;
-    font-size: 2.25rem;
-    font-style: normal;
-    font-weight: 400;
-    line-height: 2.875rem; }
-  .calvin-body-with-sidebar-menu .right-sidebar-menu {
-    border: var(--Padding-padding-0, 0.0625rem) solid #EDEDED;
-    -webkit-box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.1);
-            box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.1); }
-    @media (min-width: 62rem) {
-      .calvin-body-with-sidebar-menu .right-sidebar-menu {
-        margin-left: 1.5625rem; } }
-    @media (min-width: 75rem) {
-      .calvin-body-with-sidebar-menu .right-sidebar-menu {
-        margin-left: 3.125rem; } }
-    .calvin-body-with-sidebar-menu .right-sidebar-menu h4, .calvin-body-with-sidebar-menu .right-sidebar-menu .h4 {
-      background-color: #F6F6F6;
-      margin: 0;
-      font-size: 0.9375rem;
-      line-height: 1.9375rem;
-      text-align: center;
-      color: #8C2131;
-      padding: 0.625rem; }
-    .calvin-body-with-sidebar-menu .right-sidebar-menu .content ul.nav {
-      display: block;
-      margin: 0; }
-      .calvin-body-with-sidebar-menu .right-sidebar-menu .content ul.nav li {
-        list-style: none;
-        border: solid 0.0625rem #EDEDED; }
-        .calvin-body-with-sidebar-menu .right-sidebar-menu .content ul.nav li a {
-          font-size: 0.75rem;
-          line-height: 2.5rem;
-          font-weight: 500;
-          color: #000000 !important;
-          text-decoration: none;
-          padding: 0 1.5625rem; }
-          .calvin-body-with-sidebar-menu .right-sidebar-menu .content ul.nav li a:hover {
-            text-decoration: underline; }
-
 .breadcrumb {
   margin: 0 !important;
   padding: 0 !important;
@@ -15505,9 +15452,6 @@ body.js-off-canvas-dialog-open::after {
       margin-left: 0.25rem;
       position: relative;
       bottom: 0; }
-
-.node--type-department .block-calvin-custom-banner {
-  margin-bottom: 0; }
 
 .call-out {
   position: relative;
@@ -16714,38 +16658,38 @@ body.js-off-canvas-dialog-open::after {
         color: white;
         border-color: white; }
 
-#block-provus-calvin-departments-programs {
+.block-views-blockmajors-and-programs-departments-programs {
   margin-bottom: 3.75rem; }
-  #block-provus-calvin-departments-programs h2, #block-provus-calvin-departments-programs .h2 {
+  .block-views-blockmajors-and-programs-departments-programs h2, .block-views-blockmajors-and-programs-departments-programs .h2 {
     text-align: center;
     max-width: 42.375rem;
     margin-left: auto;
     margin-right: auto; }
-  #block-provus-calvin-departments-programs .view-header p {
+  .block-views-blockmajors-and-programs-departments-programs .view-header p {
     max-width: 42.375rem;
     margin: 0 auto; }
-    #block-provus-calvin-departments-programs .view-header p a {
+    .block-views-blockmajors-and-programs-departments-programs .view-header p a {
       color: #000000; }
-  #block-provus-calvin-departments-programs .view-filters {
+  .block-views-blockmajors-and-programs-departments-programs .view-filters {
     margin: 2.5rem 0; }
-    #block-provus-calvin-departments-programs .view-filters form {
+    .block-views-blockmajors-and-programs-departments-programs .view-filters form {
       background: none !important;
       width: 100%; }
-      #block-provus-calvin-departments-programs .view-filters form .flex-wrap {
+      .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap {
         -webkit-box-pack: center;
         -webkit-justify-content: center;
             -ms-flex-pack: center;
                 justify-content: center; }
-        #block-provus-calvin-departments-programs .view-filters form .flex-wrap .js-form-item {
+        .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap .js-form-item {
           padding: 0; }
-          #block-provus-calvin-departments-programs .view-filters form .flex-wrap .js-form-item:last-child {
+          .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap .js-form-item:last-child {
             -webkit-box-ordinal-group: 0;
             -webkit-order: -1;
                 -ms-flex-order: -1;
                     order: -1; }
-          #block-provus-calvin-departments-programs .view-filters form .flex-wrap .js-form-item:not(:last-child) {
+          .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap .js-form-item:not(:last-child) {
             padding-right: 1.25rem; }
-          #block-provus-calvin-departments-programs .view-filters form .flex-wrap .js-form-item label {
+          .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap .js-form-item label {
             padding: 1.125rem 0;
             min-width: 11.875rem;
             font-family: "Fjalla One", sans-serif;
@@ -16756,11 +16700,11 @@ body.js-off-canvas-dialog-open::after {
             text-align: center;
             position: relative;
             cursor: pointer; }
-          #block-provus-calvin-departments-programs .view-filters form .flex-wrap .js-form-item .form-radio {
+          .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap .js-form-item .form-radio {
             display: none; }
-            #block-provus-calvin-departments-programs .view-filters form .flex-wrap .js-form-item .form-radio:checked + label {
+            .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap .js-form-item .form-radio:checked + label {
               background-color: #F3CD01; }
-              #block-provus-calvin-departments-programs .view-filters form .flex-wrap .js-form-item .form-radio:checked + label::after {
+              .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap .js-form-item .form-radio:checked + label::after {
                 content: '';
                 position: absolute;
                 height: 0.6875rem;
@@ -16770,14 +16714,14 @@ body.js-off-canvas-dialog-open::after {
                 -webkit-background-size: contain;
                         background-size: contain;
                 margin-left: 0.9375rem; }
-  #block-provus-calvin-departments-programs .view-content .views-row:first-child .majors-programs {
+  .block-views-blockmajors-and-programs-departments-programs .view-content .views-row:first-child .majors-programs {
     padding-top: 1.875rem;
     border-top: solid 0.0625rem #DCDCDC; }
-  #block-provus-calvin-departments-programs .view-footer {
+  .block-views-blockmajors-and-programs-departments-programs .view-footer {
     margin-top: 1.875rem; }
-    #block-provus-calvin-departments-programs .view-footer .more-link {
+    .block-views-blockmajors-and-programs-departments-programs .view-footer .more-link {
       text-align: center; }
-      #block-provus-calvin-departments-programs .view-footer .more-link a {
+      .block-views-blockmajors-and-programs-departments-programs .view-footer .more-link a {
         display: inline-block;
         background-color: #F3CD01;
         padding: 1.125rem 1.875rem;
@@ -21614,6 +21558,56 @@ body.node--type-research-scholarship #navbar-main {
 .sidebar .block {
   border: none; }
 
+.node--type-department .block-field-blocknodedepartmentbody {
+  margin-bottom: 3.125rem; }
+  .node--type-department .block-field-blocknodedepartmentbody h2, .node--type-department .block-field-blocknodedepartmentbody .h2 {
+    margin-top: 0; }
+  .node--type-department .block-field-blocknodedepartmentbody p.mt5 {
+    color: #000000;
+    font-family: "Fjalla One", sans-serif;
+    font-size: 2.25rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 2.875rem; }
+
+.node--type-department .menu-blockdepartment-menu {
+  border: var(--Padding-padding-0, 0.0625rem) solid #EDEDED;
+  -webkit-box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.1);
+          box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.1); }
+  @media (min-width: 48rem) {
+    .node--type-department .menu-blockdepartment-menu {
+      margin-left: 1.5625rem; } }
+  .node--type-department .menu-blockdepartment-menu h2, .node--type-department .menu-blockdepartment-menu .h2 {
+    background-color: #F6F6F6;
+    margin: 0;
+    font-size: 0.9375rem;
+    line-height: 1.9375rem;
+    text-align: center;
+    color: #8C2131;
+    padding: 0.625rem; }
+  .node--type-department .menu-blockdepartment-menu ul.nav {
+    display: block;
+    margin: 0; }
+    .node--type-department .menu-blockdepartment-menu ul.nav li {
+      list-style: none;
+      border: solid 0.0625rem #EDEDED; }
+      .node--type-department .menu-blockdepartment-menu ul.nav li a {
+        font-size: 0.75rem;
+        line-height: 2.5rem;
+        font-weight: 500;
+        color: #000000 !important;
+        text-decoration: none;
+        padding: 0 1.5625rem; }
+        .node--type-department .menu-blockdepartment-menu ul.nav li a:hover {
+          text-decoration: underline; }
+
+.node--type-department .section-hr {
+  position: relative;
+  width: 100vw;
+  left: calc(-1*(100vw - 100%) / 2);
+  border-bottom: 0.0625rem solid #DCDCDC;
+  margin: 3.125rem 0; }
+
 .node--type-provus-event .layout--twocol-section {
   -webkit-box-pack: justify;
   -webkit-justify-content: space-between;
@@ -21948,6 +21942,9 @@ body.node--type-research-scholarship #navbar-main {
           -webkit-flex-direction: row;
               -ms-flex-direction: row;
                   flex-direction: row; } }
+      @media (min-width: 62rem) {
+        .person-node .main-content .content-body .events .item .content {
+          margin-right: 0.9375rem; } }
       .person-node .main-content .content-body .events .item .content .date {
         background: #71B1C8;
         width: -webkit-fit-content;
@@ -21977,10 +21974,11 @@ body.node--type-research-scholarship #navbar-main {
           width: 1rem;
           height: 1rem;
           color: #000000; }
-      .person-node .main-content .content-body .events .item img {
-        height: -webkit-fit-content;
-        height: -moz-fit-content;
-        height: fit-content; }
+      .person-node .main-content .content-body .events .item .field--name-field-media-image {
+        width: 100%; }
+        @media (min-width: 62rem) {
+          .person-node .main-content .content-body .events .item .field--name-field-media-image {
+            width: 16.25rem; } }
     .person-node .main-content .content-body p a {
       color: #000000; }
   .person-node .sidebar-content {
