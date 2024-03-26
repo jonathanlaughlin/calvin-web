@@ -1,0 +1,39 @@
+.section-provus-news {
+  .page-title-block {
+    margin-bottom: 0;
+  }
+  .news-header {
+    .col-12 {
+      display: flex;
+      .block {
+        border-right: 1px solid $gray-lightest2;
+        padding-right: 35px;
+        &:not(:first-child) {
+          padding-left: 30px;
+        }
+        &.block-field-blocknodeprovus-newsfield-author {
+          display: inherit;
+          &::before {
+            content: 'By:';
+            margin-right: 5px;
+          }
+        }
+        &.block-field-blocknodeprovus-newsfield-provus-tags {
+          display: inherit;
+          &::before {
+            content: 'Tags:';
+            margin-right: 5px;
+          }
+          .field__item:not(:last-child) {
+            a {
+              &::after {
+                content: ', ';
+              }
+            }
+          }
+        }
+      }
+
+    }
+  }
+}

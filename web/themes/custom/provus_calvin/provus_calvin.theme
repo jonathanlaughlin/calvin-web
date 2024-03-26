@@ -6,7 +6,7 @@
  */
 
 use Drupal\Core\Form\FormStateInterface;
-use Drupal\image\Entity\ImageStyle;
+use Drupal\node\NodeInterface;
 
 /**
  * Implements hook_form_system_theme_settings_alter() for settings form.
@@ -334,6 +334,27 @@ function provus_calvin_preprocess_block__schedule_events(&$variables) {
     // Pass the grouped events array to the template.
     $variables['content']['grouped_events'] = $grouped_events;
   }
+}
+
+/**
+ * Implements hook_preprocess_page().
+ */
+function provus_calvin_preprocess_page(&$variables) {
+    // Get the entity or node object of the current page if available.
+    $node = \Drupal::routeMatch()->getParameter('entity');
+    if (\Drupal::routeMatch()->getParameter('node')) {
+      $node = \Drupal::routeMatch()->getParameter('node');
+    }
+    elseif (\Drupal::routeMatch()->getParameter('node_preview')) {
+      $node = \Drupal::routeMatch()->getParameter('node_preview');
+    }
+  
+    if ($node && $node instanceof NodeInterface) {
+      $bundle = $node->bundle();
+      if ($bundle == 'provus_news') {
+        $variables['calvin_section'] = 'section-provus-news' ;
+      }
+    }
 }
 
 /**
