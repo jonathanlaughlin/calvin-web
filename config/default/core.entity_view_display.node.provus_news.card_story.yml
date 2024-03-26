@@ -15,6 +15,7 @@ dependencies:
     - field.field.node.provus_news.field_person
     - field.field.node.provus_news.field_podcast_link
     - field.field.node.provus_news.field_provus_publish_date
+    - field.field.node.provus_news.field_provus_tags
     - field.field.node.provus_news.field_related_news
     - field.field.node.provus_news.field_story_type
     - node.type.provus_news
@@ -111,6 +112,7 @@ hidden:
   field_identifier: true
   field_metatag: true
   field_podcast_link: true
+  field_provus_tags: true
   field_related_news: true
   links: true
   search_api_excerpt: true

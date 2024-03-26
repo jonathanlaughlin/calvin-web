@@ -14,6 +14,7 @@ dependencies:
     - field.field.node.provus_news.field_person
     - field.field.node.provus_news.field_podcast_link
     - field.field.node.provus_news.field_provus_publish_date
+    - field.field.node.provus_news.field_provus_tags
     - field.field.node.provus_news.field_related_news
     - field.field.node.provus_news.field_story_type
     - node.type.provus_news
@@ -133,6 +134,14 @@ content:
       format_type: medium
     third_party_settings: {  }
     weight: 2
+    region: content
+  field_provus_tags:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 5
     region: content
   field_related_news:
     type: entity_reference_label

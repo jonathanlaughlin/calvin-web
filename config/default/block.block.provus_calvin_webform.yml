@@ -5,6 +5,7 @@ dependencies:
   config:
     - webform.webform.request_more_info
   module:
+    - system
     - webform
   theme:
     - provus_calvin
@@ -23,4 +24,8 @@ settings:
   default_data: ''
   redirect: false
   lazy: false
-visibility: {  }
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: '/news/*'
