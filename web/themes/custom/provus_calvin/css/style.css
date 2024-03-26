@@ -15442,7 +15442,7 @@ body.js-off-canvas-dialog-open::after {
           align-items: center; }
   @media (min-width: 62rem) {
     .breadcrumb {
-      padding: 0 0.3125rem !important; } }
+      padding: 0 0.9375rem !important; } }
   .breadcrumb .breadcrumb-item {
     font-size: 0.6875rem;
     line-height: 0.8125rem; }
@@ -21808,17 +21808,21 @@ body.node--type-research-scholarship #navbar-main {
 
 .node--type-provus-person #block-provus-calvin-page-title {
   margin-bottom: 0; }
-  .node--type-provus-person #block-provus-calvin-page-title > .container {
-    padding: 0; }
+  @media (min-width: 87.5rem) {
+    .node--type-provus-person #block-provus-calvin-page-title > .container {
+      padding: 0; } }
   .node--type-provus-person #block-provus-calvin-page-title h1, .node--type-provus-person #block-provus-calvin-page-title .h1 {
-    padding: 0 0.9375rem; }
+    padding: 0; }
+    @media (min-width: 62rem) {
+      .node--type-provus-person #block-provus-calvin-page-title h1, .node--type-provus-person #block-provus-calvin-page-title .h1 {
+        padding: 0 0.9375rem; } }
     @media (min-width: 75rem) {
       .node--type-provus-person #block-provus-calvin-page-title h1, .node--type-provus-person #block-provus-calvin-page-title .h1 {
         padding: 0; } }
 
 .person-node {
   padding: 0 0.9375rem 3.125rem 0.9375rem; }
-  @media (min-width: 62rem) {
+  @media (min-width: 87.5rem) {
     .person-node {
       padding: 0 0 3.125rem 0; } }
   .person-node .main-content {
