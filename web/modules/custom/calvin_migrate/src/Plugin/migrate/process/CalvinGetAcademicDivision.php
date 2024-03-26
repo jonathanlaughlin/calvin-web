@@ -25,24 +25,23 @@ class CalvinGetAcademicDivision extends ProcessPluginBase {
    * {@inheritdoc}
    */
   public function transform($value, MigrateExecutableInterface $migrate_executable, Row $row, $destination_property) {
-    
-    if (empty($value)) {
-      return null;
+    $tids = [];
+    if (!empty($value)) {
+      $values = explode(',', $value);
+      foreach ($values as $name) {
+        $term = \Drupal::entityTypeManager()
+          ->getStorage('taxonomy_term')
+          ->loadByProperties([
+            'name' => $name,
+            'vid' => 'academic_division',
+          ]);
+        if (!empty($term)) {
+          $term = reset($term);
+          $tids[] = $term->id();
+        }
+      }
     }
-
-    $term = \Drupal::entityTypeManager()
-      ->getStorage('taxonomy_term')
-      ->loadByProperties([
-        'name' => $value,
-        'vid' => 'academic_division',
-      ]);
-
-    if (!empty($term)) {
-      $term = reset($term);
-      return $term->id();
-    }
-
-    return null;
+    return $tids;
   }
 
 }
