@@ -5,7 +5,7 @@ namespace Drupal\calvin_migrate\Plugin\migrate\process;
 use Drupal\Core\Plugin\ContainerFactoryPluginInterface;
 use Drupal\migrate\ProcessPluginBase;
 use Drupal\migrate\MigrateExecutableInterface;
-use Drupal\migrate\MigrateException;
+use Drupal\migrate\MigrateSkipRowException;
 use Drupal\migrate\Row;
 use GuzzleHttp\Client;
 use Symfony\Component\DependencyInjection\ContainerInterface;
@@ -96,7 +96,7 @@ class CalvinRedirectChecker extends ProcessPluginBase implements ContainerFactor
       }
     }
     catch (\Throwable $e) {
-      throw new MigrateException("File '{$url}' 404 not found.");
+      throw new MigrateSkipRowException("File '{$url}' 404 not found.");
     }
 
     return FALSE;

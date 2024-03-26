@@ -27,6 +27,7 @@ dependencies:
     - field.field.node.place.field_places
     - field.field.node.place.field_primary_function
     - field.field.node.place.field_room_number
+    - field.field.node.place.field_short_description
     - field.field.node.place.field_short_name
     - field.field.node.place.field_staff
     - field.field.node.place.field_streaming_video
@@ -81,6 +82,7 @@ hidden:
   field_places: true
   field_primary_function: true
   field_room_number: true
+  field_short_description: true
   field_short_name: true
   field_staff: true
   field_streaming_video: true
