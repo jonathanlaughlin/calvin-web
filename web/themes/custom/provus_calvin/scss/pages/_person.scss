@@ -2,11 +2,17 @@
   margin-bottom: 0;
 
   > .container {
-    padding: 0;
+    @include media-breakpoint-up(xxl) {
+      padding: 0;
+    }
   }
 
   h1 {
-    padding: 0 rem-calc(15);
+    padding: 0;
+
+    @include media-breakpoint-up(lg) {
+      padding: 0 rem-calc(15);
+    }
 
     @include media-breakpoint-up(xl) {
       padding: 0;
@@ -17,7 +23,7 @@
 .person-node {
   padding: rem-calc(0 15 50 15);
 
-  @include media-breakpoint-up(lg) {
+  @include media-breakpoint-up(xxl) {
     padding: rem-calc(0 0 50 0);
   }
 
