@@ -88,11 +88,13 @@ module:
   migrate_source_csv: 0
   migrate_source_directory: 0
   migrate_tools: 0
+  multiple_fields_remove_button: 0
   multivalue_form_element: 0
   mysql: 0
   name: 0
   node: 0
   oauth_login_oauth2: 0
+  oembed_lazyload: 0
   options: 0
   path: 0
   path_alias: 0
@@ -141,6 +143,8 @@ module:
   user: 0
   views_bootstrap: 0
   views_ui: 0
+  webform: 0
+  webform_ui: 0
   webp: 0
   workflows: 0
   bootstrap_styles: 1

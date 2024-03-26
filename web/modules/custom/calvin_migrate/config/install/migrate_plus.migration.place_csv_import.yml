@@ -158,10 +158,6 @@ process:
       plugin: callback
       callable: strip_tags
       source: hours_description
-  field_staff:
-    -
-      plugin: calvin_get_identifier_reference
-      source: staff
 destination:
   plugin: 'entity:node'
   default_bundle: place

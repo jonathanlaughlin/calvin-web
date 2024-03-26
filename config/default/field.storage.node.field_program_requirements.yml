@@ -1,16 +1,16 @@
-uuid: 04c9201a-73ba-48fe-bc35-0d2f02e9dbd1
+uuid: c6a21b88-46c0-4223-86d2-59f36e748946
 langcode: en
 status: true
 dependencies:
   module:
     - node
+    - text
 id: node.field_program_requirements
 field_name: field_program_requirements
 entity_type: node
-type: string_long
-settings:
-  case_sensitive: false
-module: core
+type: text_long
+settings: {  }
+module: text
 locked: false
 cardinality: 1
 translatable: true

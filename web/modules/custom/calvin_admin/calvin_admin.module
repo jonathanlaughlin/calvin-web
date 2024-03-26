@@ -136,7 +136,8 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
         ->condition('name', 'story');
       $result = $term_query->execute();
       if (!empty($result)) {
-        $filters['field_news_type_target_id']['value'][0] = reset($result);
+        $filters['field_news_type_target_id']['value'] = [];
+        $filters['field_news_type_target_id']['value'][] = reset($result);
       }
     }
     $view->display_handler->overrideOption('filters', $filters); // override filter options.
@@ -152,8 +153,24 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
         ->condition('name', 'Undergraduate');
       $result = $term_query->execute();
       if (!empty($result)) {
-        $filters['field_level_of_study_target_id']['value'][0] = reset($result);
+        $filters['field_level_of_study_target_id']['value'] = [];
+        $filters['field_level_of_study_target_id']['value'][] = reset($result);
       }
+      $view->display_handler->overrideOption('filters', $filters); // override filter options.
+    }
+  }
+}
+
+function calvin_admin_form_alter(&$form, FormStateInterface &$form_state, $form_id) {
+  if (!empty($form['#webform_id']) && $form['#webform_id'] === 'request_more_info') {
+    $form['elements']['birthday']['year']['#options'] = [];
+    for ($i=1920; $i < date('Y'); $i++) {
+      $form['elements']['birthday']['year']['#options'][$i] = $i;
+    }
+
+    $form['elements']['birthday']['day']['#options'] = [];
+    for ($i=1; $i <= 31; $i++) {
+      $form['elements']['birthday']['day']['#options'][$i] = $i;
     }
   }
 }
