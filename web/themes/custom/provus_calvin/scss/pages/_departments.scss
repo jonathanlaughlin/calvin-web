@@ -1,5 +1,25 @@
 
 .node--type-department {
+  #block-provus-calvin-department-custombanner {
+    margin-bottom: 0;
+  }
+
+  .body-with-sidebar {
+    padding: 0 rem-calc(15);
+
+    @include media-breakpoint-up(lg) {
+      padding: 0;
+    }
+    .container {
+      padding: 0;
+      .row {
+        > div {
+          padding: 0;
+        }
+      }
+    }
+  }
+
   .block-field-blocknodedepartmentbody {
     margin-bottom: rem-calc(50);
     h2 {

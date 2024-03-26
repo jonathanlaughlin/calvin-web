@@ -81,9 +81,8 @@ process:
   field_identifier: id
   field_code: code
   field_academic_division:
-    -
-      plugin: calvin_get_academic_division
-      source: division
+    plugin: calvin_get_academic_division
+    source: division
   field_department_phone: department_phone
   field_department_fax: department_fax
   field_department_email: department_email
@@ -92,10 +91,15 @@ process:
     migration: departments_media_images
     source: id
   field_banner_title: banner_title
-  field_banner_subtitle: banner_subtitle
+  field_banner_subtitle:
+    plugin: callback
+    callable: strip_tags
+    source: banner_subtitle
   body/sumarry: description
-  body/value: homepage_copy
-  field_questions_contact/target_id:
+  body/value:
+    plugin: calvin_body_images_process
+    source: homepage_copy 
+  field_questions_contact:
     plugin: calvin_get_person_by_id
     source: contact_person
   field_facebook_page/uri: constants/DEFAULT_URI
