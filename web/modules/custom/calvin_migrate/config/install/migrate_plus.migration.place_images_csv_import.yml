@@ -114,19 +114,23 @@ process:
       source:
         - constants/DRUPAL_FILE_DIRECTORY
         - '@pseudo_destination_filename'
+  pseudo_image:
+    -
+      plugin: calvin_redirect_checker
+      source: image
   uri:
     -
       plugin: skip_on_empty
       method: row
-      source: image
+      source: '@pseudo_image'
     -
       plugin: skip_on_404
       method: row
-      source: image
+      source: '@pseudo_image'
     -
       plugin: file_copy
       source:
-        - image
+        - '@pseudo_image'
         - '@pseudo_destination_path'
       file_exists: rename
       move: false

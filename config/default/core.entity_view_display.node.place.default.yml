@@ -26,6 +26,7 @@ dependencies:
     - field.field.node.place.field_places
     - field.field.node.place.field_primary_function
     - field.field.node.place.field_room_number
+    - field.field.node.place.field_short_description
     - field.field.node.place.field_short_name
     - field.field.node.place.field_staff
     - field.field.node.place.field_streaming_video
@@ -131,11 +132,11 @@ content:
     weight: 105
     region: content
   field_hours_description:
-    type: basic_string
+    type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 114
+    weight: 139
     region: content
   field_identifier:
     type: string
@@ -196,11 +197,11 @@ content:
     weight: 113
     region: content
   field_parking_info:
-    type: basic_string
+    type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 112
+    weight: 140
     region: content
   field_places:
     type: entity_reference_label
@@ -225,6 +226,13 @@ content:
       link_to_entity: false
     third_party_settings: {  }
     weight: 106
+    region: content
+  field_short_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 138
     region: content
   field_short_name:
     type: string

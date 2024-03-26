@@ -25,20 +25,22 @@ class CalvinGetPersonById extends ProcessPluginBase {
    * {@inheritdoc}
    */
   public function transform($value, MigrateExecutableInterface $migrate_executable, Row $row, $destination_property) {
+    $nids = [];
     if (!empty($value)) {
-      $node = \Drupal::entityTypeManager()
-        ->getStorage('node')
-        ->loadByProperties([
-          'field_id' => $value,
-          'type' => 'provus_person',
-        ]);
-
-      if (!empty($node)) {
-        $node = reset($node);
-        return $node->id();
+      $values = explode(',', $value);
+      foreach ($values as $id) {
+        $node = \Drupal::entityTypeManager()
+          ->getStorage('node')
+          ->loadByProperties([
+            'field_id' => $id,
+            'type' => 'provus_person',
+          ]);
+        if (!empty($node)) {
+          $node = reset($node);
+          $nids[] = $node->id();
+        }
       }
     }
-
-    return null;
+    return $nids;
   }
 }
