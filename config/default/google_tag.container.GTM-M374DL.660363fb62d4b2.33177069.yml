@@ -1,0 +1,33 @@
+uuid: fb7d4e8e-bc9d-4831-9910-515c9665697c
+langcode: en
+status: true
+dependencies: {  }
+id: GTM-M374DL.660363fb62d4b2.33177069
+label: GTM-M374DL
+weight: 0
+tag_container_ids:
+  - GTM-M374DL
+advanced_settings:
+  consent_mode: true
+  gtm:
+    GTM-M374DL:
+      data_layer: dataLayer
+      include_classes: false
+      allowlist_classes: ''
+      blocklist_classes: ''
+      include_environment: false
+      environment_id: ''
+      environment_token: ''
+dimensions_metrics: {  }
+conditions: {  }
+events:
+  generate_lead:
+    value: ''
+    currency: ''
+  webform_purchase: {  }
+  custom: {  }
+  search: {  }
+  sign_up:
+    method: CMS
+  login:
+    method: CMS
