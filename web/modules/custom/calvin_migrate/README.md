@@ -14,8 +14,9 @@ Migrate Off Campus programs
 `fin drush migrate-import --group=off_campus_programs`
 Migrate Departments
 `fin drush migrate-import --group=departments`
-Migrate Departments
+Migrate Majors & Programs
 `fin drush migrate-import --group=majors_programs`
-`fin drush migrate-import event_images_csv_import,event_media_csv_import,event_type_csv_import,event_series_csv_import,event_csv_import,event_redirect_csv_import`
 Migrate Policies
-`fin drush migrate:import --group policies`
+`fin drush migrate:import --group=policies`
+Migrate Relationships
+`fin drush migrate:import departments_articles_relationship,departments_events_relationshipdepartments_programs_relationship,event_relationship_csv_import,issue_relationship_csv_import,majors_programs_relationship_csv_import,person_relationship_csv_import,place_relationship_csv_import,research_and_scholarships_departments_relationship,research_and_scholarships_persons_relationship,research_and_scholarships_places_relationship,research_and_scholarships_scholarships_relationship,`

@@ -20,7 +20,6 @@ dependencies:
     - field.field.node.provus_person.field_name
     - field.field.node.provus_person.field_pedagogy
     - field.field.node.provus_person.field_performances_or_exhibition
-    - field.field.node.provus_person.field_person_address
     - field.field.node.provus_person.field_person_publications
     - field.field.node.provus_person.field_personal_website
     - field.field.node.provus_person.field_professional_associations
@@ -31,6 +30,7 @@ dependencies:
     - field.field.node.provus_person.field_research
     - field.field.node.provus_person.field_research_and_scholarship
     - field.field.node.provus_person.field_room
+    - field.field.node.provus_person.field_student_organization
     - field.field.node.provus_person.field_telephone
     - field.field.node.provus_person.field_twitter_link
     - field.field.node.provus_person.field_type_of_profile
@@ -84,12 +84,12 @@ content:
     weight: 144
     region: content
   field_building:
-    type: string
-    label: hidden
+    type: entity_reference_label
+    label: above
     settings:
-      link_to_entity: false
+      link: true
     third_party_settings: {  }
-    weight: 131
+    weight: 153
     region: content
   field_degrees:
     type: basic_string
@@ -196,13 +196,6 @@ content:
     third_party_settings: {  }
     weight: 148
     region: content
-  field_person_address:
-    type: basic_string
-    label: hidden
-    settings: {  }
-    third_party_settings: {  }
-    weight: 133
-    region: content
   field_person_publications:
     type: entity_reference_label
     label: above
@@ -282,6 +275,14 @@ content:
       link_to_entity: false
     third_party_settings: {  }
     weight: 132
+    region: content
+  field_student_organization:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 118
     region: content
   field_telephone:
     type: string
