@@ -21,7 +21,6 @@ dependencies:
     - field.field.node.provus_person.field_name
     - field.field.node.provus_person.field_pedagogy
     - field.field.node.provus_person.field_performances_or_exhibition
-    - field.field.node.provus_person.field_person_address
     - field.field.node.provus_person.field_person_publications
     - field.field.node.provus_person.field_personal_website
     - field.field.node.provus_person.field_professional_associations
@@ -32,6 +31,7 @@ dependencies:
     - field.field.node.provus_person.field_research
     - field.field.node.provus_person.field_research_and_scholarship
     - field.field.node.provus_person.field_room
+    - field.field.node.provus_person.field_student_organization
     - field.field.node.provus_person.field_telephone
     - field.field.node.provus_person.field_twitter_link
     - field.field.node.provus_person.field_type_of_profile
@@ -134,7 +134,6 @@ hidden:
   field_job_function: true
   field_pedagogy: true
   field_performances_or_exhibition: true
-  field_person_address: true
   field_person_publications: true
   field_personal_website: true
   field_professional_associations: true
@@ -143,6 +142,7 @@ hidden:
   field_research: true
   field_research_and_scholarship: true
   field_room: true
+  field_student_organization: true
   field_twitter_link: true
   field_type_of_profile: true
   links: true
