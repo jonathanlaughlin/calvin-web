@@ -50,6 +50,18 @@ function provus_calvin_preprocess_html(array &$variables) {
   if (isset($path_args[1]) && isset($path_args[2]) && isset($path_args[3]) && ($path_args[1] == 'node') && (is_numeric($path_args[2])) && ($path_args[3] == 'layout')) {
     $variables['attributes']['class'][] = 'layout-builder-active';
   }
+
+  // Add ping snippet.
+  $variables['#attached']['html_head'][] = [
+    [
+      '#tag' => 'script',
+      '#attributes' => [
+        'src' => 'https://admissions.calvin.edu/ping',
+        'async' => 'async',
+      ],
+    ],
+    'ping-snippet',
+  ];
 }
 
 /**
