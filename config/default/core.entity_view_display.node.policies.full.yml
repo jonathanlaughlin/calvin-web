@@ -110,7 +110,7 @@ third_party_settings:
                 label: hidden
                 settings: {  }
                 third_party_settings: {  }
-            weight: 4
+            weight: 5
             additional: {  }
           -
             uuid: 45649cad-7589-4318-ba73-966532945a14
@@ -130,8 +130,10 @@ third_party_settings:
                   trim_summary: 0
                   trim_length: '600'
                 third_party_settings: {  }
-            weight: 2
-            additional: {  }
+            weight: 3
+            additional:
+              layout_builder_styles_style:
+                summary_only: summary_only
           -
             uuid: 5ee6b8ba-773d-4123-9e41-70e99122d2c1
             region: blb_region_col_1
@@ -309,6 +311,19 @@ third_party_settings:
               context_mapping: {  }
             weight: 6
             additional: {  }
+          -
+            uuid: 97078fa1-0b05-4460-b01d-168ef5451775
+            region: blb_region_col_1
+            configuration:
+              id: calvin_divider_blocks
+              label: 'Calvin Divider Block'
+              label_display: '0'
+              provider: calvin_blocks
+              context_mapping: {  }
+            weight: 4
+            additional:
+              layout_builder_styles_style:
+                summary_only: 0
         third_party_settings: {  }
   layout_builder_restrictions:
     allowed_block_categories: {  }
