@@ -86,11 +86,6 @@ process:
       plugin: skip_on_empty
       source: url_title
       method: row
-    -
-      plugin: concat
-      source:
-        - constants/source_prefix
-        - url_title
   redirect_redirect:
     -
       plugin: concat
