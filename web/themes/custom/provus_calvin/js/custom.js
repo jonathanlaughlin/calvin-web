@@ -186,6 +186,9 @@
         $(this).parents('form').submit();
       });
 
+      // Search focus.
+      $('.path-search input[type="search"]').focus();
+
       $(window).resize(function(){
         if ($(this).width() > 991) {
           $('.header__primary-menu').insertAfter($('.region-header'));
