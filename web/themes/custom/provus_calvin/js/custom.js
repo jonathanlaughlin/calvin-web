@@ -170,7 +170,7 @@
       const resetButton = document.createElement('button');
       $(resetButton).addClass('btn btn-primary');
       $(resetButton).attr('id', 'majors-programs__reset');
-      resetButton.innerHTML = 'Reset';
+      resetButton.innerHTML = Drupal.t('Reset');
       $('.majors-programs__search').append(resetButton);
       $('#majors-programs__reset').click(function () {
         $('#edit-reset').click();
