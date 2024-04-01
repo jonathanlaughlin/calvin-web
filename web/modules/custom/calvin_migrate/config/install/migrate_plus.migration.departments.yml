@@ -99,6 +99,9 @@ process:
   body/value:
     plugin: calvin_body_images_process
     source: homepage_copy 
+  body/format:
+    plugin: default_value
+    default_value: full_html
   field_questions_contact:
     plugin: calvin_get_person_by_id
     source: contact_person
