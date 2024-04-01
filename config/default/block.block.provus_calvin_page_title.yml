@@ -27,7 +27,6 @@ visibility:
       node: '@node.node_route_context:node'
     bundles:
       issue: issue
-      off_campus_programs: off_campus_programs
       place: place
       provus_blog: provus_blog
       provus_event: provus_event

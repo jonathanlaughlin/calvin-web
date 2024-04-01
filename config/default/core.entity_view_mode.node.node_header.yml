@@ -1,0 +1,10 @@
+uuid: 7eab476c-f3b6-4b41-8461-90ccd25c1990
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.node_header
+label: 'Node Header'
+targetEntityType: node
+cache: true
