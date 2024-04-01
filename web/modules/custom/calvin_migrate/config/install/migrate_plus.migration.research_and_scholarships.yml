@@ -97,10 +97,6 @@ process:
     source: id
   field_student_researchers: student_researchers
   field_funded_by: funded_by
-  field_facebook_link/uri: facebook_url
-  field_twitter_link/uri: twitter_feed
-  field_youtube_channel/uri: youtube_channel
-  field_linkedin/uri: linkedin_url
   field_articles:
     -
       plugin: calvin_get_identifier_reference
