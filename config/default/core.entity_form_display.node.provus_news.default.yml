@@ -4,7 +4,6 @@ status: true
 dependencies:
   config:
     - field.field.node.provus_news.body
-    - field.field.node.provus_news.field_author
     - field.field.node.provus_news.field_feature_image
     - field.field.node.provus_news.field_feature_image_caption
     - field.field.node.provus_news.field_featured
@@ -49,16 +48,6 @@ content:
     weight: 4
     region: content
     settings: {  }
-    third_party_settings: {  }
-  field_author:
-    type: entity_reference_autocomplete
-    weight: 17
-    region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
     third_party_settings: {  }
   field_feature_image:
     type: media_library_widget

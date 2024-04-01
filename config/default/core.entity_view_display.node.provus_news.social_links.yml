@@ -5,7 +5,6 @@ dependencies:
   config:
     - core.entity_view_mode.node.social_links
     - field.field.node.provus_news.body
-    - field.field.node.provus_news.field_author
     - field.field.node.provus_news.field_feature_image
     - field.field.node.provus_news.field_feature_image_caption
     - field.field.node.provus_news.field_featured
@@ -37,7 +36,6 @@ hidden:
   addtoany: true
   body: true
   content_moderation_control: true
-  field_author: true
   field_feature_image: true
   field_feature_image_caption: true
   field_featured: true
