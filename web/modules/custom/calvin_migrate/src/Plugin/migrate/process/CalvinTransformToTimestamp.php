@@ -55,6 +55,21 @@ class CalvinTransformToTimestamp extends ProcessPluginBase {
         ->format($toFormat, [
         'timezone' => $to_timezone,
       ]);
+
+      if ($toFormat == 'U') {
+        $transformed = $transformed + 14400; // +4 hours.
+      }
+      else {
+        $timestamp = DateTimePlus::createFromFormat($fromFormat, $value, $from_timezone)
+          ->format('U', [
+          'timezone' => $to_timezone,
+        ]);
+        $timestamp = $timestamp + 14400; // +4 hours.
+        $transformed = DateTimePlus::createFromFormat('U', $timestamp, $from_timezone)
+          ->format($toFormat, [
+          'timezone' => $to_timezone,
+        ]);
+      }
     } catch (\InvalidArgumentException $e) {
       throw new MigrateException(sprintf("Format date plugin could not transform '%s' using the format '%s'. Error: %s", $value, $fromFormat, $e
         ->getMessage()), $e
@@ -65,7 +80,7 @@ class CalvinTransformToTimestamp extends ProcessPluginBase {
         ->getCode(), $e);
     }
 
-    return strtotime($transformed);
+    return $transformed;
   }
 
 }
