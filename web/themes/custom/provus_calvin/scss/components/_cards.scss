@@ -5,9 +5,9 @@
 }
 
 .card-img-top {
-  height: 289px;
+  height: rem-calc(289);
   @include media-breakpoint-up(lg) {
-    height: 325px;
+    height: rem-calc(325);
   }
   background: url("../images/logo.png");
   background-size: contain;

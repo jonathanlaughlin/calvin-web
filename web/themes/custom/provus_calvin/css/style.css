@@ -14041,7 +14041,7 @@ body.js-off-canvas-dialog-open::after {
   margin-bottom: 1.25rem; }
 
 .card-img-top {
-  height: 289px;
+  height: 18.0625rem;
   background: url("../images/logo.png");
   -webkit-background-size: contain;
           background-size: contain;
@@ -14051,7 +14051,7 @@ body.js-off-canvas-dialog-open::after {
   overflow: hidden; }
   @media (min-width: 62rem) {
     .card-img-top {
-      height: 325px; } }
+      height: 20.3125rem; } }
   .card-img-top img {
     width: 100%;
     height: auto;
@@ -17835,8 +17835,8 @@ body.lg-on {
     color: #000000;
     margin: 0 0.625rem; }
   .social-links svg {
-    height: 20px;
-    width: 20px; }
+    height: 1.25rem;
+    width: 1.25rem; }
 
 .nav-tabs .nav-link.active,
 .nav-tabs .nav-item.show .nav-link {

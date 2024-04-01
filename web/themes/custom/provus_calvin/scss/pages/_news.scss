@@ -26,7 +26,7 @@
           }
           &::before {
             content: 'By:';
-            margin-right: 5px;
+            margin-right: rem-calc(5);
           }
           .field__item {
             margin-bottom: 0;
@@ -40,7 +40,7 @@
 
           &::before {
             content: 'Tags:';
-            margin-right: 5px;
+            margin-right: rem-calc(5);
           }
           .field__items {
             display: flex;
@@ -50,7 +50,7 @@
               a {
                 &::after {
                   content: ',';
-                  margin-right: 10px;
+                  margin-right: rem-calc(10);
                 }
               }
             }
