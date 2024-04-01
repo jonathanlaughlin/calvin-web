@@ -5,6 +5,15 @@
 }
 
 .card-img-top {
+  height: rem-calc(289);
+  @include media-breakpoint-up(lg) {
+    height: rem-calc(325);
+  }
+  background: url("../images/logo.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: $primary;
   overflow: hidden;
   img {
     width: 100%;
@@ -553,6 +562,7 @@
 
   .card-body {
     padding: rem-calc(30 28 30 28);
+    min-height: rem-calc(200);
 
     @include media-breakpoint-up(md) {
       padding: rem-calc(20 35 20 35);
@@ -568,6 +578,13 @@
       font-weight: 600;
       color: $black;
       margin-top: 0;
+
+      @include media-breakpoint-up(md) {
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
+      }
 
       @include media-breakpoint-up(lg) {
         font-size: rem-calc(19);
@@ -861,6 +878,7 @@
         padding-left: rem-calc(10);
         margin-left: rem-calc(10);
         position: relative;
+        text-decoration: underline;
 
         .field__item {
           text-decoration: underline;

@@ -1,0 +1,16 @@
+.social-links {
+  display:flex;
+  align-items: center;
+  padding-left: rem-calc(10);
+  @include media-breakpoint-up(md) {
+    padding-left: 0;
+  }
+  a {
+    color: $black;
+    margin: 0 rem-calc(10);
+  }
+  svg {
+    height: rem-calc(20);
+    width: rem-calc(20);
+  }
+}
