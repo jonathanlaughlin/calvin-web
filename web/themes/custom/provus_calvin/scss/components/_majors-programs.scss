@@ -36,6 +36,7 @@
 
     .field__items {
       display: flex;
+      align-items: center;
     }
 
     .field__item {
@@ -82,6 +83,8 @@
     position: absolute;
     bottom: 0;
     background-color: $background-grey-v2;
+    display: flex;
+    align-items: center;
   }
 
   &__header {
@@ -111,13 +114,15 @@
 .view-display-id-majors_and_programs {
   .view-filters {
     .views-exposed-form {
-      padding-bottom: rem-calc(150);
-      @include media-breakpoint-up(md) {
-        padding-bottom: rem-calc(120);
-      }
+      padding-bottom: rem-calc(140);
       background-color: $primary;
+      margin-bottom: rem-calc(50);
 
       .d-flex.flex-wrap {
+        @include media-breakpoint-up(xl) {
+          padding: 0 rem-calc(15);
+        }
+
         > .js-form-item {
           flex: 50%;
           @include media-breakpoint-up(xl) {
@@ -125,13 +130,21 @@
           }
         }
         .js-form-item-title {
-          margin: auto !important;
+          margin: auto 0 auto auto !important;
           width: 100%;
-          max-width: rem-calc(1220);
+          max-width: rem-calc(950);
           padding: rem-calc(40) rem-calc(30);
 
           @include media-breakpoint-up(xl) {
             padding: rem-calc(40) 0;
+          }
+
+          input[type="text"] {
+            font-size: rem-calc(16);
+
+            @include media-breakpoint-up(md) {
+              font-size: rem-calc(18);
+            }
           }
 
           &::before {
@@ -142,6 +155,20 @@
             }
           }
         }
+
+        #majors-programs__reset {
+          margin: 0 rem-calc(30) 0 0;
+          height: rem-calc(50);
+
+          @include media-breakpoint-down(md) {
+            min-width: initial;
+          }
+
+          @include media-breakpoint-up(xl) {
+            margin: 0 auto 0 rem-calc(30);
+          }
+        }
+
         .js-form-item-program-type {
           padding: rem-calc(15) 0;
           flex: 100%;
@@ -187,6 +214,11 @@
               &:first-child {
                 display: none;
               }
+              &:nth-child(2) {
+                @include media-breakpoint-down(md) {
+                  padding-left: 0;
+                }
+              }
               &:last-child {
                 padding: 0;
               }
@@ -199,19 +231,38 @@
           }
         }
         .form-composite {
-          min-width: rem-calc(400);
           padding: rem-calc(15) 0;
           justify-content: center;
+          display: block;
           @include media-breakpoint-up(md) {
+            min-width: rem-calc(400);
             justify-content: flex-start;
+            display: flex;
             padding: rem-calc(40);
           }
           legend {
             width: auto;
             min-width: rem-calc(75);
             margin: 0 rem-calc(10) 0 0;
+            text-align: center;
+            width: 100%;
+
+            @include media-breakpoint-up(md) {
+              width: auto;
+            }
+
             * {
               color: $white;
+            }
+          }
+
+          .form-radios {
+            > .js-form-item {
+              justify-content: center;
+
+              @include media-breakpoint-up(md) {
+                justify-content: flex-start;
+              }
             }
           }
         }
@@ -219,13 +270,17 @@
     }
   }
 
-  .view-content {
-    padding-top: rem-calc(30);
-    border-top: rem-calc(1) solid $hr-color;
-  }
-
   .field--type-entity-reference {
     margin: 0;
+  }
+
+  .views-row {
+    &:first-child {
+      .majors-programs {
+        border-top: rem-calc(1) solid $gray-lightest2;
+        padding-top: rem-calc(30);
+      }
+    }
   }
 }
 
@@ -371,6 +426,44 @@
           margin: 0 auto rem-calc(45) auto;
           text-align: center;
           max-width: rem-calc(547);
+        }
+      }
+    }
+  }
+}
+
+.page-view-majors-and-programs {
+  .views-exposed-form {
+    .d-flex.flex-wrap {
+      .bef-links {
+        border-color: #d8d8d840 !important;
+        border-radius: 0;
+        ul {
+          li {
+            a {
+              color: $black;
+            }
+          }
+        }
+      }
+
+      select {
+        color: #4a4a4a;
+        background-image: url('../images/Triangles.png');
+        background-size: auto;
+      }
+
+      .js-form-item-title {
+        &::before {
+          top: rem-calc(58) !important;
+          width: rem-calc(22);
+          height: rem-calc(22);
+        }
+
+        input[type="text"] {
+          font-size: rem-calc(18);
+          height: rem-calc(59);
+          padding: rem-calc(19) rem-calc(50) rem-calc(19) rem-calc(25);
         }
       }
     }

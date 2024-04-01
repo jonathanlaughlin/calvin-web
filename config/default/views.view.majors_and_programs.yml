@@ -104,7 +104,7 @@ display:
         type: bef
         options:
           submit_button: Apply
-          reset_button: false
+          reset_button: true
           reset_button_label: Reset
           exposed_sorts_label: 'Sort by'
           expose_sort_order: true
@@ -122,8 +122,14 @@ display:
               allow_secondary: false
               secondary_label: 'Advanced options'
               secondary_open: false
-              reset_button_always_show: false
+              reset_button_always_show: true
             filter:
+              title:
+                plugin_id: default
+                advanced:
+                  placeholder_text: 'Search for...'
+                  collapsible: false
+                  is_secondary: false
               field_level_of_study_target_id:
                 plugin_id: bef_links
                 advanced:
@@ -158,12 +164,6 @@ display:
                   placeholder_text: ''
                   rewrite:
                     filter_rewrite_values: '- Any -|Area of Interest'
-                  collapsible: false
-                  is_secondary: false
-              title:
-                plugin_id: default
-                advanced:
-                  placeholder_text: 'Search for...'
                   collapsible: false
                   is_secondary: false
       access:
