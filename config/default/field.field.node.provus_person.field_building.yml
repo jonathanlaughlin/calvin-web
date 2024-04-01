@@ -1,9 +1,10 @@
-uuid: a73db38b-8144-452b-bf28-df09dd0d4779
+uuid: 1391fb7f-28aa-4668-b906-50581c237200
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.node.field_building
+    - node.type.place
     - node.type.provus_person
 id: node.provus_person.field_building
 field_name: field_building
@@ -15,5 +16,14 @@ required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
-settings: {  }
-field_type: string
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      place: place
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

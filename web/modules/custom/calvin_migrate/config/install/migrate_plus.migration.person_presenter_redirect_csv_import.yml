@@ -90,9 +90,6 @@ source:
       name: research
       label: Research
     -
-      name: publications
-      label: Publications
-    -
       name: performances_and_exhibitions
       label: 'Performances and Exhibitions'
     -
@@ -116,6 +113,12 @@ source:
     -
       name: research_and_scholarships
       label: 'Research and Scholarships'
+    -
+      name: publications
+      label: Publications
+    -
+      name: student_organizations
+      label: 'Student Organizations'
   constants:
     source_prefix: directory/series/
     redirect_prefix: 'internal:/node/'

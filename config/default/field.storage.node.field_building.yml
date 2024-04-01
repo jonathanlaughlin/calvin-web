@@ -1,4 +1,4 @@
-uuid: 5db055d0-f385-45f2-8768-d4949dfaf69b
+uuid: bebe8836-3dfa-4d4a-8a22-88b5feff4d4c
 langcode: en
 status: true
 dependencies:
@@ -7,11 +7,9 @@ dependencies:
 id: node.field_building
 field_name: field_building
 entity_type: node
-type: string
+type: entity_reference
 settings:
-  max_length: 255
-  case_sensitive: false
-  is_ascii: false
+  target_type: node
 module: core
 locked: false
 cardinality: 1

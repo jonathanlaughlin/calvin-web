@@ -67,10 +67,11 @@ settings:
     - '-- --'
     - Mr.
     - Mrs.
-    - Miss
     - Ms.
+    - Miss
     - Dr.
-    - Prof.
+    - Rev.
+    - Professor
   generational_options:
     - '-- --'
     - Jr.
@@ -95,7 +96,7 @@ settings:
   credentials_inline: false
   override_format: default
   field_type:
-    title: text
+    title: select
     given: text
     middle: text
     family: text

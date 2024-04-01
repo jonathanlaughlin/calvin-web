@@ -167,6 +167,14 @@
 
       // Majors and Programs Search.
       $('#views-exposed-form-majors-and-programs-majors-and-programs .js-form-item-title').wrap("<div class='majors-programs__search'></div>");
+      const resetButton = document.createElement('button');
+      $(resetButton).addClass('btn btn-primary');
+      $(resetButton).attr('id', 'majors-programs__reset');
+      resetButton.innerHTML = Drupal.t('Reset');
+      $('.majors-programs__search').append(resetButton);
+      $('#majors-programs__reset').click(function () {
+        $('#edit-reset').click();
+      })
 
       // Exposed Form Search submit.
       $('.views-exposed-form .js-form-item-title').click(function (e) {
@@ -185,6 +193,9 @@
         $(this).parents('form').find('#edit-keys').val('');
         $(this).parents('form').submit();
       });
+
+      // Search focus.
+      $('.path-search input[type="search"]').focus();
 
       $(window).resize(function(){
         if ($(this).width() > 991) {

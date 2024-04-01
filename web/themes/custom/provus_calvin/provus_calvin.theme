@@ -50,6 +50,18 @@ function provus_calvin_preprocess_html(array &$variables) {
   if (isset($path_args[1]) && isset($path_args[2]) && isset($path_args[3]) && ($path_args[1] == 'node') && (is_numeric($path_args[2])) && ($path_args[3] == 'layout')) {
     $variables['attributes']['class'][] = 'layout-builder-active';
   }
+
+  // Add ping snippet.
+  $variables['#attached']['html_head'][] = [
+    [
+      '#tag' => 'script',
+      '#attributes' => [
+        'src' => 'https://admissions.calvin.edu/ping',
+        'async' => 'async',
+      ],
+    ],
+    'ping-snippet',
+  ];
 }
 
 /**
@@ -268,7 +280,7 @@ function provus_calvin_preprocess_views_view(&$variables) {
     }
   }
 
-  if ($view->current_display === 'admission_events_slider') {
+  elseif ($view->current_display === 'admission_events_slider') {
     $variables['#attached']['library'][] = 'provus_calvin/events-slider';
 
     if (!empty($view->result)) {

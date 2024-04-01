@@ -90,9 +90,6 @@ source:
       name: research
       label: Research
     -
-      name: publications
-      label: Publications
-    -
       name: performances_and_exhibitions
       label: 'Performances and Exhibitions'
     -
@@ -116,6 +113,12 @@ source:
     -
       name: research_and_scholarships
       label: 'Research and Scholarships'
+    -
+      name: publications
+      label: Publications
+    -
+      name: student_organizations
+      label: 'Student Organizations'
 process:
   nid:
     -
@@ -126,15 +129,35 @@ process:
       value_key: field_identifier
       ignore_case: true
       access_check: 0
+  field_departments:
+    -
+      plugin: calvin_get_department
+      source: departments
+  field_building:
+    -
+      plugin: calvin_get_place_by_code
+      source: address
   field_research_and_scholarship:
     -
       plugin: calvin_get_identifier_reference
       source: research_and_scholarships
+  field_student_organization:
+    -
+      plugin: calvin_get_identifier_reference
+      source: student_organizations
+  field_person_publications:
+    -
+      plugin: calvin_get_identifier_reference
+      source: publications
 destination:
   plugin: 'entity:node'
   default_bundle: provus_person
   overwrite_properties:
+    - field_departments
+    - field_building
     - field_research_and_scholarship
+    - field_student_organization
+    - field_person_publications
 migration_dependencies:
   required:
     - person_csv_import
