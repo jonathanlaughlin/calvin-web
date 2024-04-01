@@ -1,0 +1,21 @@
+uuid: 1815803d-142b-49e8-b3e7-0d638a95b8c0
+langcode: en
+status: true
+dependencies: {  }
+name: latest_news_sidebar
+label: 'Latest News Sidebar'
+effects:
+  0f875ca2-4c9a-4fe8-9a03-aad420e224f9:
+    uuid: 0f875ca2-4c9a-4fe8-9a03-aad420e224f9
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 78
+      height: 78
+      anchor: center-center
+  51cd4eea-9ebe-4e60-a482-5f288bb51a2a:
+    uuid: 51cd4eea-9ebe-4e60-a482-5f288bb51a2a
+    id: image_convert
+    weight: 2
+    data:
+      extension: webp

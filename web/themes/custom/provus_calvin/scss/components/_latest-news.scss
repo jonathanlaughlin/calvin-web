@@ -1,0 +1,37 @@
+.block-views-blockprovus-news-provus-news-latest-news-sidebar {
+  tr, td.views-field {
+    border: none;
+  }
+  td.views-field {
+    vertical-align: middle; 
+    padding: rem-calc(15) rem-calc(0);
+  }
+  td.views-field-title {
+    font-size: rem-calc(16);
+    font-weight: 600;
+    line-height: rem-calc(24);
+    text-align: left;
+    padding-left: rem-calc(15);
+    a {
+      color: $black;
+      &:hover {
+        color: $primary;
+      }
+    }
+  }
+  .views-field-field-feature-image {
+    width: rem-calc(78);
+    height: rem-calc(78);
+    padding-bottom: 0;
+    .default-image-wrapper {
+      max-width: rem-calc(78);
+      height: rem-calc(78);
+      background: $primary;
+      display: flex;
+      justify-content: center;
+      img {
+        max-width: rem-calc(78);
+      }
+    } 
+  }
+}

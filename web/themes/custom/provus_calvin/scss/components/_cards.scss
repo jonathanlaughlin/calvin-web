@@ -5,6 +5,15 @@
 }
 
 .card-img-top {
+  height: 289px;
+  @include media-breakpoint-up(lg) {
+    height: 325px;
+  }
+  background: url("../images/logo.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: $primary;
   overflow: hidden;
   img {
     width: 100%;
@@ -869,6 +878,7 @@
         padding-left: rem-calc(10);
         margin-left: rem-calc(10);
         position: relative;
+        text-decoration: underline;
 
         .field__item {
           text-decoration: underline;
