@@ -229,19 +229,19 @@ third_party_settings:
         layout_id: 'bootstrap_layout_builder:blb_col_1'
         layout_settings:
           label: ''
-          container_wrapper_classes: ''
+          container_wrapper_classes: news-featured-image
           container_wrapper_attributes: null
           container_wrapper:
             bootstrap_styles:
               background:
-                background_type: null
+                background_type: video
               background_color:
                 class: null
               background_media:
                 image:
-                  media_id: null
+                  media_id: ''
                 video:
-                  media_id: null
+                  media_id: ''
                 background_options:
                   background_position: center
                   background_repeat: no-repeat

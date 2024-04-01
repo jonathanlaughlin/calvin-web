@@ -438,6 +438,8 @@ function provus_calvin_preprocess_node__provus_news(&$variables) {
     }
     $variables['news_tags'] = implode(", ", $news_tags);
   }
+  // Pass the URL.
+  $variables['url'] = $variables['elements']['#node']->toUrl()->toString();
 }
 
 /**

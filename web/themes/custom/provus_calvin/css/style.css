@@ -14486,7 +14486,8 @@ body.js-off-canvas-dialog-open::after {
       color: #8C2131; }
 
 .provus-card .card-body {
-  padding: 1.875rem 1.75rem 1.875rem 1.75rem; }
+  padding: 1.875rem 1.75rem 1.875rem 1.75rem;
+  min-height: 12.5rem; }
   @media (min-width: 48rem) {
     .provus-card .card-body {
       padding: 1.25rem 2.1875rem 1.25rem 2.1875rem; } }
@@ -14500,6 +14501,15 @@ body.js-off-canvas-dialog-open::after {
     font-weight: 600;
     color: #000000;
     margin-top: 0; }
+    @media (min-width: 48rem) {
+      .provus-card .card-body .card-title,
+      .provus-card .card-body .card-title a,
+      .provus-card .card-body .card-title a span,
+      .provus-card .card-body .card-title span {
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        overflow: hidden; } }
     @media (min-width: 62rem) {
       .provus-card .card-body .card-title,
       .provus-card .card-body .card-title a,
@@ -17772,6 +17782,9 @@ body.lg-on {
   .social-links a {
     color: #000000;
     margin: 0 0.625rem; }
+  .social-links svg {
+    height: 20px;
+    width: 20px; }
 
 .nav-tabs .nav-link.active,
 .nav-tabs .nav-item.show .nav-link {
@@ -20423,6 +20436,29 @@ body.node--type-research-scholarship #navbar-main {
           .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-provus-tags .field__items .field__item:not(:last-child) a::after {
             content: ',';
             margin-right: 0.625rem; }
+
+.section-provus-news .news-featured-image {
+  margin-bottom: 3.125rem; }
+
+.section-provus-news .related-stories-header {
+  margin-top: 8.4375rem; }
+
+.section-provus-news .card-img-top {
+  height: 289px;
+  background: url("../images/logo.png");
+  -webkit-background-size: contain;
+          background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #8C2131; }
+  @media (min-width: 62rem) {
+    .section-provus-news .card-img-top {
+      height: 325px; } }
+
+.section-provus-news .related-news-cta {
+  text-align: center;
+  padding-top: 3.125rem;
+  padding-bottom: 5.625rem; }
 
 .node--type-provus-person #block-provus-calvin-page-title {
   margin-bottom: 0; }

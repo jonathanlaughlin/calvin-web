@@ -553,6 +553,7 @@
 
   .card-body {
     padding: rem-calc(30 28 30 28);
+    min-height: rem-calc(200);
 
     @include media-breakpoint-up(md) {
       padding: rem-calc(20 35 20 35);
@@ -568,6 +569,13 @@
       font-weight: 600;
       color: $black;
       margin-top: 0;
+
+      @include media-breakpoint-up(md) {
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
+      }
 
       @include media-breakpoint-up(lg) {
         font-size: rem-calc(19);

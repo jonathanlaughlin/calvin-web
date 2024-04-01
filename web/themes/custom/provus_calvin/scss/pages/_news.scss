@@ -45,4 +45,26 @@
       }
     }
   }
+  .news-featured-image {
+    margin-bottom: rem-calc(50);
+  }
+  .related-stories-header {
+    margin-top: rem-calc(135);
+  }
+  .card-img-top {
+    height: 289px;
+    @include media-breakpoint-up(lg) {
+      height: 325px;
+    }
+    background: url("../images/logo.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: $primary;
+  }
+  .related-news-cta {
+    text-align: center;
+    padding-top: rem-calc(50);
+    padding-bottom: rem-calc(90);
+  }
 }

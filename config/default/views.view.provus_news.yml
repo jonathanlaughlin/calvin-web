@@ -672,6 +672,23 @@ display:
         - 'config:field.storage.node.body'
         - 'config:field.storage.node.field_feature_image'
         - 'config:field.storage.node.field_story_type'
+  block_1:
+    id: block_1
+    display_title: 'Featured News Sidebar'
+    display_plugin: block
+    position: 9
+    display_options:
+      display_description: ''
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url.query_args
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }
   featured_news:
     id: featured_news
     display_title: 'Featured News'
