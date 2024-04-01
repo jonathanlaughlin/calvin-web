@@ -280,7 +280,7 @@ function provus_calvin_preprocess_views_view(&$variables) {
     }
   }
 
-  if ($view->current_display === 'admission_events_slider') {
+  elseif ($view->current_display === 'admission_events_slider') {
     $variables['#attached']['library'][] = 'provus_calvin/events-slider';
 
     if (!empty($view->result)) {
