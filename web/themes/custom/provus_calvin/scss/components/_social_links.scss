@@ -1,0 +1,8 @@
+.social-links {
+  display:flex;
+  align-items: center;
+  a {
+    color: $black;
+    margin: 0 rem-calc(10);
+  }
+}

@@ -69,14 +69,6 @@ content:
     third_party_settings: {  }
     weight: 2
     region: content
-  field_news_type:
-    type: entity_reference_label
-    label: hidden
-    settings:
-      link: false
-    third_party_settings: {  }
-    weight: 3
-    region: content
   field_provus_publish_date:
     type: datetime_default
     label: hidden
@@ -86,6 +78,14 @@ content:
     third_party_settings: {  }
     weight: 1
     region: content
+  field_provus_tags:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
 hidden:
   addtoany: true
   content_moderation_control: true
@@ -94,9 +94,9 @@ hidden:
   field_featured: true
   field_identifier: true
   field_metatag: true
+  field_news_type: true
   field_person: true
   field_podcast_link: true
-  field_provus_tags: true
   field_related_news: true
   field_story_type: true
   links: true

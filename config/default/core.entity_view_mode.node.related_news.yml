@@ -1,0 +1,10 @@
+uuid: a6bf7e2c-9744-43ff-bb6b-3c7fb7f53391
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.related_news
+label: 'Related News'
+targetEntityType: node
+cache: true

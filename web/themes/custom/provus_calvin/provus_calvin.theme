@@ -428,6 +428,19 @@ function provus_calvin_preprocess_node__provus_person(&$variables) {
 }
 
 /**
+ * Implements hook_preprocess_node__provus_peson().
+ */
+function provus_calvin_preprocess_node__provus_news(&$variables) {
+  if ($variables['view_mode'] == 'provus_card_news' && !empty($variables['content']['field_provus_tags'][0])) {
+    $news_tags = [];
+    foreach ($variables['content']['field_provus_tags']['#items'] as $index => $value) {
+      $news_tags[] = $variables['content']['field_provus_tags'][$index]['#plain_text'];
+    }
+    $variables['news_tags'] = implode(", ", $news_tags);
+  }
+}
+
+/**
  * Gets the URL of the media image with optional image style.
  *
  * @param \Drupal\Core\Field\FieldItemListInterface $field

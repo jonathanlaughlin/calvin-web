@@ -3,19 +3,23 @@
     margin-bottom: 0;
   }
   .news-header {
+    margin-bottom: 50px;
     .col-12 {
       display: flex;
       .block {
-        border-right: 1px solid $gray-lightest2;
         padding-right: 35px;
         &:not(:first-child) {
           padding-left: 30px;
+          border-left: 1px solid $gray-lightest2;
         }
         &.block-field-blocknodeprovus-newsfield-author {
           display: inherit;
           &::before {
             content: 'By:';
             margin-right: 5px;
+          }
+          .field__item {
+            margin-bottom: 0;
           }
         }
         &.block-field-blocknodeprovus-newsfield-provus-tags {
@@ -24,16 +28,21 @@
             content: 'Tags:';
             margin-right: 5px;
           }
-          .field__item:not(:last-child) {
-            a {
-              &::after {
-                content: ', ';
+          .field__items {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0;
+            .field__item:not(:last-child) {
+              a {
+                &::after {
+                  content: ',';
+                  margin-right: 10px;
+                }
               }
             }
           }
         }
       }
-
     }
   }
 }
