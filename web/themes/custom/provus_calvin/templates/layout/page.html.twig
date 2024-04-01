@@ -129,14 +129,16 @@
         </div>
       {% endblock %}
     </div>
-    {% if page.featured_bottom_first or page.featured_bottom_second or page.featured_bottom_third %}
+    {% if page.featured_bottom_first or page.featured_bottom_second %}
       <div class="featured-bottom">
         <aside class="{{ container }} clearfix" role="complementary">
           {{ page.featured_bottom_first }}
           {{ page.featured_bottom_second }}
-          {{ page.featured_bottom_third }}
         </aside>
       </div>
+    {% endif %}
+    {% if page.featured_bottom_third or page.featured_bottom_third %}
+      {{ page.featured_bottom_third }}
     {% endif %}
     <footer class="site-footer">
       {% block footer %}
