@@ -183,7 +183,21 @@ function provus_calvin_preprocess_block(&$variables) {
  * Implements hook_preprocess_HOOK() for block templates.
  */
 function provus_calvin_preprocess_breadcrumb(&$variables) {
-  if (($node = \Drupal::routeMatch()->getParameter('node')) && $variables['breadcrumb']) {
+  // Get the entity or node object of the current page if available.
+  $node = \Drupal::routeMatch()->getParameter('entity');
+  if (\Drupal::routeMatch()->getParameter('node')) {
+    $node = \Drupal::routeMatch()->getParameter('node');
+  }
+  elseif (\Drupal::routeMatch()->getParameter('node_preview')) {
+    $node = \Drupal::routeMatch()->getParameter('node_preview');
+  }
+  
+  // Early bail if not node.
+  if (!($node && $node instanceof NodeInterface)) {
+    return;
+  }
+
+  if ($node && $variables['breadcrumb']) {
     // Events
     if ($node->bundle() == 'provus_event') {
       $variables['breadcrumb'][] = [
@@ -196,6 +210,14 @@ function provus_calvin_preprocess_breadcrumb(&$variables) {
       $variables['breadcrumb'][] = [
         'text' => t('Majors & Programs'),
         'url' => '/majors-and-programs'
+      ];
+    }
+
+    if (\Drupal::routeMatch()->getParameter('node_preview') && 
+      $node->bundle() == 'provus_news') {
+      $variables['breadcrumb'][] = [
+        'text' => t('News'),
+        'url' => '/news'
       ];
     }
 
@@ -233,10 +255,18 @@ function provus_calvin_preprocess_block__provus_multi_image(&$variables) {
  * Implements hook_preprocess_HOOK() for block templates.
  */
 function provus_calvin_preprocess_block__page_title_block(&$variables) {
-  $node = \Drupal::routeMatch()->getParameter('node');
+  // Get the entity or node object of the current page if available.
+  $node = \Drupal::routeMatch()->getParameter('entity');
+  if (\Drupal::routeMatch()->getParameter('node')) {
+    $node = \Drupal::routeMatch()->getParameter('node');
+  }
+  elseif (\Drupal::routeMatch()->getParameter('node_preview')) {
+    $node = \Drupal::routeMatch()->getParameter('node_preview');
+  }
+
   $variables['type'] = '';
   // Early bail if not node.
-  if (empty($node)) {
+  if (!($node && $node instanceof NodeInterface)) {
     return;
   }
   // Alter the page title.

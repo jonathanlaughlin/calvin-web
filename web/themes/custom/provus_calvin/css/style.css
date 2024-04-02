@@ -20548,18 +20548,18 @@ body.node--type-research-scholarship #navbar-main {
           .section-provus-news .news-header .col-12 .block:not(:first-child) {
             padding-left: 1.875rem;
             border-left: 1px solid #DCDCDC; } }
-      .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-author {
+      .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-person {
         display: -webkit-box;
         display: -webkit-flex;
         display: -ms-flexbox;
         display: flex; }
         @media (min-width: 48rem) {
-          .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-author {
+          .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-person {
             display: inherit; } }
-        .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-author::before {
+        .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-person::before {
           content: 'By:';
           margin-right: 0.3125rem; }
-        .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-author .field__item {
+        .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-person .field__item {
           margin-bottom: 0; }
       .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-provus-tags {
         display: -webkit-box;
@@ -20590,12 +20590,14 @@ body.node--type-research-scholarship #navbar-main {
   margin-bottom: 3.125rem; }
   .section-provus-news .news-featured-image img {
     width: 100%; }
+  .section-provus-news .news-featured-image .field--name-field-feature-image-caption {
+    font-size: 0.8125rem; }
 
-.section-provus-news .related-stories-header {
-  margin-top: 0.625rem; }
+.section-provus-news .news-body {
+  margin-bottom: 0.625rem; }
   @media (min-width: 48rem) {
-    .section-provus-news .related-stories-header {
-      margin-top: 8.4375rem; } }
+    .section-provus-news .news-body {
+      margin-bottom: 8.4375rem; } }
 
 .section-provus-news .related-news-cta {
   text-align: center;
