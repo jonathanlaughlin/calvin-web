@@ -185,7 +185,7 @@ third_party_settings:
                   timezone_override: ''
                   date_format: 'D, M d, Y'
                 third_party_settings: {  }
-            weight: 0
+            weight: -2
             additional: {  }
           -
             uuid: 58a9d07d-0aa3-48ad-b924-4c06d2fe6944
@@ -204,7 +204,26 @@ third_party_settings:
                 settings:
                   link: true
                 third_party_settings: {  }
-            weight: 3
+            weight: 0
+            additional: {  }
+          -
+            uuid: 8ee458ac-2b6b-473c-b495-16d5f0c3663c
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:provus_news:field_person'
+              label: Person
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_label
+                label: visually_hidden
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: -1
             additional: {  }
         third_party_settings: {  }
       -
@@ -305,7 +324,7 @@ third_party_settings:
         layout_id: 'bootstrap_layout_builder:blb_col_2'
         layout_settings:
           label: ''
-          container_wrapper_classes: ''
+          container_wrapper_classes: news-body
           container_wrapper_attributes: null
           container_wrapper:
             bootstrap_styles:
@@ -315,9 +334,9 @@ third_party_settings:
                 class: null
               background_media:
                 image:
-                  media_id: null
+                  media_id: ''
                 video:
-                  media_id: null
+                  media_id: ''
                 background_options:
                   background_position: center
                   background_repeat: no-repeat
@@ -508,6 +527,14 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: -20
+    region: content
+  field_author:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 10
     region: content
   field_feature_image:
     type: entity_reference_entity_view
