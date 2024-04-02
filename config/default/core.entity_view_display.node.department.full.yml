@@ -54,9 +54,9 @@ third_party_settings:
                 class: null
               background_media:
                 image:
-                  media_id: ''
+                  media_id: null
                 video:
-                  media_id: ''
+                  media_id: null
                 background_options:
                   background_position: center
                   background_repeat: no-repeat
@@ -95,16 +95,16 @@ third_party_settings:
             blb_region_col_2: null
           breakpoints:
             desktop: blb_col_8_4
-            tablet: blb_col_8_4
+            tablet: blb_col_12
             mobile: blb_col_12
           layout_regions_classes:
             blb_region_col_1:
               - col-lg-8
-              - col-md-8
+              - col-md-12
               - col-12
             blb_region_col_2:
               - col-lg-4
-              - col-md-4
+              - col-md-12
               - col-12
           remove_gutters: '0'
           context_mapping: {  }
