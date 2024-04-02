@@ -61,11 +61,17 @@
   }
   .news-featured-image {
     margin-bottom: rem-calc(50);
+    .field--name-field-feature-image {
+      margin-bottom: 0;
+    }
     img {
       width: 100%;
     }
     .field--name-field-feature-image-caption {
-      font-size: rem-calc(13);
+      p {
+        font-size: rem-calc(13);
+        line-height: rem-calc(24);
+      }
     }
   }
   .news-body {

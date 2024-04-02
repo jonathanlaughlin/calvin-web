@@ -797,6 +797,13 @@
   }
 }
 
+.node--type-provus-news {
+  .card-body {
+    .card-title {
+      text-decoration: underline;
+    }
+  }
+}
 
 .contact-card {
   .field--type-entity-reference {
