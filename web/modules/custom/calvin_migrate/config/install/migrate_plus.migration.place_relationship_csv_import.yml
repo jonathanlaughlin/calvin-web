@@ -106,11 +106,16 @@ process:
     -
       plugin: calvin_get_identifier_reference
       source: places
+  field_staff:
+    -
+      plugin: calvin_get_identifier_reference
+      source: staff
 destination:
   plugin: 'entity:node'
   default_bundle: place
   overwrite_properties:
     - field_places
+    - field_staff
 migration_dependencies:
   required:
     - place_csv_import

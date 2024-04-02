@@ -72,24 +72,16 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_degree_options:
-    type: entity_reference_autocomplete
+    type: options_select
     weight: 3
     region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+    settings: {  }
     third_party_settings: {  }
   field_delivery_mode:
-    type: entity_reference_autocomplete
+    type: options_select
     weight: 4
     region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+    settings: {  }
     third_party_settings: {  }
   field_department:
     type: entity_reference_autocomplete
@@ -144,14 +136,10 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_level_of_study:
-    type: entity_reference_autocomplete
+    type: options_select
     weight: 2
     region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+    settings: {  }
     third_party_settings: {  }
   field_metatag:
     type: metatag_firehose
@@ -162,8 +150,8 @@ content:
       use_details: true
     third_party_settings: {  }
   field_program_requirements:
-    type: string_textarea
-    weight: 27
+    type: text_textarea
+    weight: 29
     region: content
     settings:
       rows: 5

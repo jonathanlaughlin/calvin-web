@@ -4,7 +4,6 @@ status: true
 dependencies:
   config:
     - field.field.node.provus_news.body
-    - field.field.node.provus_news.field_author
     - field.field.node.provus_news.field_feature_image
     - field.field.node.provus_news.field_feature_image_caption
     - field.field.node.provus_news.field_featured
@@ -14,6 +13,7 @@ dependencies:
     - field.field.node.provus_news.field_person
     - field.field.node.provus_news.field_podcast_link
     - field.field.node.provus_news.field_provus_publish_date
+    - field.field.node.provus_news.field_provus_tags
     - field.field.node.provus_news.field_related_news
     - field.field.node.provus_news.field_story_type
     - node.type.provus_news
@@ -47,14 +47,6 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: -20
-    region: content
-  field_author:
-    type: entity_reference_label
-    label: above
-    settings:
-      link: true
-    third_party_settings: {  }
-    weight: 10
     region: content
   field_feature_image:
     type: entity_reference_entity_view
@@ -133,6 +125,14 @@ content:
       format_type: medium
     third_party_settings: {  }
     weight: 2
+    region: content
+  field_provus_tags:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 5
     region: content
   field_related_news:
     type: entity_reference_label

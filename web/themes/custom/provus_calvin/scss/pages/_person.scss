@@ -2,11 +2,17 @@
   margin-bottom: 0;
 
   > .container {
-    padding: 0;
+    @include media-breakpoint-up(xxl) {
+      padding: 0;
+    }
   }
 
   h1 {
-    padding: 0 rem-calc(15);
+    padding: 0;
+
+    @include media-breakpoint-up(lg) {
+      padding: 0 rem-calc(15);
+    }
 
     @include media-breakpoint-up(xl) {
       padding: 0;
@@ -17,7 +23,7 @@
 .person-node {
   padding: rem-calc(0 15 50 15);
 
-  @include media-breakpoint-up(lg) {
+  @include media-breakpoint-up(xxl) {
     padding: rem-calc(0 0 50 0);
   }
 
@@ -117,6 +123,8 @@
           a {
             color: $primary;
             position: relative;
+            display: block;
+            max-width: rem-calc(581);
 
             &:after {
               content: " ";
@@ -162,6 +170,9 @@
           }
 
           .content {
+            @include media-breakpoint-up(lg) {
+              margin-right: rem-calc(15);
+            }
             .date {
               background: $blue;
               width: fit-content;
@@ -199,9 +210,12 @@
               }
             }
           }
+          .field--name-field-media-image {
+            width: 100%;
 
-          img {
-            height: fit-content;
+            @include media-breakpoint-up(lg) {
+              width: rem-calc(260);
+            }
           }
         }
       }
@@ -258,12 +272,15 @@
         list-style: none;
         width: 100%;
         display: flex;
-        column-gap: rem-calc(25);
       
         li {
           padding: 0 !important;
           &::before {
             content: none !important;
+          }
+
+          &:not(:last-child) {
+            margin-right: rem-calc(25);
           }
 
           svg {

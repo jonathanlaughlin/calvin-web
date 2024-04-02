@@ -1,16 +1,16 @@
-uuid: ad8adb0b-1d2b-4225-ab88-01ab1f592322
+uuid: a73ceed2-664a-41ba-97b2-6e88c48dce7f
 langcode: en
 status: true
 dependencies:
   module:
     - node
+    - text
 id: node.field_parking_info
 field_name: field_parking_info
 entity_type: node
-type: string_long
-settings:
-  case_sensitive: false
-module: core
+type: text_long
+settings: {  }
+module: text
 locked: false
 cardinality: 1
 translatable: true

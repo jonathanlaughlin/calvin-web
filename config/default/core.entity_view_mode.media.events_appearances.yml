@@ -1,0 +1,10 @@
+uuid: 206ae6b4-9a86-4458-98ec-8d690a76ec00
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.events_appearances
+label: 'Events & Appearances'
+targetEntityType: media
+cache: true

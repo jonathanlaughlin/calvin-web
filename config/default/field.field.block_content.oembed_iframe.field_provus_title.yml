@@ -1,0 +1,19 @@
+uuid: f1979183-48eb-4488-9b41-14e7f64220ff
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.oembed_iframe
+    - field.storage.block_content.field_provus_title
+id: block_content.oembed_iframe.field_provus_title
+field_name: field_provus_title
+entity_type: block_content
+bundle: oembed_iframe
+label: Title
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

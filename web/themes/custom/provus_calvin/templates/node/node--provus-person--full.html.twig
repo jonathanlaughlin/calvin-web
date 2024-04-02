@@ -119,16 +119,7 @@
                 <div class="publications">
                   <h3>{{ 'Publications'|t }}</h3>
                   {% for item in content.publications %}
-                    <div class="item">
-                      {% if item.image_url %}
-                        <img src="{{ item.image_url }}" alt="{{ item.title }}">
-                      {% endif %}
-                      <div class="content">
-                        <a href="{{ item.path }}">{{ item.title }}</a>
-                        <p>Published: {{ item.published_date|date("F d, Y") }}</p>
-                      </div>
-                    </div>
-                    <div>{{ item.field_feature_image }}</div>
+                    {{ item }}
                   {% endfor %}
                 </div>
               {% endif %}
@@ -136,18 +127,7 @@
                 <div class="events">
                   <h3>{{ 'Events & Appearances'|t }}</h3>
                   {% for item in content.events %}
-                    <div class="item">
-                      <div class="content">
-                        <div class="date">{{ item.published_date|date("M d, Y") }}</div>
-                        <a  class="title" href="{{ item.path }}">{{ item.title }}</a>
-                        <p class="location"><i class="fa-solid fa-clock"></i> <span>{{ item.location }} | {{ item.time }} </span></p>
-                        <p class="description">{{ item.description }}</p>
-                      </div>
-                      {% if item.image_url %}
-                        <img src="{{ item.image_url }}" alt="{{ item.title }}">
-                      {% endif %}
-                    </div>
-                    <div>{{ item.field_feature_image }}</div>
+                    {{ item }}
                   {% endfor %}
                 </div>
               {% endif %}

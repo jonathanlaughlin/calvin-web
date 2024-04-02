@@ -82,16 +82,18 @@
   {% block content %}
     <a href="{{ url }}" rel="bookmark">
       <div{{ content_attributes.addClass('card') }}>
-        {% if content.field_feature_image|render %}
-          <div class="card-img-top">
+
+        <div class="card-img-top">
+          {% if content.field_feature_image|render %}
             {{ content.field_feature_image.0 }}
-          </div>
-        {% endif %}
+          {% endif %}
+        </div>
+
         <div class="card-body">
           <div class="card-subtitle">
             <time>{{ content.field_provus_publish_date }}</time>
-              {% if content.field_news_type|render %}
-                <span class="card-subtitle__type">{{ content.field_news_type }}</span>
+              {% if news_tags %}
+                <span class="card-subtitle__type">{{ news_tags }}</span>
               {% endif %}
           </div>
           <h3 class="card-title">{{ label }}</h3>

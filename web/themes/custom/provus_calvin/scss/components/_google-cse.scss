@@ -1,8 +1,10 @@
 .google-cse {
+  margin-bottom: rem-calc(30);
   .js-form-type-search {
     width: 100%;
-    padding-right: rem-calc(30);
+    padding-right: rem-calc(15);
     margin: 0 !important;
+    order: 1;
     label {
       display: none;
     }
@@ -10,11 +12,28 @@
       border-radius: none;
       padding: rem-calc(15);
       font-size: rem-calc(16);
+
+      &::-webkit-search-cancel-button {
+        -webkit-appearance:none;
+      }
     }
+  }
+
+  .search-reset {
+    order: 2;
+    padding-right: rem-calc(15);
+    cursor: pointer;
+    pointer-events: all;
+  }
+
+  .form-submit {
+    order: 3;
+    margin: 0 !important;
   }
 
   #edit-basic {
     display: flex;
+    align-items: center;
   }
 
   .form-submit {
@@ -50,5 +69,8 @@
     @include media-breakpoint-up(xxl) {
       padding: 0;
     }
+  }
+  .region-alert-banner {
+    display: none;
   }
 }

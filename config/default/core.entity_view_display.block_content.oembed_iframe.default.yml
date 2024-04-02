@@ -1,0 +1,30 @@
+uuid: 0afed00c-7d13-4431-845c-3dfcfaf23714
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.oembed_iframe
+    - field.field.block_content.oembed_iframe.field_embed_code
+    - field.field.block_content.oembed_iframe.field_provus_title
+id: block_content.oembed_iframe.default
+targetEntityType: block_content
+bundle: oembed_iframe
+mode: default
+content:
+  field_embed_code:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_provus_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  search_api_excerpt: true

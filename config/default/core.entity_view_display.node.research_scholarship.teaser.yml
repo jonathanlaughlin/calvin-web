@@ -8,17 +8,14 @@ dependencies:
     - field.field.node.research_scholarship.field_articles
     - field.field.node.research_scholarship.field_banner_image
     - field.field.node.research_scholarship.field_departments
-    - field.field.node.research_scholarship.field_facebook_link
     - field.field.node.research_scholarship.field_funded_by
     - field.field.node.research_scholarship.field_identifier
-    - field.field.node.research_scholarship.field_linkedin
     - field.field.node.research_scholarship.field_location
     - field.field.node.research_scholarship.field_profiles
     - field.field.node.research_scholarship.field_provus_media_files
     - field.field.node.research_scholarship.field_scholarships
     - field.field.node.research_scholarship.field_student_researchers
-    - field.field.node.research_scholarship.field_twitter_link
-    - field.field.node.research_scholarship.field_youtube_channel
+    - field.field.node.research_scholarship.layout_builder__layout
     - node.type.research_scholarship
   module:
     - text
@@ -46,15 +43,12 @@ hidden:
   field_articles: true
   field_banner_image: true
   field_departments: true
-  field_facebook_link: true
   field_funded_by: true
   field_identifier: true
-  field_linkedin: true
   field_location: true
   field_profiles: true
   field_provus_media_files: true
   field_scholarships: true
   field_student_researchers: true
-  field_twitter_link: true
-  field_youtube_channel: true
+  layout_builder__layout: true
   search_api_excerpt: true

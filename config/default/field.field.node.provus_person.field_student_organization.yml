@@ -1,0 +1,29 @@
+uuid: d9d0dab1-b27b-46f0-a151-4d69e86c921e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_student_organization
+    - node.type.provus_person
+    - node.type.student_organization
+id: node.provus_person.field_student_organization
+field_name: field_student_organization
+entity_type: node
+bundle: provus_person
+label: 'Student Organization'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      student_organization: student_organization
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

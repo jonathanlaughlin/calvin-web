@@ -1,0 +1,142 @@
+uuid: b665df59-f18c-47c7-8fd1-661b09d74962
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.events_appearances
+    - field.field.node.provus_event.body
+    - field.field.node.provus_event.field_address
+    - field.field.node.provus_event.field_alternate_title
+    - field.field.node.provus_event.field_banner_image
+    - field.field.node.provus_event.field_buy_tickets
+    - field.field.node.provus_event.field_departments
+    - field.field.node.provus_event.field_event_type
+    - field.field.node.provus_event.field_featured
+    - field.field.node.provus_event.field_geolocation
+    - field.field.node.provus_event.field_identifier
+    - field.field.node.provus_event.field_live_streaming
+    - field.field.node.provus_event.field_live_video_embed
+    - field.field.node.provus_event.field_metatag
+    - field.field.node.provus_event.field_metatags
+    - field.field.node.provus_event.field_on_campus_location
+    - field.field.node.provus_event.field_partnership_with
+    - field.field.node.provus_event.field_presenters
+    - field.field.node.provus_event.field_price
+    - field.field.node.provus_event.field_provus_smartdate
+    - field.field.node.provus_event.field_register
+    - field.field.node.provus_event.field_register_deadline
+    - field.field.node.provus_event.field_series
+    - field.field.node.provus_event.field_student_organization
+    - field.field.node.provus_event.field_underwriters
+    - field.field.node.provus_event.field_video_expires
+    - field.field.node.provus_event.layout_builder__layout
+    - node.type.provus_event
+  module:
+    - layout_builder
+    - link
+    - smart_date
+    - summary_only
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+_core:
+  default_config_hash: Qc793-GfeU6YUI3_c5jCXXqfcWsMvoopvV3OLQ9MHtY
+id: node.provus_event.events_appearances
+targetEntityType: node
+bundle: provus_event
+mode: events_appearances
+content:
+  body:
+    type: text_summary_only
+    label: hidden
+    settings:
+      trim_summary: false
+      trim_length: '600'
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_banner_image:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: events_appearances
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_buy_tickets:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_on_campus_location:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_provus_smartdate:
+    type: smartdate_custom
+    label: hidden
+    settings:
+      separator: ' - '
+      time_diff:
+        future_format: '@interval hence'
+        past_format: '@interval ago'
+        granularity: '2'
+        refresh: '60'
+        enabled: 0
+        description: ''
+      date_format: 'M d, Y'
+      custom_date_format: ''
+      timezone: ''
+      tooltip:
+        date_format: long
+        custom_date_format: ''
+      join: ', '
+      time_format: 'g:ia'
+      time_hour_format: 'g:ia'
+      allday_label: 'All day'
+      date_first: '1'
+      ampm_reduce: '1'
+      site_time_toggle: '1'
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  addtoany: true
+  content_moderation_control: true
+  field_address: true
+  field_alternate_title: true
+  field_departments: true
+  field_event_type: true
+  field_featured: true
+  field_geolocation: true
+  field_identifier: true
+  field_live_streaming: true
+  field_live_video_embed: true
+  field_metatag: true
+  field_metatags: true
+  field_partnership_with: true
+  field_presenters: true
+  field_price: true
+  field_register: true
+  field_register_deadline: true
+  field_series: true
+  field_student_organization: true
+  field_underwriters: true
+  field_video_expires: true
+  layout_builder__layout: true
+  links: true
+  search_api_excerpt: true

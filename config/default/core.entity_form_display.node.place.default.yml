@@ -26,6 +26,7 @@ dependencies:
     - field.field.node.place.field_places
     - field.field.node.place.field_primary_function
     - field.field.node.place.field_room_number
+    - field.field.node.place.field_short_description
     - field.field.node.place.field_short_name
     - field.field.node.place.field_staff
     - field.field.node.place.field_streaming_video
@@ -53,7 +54,7 @@ mode: default
 content:
   body:
     type: text_textarea_with_summary
-    weight: 13
+    weight: 14
     region: content
     settings:
       rows: 9
@@ -63,13 +64,13 @@ content:
     third_party_settings: {  }
   created:
     type: datetime_timestamp
-    weight: 31
+    weight: 32
     region: content
     settings: {  }
     third_party_settings: {  }
   field_accessibility_info:
     type: string_textarea
-    weight: 14
+    weight: 15
     region: content
     settings:
       rows: 5
@@ -84,7 +85,7 @@ content:
     third_party_settings: {  }
   field_articles:
     type: entity_reference_autocomplete
-    weight: 29
+    weight: 30
     region: content
     settings:
       match_operator: CONTAINS
@@ -132,7 +133,7 @@ content:
     third_party_settings: {  }
   field_facebook_feed:
     type: string_textarea
-    weight: 23
+    weight: 24
     region: content
     settings:
       rows: 5
@@ -474,8 +475,8 @@ content:
           administrative-area: false
           postal-code: false
   field_hours_description:
-    type: string_textarea
-    weight: 17
+    type: text_textarea
+    weight: 41
     region: content
     settings:
       rows: 5
@@ -483,7 +484,7 @@ content:
     third_party_settings: {  }
   field_instagram_feed:
     type: string_textarea
-    weight: 25
+    weight: 26
     region: content
     settings:
       rows: 5
@@ -492,7 +493,7 @@ content:
       conditional_fields: {  }
   field_linkedin_feed:
     type: link_default
-    weight: 26
+    weight: 27
     region: content
     settings:
       placeholder_url: ''
@@ -501,7 +502,7 @@ content:
       conditional_fields: {  }
   field_location_description:
     type: string_textarea
-    weight: 21
+    weight: 22
     region: content
     settings:
       rows: 5
@@ -510,7 +511,7 @@ content:
       conditional_fields: {  }
   field_logo:
     type: media_library_widget
-    weight: 20
+    weight: 21
     region: content
     settings:
       media_types: {  }
@@ -518,7 +519,7 @@ content:
       conditional_fields: {  }
   field_nickname:
     type: string_textfield
-    weight: 19
+    weight: 20
     region: content
     settings:
       size: 60
@@ -527,15 +528,15 @@ content:
       conditional_fields: {  }
   field_office_hours:
     type: string_textarea
-    weight: 16
+    weight: 17
     region: content
     settings:
       rows: 5
       placeholder: ''
     third_party_settings: {  }
   field_parking_info:
-    type: string_textarea
-    weight: 15
+    type: text_textarea
+    weight: 42
     region: content
     settings:
       rows: 5
@@ -543,7 +544,7 @@ content:
     third_party_settings: {  }
   field_places:
     type: entity_reference_autocomplete
-    weight: 30
+    weight: 31
     region: content
     settings:
       match_operator: CONTAINS
@@ -566,6 +567,14 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
+  field_short_description:
+    type: text_textarea
+    weight: 13
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
   field_short_name:
     type: string_textfield
     weight: 2
@@ -576,7 +585,7 @@ content:
     third_party_settings: {  }
   field_staff:
     type: entity_reference_autocomplete
-    weight: 22
+    weight: 23
     region: content
     settings:
       match_operator: CONTAINS
@@ -614,7 +623,7 @@ content:
             selector: ''
   field_sub_name:
     type: string_textarea
-    weight: 18
+    weight: 19
     region: content
     settings:
       rows: 5
@@ -623,7 +632,7 @@ content:
       conditional_fields: {  }
   field_twitter_feed:
     type: string_textarea
-    weight: 24
+    weight: 25
     region: content
     settings:
       rows: 5
@@ -638,7 +647,7 @@ content:
     third_party_settings: {  }
   field_vimeo_page:
     type: link_default
-    weight: 28
+    weight: 29
     region: content
     settings:
       placeholder_url: ''
@@ -647,7 +656,7 @@ content:
       conditional_fields: {  }
   field_youtube_page:
     type: link_default
-    weight: 27
+    weight: 28
     region: content
     settings:
       placeholder_url: ''
@@ -656,38 +665,38 @@ content:
       conditional_fields: {  }
   moderation_state:
     type: moderation_state_default
-    weight: 37
+    weight: 38
     region: content
     settings: {  }
     third_party_settings: {  }
   path:
     type: path
-    weight: 35
+    weight: 36
     region: content
     settings: {  }
     third_party_settings: {  }
   promote:
     type: boolean_checkbox
-    weight: 33
+    weight: 34
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   simple_sitemap:
-    weight: 32
+    weight: 33
     region: content
     settings: {  }
     third_party_settings: {  }
   status:
     type: boolean_checkbox
-    weight: 38
+    weight: 39
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   sticky:
     type: boolean_checkbox
-    weight: 34
+    weight: 35
     region: content
     settings:
       display_label: true
@@ -702,7 +711,7 @@ content:
     third_party_settings: {  }
   uid:
     type: entity_reference_autocomplete
-    weight: 36
+    weight: 37
     region: content
     settings:
       match_operator: CONTAINS
@@ -711,7 +720,7 @@ content:
       placeholder: ''
     third_party_settings: {  }
   url_redirects:
-    weight: 39
+    weight: 40
     region: content
     settings: {  }
     third_party_settings: {  }

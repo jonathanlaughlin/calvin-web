@@ -1,0 +1,10 @@
+uuid: b813eefd-17db-4380-b24c-5c96cd1854a8
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.persons_publications
+label: 'Persons Publications'
+targetEntityType: node
+cache: true

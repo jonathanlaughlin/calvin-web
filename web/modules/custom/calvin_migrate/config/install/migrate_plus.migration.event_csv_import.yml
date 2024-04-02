@@ -108,15 +108,25 @@ process:
   field_identifier: id
   title: title
   field_alternate_title: alt_title
-  field_provus_smartdate/value: start_date
-  field_provus_smartdate/end_value: end_date
+  field_provus_smartdate/value:
+    -
+      plugin: calvin_transform_to_timestamp
+      source: start_date
+      from_format: 'n/j/Y G:i:s'
+      to_format: 'U'
+  field_provus_smartdate/end_value:
+    -
+      plugin: calvin_transform_to_timestamp
+      source: end_date
+      from_format: 'n/j/Y G:i:s'
+      to_format: 'U'
   body/summary: summary
   body/value: body
   field_buy_tickets/uri: ticket_link
   field_register/uri: registration_link
   field_register_deadline:
     -
-      plugin: format_date
+      plugin: calvin_transform_to_timestamp
       source: registration_deadline
       from_format: 'n/j/Y G:i:s'
       to_format: 'Y-m-d\TH:i:s'
@@ -180,18 +190,6 @@ process:
   field_live_video_embed/uri: live_video_embed
   field_live_streaming/uri: live_streaming
   field_underwriters: underwriters
-  field_departments:
-    -
-      plugin: calvin_get_identifier_reference
-      source: departments
-  field_presenters:
-    -
-      plugin: calvin_get_identifier_reference
-      source: presenters
-  field_student_organization:
-    -
-      plugin: calvin_get_identifier_reference
-      source: student_orgs
 destination:
   plugin: 'entity:node'
   default_bundle: provus_event

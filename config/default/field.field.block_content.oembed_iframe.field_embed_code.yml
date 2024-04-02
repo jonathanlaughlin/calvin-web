@@ -1,0 +1,19 @@
+uuid: c8b41eb1-9b1d-41f7-b413-795a8ce62538
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.oembed_iframe
+    - field.storage.block_content.field_embed_code
+id: block_content.oembed_iframe.field_embed_code
+field_name: field_embed_code
+entity_type: block_content
+bundle: oembed_iframe
+label: 'Embed Code'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

@@ -1,0 +1,4 @@
+name: Calvin Programatic Blocks
+description: Creation of programatic blocks for Calvin nodes
+type: module
+core_version_requirement: ^10

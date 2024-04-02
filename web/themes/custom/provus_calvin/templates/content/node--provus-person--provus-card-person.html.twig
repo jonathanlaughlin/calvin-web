@@ -104,13 +104,13 @@
             {% if content.field_telephone|render %}
               <div class="card-contact__telephone">
                 <i class="fa-solid fa-phone"></i>
-                {{ content.field_telephone }}
+                <a href="tel:{{content.field_telephone.0['#context'].value}}">{{ content.field_telephone }}</a>
               </div>
             {% endif %}
             {% if content.field_provus_email|render %}
               <div class="card-contact__email">
                 <i class="fa-solid fa-envelope"></i>
-                {{ content.field_provus_email }}
+                <a href="mailto:{{content.field_provus_email.0['#context'].value}}">{{ content.field_provus_email }}</a>
               </div>
             {% endif %}
           </div>

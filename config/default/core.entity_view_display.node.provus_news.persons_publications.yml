@@ -1,0 +1,69 @@
+uuid: a6e8beb9-c7aa-49a9-ad69-a0bfb270c7a2
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.persons_publications
+    - field.field.node.provus_news.body
+    - field.field.node.provus_news.field_feature_image
+    - field.field.node.provus_news.field_feature_image_caption
+    - field.field.node.provus_news.field_featured
+    - field.field.node.provus_news.field_identifier
+    - field.field.node.provus_news.field_metatag
+    - field.field.node.provus_news.field_news_type
+    - field.field.node.provus_news.field_person
+    - field.field.node.provus_news.field_podcast_link
+    - field.field.node.provus_news.field_provus_publish_date
+    - field.field.node.provus_news.field_provus_tags
+    - field.field.node.provus_news.field_related_news
+    - field.field.node.provus_news.field_story_type
+    - node.type.provus_news
+  module:
+    - datetime
+    - layout_builder
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+_core:
+  default_config_hash: bXRXrsT4oe76cKZwWr2OO68X5Ex4SjyXuADgGJaL57Y
+id: node.provus_news.persons_publications
+targetEntityType: node
+bundle: provus_news
+mode: persons_publications
+content:
+  field_feature_image:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: persons_publications
+      link: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_provus_publish_date:
+    type: datetime_custom
+    label: hidden
+    settings:
+      timezone_override: ''
+      date_format: 'F d, Y'
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  addtoany: true
+  body: true
+  content_moderation_control: true
+  field_feature_image_caption: true
+  field_featured: true
+  field_identifier: true
+  field_metatag: true
+  field_news_type: true
+  field_person: true
+  field_podcast_link: true
+  field_provus_tags: true
+  field_related_news: true
+  field_story_type: true
+  links: true
+  search_api_excerpt: true

@@ -12,7 +12,7 @@ _core:
 id: provus_calvin_breadcrumbs
 theme: provus_calvin
 region: title
-weight: -8
+weight: -7
 provider: null
 plugin: system_breadcrumb_block
 settings:
@@ -28,5 +28,9 @@ visibility:
       node: '@node.node_route_context:node'
     bundles:
       department: department
+      policies: policies
+      provus_event: provus_event
+      provus_news: provus_news
       provus_page: provus_page
       provus_person: provus_person
+      research_scholarship: research_scholarship

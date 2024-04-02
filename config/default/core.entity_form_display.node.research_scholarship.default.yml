@@ -7,21 +7,17 @@ dependencies:
     - field.field.node.research_scholarship.field_articles
     - field.field.node.research_scholarship.field_banner_image
     - field.field.node.research_scholarship.field_departments
-    - field.field.node.research_scholarship.field_facebook_link
     - field.field.node.research_scholarship.field_funded_by
     - field.field.node.research_scholarship.field_identifier
-    - field.field.node.research_scholarship.field_linkedin
     - field.field.node.research_scholarship.field_location
     - field.field.node.research_scholarship.field_profiles
     - field.field.node.research_scholarship.field_provus_media_files
     - field.field.node.research_scholarship.field_scholarships
     - field.field.node.research_scholarship.field_student_researchers
-    - field.field.node.research_scholarship.field_twitter_link
-    - field.field.node.research_scholarship.field_youtube_channel
+    - field.field.node.research_scholarship.layout_builder__layout
     - node.type.research_scholarship
   module:
     - content_moderation
-    - link
     - media_library
     - path
     - text
@@ -73,14 +69,6 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_facebook_link:
-    type: link_default
-    weight: 15
-    region: content
-    settings:
-      placeholder_url: ''
-      placeholder_title: ''
-    third_party_settings: {  }
   field_funded_by:
     type: text_textarea
     weight: 14
@@ -88,14 +76,6 @@ content:
     settings:
       rows: 5
       placeholder: ''
-    third_party_settings: {  }
-  field_linkedin:
-    type: link_default
-    weight: 18
-    region: content
-    settings:
-      placeholder_url: ''
-      placeholder_title: ''
     third_party_settings: {  }
   field_location:
     type: entity_reference_autocomplete
@@ -141,22 +121,6 @@ content:
     settings:
       rows: 5
       placeholder: ''
-    third_party_settings: {  }
-  field_twitter_link:
-    type: link_default
-    weight: 16
-    region: content
-    settings:
-      placeholder_url: ''
-      placeholder_title: ''
-    third_party_settings: {  }
-  field_youtube_channel:
-    type: link_default
-    weight: 17
-    region: content
-    settings:
-      placeholder_url: ''
-      placeholder_title: ''
     third_party_settings: {  }
   moderation_state:
     type: moderation_state_default
@@ -221,3 +185,4 @@ content:
     third_party_settings: {  }
 hidden:
   field_identifier: true
+  layout_builder__layout: true

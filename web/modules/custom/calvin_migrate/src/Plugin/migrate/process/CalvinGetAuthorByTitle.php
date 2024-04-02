@@ -27,6 +27,12 @@ class CalvinGetAuthorByTitle extends ProcessPluginBase {
   public function transform($value, MigrateExecutableInterface $migrate_executable, Row $row, $destination_property) {
     $nid = null;
     if (!empty($value)) {
+      // Decode if json.
+      if (json_decode($value, TRUE)) {
+        // If json was placed, get the first author.
+        $json = json_decode($value, TRUE);
+        $value = reset($json);
+      }
       $node = \Drupal::entityTypeManager()
         ->getStorage('node')
         ->loadByProperties([

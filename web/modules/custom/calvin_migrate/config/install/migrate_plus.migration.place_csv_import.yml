@@ -141,8 +141,10 @@ process:
     migration: place_media_csv_import
     source: id
   field_streaming_video/uri: video
-  body/summary: short_description
-  body/value: long_description
+  field_short_description/value: short_description
+  body/value:
+    plugin: calvin_body_images_process
+    source: long_description
   field_accessibility_info: accessibility_information
   field_parking_info: parking_information
   field_office_hours:
@@ -153,15 +155,7 @@ process:
     -
       plugin: calvin_get_office_hours
       source: office_hours
-  field_hours_description:
-    -
-      plugin: callback
-      callable: strip_tags
-      source: hours_description
-  field_staff:
-    -
-      plugin: calvin_get_identifier_reference
-      source: staff
+  field_hours_description/value: hours_description
 destination:
   plugin: 'entity:node'
   default_bundle: place

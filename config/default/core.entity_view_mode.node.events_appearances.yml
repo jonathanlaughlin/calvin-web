@@ -1,0 +1,10 @@
+uuid: 0585aa65-a726-4d11-bc8f-802165808fdd
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.events_appearances
+label: 'Events & Appearances'
+targetEntityType: node
+cache: true

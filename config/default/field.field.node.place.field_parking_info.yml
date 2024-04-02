@@ -1,10 +1,12 @@
-uuid: e44299b0-f157-4a18-a43a-1f2fe25ca751
+uuid: 5f2b28f9-aa7c-4c6e-b795-9dc3af0abd40
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.node.field_parking_info
     - node.type.place
+  module:
+    - text
 id: node.place.field_parking_info
 field_name: field_parking_info
 entity_type: node
@@ -15,5 +17,6 @@ required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
-settings: {  }
-field_type: string_long
+settings:
+  allowed_formats: {  }
+field_type: text_long

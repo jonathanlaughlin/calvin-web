@@ -75,26 +75,23 @@ source:
       name: room_number
       label: 'Room Number'
     -
-      name: education
+      name: professional_experience
       label: 'Educational Background'
     -
       name: degrees
       label: Degrees
     -
-      name: story
-      label: Story
-    -
       name: biography
-      label: Biography
+      label: 'Full Profile'
+    -
+      name: education
+      label: Story
     -
       name: interests
       label: Interests
     -
       name: research
       label: Research
-    -
-      name: publications
-      label: Publications
     -
       name: performances_and_exhibitions
       label: 'Performances and Exhibitions'
@@ -119,6 +116,12 @@ source:
     -
       name: research_and_scholarships
       label: 'Research and Scholarships'
+    -
+      name: publications
+      label: Publications
+    -
+      name: student_organizations
+      label: 'Student Organizations'
 process:
   field_identifier: id
   field_id: field_id
@@ -161,10 +164,6 @@ process:
       plugin: single_value
     -
       plugin: multiple_values
-  field_departments:
-    -
-      plugin: calvin_get_department
-      source: departments
   field_academic_title:
     -
       plugin: callback
@@ -172,15 +171,13 @@ process:
       source: academic_title
   field_provus_email: email
   field_telephone: telephone
-  field_person_address: address
   field_room: room_number
-  field_education/value: education
+  field_professional_experience/value: professional_experience
   field_degrees: degrees
-  field_professional_experience/value: story
   field_biography/value: biography
+  field_education/value: education
   field_academic_interests/value: interests
   field_research/value: research
-  field_person_publications/value: publications
   field_performances_or_exhibition/value: performances_and_exhibitions
   field_professional_services/value: professional_services
   field_professional_associations/value: professional_associations
@@ -206,10 +203,6 @@ process:
       plugin: callback
       callable: strip_tags
       source: pedagogy
-  field_research_and_scholarship:
-    -
-      plugin: calvin_get_identifier_reference
-      source: research_and_scholarships
 destination:
   plugin: 'entity:node'
   default_bundle: provus_person

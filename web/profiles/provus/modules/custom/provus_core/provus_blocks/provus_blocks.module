@@ -310,7 +310,6 @@ function provus_blocks_form_alter(&$form, FormStateInterface $form_state, $form_
  */
 function provus_blocks_inline_entity_form_entity_form_alter(array &$entity_form, FormStateInterface &$form_state) {
   // Don't display the item display field when card is in group form.
-  dd($entity_form['#bundle']);
   if ($entity_form['#entity_type'] == 'block_content' && $entity_form['#bundle'] == 'provus_card') {
     $entity_form['field_provus_item_display']['#access'] = FALSE;
   }

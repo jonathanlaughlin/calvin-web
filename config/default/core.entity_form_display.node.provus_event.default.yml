@@ -12,6 +12,7 @@ dependencies:
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_featured
     - field.field.node.provus_event.field_geolocation
+    - field.field.node.provus_event.field_identifier
     - field.field.node.provus_event.field_live_streaming
     - field.field.node.provus_event.field_live_video_embed
     - field.field.node.provus_event.field_metatag
@@ -27,6 +28,7 @@ dependencies:
     - field.field.node.provus_event.field_student_organization
     - field.field.node.provus_event.field_underwriters
     - field.field.node.provus_event.field_video_expires
+    - field.field.node.provus_event.layout_builder__layout
     - node.type.provus_event
     - workflows.workflow.basic
   module:
@@ -42,6 +44,7 @@ dependencies:
     - metatag
     - path
     - smart_date
+    - smart_date_recur
     - text
 third_party_settings:
   field_group:
@@ -569,11 +572,14 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_provus_smartdate:
-    type: smartdate_default
+    type: smartdate_timezone
     weight: 12
     region: content
     settings:
       modal: false
+      default_tz: ''
+      custom_tz: ''
+      allowed_timezones: {  }
       default_duration: 60
       default_duration_increments: |-
         30
@@ -581,11 +587,22 @@ content:
         90
         120|2 hours
         custom
-      show_extra: false
+      show_extra: true
       hide_date: true
       allday: true
       remove_seconds: false
-    third_party_settings: {  }
+      separator: to
+      add_abbreviations: ''
+    third_party_settings:
+      smart_date_recur:
+        modal: true
+        allowed_recur_freq_values:
+          MINUTELY: '0'
+          HOURLY: '0'
+          DAILY: DAILY
+          WEEKLY: WEEKLY
+          MONTHLY: MONTHLY
+          YEARLY: YEARLY
   field_register:
     type: link_default
     weight: 15
@@ -732,3 +749,4 @@ content:
 hidden:
   field_identifier: true
   field_metatags: true
+  layout_builder__layout: true

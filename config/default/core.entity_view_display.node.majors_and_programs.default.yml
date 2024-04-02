@@ -136,9 +136,9 @@ content:
     region: content
   field_level_of_study:
     type: entity_reference_label
-    label: above
+    label: hidden
     settings:
-      link: true
+      link: false
     third_party_settings: {  }
     weight: 103
     region: content
@@ -150,11 +150,11 @@ content:
     weight: 6
     region: content
   field_program_requirements:
-    type: basic_string
+    type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 139
+    weight: 141
     region: content
   field_program_start:
     type: entity_reference_label

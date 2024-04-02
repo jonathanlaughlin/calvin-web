@@ -1,0 +1,85 @@
+
+.node--type-department {
+  #block-provus-calvin-department-custombanner {
+    margin-bottom: 0;
+  }
+
+  .body-with-sidebar {
+    padding: 0 rem-calc(15);
+
+    @include media-breakpoint-up(lg) {
+      padding: 0;
+    }
+    .container {
+      padding: 0;
+      .row {
+        > div {
+          padding: 0;
+        }
+      }
+    }
+  }
+
+  .block-field-blocknodedepartmentbody {
+    margin-bottom: rem-calc(50);
+    h2 {
+      margin-top: 0;
+    }
+    p.mt5 {
+      color: $black;
+      font-family: $font-heading;
+      font-size: rem-calc(36);
+      font-style: normal;
+      font-weight: 400;
+      line-height: rem-calc(46);
+    }
+  }
+
+  .menu-blockdepartment-menu {
+    border: var(--Padding-padding-0, rem-calc(1)) solid $gray-lightest3;
+    box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.10);
+
+    @include media-breakpoint-up(md) {
+      margin-left: rem-calc(25);
+    }
+
+    h2 {
+      background-color: $background-grey-v2;
+      margin: 0;
+      font-size: rem-calc(15);
+      line-height: rem-calc(31);
+      text-align: center;
+      color: $primary;
+      padding: rem-calc(10);
+    }
+
+    ul.nav {
+      display: block;
+      margin: 0;
+      li {
+        list-style: none;
+        border: solid rem-calc(1) $gray-lightest3;
+        a {
+          font-size: rem-calc(12);
+          line-height: rem-calc(40);
+          font-weight: 500;
+          color: $black !important;
+          text-decoration: none;
+          padding: 0 rem-calc(25);
+
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+  }
+
+  .section-hr {
+    position: relative;
+    width: 100vw;
+    left: calc(-1*(100vw - 100%) / 2);
+    border-bottom: rem-calc(1) solid #DCDCDC;
+    margin: rem-calc(50 0);
+  }
+}

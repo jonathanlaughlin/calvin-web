@@ -1,0 +1,14 @@
+{% if content['#data'].start_date is not empty and content['#data'].end_date is not empty %}
+  {% set ics = calendar_link('ics', content['#data'].title, content['#data'].start_date, content['#data'].end_date, FALSE, content['#data'].body, content['#data'].location) %}
+  {% set google = calendar_link('google', content['#data'].title, content['#data'].start_date, content['#data'].end_date, FALSE, content['#data'].body, content['#data'].location) %}
+  <div {{ attributes.addClass(classes) }}>
+    {{ title_suffix }}
+    <div class="event__add-calendar">
+      <h4>{{ 'Add to Your Calendar:'|trans }}</h4>
+      <div class="event__add-calendar__links">
+        <a href="{{ ics }}">{{ 'Add to iCal'|trans }}</a>
+        <a href="{{ google }}">{{ 'Add to Google'|trans }}</a>
+      </div>
+    </div>
+  </div>
+{% endif %}
