@@ -1,5 +1,5 @@
 .block-views-blockmajors-and-programs-departments-programs {
-  margin-bottom: rem-calc(60);
+  margin: rem-calc(50 0 80 0);
   h2 {
     text-align: center;
     max-width: rem-calc(678);
@@ -25,49 +25,71 @@
 
     form {
       background: none !important;
+      padding: 0;
       width: 100%;
       .flex-wrap {
         justify-content: center;
+        legend {
+          display: none;
+        }
+        .fieldset-wrapper {
+          width: 100%;
+        }
+        .form-radios {
+          justify-content: center;
+          column-gap: rem-calc(10);
+          width: 100%;
+          .js-form-item {
+            padding: 0 !important;
+            min-width: auto !important;
+            width: 100%;
+            max-width: rem-calc(190);
 
-        .js-form-item {
-          padding:0;
+            @include media-breakpoint-up(md) {
+              width: rem-calc(190);
+            }
 
-          &:last-child {
-            order: -1;
-          }
+            &:last-child {
+              order: -1;
+            }
 
-          &:not(:last-child) {
-            padding-right: rem-calc(20);
-          }
+            &:not(:last-child) {
+              padding-right: rem-calc(20);
+            }
 
-          label {
-            padding: rem-calc(18 0);
-            min-width: rem-calc(190);
-            font-family: $font-heading;
-            font-size: rem-calc(15);
-            line-height: rem-calc(14);
-            color: $black;
-            text-transform: uppercase;
-            text-align: center;
-            position: relative;
-            cursor: pointer;
-          }
+            label {
+              padding: rem-calc(18 20);
+              font-family: $font-heading;
+              font-size: rem-calc(15);
+              line-height: rem-calc(14);
+              color: $black;
+              text-transform: uppercase;
+              text-align: center;
+              position: relative;
+              width: 100%;
+              cursor: pointer;
+            }
 
-          .form-radio {
-            display: none;
+            .form-radio {
+              display: none;
 
-            &:checked + label {
-               background-color: $button-primary;
+              &:checked + label {
+                background-color: $button-primary;
 
-               &::after {
-                content: '';
-                position: absolute;
-                height: rem-calc(11);
-                width: rem-calc(15);
-                background-image: url('../images/check.svg');
-                background-repeat: no-repeat;
-                background-size: contain;
-                margin-left: rem-calc(15);
+                &::after {
+                  content: '';
+                  position: absolute;
+                  height: rem-calc(11);
+                  width: rem-calc(15);
+                  background-image: url('../images/check.svg');
+                  background-repeat: no-repeat;
+                  background-size: contain;
+                  margin-left: rem-calc(8);
+
+                  @include media-breakpoint-up(md) {
+                    margin-left: rem-calc(15);
+                  }
+                }
               }
             }
           }
@@ -107,6 +129,4 @@
       }
     }
   }
-
-  
 }
