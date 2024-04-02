@@ -61,7 +61,8 @@ class CalvinGetAudience extends ProcessPluginBase {
           ]);
         if (!empty($term)) {
           $term = reset($term);
-        } else {
+        } 
+        else {
           // Create a new term object.
           $term = Term::create([
             'name' => $audience[$code],
