@@ -19,7 +19,7 @@
             border-left: 1px solid $gray-lightest2;
           }
         }
-        &.block-field-blocknodeprovus-newsfield-author {
+        &.block-field-blocknodeprovus-newsfield-person {
           display: flex;
           @include media-breakpoint-up(md) {
             display: inherit;
@@ -64,11 +64,14 @@
     img {
       width: 100%;
     }
+    .field--name-field-feature-image-caption {
+      font-size: rem-calc(13);
+    }
   }
-  .related-stories-header {
-    margin-top: rem-calc(10);
+  .news-body {
+    margin-bottom: rem-calc(10);
     @include media-breakpoint-up(md) {
-      margin-top: rem-calc(135);
+      margin-bottom: rem-calc(135);
     }
   }
   .related-news-cta {

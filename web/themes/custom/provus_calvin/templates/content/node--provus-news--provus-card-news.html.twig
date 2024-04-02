@@ -84,8 +84,11 @@
       <div{{ content_attributes.addClass('card') }}>
 
         <div class="card-img-top">
-          {% if content.field_feature_image|render %}
+          {% if content.field_feature_image.0 %}
             {{ content.field_feature_image.0 }}
+          {% else %}
+            <div class="card-img-holder">
+            </div>
           {% endif %}
         </div>
 

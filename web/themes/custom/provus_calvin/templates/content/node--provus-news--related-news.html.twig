@@ -1,26 +1,32 @@
-{% if content.field_related_news['#items'] != 0 %}
+{% if content.field_related_news['#items']|length != 0 %}
   {% set classes = '' %}
-  {% if content.field_related_news['#items']|length == 1 %}
-    {% set classes = 'col-md-12' %}
-  {% elseif content.field_related_news['#items']|length == 2 %}
-    {% set classes = 'col-md-6 col-lg-6' %}
-  {% elseif content.field_related_news['#items']|length > 2 %}
-    {% set classes = 'col-md-6 col-lg-4' %}
-  {% endif %}
+{% if content.field_related_news['#items']|length == 1 %}
+  {% set classes = 'col-md-12' %}
+{% elseif content.field_related_news['#items']|length == 2 %}
+  {% set classes = 'col-md-6 col-lg-6' %}
+{% elseif content.field_related_news['#items']|length > 2 %}
+  {% set classes = 'col-md-6 col-lg-4' %}
+{% endif %}
 
   <div class="layout row">
     <div class="col-12 related-stories-header">
       <h2 class="section-title">Related Stories</h2>
     </div>
-    <div class="{{ classes }}">
-      {{ content.field_related_news[0] }}
-    </div>
+    {% if content.field_related_news[0] %}
+      <div class="{{ classes }}">
+        {{ content.field_related_news[0] }}
+      </div>
+    {% endif %}
+    {% if content.field_related_news[1] %}
     <div class="{{ classes }}">
       {{ content.field_related_news[1] }}
     </div>
+    {% endif %}
+    {% if content.field_related_news[2] %}
     <div class="{{ classes }}">
       {{ content.field_related_news[2] }}
     </div>
+    {% endif %}
   </div>
   <div class="related-news-cta">
     <a href="/news" target="_blank" class="btn btn-primary">{{ "See All News"|t }}</a>
