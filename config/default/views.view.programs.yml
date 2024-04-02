@@ -357,6 +357,7 @@ display:
     display_plugin: block
     position: 1
     display_options:
+      title: 'Related Programs:'
       filters:
         status:
           id: status
@@ -431,6 +432,7 @@ display:
         groups:
           1: AND
       defaults:
+        title: false
         filters: false
         filter_groups: false
       display_description: ''

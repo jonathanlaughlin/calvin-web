@@ -113,3 +113,9 @@ story-slider:
     js/story-slider.js : { minified: true }
   dependencies:
     - provus_calvin/slick
+
+faculty-slider:
+  js:
+    js/faculty-slider.js : { minified: true }
+  dependencies:
+    - provus_calvin/slick

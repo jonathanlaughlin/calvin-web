@@ -694,6 +694,7 @@
       border-radius: 0;
       position: relative;
       margin-bottom: rem-calc(20);
+      height: auto;
 
       &__help-text {
         position: absolute;
@@ -730,6 +731,10 @@
         line-height: rem-calc(28);
         margin: 0 0 rem-calc(8);
         text-decoration: underline;
+      }
+
+      a {
+        margin-bottom: 0;
       }
     }
 
@@ -792,6 +797,7 @@
       color: $gray-time;
       font-size: rem-calc(14);
       line-height: rem-calc(27);
+      text-transform: uppercase;
     }
   }
 }
@@ -855,17 +861,16 @@
 }
 
 // News.
+.node--view-mode-card-news-first,
 .node--view-mode-featured-news,
 .node--view-mode-provus-card-news {
   .card {
     &-img-top {
+      height: rem-calc(289);
+
       img {
         object-fit: cover;
         height: rem-calc(289);
-
-        @include media-breakpoint-up(lg) {
-          height: rem-calc(325);
-        }
       }
     }
     &-subtitle {
@@ -895,6 +900,12 @@
         }
       }
     }
+  }
+}
+
+.node--view-mode-card-news-first {
+  .field--name-field-provus-publish-date {
+    margin-bottom: rem-calc(15);
   }
 }
 

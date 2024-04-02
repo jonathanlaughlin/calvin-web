@@ -81,41 +81,41 @@
 <div{{ attributes.addClass(classes) }}>
   {% block content %}
     <div{{ content_attributes.addClass('card') }}>
-      <a href="{{ url }}">
-        {% if content.image|render %}
-          <div class="card-img-top">
+      {% if content.image|render %}
+        <div class="card-img-top">
+          <a href="{{ url }}">
             {{ content.image }}
             <div class="card-img-top__help-text">{{ "Questions? Contact me."|t }}</div>
+          </a>
+        </div>
+      {% endif %}
+      <div class="card-body">
+        {% if label is not empty %}
+          <h3 class="card-title"><a href="{{ url }}">{{ label }}</a></h3>
+        {% endif %}
+        {% if content.field_academic_title|render %}
+          <div class="card-subheader">
+            {{ content.field_academic_title }}
           </div>
         {% endif %}
-        <div class="card-body">
-          {% if label is not empty %}
-            <h3 class="card-title">{{ label }}</h3>
-          {% endif %}
-          {% if content.field_professional_experience|render %}
-            <div class="card-subheader">
-              {{ content.field_professional_experience }}
+        {% if content.field_professional_experience|render %}
+          <div class="card-text">{{ content.field_professional_experience.0['#text']|striptags|truncate(200, '...')|raw }}</div>
+        {% endif %}
+        <div class="card-contact">
+          {% if content.field_telephone|render %}
+            <div class="card-contact__telephone">
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:{{content.field_telephone.0['#context'].value}}">{{ content.field_telephone }}</a>
             </div>
           {% endif %}
-          {% if content.body|render %}
-            <div class="card-text">{{ content.body }}</div>
+          {% if content.field_provus_email|render %}
+            <div class="card-contact__email">
+              <i class="fa-solid fa-envelope"></i>
+              <a href="mailto:{{content.field_provus_email.0['#context'].value}}">{{ content.field_provus_email }}</a>
+            </div>
           {% endif %}
-          <div class="card-contact">
-            {% if content.field_telephone|render %}
-              <div class="card-contact__telephone">
-                <i class="fa-solid fa-phone"></i>
-                <a href="tel:{{content.field_telephone.0['#context'].value}}">{{ content.field_telephone }}</a>
-              </div>
-            {% endif %}
-            {% if content.field_provus_email|render %}
-              <div class="card-contact__email">
-                <i class="fa-solid fa-envelope"></i>
-                <a href="mailto:{{content.field_provus_email.0['#context'].value}}">{{ content.field_provus_email }}</a>
-              </div>
-            {% endif %}
-          </div>
         </div>
-      </a>
+      </div>
     </div>
   {% endblock %}
 </div>
