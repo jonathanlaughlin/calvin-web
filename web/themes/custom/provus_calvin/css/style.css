@@ -14717,7 +14717,9 @@ body.js-off-canvas-dialog-open::after {
       bottom: 0; }
 
 .node--type-provus-news .card-body .card-subtitle *,
-.node--type-provus-news .card-body time {
+.node--type-provus-news .card-body time,
+.node--type-provus-event .card-body .card-subtitle *,
+.node--type-provus-event .card-body time {
   font-family: "Montserrat", sans-serif;
   color: #A1A1A1;
   font-size: 0.875rem;
