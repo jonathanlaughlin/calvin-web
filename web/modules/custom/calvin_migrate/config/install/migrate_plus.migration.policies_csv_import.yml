@@ -37,6 +37,9 @@ source:
       name: approval
       label: Approval
     -
+      name: date_issued
+      label: 'Date issued'
+    -
       name: last_update
       label: 'Last Update'
     -
@@ -93,6 +96,9 @@ source:
     -
       name: filename8
       label: 'Filename 8'
+    -
+      name: audience
+      label: 'Audience'
 process:
   field_identifier:
     -
@@ -114,6 +120,16 @@ process:
       source: last_update
       from_format: 'm/d/Y G:i:s'
       to_format: 'Y-m-d\TH:i:s'
+      from_timezone: 'UTC'
+      to_timezone: 'UTC'
+  field_date_issues:
+    -
+      plugin: format_date
+      source: date_issued
+      from_format: 'n/j/Y G:i:s'
+      to_format: 'Y-m-d\TH:i:s'
+      from_timezone: 'UTC'
+      to_timezone: 'UTC'
   field_banner_image/target_id:
     plugin: migration_lookup
     migration: policies_media_csv_import
@@ -160,6 +176,10 @@ process:
       ignore_case: true
       default_values:
         status: 1
+  field_audience:
+    -
+      plugin: calvin_get_audience
+      source: audience
 destination:
   plugin: 'entity:node'
   default_bundle: policies
