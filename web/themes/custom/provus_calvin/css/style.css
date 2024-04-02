@@ -15287,8 +15287,7 @@ body.js-off-canvas-dialog-open::after {
       .component__large-banner-inner {
         padding: 0;
         padding-left: 2.1875rem;
-        margin-bottom: 4.375rem;
-        max-width: 1320px; } }
+        margin-bottom: 4.375rem; } }
   .component__large-banner-content {
     max-width: 28.4375rem; }
     .component__large-banner-content .large-banner-eyebrow {
@@ -16238,7 +16237,9 @@ body.js-off-canvas-dialog-open::after {
       bottom: 0; }
 
 .node--type-provus-news .card-body .card-subtitle *,
-.node--type-provus-news .card-body time {
+.node--type-provus-news .card-body time,
+.node--type-provus-event .card-body .card-subtitle *,
+.node--type-provus-event .card-body time {
   font-family: "Montserrat", sans-serif;
   color: #A1A1A1;
   font-size: 0.875rem;

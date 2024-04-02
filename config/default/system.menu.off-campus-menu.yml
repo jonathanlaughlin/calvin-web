@@ -1,0 +1,8 @@
+uuid: 11c01bb6-ff1d-46de-b638-b46088594433
+langcode: en
+status: true
+dependencies: {  }
+id: off-campus-menu
+label: 'Off-Campus Menu'
+description: ''
+locked: false
