@@ -10,6 +10,7 @@ dependencies:
     - field.field.node.provus_news.field_featured
     - field.field.node.provus_news.field_identifier
     - field.field.node.provus_news.field_metatag
+    - field.field.node.provus_news.field_migrated_author
     - field.field.node.provus_news.field_news_type
     - field.field.node.provus_news.field_person
     - field.field.node.provus_news.field_podcast_link
@@ -50,6 +51,7 @@ hidden:
   field_featured: true
   field_identifier: true
   field_metatag: true
+  field_migrated_author: true
   field_news_type: true
   field_person: true
   field_podcast_link: true
