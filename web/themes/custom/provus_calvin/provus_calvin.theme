@@ -422,7 +422,7 @@ function provus_calvin_preprocess_node__provus_person(&$variables) {
     $query = \Drupal::entityQuery('node')
       ->condition('type', 'provus_news')
       ->condition('field_news_type', $term->id())
-      ->condition('field_author', $person_id)
+      ->condition('field_person', $person_id)
       ->sort('field_provus_publish_date', 'DESC')
       ->range(0, 2)
       ->accessCheck(TRUE);

@@ -784,7 +784,8 @@
   }
 }
 
-.node--type-provus-news {
+.node--type-provus-news,
+.node--type-provus-event {
   .card-body {
     .card-subtitle *,
     time {
@@ -795,6 +796,7 @@
     }
   }
 }
+
 
 .contact-card {
   .field--type-entity-reference {

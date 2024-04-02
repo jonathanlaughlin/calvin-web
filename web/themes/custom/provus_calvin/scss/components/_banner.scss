@@ -69,6 +69,7 @@
   position: relative;
   overflow: hidden;
   margin-bottom: rem-calc(60);
+  max-width: none;
   padding: 0;
 
   @include media-breakpoint-up(md) {
@@ -127,7 +128,6 @@
       padding: 0;
       padding-left: 35px;
       margin-bottom: rem-calc(70);
-      max-width: 1320px;
     }
   }
 

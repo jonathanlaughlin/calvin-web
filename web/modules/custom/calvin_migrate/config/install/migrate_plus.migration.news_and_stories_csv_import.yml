@@ -78,9 +78,13 @@ process:
       source: publish_date
       from_format: 'm/d/Y g:i A'
       to_format: Y-m-d
-  field_author/target_id:
+  field_person/target_id:
     -
       plugin: calvin_get_author_by_title
+      source: author
+  field_migrated_author:
+    -
+      plugin: calvin_get_author_from_json
       source: author
   field_news_type:
     -

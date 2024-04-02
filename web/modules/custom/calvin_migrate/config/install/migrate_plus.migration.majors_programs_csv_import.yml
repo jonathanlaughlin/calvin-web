@@ -72,10 +72,6 @@ process:
     -
       plugin: migration_lookup
       migration: degree_options_csv_import
-  field_department:
-    -
-      plugin: calvin_get_department
-      source: department
   field_introduction: intro_text
   field_distinctives/value:
     -

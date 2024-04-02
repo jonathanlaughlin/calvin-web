@@ -2,12 +2,9 @@ uuid: 36afda6e-7c34-42db-8fc4-e78fbc23ea36
 langcode: en
 status: true
 dependencies:
-  config:
-    - filter.format.webform_default
   module:
     - bootstrap_site_alert
     - exclude_node_title
-    - filter
     - fontawesome
     - google_cse
     - media
@@ -23,6 +20,5 @@ permissions:
   - 'access fontawesome additional settings'
   - 'search Google CSE'
   - 'use exclude node title'
-  - 'use text format webform_default'
   - 'view bootstrap site alerts'
   - 'view media'
