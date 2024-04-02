@@ -10,6 +10,7 @@ dependencies:
     - field.field.node.provus_news.field_featured
     - field.field.node.provus_news.field_identifier
     - field.field.node.provus_news.field_metatag
+    - field.field.node.provus_news.field_migrated_author
     - field.field.node.provus_news.field_news_type
     - field.field.node.provus_news.field_person
     - field.field.node.provus_news.field_podcast_link
@@ -167,6 +168,7 @@ content:
     weight: 17
     region: content
 hidden:
+  field_migrated_author: true
   field_provus_tags: true
   links: true
   search_api_excerpt: true

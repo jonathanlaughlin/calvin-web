@@ -9,6 +9,7 @@ dependencies:
     - field.field.node.provus_news.field_featured
     - field.field.node.provus_news.field_identifier
     - field.field.node.provus_news.field_metatag
+    - field.field.node.provus_news.field_migrated_author
     - field.field.node.provus_news.field_news_type
     - field.field.node.provus_news.field_person
     - field.field.node.provus_news.field_podcast_link
@@ -88,6 +89,14 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 6
+    region: content
+  field_migrated_author:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 138
     region: content
   field_news_type:
     type: entity_reference_label
