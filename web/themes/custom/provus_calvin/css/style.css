@@ -15228,7 +15228,7 @@ body.js-off-canvas-dialog-open::after {
   position: relative;
   overflow: hidden;
   margin-bottom: 3.75rem;
-  max-width: inherit;
+  max-width: none;
   padding: 0; }
   @media only screen and (min-width: 47.9375rem) {
     .gin--vertical-toolbar .component__large-banner {
