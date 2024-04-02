@@ -1,0 +1,16 @@
+key,name,variable,sort
+family,Family,family1,1
+generalPublic,General Public,generalPublic,2
+alumni,Alumni,alumni1,3
+affiliateProfessor,Affiliate Professor,affiliateProfessor,4
+curr_stud,Current Students,currentStudents1,5
+emeritus,Emeritus,emeritus,6
+faculty,Full-time faculty,faculty,7
+guestcontrib,Guest Contributor,guestContributor,8
+instructor,Instructor,instructor,9
+parents,Parents,parents,10
+staff,Staff,staff,10
+parttimeadjunct,Part-Time/Adjunct,parttimeadjunct,11
+pros_stud,Prospective Students,prospectiveStudents1,12
+visitor,Visitor,visitor,14
+facultynewspull,FacultyNewsPull,facultynewspull,15
