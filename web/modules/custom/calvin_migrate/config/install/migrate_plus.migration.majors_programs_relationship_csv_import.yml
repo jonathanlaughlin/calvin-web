@@ -63,6 +63,10 @@ process:
       value_key: field_identifier
       ignore_case: true
       access_check: 0
+  field_department:
+    -
+      plugin: calvin_get_department
+      source: department
   field_faculty:
     -
       plugin: calvin_get_identifier_reference
@@ -71,6 +75,7 @@ destination:
   plugin: 'entity:node'
   default_bundle: majors_and_programs
   overwrite_properties:
+    - field_department
     - field_faculty
 migration_dependencies:
   required:
