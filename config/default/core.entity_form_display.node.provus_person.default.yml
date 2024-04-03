@@ -50,6 +50,7 @@ third_party_settings:
     group_campus_address:
       children:
         - field_room
+        - field_person_address
         - field_building
       label: 'Campus Address'
       region: content
