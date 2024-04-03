@@ -48,9 +48,10 @@ bundle: provus_event
 mode: provus_card_news
 content:
   body:
-    type: text_default
+    type: text_summary_or_trimmed
     label: hidden
-    settings: {  }
+    settings:
+      trim_length: 300
     third_party_settings: {  }
     weight: 2
     region: content
