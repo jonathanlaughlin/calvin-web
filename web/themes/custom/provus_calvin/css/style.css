@@ -14038,7 +14038,6 @@ body.js-off-canvas-dialog-open::after {
   margin-bottom: 1.25rem; }
 
 .card-img-top {
-  height: 18.0625rem;
   background: url("../images/logo.png");
   -webkit-background-size: contain;
           background-size: contain;
@@ -14046,9 +14045,6 @@ body.js-off-canvas-dialog-open::after {
   background-repeat: no-repeat;
   background-color: #8C2131;
   overflow: hidden; }
-  @media (min-width: 62rem) {
-    .card-img-top {
-      height: 20.3125rem; } }
   .card-img-top img {
     width: 100%;
     height: auto;
