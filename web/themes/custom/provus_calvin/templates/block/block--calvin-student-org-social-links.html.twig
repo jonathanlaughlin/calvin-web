@@ -1,0 +1,30 @@
+{% set socials = content['#data']['socials'] %}
+<div class="student-org-social-links">
+  <h3>{{ 'Social media'|t }}</h3>
+  <ul class="social-media">
+    {% if socials.facebook %}
+      <li>
+        <a href="{{ socials.facebook }}"><i class="fa-brands fa-facebook-f"></i></a>
+      </li>
+    {% endif %}
+    {% if socials.instagram %}
+      <li>
+        <a href="{{ socials.instagram }}"><i class="fa-brands fa-instagram"></i></a>
+      </li>
+    {% endif %}
+    {% if socials.twitter %}
+      <li>
+        <a href="{{ socials.twitter }}"><i class="fa-brands fa-twitter"></i></a>
+      </li>
+    {% endif %}
+    {% if socials.youtube %}
+      <li>
+        <a href="{{ socials.youtube }}"><i class="fa-brands fa-youtube"></i></a>
+      </li>
+    {% endif %}
+
+  </ul>
+  {% if socials.website %}
+    <a href="{{ socials.website }}" target="_blank" class="btn btn-primary personal-website">{{ 'Visit personal website'|t }}</a>
+  {% endif %}
+</div>
