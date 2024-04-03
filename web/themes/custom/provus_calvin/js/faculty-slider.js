@@ -40,11 +40,6 @@
     $('.view-display-id-faculty_majors_programs > .row').each(function () {
       const slickWrapper = $(this);
       slickSlider(slickWrapper);
-
-      // Resize.
-      // $(window).resize(function () {
-      //   slickSlider(slickWrapper);
-      // });
     });
   }
 })(jQuery, Drupal);
