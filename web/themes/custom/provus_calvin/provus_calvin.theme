@@ -126,7 +126,8 @@ function provus_calvin_preprocess_block(&$variables) {
 
   if ($variables['base_plugin_id'] == 'calvin_custom_banner') {
     $node = \Drupal::routeMatch()->getParameter('node');
-    if (!empty($node) && $node->bundle() === 'department') {
+    // Check node type.
+    if (!empty($node) && in_array($node->bundle(), ['department', 'student_organization'])) {
       // Alter banner image data.
       $banner_image_media_entity = $node->field_banner_image->entity;
       $banner_image = NULL;

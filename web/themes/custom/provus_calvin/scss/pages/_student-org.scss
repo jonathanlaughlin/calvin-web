@@ -1,0 +1,24 @@
+.node--type-student-organization {
+  
+  .node-sidebar {
+    .student-org-social-links {
+      ul {
+        display: flex;
+        column-gap: rem-calc(20);
+        li {
+          padding-left: 0 !important;
+          &::before {
+            content: none !important;
+          }
+          a {
+            svg {
+              color: $primary;
+              width: rem-calc(23);
+              height: rem-calc(23);
+            }
+          }
+        }
+      }
+    }
+  }
+}
