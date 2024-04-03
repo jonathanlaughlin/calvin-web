@@ -45,8 +45,7 @@ class CalvinTransformToTimestamp extends ProcessPluginBase {
 
     $fromFormat = $this->configuration['from_format'];
     $toFormat = $this->configuration['to_format'];
-    $system_timezone = date_default_timezone_get();
-    $default_timezone = !empty($system_timezone) ? $system_timezone : 'UTC';
+    $default_timezone = 'UTC';
     $from_timezone = $this->configuration['from_timezone'] ?? $default_timezone;
     $to_timezone = $this->configuration['to_timezone'] ?? $default_timezone;
 
