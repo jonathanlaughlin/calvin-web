@@ -1,0 +1,12 @@
+uuid: b0ea27ab-88a4-4fd4-9841-ac60ef6d0d78
+langcode: en
+status: true
+dependencies: {  }
+id: summary
+label: Summary
+classes: highlighted
+type: component
+group: style
+block_restrictions: {  }
+layout_restrictions: {  }
+weight: 0
