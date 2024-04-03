@@ -9,7 +9,7 @@ dependencies:
 id: provus_calvin_pagetitle
 theme: provus_calvin
 region: title
-weight: -13
+weight: -14
 provider: null
 plugin: page_title_block
 settings:
@@ -21,4 +21,4 @@ visibility:
   request_path:
     id: request_path
     negate: false
-    pages: "/news\r\n/news?*\r\n/news-hub\r\n/news-hub?*\r\n/search/*"
+    pages: "/news\r\n/news?*\r\n/news-hub\r\n/news-hub?*\r\n/search/*\r\n/events/day\r\n/events/day?*\r\n/events/day/*\r\n/events/week\r\n/events/week?*\r\n/events/week/*\r\n/events/month\r\n/events/month?*\r\n/events/month/*"

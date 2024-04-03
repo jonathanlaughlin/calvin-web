@@ -1,0 +1,28 @@
+uuid: f4fb9261-6bcb-40c0-99f7-a8abd3e34894
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.provus_advanced_calendar
+  module:
+    - system
+    - views
+  theme:
+    - provus_calvin
+id: provus_calvin_exposedformprovus_advanced_calendarevents_day
+theme: provus_calvin
+region: featured_top
+weight: -14
+provider: null
+plugin: 'views_exposed_filter_block:provus_advanced_calendar-events_day'
+settings:
+  id: 'views_exposed_filter_block:provus_advanced_calendar-events_day'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/events/day\r\n/events/day/*"

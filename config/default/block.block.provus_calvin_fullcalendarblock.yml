@@ -1,0 +1,35 @@
+uuid: d5469711-54a4-4a01-871b-2de8e1acf8af
+langcode: en
+status: true
+dependencies:
+  module:
+    - fullcalendar_block
+    - system
+  theme:
+    - provus_calvin
+id: provus_calvin_fullcalendarblock
+theme: provus_calvin
+region: content
+weight: 0
+provider: null
+plugin: fullcalendar_block
+settings:
+  id: fullcalendar_block
+  label: 'FullCalendar block'
+  label_display: '0'
+  provider: fullcalendar_block
+  event_source: /event-feeds
+  initial_view: dayGridMonth
+  header_start: 'prev,next today'
+  header_center: title
+  header_end: 'dayGridMonth,timeGridWeek,timeGridDay,listMonth'
+  open_dialog: 1
+  dialog_width: 800
+  plugins: {  }
+  advanced: ''
+  advanced_drupal: ''
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/events/month\r\n/events/month?*"

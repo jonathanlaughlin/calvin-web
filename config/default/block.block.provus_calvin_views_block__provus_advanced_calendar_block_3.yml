@@ -1,0 +1,29 @@
+uuid: e579db99-e608-423c-bb6a-4d59a7ebf4f4
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.provus_advanced_calendar
+  module:
+    - system
+    - views
+  theme:
+    - provus_calvin
+id: provus_calvin_views_block__provus_advanced_calendar_block_3
+theme: provus_calvin
+region: sidebar_first
+weight: 0
+provider: null
+plugin: 'views_block:provus_advanced_calendar-block_3'
+settings:
+  id: 'views_block:provus_advanced_calendar-block_3'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+  items_per_page: none
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/events/day\r\n/events/day/*\r\n/events/day?*\r\n/events/week\r\n/events/week/*\r\n/events/week?*"
