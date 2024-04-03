@@ -112,7 +112,7 @@ class MajorsAndProgramsNodeBanner extends BlockBase implements ContainerFactoryP
     if (!empty($node->field_level_of_study->target_id)) {
       $level_of_study_id = $node->field_level_of_study->target_id;
       $level_of_study = $this->entityTypeManager->getStorage('taxonomy_term')->load($level_of_study_id);
-      $program = $level_of_study->name->value;
+      $program = (string) $this->t('@level Program', ['@level' => $level_of_study->name->value]);
     }
 
     // Location.

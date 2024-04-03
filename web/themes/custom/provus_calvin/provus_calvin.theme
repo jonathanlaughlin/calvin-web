@@ -317,6 +317,10 @@ function provus_calvin_preprocess_views_view(&$variables) {
       $variables['rows'][0]['#rows'][0]['#view_mode'] = 'card_events_first';
     }
   }
+
+  elseif ($view->current_display === 'faculty_majors_programs') {
+    $variables['#attached']['library'][] = 'provus_calvin/faculty-slider';
+  }
 }
 
 /**
@@ -390,7 +394,7 @@ function provus_calvin_preprocess_page(&$variables) {
     elseif (\Drupal::routeMatch()->getParameter('node_preview')) {
       $node = \Drupal::routeMatch()->getParameter('node_preview');
     }
-  
+
     if ($node && $node instanceof NodeInterface) {
       $bundle = $node->bundle();
       if ($bundle == 'provus_news') {

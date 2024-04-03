@@ -1,10 +1,10 @@
 // Link styles.
 a {
-  color: $secondary-shade;
+  color: $primary;
   text-decoration: underline;
   &:hover,
   &:focus {
-    color: $primary-shade;
+    color: $primary-hover;
     text-decoration: none;
   }
 }

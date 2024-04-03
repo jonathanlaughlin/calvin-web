@@ -230,17 +230,4 @@ function provus_core_views_pre_view($view, $display_id, &$args) {
     }
     $view->display_handler->overrideOption('filters', $filters);
   }
-
-  // Majors & Programs Faculty.
-  if ($display_id == 'faculty_majors_programs') {
-    $filters = $view->display_handler->getOption('filters');
-    $node = \Drupal::routeMatch()->getParameter('node');
-    if (empty($node)) {
-      return;
-    }
-    if (!empty($filters['field_departments_target_id'])) {
-      $filters['field_departments_target_id']['value']['value'] = !empty($node->field_department->target_id) ? $node->field_department->target_id : '';
-    }
-    $view->display_handler->overrideOption('filters', $filters);
-  }
 }

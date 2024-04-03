@@ -2,11 +2,11 @@
   margin: 0 !important;
   padding: 0 !important;
   margin: rem-calc(20) 0 rem-calc(45) 0 !important;
-  padding: 0 rem-calc(15) !important;
+  padding: 0 rem-calc(30) !important;
   align-items: center;
 
   @include media-breakpoint-up(lg) {
-    padding: 0 rem-calc(15) !important;
+    padding: 0 !important;
   }
 
   .breadcrumb-item {

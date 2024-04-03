@@ -93,6 +93,9 @@
 
     &__item {
       margin-right: rem-calc(15);
+      padding: rem-calc(8) 0;
+      display: flex;
+      align-items: flex-start;
 
       &:first-child {
         padding-right: rem-calc(15);
@@ -105,7 +108,10 @@
         font-family: $font-body-secondary;
         font-size: rem-calc(16);
         font-weight: 500;
-        line-height: rem-calc(42);
+      }
+
+      svg {
+        padding: rem-calc(5) rem-calc(10) 0 0;
       }
     }
   }
@@ -293,6 +299,7 @@
       font-size: rem-calc(14);
       font-weight: 400;
       line-height: rem-calc(32);
+      color: $primary;
     }
   }
 
@@ -332,6 +339,36 @@
     }
   }
 
+  .block-field-blocknodemajors-and-programsfield-distinctives {
+    .field--name-field-distinctives {
+      li {
+        b {
+          font-weight: 500;
+        }
+      }
+
+      > * {
+        &:last-child {
+          margin-bottom: 0;
+
+          li {
+            &:last-child {
+              p {
+                &:last-child {
+                  margin-bottom: 0;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .block-views-blockprograms-related-programs {
+    margin-bottom: rem-calc(30);
+  }
+
   .layout {
     flex-direction: row-reverse;
     justify-content: space-between;
@@ -339,24 +376,26 @@
 
     .layout__region {
       &--first {
-        padding: 0 rem-calc(15);
-        @include media-breakpoint-up(lg) {
+        padding: 0 rem-calc(30);
+        @media only screen and (min-width: 600px) {
           border-left: rem-calc(1) solid $gray-lightest2;
+          flex: 0 1 calc(33% - 60px);
+        }
+        @include media-breakpoint-up(lg) {
           padding: 0 0 0 rem-calc(30);
           max-width: rem-calc(350);
         }
       }
 
       &--second {
-        padding: 0 rem-calc(15);
+        padding: 0 rem-calc(30);
+        @media only screen and (min-width: 600px) {
+          flex: 0 1 calc(67% - 60px);
+        }
         @include media-breakpoint-up(lg) {
           padding: 0;
           max-width: rem-calc(800);
         }
-      }
-
-      .block-layout-builder {
-        margin-bottom: rem-calc(45);
       }
 
       .block-views-blockmajors-and-programs-majors-and-programs-header {
@@ -389,13 +428,18 @@
       }
 
       .block-views-blockprovus-news-news-slider {
-        overflow: hidden;
-        padding-bottom: rem-calc(30);
-
         > h2 {
             margin: 0 auto rem-calc(45) auto;
             text-align: center;
             max-width: rem-calc(547);
+        }
+
+        .slick-list {
+          overflow: hidden;
+        }
+
+        .slick-track {
+          padding-bottom: rem-calc(30);
         }
 
         .more-link {
@@ -408,6 +452,129 @@
           margin: 0 auto rem-calc(45) auto;
           text-align: center;
           max-width: rem-calc(547);
+        }
+
+        .slick-track {
+          padding-bottom: rem-calc(30);
+        }
+
+        .slick-slide {
+          .provus-card {
+            padding: 0 rem-calc(15);
+          }
+        }
+
+        .slick-arrow {
+          position: absolute;
+          top: 0;
+          height: 100%;
+          background: $white;
+          box-shadow: $white 0 0 rem-calc(20) rem-calc(20);
+          z-index: 3;
+          transition: all 0.3s;
+          transform: none;
+          width: rem-calc(100);
+
+          &::before {
+            color: $black;
+            font-family: 'Font Awesome\ 5 Free';
+            font-weight: 900;
+            -webkit-text-stroke: rem-calc(1) $primary;
+            position: relative;
+            opacity: 1;
+            background: #8C2131;
+            padding: rem-calc(18) rem-calc(19);
+          }
+
+          &.slick-prev {
+            left: rem-calc(-15);
+            @include media-breakpoint-up(lg) {
+              left: rem-calc(-100);
+            }
+            &::before {
+              content: '\f060';
+              float: right;
+            }
+          }
+
+          &.slick-next {
+            right: rem-calc(-15);
+            @include media-breakpoint-up(lg) {
+              right: rem-calc(-100);
+            }
+            &::before {
+              content: '\f061';
+              float: left;
+            }
+          }
+
+          &.slick-disabled {
+            display: none !important;
+          }
+
+          &:focus,
+          &:hover {
+            &:before {
+             background: $primary-hover;
+             -webkit-text-stroke: rem-calc(1) $primary-hover;
+            }
+          }
+        }
+
+        ul.slick-dots {
+          display: block;
+          padding: 0;
+          margin: 0;
+          list-style: none;
+          text-align: center;
+          position: relative;
+          top: 0;
+          bottom: 0;
+
+          li {
+            position: relative;
+            cursor: pointer;
+            display: inline-block;
+            vertical-align: top;
+            padding: 0 !important;
+            width: auto;
+            height: auto;
+
+            &::before {
+              display: none;
+            }
+
+            button {
+              padding: 0;
+              height: rem-calc(16);
+              width: rem-calc(16);
+
+              &::before {
+                font-size: rem-calc(16);
+                height: rem-calc(16);
+                width: rem-calc(16);
+                left: 50%;
+                top: 50%;
+                transform: translate(-50%, -50%);
+                transition: all 0.3s;
+              }
+
+              &:focus,
+              &:hover {
+                &::before {
+                  color: rgba(0, 0, 0, 0.25);
+                }
+              }
+            }
+
+            &.slick-active {
+              button {
+                &::before {
+                  color: $primary;
+                }
+              }
+            }
+          }
         }
       }
 
@@ -428,6 +595,22 @@
           max-width: rem-calc(547);
         }
       }
+    }
+  }
+
+  .layout--twocol-section {
+    position: relative;
+    margin-bottom: rem-calc(60);
+    padding-bottom: rem-calc(60);
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      background-color: $hr-color;
+      height: rem-calc(1);
+      width: 100vw;
+      left: calc(-1 * (100vw - 100%) / 2);
     }
   }
 }

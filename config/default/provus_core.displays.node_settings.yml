@@ -85,6 +85,14 @@ displays:
           third_party_settings: {  }
           weight: 0
           region: content
+      academic_title:
+        field: field_academic_title
+        options:
+          type: text
+          label: hidden
+          third_party_settings: {  }
+          weight: 0
+          region: content
       titles:
         field: field_professional_experience
         options:

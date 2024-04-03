@@ -23,7 +23,7 @@
       top: 0;
     }
     @include media-breakpoint-up(xl) {
-      &:before, 
+      &:before,
       &:after {
         display: none;
       }
@@ -60,7 +60,7 @@
       width: rem-calc(100);
 
       &::before {
-        color: $white;
+        color: $black;
         font-family: 'Font Awesome\ 5 Free';
         font-weight: 900;
         -webkit-text-stroke: rem-calc(1) $primary;
@@ -72,6 +72,9 @@
 
       &.slick-prev {
         left: rem-calc(-15);
+        @include media-breakpoint-up(lg) {
+          left: rem-calc(-100);
+        }
         &::before {
           content: '\f060';
           float: right;
@@ -80,6 +83,9 @@
 
       &.slick-next {
         right: rem-calc(-15);
+        @include media-breakpoint-up(lg) {
+          right: rem-calc(-100);
+        }
         &::before {
           content: '\f061';
           float: left;
@@ -100,7 +106,8 @@
     }
 
     .slick-list {
-      overflow: visible;
+      overflow: hidden;
+      padding: 0 rem-calc(10) rem-calc(30) rem-calc(10);
 
       .slick-track {
         display: flex;
@@ -120,7 +127,7 @@
             text-decoration: underline;
             line-height: rem-calc(27);
           }
-          
+
           &:not(:last-child) {
             margin-right: rem-calc(30);
           }
@@ -131,10 +138,10 @@
             }
           }
         }
-        
+
       }
     }
-    
+
 
     ul.slick-dots {
       display: block;

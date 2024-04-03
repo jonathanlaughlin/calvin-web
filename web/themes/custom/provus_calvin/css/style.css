@@ -13694,7 +13694,6 @@ body.js-off-canvas-dialog-open::after {
 /* Banner */
 .component__large-banner {
   width: 100vw;
-  position: relative;
   left: calc(-1 * (100vw - 100%) / 2);
   height: 36.3125rem;
   display: -webkit-box;
@@ -13710,9 +13709,6 @@ body.js-off-canvas-dialog-open::after {
   margin-bottom: 3.75rem;
   max-width: none;
   padding: 0; }
-  @media only screen and (min-width: 47.9375rem) {
-    .gin--vertical-toolbar .component__large-banner {
-      margin-left: -2.0625rem; } }
   @media (min-width: 48rem) {
     .component__large-banner {
       height: 42.5rem; } }
@@ -13891,13 +13887,15 @@ body.js-off-canvas-dialog-open::after {
       .component__large-banner--small .component__large-banner-inner {
         margin-bottom: 6.875rem; } }
   .component__large-banner--small .large-banner-links a {
-    min-width: 6.25rem;
+    min-width: initial;
     padding: 0.8125rem 1.0625rem;
-    font-size: 0.9375rem;
+    font-size: 0.75rem;
     line-height: 1rem;
     font-family: "Fjalla One", sans-serif; }
     @media (min-width: 48rem) {
       .component__large-banner--small .large-banner-links a {
+        min-width: 6.25rem;
+        font-size: 0.9375rem;
         min-width: 7.1875rem; } }
     .component__large-banner--small .large-banner-links a:last-child {
       margin-right: -0.625rem; }
@@ -13914,14 +13912,14 @@ body.js-off-canvas-dialog-open::after {
   margin: 0 !important;
   padding: 0 !important;
   margin: 1.25rem 0 2.8125rem 0 !important;
-  padding: 0 0.9375rem !important;
+  padding: 0 1.875rem !important;
   -webkit-box-align: center;
   -webkit-align-items: center;
       -ms-flex-align: center;
           align-items: center; }
   @media (min-width: 62rem) {
     .breadcrumb {
-      padding: 0 0.9375rem !important; } }
+      padding: 0 !important; } }
   .breadcrumb .breadcrumb-item {
     font-size: 0.6875rem;
     line-height: 0.8125rem; }
@@ -14609,7 +14607,8 @@ body.js-off-canvas-dialog-open::after {
     .block-provus-card-person .card-img-top {
       border-radius: 0;
       position: relative;
-      margin-bottom: 1.25rem; }
+      margin-bottom: 1.25rem;
+      height: auto; }
       .node--view-mode-provus-card-person .card-img-top__help-text,
       .block-provus-card-person .card-img-top__help-text {
         position: absolute;
@@ -14659,6 +14658,9 @@ body.js-off-canvas-dialog-open::after {
         .node--view-mode-provus-card-person .card-title *__link:hover,
         .block-provus-card-person .card-title *__link:hover {
           color: inherit; }
+    .node--view-mode-provus-card-person .card-title a,
+    .block-provus-card-person .card-title a {
+      margin-bottom: 0; }
     .node--view-mode-provus-card-person .card-subheader,
     .block-provus-card-person .card-subheader {
       font-family: "Montserrat", sans-serif;
@@ -14723,7 +14725,8 @@ body.js-off-canvas-dialog-open::after {
   font-family: "Montserrat", sans-serif;
   color: #A1A1A1;
   font-size: 0.875rem;
-  line-height: 1.6875rem; }
+  line-height: 1.6875rem;
+  text-transform: uppercase; }
 
 .node--type-provus-news .card-body .card-title {
   text-decoration: underline; }
@@ -14781,16 +14784,18 @@ body.js-off-canvas-dialog-open::after {
   margin: 0;
   color: #8C2131; }
 
-.node--view-mode-featured-news .card-img-top img,
-.node--view-mode-provus-card-news .card-img-top img {
-  -o-object-fit: cover;
-     object-fit: cover;
+.node--view-mode-card-news-first .card-img-top,
+.node--view-mode-featured-news .card-img-top,
+.node--view-mode-provus-card-news .card-img-top {
   height: 18.0625rem; }
-  @media (min-width: 62rem) {
-    .node--view-mode-featured-news .card-img-top img,
-    .node--view-mode-provus-card-news .card-img-top img {
-      height: 20.3125rem; } }
+  .node--view-mode-card-news-first .card-img-top img,
+  .node--view-mode-featured-news .card-img-top img,
+  .node--view-mode-provus-card-news .card-img-top img {
+    -o-object-fit: cover;
+       object-fit: cover;
+    height: 18.0625rem; }
 
+.node--view-mode-card-news-first .card-subtitle,
 .node--view-mode-featured-news .card-subtitle,
 .node--view-mode-provus-card-news .card-subtitle {
   margin: 0;
@@ -14803,15 +14808,18 @@ body.js-off-canvas-dialog-open::after {
       -ms-flex-align: center;
           align-items: center;
   margin-bottom: 0.9375rem; }
+  .node--view-mode-card-news-first .card-subtitle__type,
   .node--view-mode-featured-news .card-subtitle__type,
   .node--view-mode-provus-card-news .card-subtitle__type {
     padding-left: 0.625rem;
     margin-left: 0.625rem;
     position: relative;
     text-decoration: underline; }
+    .node--view-mode-card-news-first .card-subtitle__type .field__item,
     .node--view-mode-featured-news .card-subtitle__type .field__item,
     .node--view-mode-provus-card-news .card-subtitle__type .field__item {
       text-decoration: underline; }
+    .node--view-mode-card-news-first .card-subtitle__type::before,
     .node--view-mode-featured-news .card-subtitle__type::before,
     .node--view-mode-provus-card-news .card-subtitle__type::before {
       content: '';
@@ -14821,6 +14829,9 @@ body.js-off-canvas-dialog-open::after {
       height: 0.9375rem;
       background: #A1A1A1;
       position: absolute; }
+
+.node--view-mode-card-news-first .field--name-field-provus-publish-date {
+  margin-bottom: 0.9375rem; }
 
 .sidebar-presenters .card {
   -webkit-box-shadow: none;
@@ -15914,10 +15925,10 @@ body.js-off-canvas-dialog-open::after {
       max-width: 4.875rem; }
 
 a {
-  color: #C2002F;
+  color: #8C2131;
   text-decoration: underline; }
   a:hover, a:focus {
-    color: #8C2131;
+    color: #C2002F;
     text-decoration: none; }
 
 .node--view-mode-teaser h2 a, .node--view-mode-teaser .h2 a {
@@ -16097,7 +16108,16 @@ a.list-group-item {
         -ms-flex-align: center;
             align-items: center; }
     .majors-programs__header__item {
-      margin-right: 0.9375rem; }
+      margin-right: 0.9375rem;
+      padding: 0.5rem 0;
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -ms-flexbox;
+      display: flex;
+      -webkit-box-align: start;
+      -webkit-align-items: flex-start;
+          -ms-flex-align: start;
+              align-items: flex-start; }
       .majors-programs__header__item:first-child {
         padding-right: 0.9375rem;
         border-right: 0.0625rem solid #DCDCDC; }
@@ -16106,8 +16126,9 @@ a.list-group-item {
         color: #8C2131;
         font-family: "Montserrat", sans-serif;
         font-size: 1rem;
-        font-weight: 500;
-        line-height: 2.625rem; }
+        font-weight: 500; }
+      .majors-programs__header__item svg {
+        padding: 0.3125rem 0.625rem 0 0; }
 
 .view-display-id-majors_and_programs .view-filters .views-exposed-form {
   padding-bottom: 8.75rem;
@@ -16284,7 +16305,8 @@ a.list-group-item {
       font-family: "Montserrat", sans-serif;
       font-size: 0.875rem;
       font-weight: 400;
-      line-height: 2rem; }
+      line-height: 2rem;
+      color: #8C2131; }
   .view-id-programs.view-display-id-related_programs .view-footer {
     margin: 1.875rem 0; }
 
@@ -16304,6 +16326,17 @@ a.list-group-item {
 .node--type-majors-and-programs article.node--view-mode-full > header {
   display: none; }
 
+.node--type-majors-and-programs .block-field-blocknodemajors-and-programsfield-distinctives .field--name-field-distinctives li b {
+  font-weight: 500; }
+
+.node--type-majors-and-programs .block-field-blocknodemajors-and-programsfield-distinctives .field--name-field-distinctives > *:last-child {
+  margin-bottom: 0; }
+  .node--type-majors-and-programs .block-field-blocknodemajors-and-programsfield-distinctives .field--name-field-distinctives > *:last-child li:last-child p:last-child {
+    margin-bottom: 0; }
+
+.node--type-majors-and-programs .block-views-blockprograms-related-programs {
+  margin-bottom: 1.875rem; }
+
 .node--type-majors-and-programs .layout {
   -webkit-box-orient: horizontal;
   -webkit-box-direction: reverse;
@@ -16316,20 +16349,30 @@ a.list-group-item {
           justify-content: space-between;
   margin: 1.875rem 0; }
   .node--type-majors-and-programs .layout .layout__region--first {
-    padding: 0 0.9375rem; }
-    @media (min-width: 62rem) {
+    padding: 0 1.875rem; }
+    @media only screen and (min-width: 37.5rem) {
       .node--type-majors-and-programs .layout .layout__region--first {
         border-left: 0.0625rem solid #DCDCDC;
+        -webkit-box-flex: 0;
+        -webkit-flex: 0 1 calc(33% - 60px);
+            -ms-flex: 0 1 calc(33% - 60px);
+                flex: 0 1 calc(33% - 60px); } }
+    @media (min-width: 62rem) {
+      .node--type-majors-and-programs .layout .layout__region--first {
         padding: 0 0 0 1.875rem;
         max-width: 21.875rem; } }
   .node--type-majors-and-programs .layout .layout__region--second {
-    padding: 0 0.9375rem; }
+    padding: 0 1.875rem; }
+    @media only screen and (min-width: 37.5rem) {
+      .node--type-majors-and-programs .layout .layout__region--second {
+        -webkit-box-flex: 0;
+        -webkit-flex: 0 1 calc(67% - 60px);
+            -ms-flex: 0 1 calc(67% - 60px);
+                flex: 0 1 calc(67% - 60px); } }
     @media (min-width: 62rem) {
       .node--type-majors-and-programs .layout .layout__region--second {
         padding: 0;
         max-width: 50rem; } }
-  .node--type-majors-and-programs .layout .layout__region .block-layout-builder {
-    margin-bottom: 2.8125rem; }
   .node--type-majors-and-programs .layout .layout__region .block-views-blockmajors-and-programs-majors-and-programs-header {
     margin-bottom: 2.8125rem; }
   .node--type-majors-and-programs .layout .layout__region .block-field-blocknodemajors-and-programsfield-distinctives ul li {
@@ -16352,19 +16395,108 @@ a.list-group-item {
       width: initial !important; }
   .node--type-majors-and-programs .layout .layout__region .block-field-blocknodemajors-and-programsfield-distinctives ul .ck-list-bogus-paragraph {
     display: inline; }
-  .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-news-news-slider {
-    overflow: hidden;
+  .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-news-news-slider > h2, .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-news-news-slider > .h2, .node--type-majors-and-programs .layout .layout__region .text-long .block-views-blockprovus-news-news-slider > h2 {
+    margin: 0 auto 2.8125rem auto;
+    text-align: center;
+    max-width: 34.1875rem; }
+  .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-news-news-slider .slick-list {
+    overflow: hidden; }
+  .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-news-news-slider .slick-track {
     padding-bottom: 1.875rem; }
-    .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-news-news-slider > h2, .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-news-news-slider > .h2, .node--type-majors-and-programs .layout .layout__region .text-long .block-views-blockprovus-news-news-slider > h2 {
-      margin: 0 auto 2.8125rem auto;
-      text-align: center;
-      max-width: 34.1875rem; }
-    .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-news-news-slider .more-link {
-      display: none; }
+  .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-news-news-slider .more-link {
+    display: none; }
   .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs > h2, .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs > .h2, .node--type-majors-and-programs .layout .layout__region .text-long .block-views-blockprovus-people-faculty-majors-programs > h2 {
     margin: 0 auto 2.8125rem auto;
     text-align: center;
     max-width: 34.1875rem; }
+  .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs .slick-track {
+    padding-bottom: 1.875rem; }
+  .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs .slick-slide .provus-card {
+    padding: 0 0.9375rem; }
+  .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs .slick-arrow {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    background: white;
+    -webkit-box-shadow: white 0 0 1.25rem 1.25rem;
+            box-shadow: white 0 0 1.25rem 1.25rem;
+    z-index: 3;
+    -webkit-transition: all 0.3s;
+    -o-transition: all 0.3s;
+    transition: all 0.3s;
+    -webkit-transform: none;
+         -o-transform: none;
+            transform: none;
+    width: 6.25rem; }
+    .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs .slick-arrow::before {
+      color: #000000;
+      font-family: 'Font Awesome\ 5 Free';
+      font-weight: 900;
+      -webkit-text-stroke: 0.0625rem #8C2131;
+      position: relative;
+      opacity: 1;
+      background: #8C2131;
+      padding: 1.125rem 1.1875rem; }
+    .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs .slick-arrow.slick-prev {
+      left: -0.9375rem; }
+      @media (min-width: 62rem) {
+        .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs .slick-arrow.slick-prev {
+          left: -6.25rem; } }
+      .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs .slick-arrow.slick-prev::before {
+        content: '\f060';
+        float: right; }
+    .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs .slick-arrow.slick-next {
+      right: -0.9375rem; }
+      @media (min-width: 62rem) {
+        .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs .slick-arrow.slick-next {
+          right: -6.25rem; } }
+      .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs .slick-arrow.slick-next::before {
+        content: '\f061';
+        float: left; }
+    .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs .slick-arrow.slick-disabled {
+      display: none !important; }
+    .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs .slick-arrow:focus:before, .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs .slick-arrow:hover:before {
+      background: #C2002F;
+      -webkit-text-stroke: 0.0625rem #C2002F; }
+  .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs ul.slick-dots {
+    display: block;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-align: center;
+    position: relative;
+    top: 0;
+    bottom: 0; }
+    .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs ul.slick-dots li {
+      position: relative;
+      cursor: pointer;
+      display: inline-block;
+      vertical-align: top;
+      padding: 0 !important;
+      width: auto;
+      height: auto; }
+      .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs ul.slick-dots li::before {
+        display: none; }
+      .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs ul.slick-dots li button {
+        padding: 0;
+        height: 1rem;
+        width: 1rem; }
+        .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs ul.slick-dots li button::before {
+          font-size: 1rem;
+          height: 1rem;
+          width: 1rem;
+          left: 50%;
+          top: 50%;
+          -webkit-transform: translate(-50%, -50%);
+               -o-transform: translate(-50%, -50%);
+                  transform: translate(-50%, -50%);
+          -webkit-transition: all 0.3s;
+          -o-transition: all 0.3s;
+          transition: all 0.3s; }
+        .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs ul.slick-dots li button:focus::before, .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs ul.slick-dots li button:hover::before {
+          color: rgba(0, 0, 0, 0.25); }
+      .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs ul.slick-dots li.slick-active button::before {
+        color: #8C2131; }
   .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2 {
     font-family: "Fjalla One", sans-serif;
     font-size: 1.125rem;
@@ -16375,6 +16507,19 @@ a.list-group-item {
     margin: 0 auto 2.8125rem auto;
     text-align: center;
     max-width: 34.1875rem; }
+
+.node--type-majors-and-programs .layout--twocol-section {
+  position: relative;
+  margin-bottom: 3.75rem;
+  padding-bottom: 3.75rem; }
+  .node--type-majors-and-programs .layout--twocol-section::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    background-color: #DCDCDC;
+    height: 0.0625rem;
+    width: 100vw;
+    left: calc(-1 * (100vw - 100%) / 2); }
 
 .page-view-majors-and-programs .views-exposed-form .d-flex.flex-wrap .bef-links {
   border-color: #d8d8d840 !important;
@@ -16656,7 +16801,7 @@ a.list-group-item {
     width: 6.25rem; }
     .block-views-blockprovus-news-news-slider .view-content .slick-arrow::before,
     .block-views-blockprovus-events-admission-events-slider .view-content .slick-arrow::before {
-      color: white;
+      color: #000000;
       font-family: 'Font Awesome\ 5 Free';
       font-weight: 900;
       -webkit-text-stroke: 0.0625rem #8C2131;
@@ -16667,6 +16812,10 @@ a.list-group-item {
     .block-views-blockprovus-news-news-slider .view-content .slick-arrow.slick-prev,
     .block-views-blockprovus-events-admission-events-slider .view-content .slick-arrow.slick-prev {
       left: -0.9375rem; }
+      @media (min-width: 62rem) {
+        .block-views-blockprovus-news-news-slider .view-content .slick-arrow.slick-prev,
+        .block-views-blockprovus-events-admission-events-slider .view-content .slick-arrow.slick-prev {
+          left: -6.25rem; } }
       .block-views-blockprovus-news-news-slider .view-content .slick-arrow.slick-prev::before,
       .block-views-blockprovus-events-admission-events-slider .view-content .slick-arrow.slick-prev::before {
         content: '\f060';
@@ -16674,6 +16823,10 @@ a.list-group-item {
     .block-views-blockprovus-news-news-slider .view-content .slick-arrow.slick-next,
     .block-views-blockprovus-events-admission-events-slider .view-content .slick-arrow.slick-next {
       right: -0.9375rem; }
+      @media (min-width: 62rem) {
+        .block-views-blockprovus-news-news-slider .view-content .slick-arrow.slick-next,
+        .block-views-blockprovus-events-admission-events-slider .view-content .slick-arrow.slick-next {
+          right: -6.25rem; } }
       .block-views-blockprovus-news-news-slider .view-content .slick-arrow.slick-next::before,
       .block-views-blockprovus-events-admission-events-slider .view-content .slick-arrow.slick-next::before {
         content: '\f061';
@@ -16688,7 +16841,8 @@ a.list-group-item {
       -webkit-text-stroke: 0.0625rem #C2002F; }
   .block-views-blockprovus-news-news-slider .view-content .slick-list,
   .block-views-blockprovus-events-admission-events-slider .view-content .slick-list {
-    overflow: visible; }
+    overflow: hidden;
+    padding: 0 0.625rem 1.875rem 0.625rem; }
     .block-views-blockprovus-news-news-slider .view-content .slick-list .slick-track,
     .block-views-blockprovus-events-admission-events-slider .view-content .slick-list .slick-track {
       display: -webkit-box;
