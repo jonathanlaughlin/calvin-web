@@ -177,10 +177,11 @@
       })
 
       // Exposed Form Search submit.
-      $('.views-exposed-form .js-form-item-title').click(function (e) {
-        if (e.currentTarget == e.target) {
-          $(this).parents('form').submit();
-        }
+      const searchIcon = document.createElement('div');
+      $(searchIcon).addClass('search-icon');
+      $('.views-exposed-form .js-form-item-title').prepend(searchIcon);
+      $('.views-exposed-form .js-form-item-title .search-icon').click(function (e) {
+        $(this).parents('form').submit();
       });
 
       // Search popup.
