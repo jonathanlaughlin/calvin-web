@@ -25,4 +25,4 @@ visibility:
   request_path:
     id: request_path
     negate: false
-    pages: "/events/day\r\n/events/day/*"
+    pages: "/events/day\r\n/events/day/*\r\n/events/day?*\r\n/events/month\r\n/events/month/*\r\n/events/month?*"

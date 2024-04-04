@@ -1,0 +1,335 @@
+.calendar-events-page {
+  .content-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    #sidebar_first {
+      width: 100%;
+      @include media-breakpoint-up(lg) {
+        max-width: rem-calc(354);
+        padding: 0 rem-calc(30) 0 0;
+        width: 30%;
+      }
+    }
+
+    #block-provus-calvin-content {
+      width: 100%;
+      @include media-breakpoint-up(lg) {
+        width: 70%;
+      }
+    }
+  }
+
+  // Filters.
+  .featured-top {
+    flex-direction: row;
+    margin-bottom: rem-calc(30);
+    position: relative;
+    width: 100vw;
+    left: calc(-1 * (100vw - 100%) / 2);
+    background-color: $background-grey-v2;
+
+    .region-featured-top {
+      max-width: rem-calc(1220);
+      margin: auto;
+      justify-content: space-between;
+      > * {
+        width: fit-content;
+        margin: 0;
+      }
+    }
+
+    // Exposed form.
+    .views-exposed-form {
+      left: initial;
+      transform: initial;
+      background-color: none;
+
+      .d-flex.flex-wrap {
+        .js-form-item-title {
+          width: min-content;
+          border-right: rem-calc(1) solid $gray-lightest2;
+          padding: rem-calc(40) rem-calc(32) rem-calc(40) 0;
+          margin-right: rem-calc(30) !important;
+          .search-icon {
+            bottom: rem-calc(-8);
+          }
+          input {
+            width: rem-calc(325);
+          }
+        }
+        .form-item-event-type {
+          padding: rem-calc(40) 0;
+          select {
+            height: rem-calc(40) !important;
+          }
+        }
+      }
+    }
+
+    .block-provus-button {
+      display: flex;
+      align-items: center;
+      > h2 {
+        font-family: $font-body-secondary;
+        font-size: rem-calc(16);
+        line-height: rem-calc(31);
+        font-weight: 400;
+        margin: 0 rem-calc(26) 0 0;
+      }
+      .field--type-link {
+        a {
+          min-width: rem-calc(119);
+          font-size: rem-calc(14);
+          padding: rem-calc(10) rem-calc(30) rem-calc(10) rem-calc(15);
+          text-align: left;
+          border-color: $white;
+          background: transparent;
+          position: relative;
+
+          &.active,
+          &:hover {
+            background: $button-primary;
+            color: $black;
+            border-color: $button-primary;
+            &::after {
+              content: "\f00c";
+              font-family: "Font Awesome 5 Free";
+              font-weight: 900;
+              font-size: rem-calc(14);
+              color: $black;
+              position: absolute;
+              top: rem-calc(12);
+              right: rem-calc(10);
+            }
+          }
+          svg {
+            color: $footer-hr-color;
+          }
+        }
+      }
+    }
+  }
+
+  // Mini cal.
+  .view-id-provus_advanced_calendar.view-display-id-block_3 {
+    box-shadow: 0 rem-calc(2) rem-calc(5) rgba(0, 0, 0, 0.5);
+    position: relative;
+    margin-bottom: rem-calc(110);
+
+    // Header.
+    .view-header {
+      padding: rem-calc(18) rem-calc(20);
+      .js-pager__items {
+        display: flex;
+        margin: 0;
+        justify-content: space-between;
+
+        li {
+          padding: 0;
+          color: $black;
+          font-size: rem-calc(14);
+          line-height: rem-calc(28);
+          font-weight: 600;
+
+          a {
+            text-decoration: none;
+            color: $black;
+          }
+
+          &.pager__item--previous {
+            a {
+              &::before {
+                content: '\f060';
+                font-family: "Font Awesome 5 Free";
+                font-weight: 900;
+                font-size: rem-calc(16);
+                -webkit-text-stroke: rem-calc(1) $white;
+              }
+            }
+            span {
+              display: none;
+            }
+          }
+
+          &.pager__item--next {
+            a {
+              &::before {
+                content: '\f061';
+                font-family: "Font Awesome 5 Free";
+                font-weight: 900;
+                font-size: rem-calc(16);
+                -webkit-text-stroke: rem-calc(1) $white;
+              }
+            }
+            span {
+              display: none;
+            }
+          }
+        }
+      }
+    }
+
+    // Body.
+    .view-content {
+      .month-view {
+        padding: 0 rem-calc(20) rem-calc(20);
+
+        thead {
+          tr {
+            position: relative;
+            &::after {
+              content: '';
+              position: absolute;
+              bottom: 0;
+              width: calc(100% + 40px);
+              height: rem-calc(1);
+              background: $gray-lightest3;
+              left: rem-calc(-20);
+            }
+          }
+          th {
+            border: 0;
+          }
+        }
+
+        tbody {
+          tr {
+            td {
+              border: none !important;
+              .month {
+                border: rem-calc(1) solid transparent;
+                &:hover {
+                  border: rem-calc(1) solid $primary;
+                }
+                a {
+                  color: $primary;
+                }
+              }
+
+              &.today {
+                .month {
+                  border: rem-calc(1) solid $primary;
+                }
+              }
+
+              &.future-month,
+              &.past-month {
+                .month {
+                  opacity: 0.3;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // Footer.
+    .view-footer {
+      position: absolute;
+      bottom: rem-calc(-80);
+      left: 0;
+      width: 100%;
+
+      a {
+        &.btn {
+          width: 100%;
+        }
+      }
+    }
+  }
+
+  // Events day.
+  .view-display-id-events_day {
+    // Header.
+    .view-header {
+      background-color: $background-grey-v2;
+      padding: rem-calc(25);
+      margin-bottom: rem-calc(25);
+      .js-pager__items {
+        display: flex;
+        margin: 0;
+        justify-content: center;
+
+        li {
+          padding: 0;
+          color: $black;
+          font-size: rem-calc(28);
+          line-height: rem-calc(38);
+          font-weight: 600;
+
+          a {
+            font-family: $font-body;
+            text-decoration: none;
+            color: $black;
+          }
+
+          &.pager__item--current {
+            margin: 0 rem-calc(25);
+          }
+
+          &.pager__item--previous {
+            a {
+              &::before {
+                content: '\f060';
+                font-family: "Font Awesome 5 Free";
+                font-weight: 900;
+                font-size: rem-calc(28);
+                -webkit-text-stroke: rem-calc(2) $background-grey-v2;
+              }
+            }
+            span {
+              display: none;
+            }
+          }
+
+          &.pager__item--next {
+            a {
+              &::before {
+                content: '\f061';
+                font-family: "Font Awesome 5 Free";
+                font-weight: 900;
+                font-size: rem-calc(28);
+                -webkit-text-stroke: rem-calc(2) $background-grey-v2;
+              }
+            }
+            span {
+              display: none;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  // Events week.
+  .view-display-id-events_week {
+    // Header.
+    .view-header {
+      .js-pager__items {
+        li {
+          color: $black;
+          font-size: rem-calc(28);
+          line-height: rem-calc(38);
+          font-weight: 600;
+
+          a {
+            svg {
+              path {
+                stroke: $background-grey-v2;
+                stroke-width: rem-calc(20);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  // Full calendar.
+  #block-provus-calvin-fullcalendarblock {
+    width: 100%;
+  }
+}

@@ -86,6 +86,15 @@
         </aside>
       </div>
     {% endif %}
+    {% if page.featured_top %}
+      {% block featured %}
+        <div class="featured-top">
+          <aside class="featured-top__inner section {{ container }} clearfix" role="complementary">
+            {{ page.featured_top }}
+          </aside>
+        </div>
+      {% endblock %}
+    {% endif %}
     <div id="main-wrapper" class="layout-main-wrapper clearfix {{ calvin_section }}">
       {% block content %}
         <div id="main" class="{{ container }}">
@@ -98,32 +107,23 @@
                       {{ page.title }}
                     </div>
                   {% endif %}
-                  {% if page.featured_top %}
-                    {% block featured %}
-                      <div class="featured-top">
-                        <aside class="featured-top__inner section {{ container }} clearfix" role="complementary">
-                          {{ page.featured_top }}
-                        </aside>
-                      </div>
-                    {% endblock %}
-                  {% endif %}
-                  {% if page.sidebar_first %}
-                    <div{{ sidebar_first_attributes }}>
-                      <aside class="section" role="complementary">
-                        {{ page.sidebar_first }}
-                      </aside>
-                    </div>
-                  {% endif %}
-                  {% if page.sidebar_second %}
-                    <div{{ sidebar_second_attributes }}>
-                      <aside class="section" role="complementary">
-                        {{ page.sidebar_second }}
-                      </aside>
-                    </div>
-                  {% endif %}
                   {{ page.content }}
                 </section>
               </main>
+            {% if page.sidebar_first %}
+              <div{{ sidebar_first_attributes }}>
+                <aside class="section" role="complementary">
+                  {{ page.sidebar_first }}
+                </aside>
+              </div>
+            {% endif %}
+            {% if page.sidebar_second %}
+              <div{{ sidebar_second_attributes }}>
+                <aside class="section" role="complementary">
+                  {{ page.sidebar_second }}
+                </aside>
+              </div>
+            {% endif %}
           </div>
         </div>
       {% endblock %}

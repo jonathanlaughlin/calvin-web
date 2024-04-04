@@ -44,14 +44,25 @@
         var weekNoToday = d1.getWeek();
         var weeksInTheFuture = eval( weekNo - weekNoToday );
         d1.setDate(d1.getDate() + eval( 7 * weeksInTheFuture ));
-        var rangeIsFrom = eval(d1.getMonth()+1) +"/" + d1.getDate() + "/" + d1.getFullYear();
+        // Store start of the week dates.
+        var startMonth = d1.toLocaleString('default', { month: 'short' });
+        var startMonth = d1.getDate();
+        var startYear = d1.getFullYear();
+        // Get end of the week dates.
         d1.setDate(d1.getDate() + 6);
-        var rangeIsTo = eval(d1.getMonth()+1) +"/" + d1.getDate() + "/" + d1.getFullYear() ;
-        return rangeIsFrom + " to "+rangeIsTo;
+        var endMonth = d1.toLocaleString('default', { month: 'short' });
+        var endDay = d1.getDate();
+        var endYear = d1.getFullYear();
+        // Logic to append year if not the same year.
+        var rangeFromText = startYear == endYear ? '' : ", " + startYear;
+        // Concatenate texts.
+        var rangeIsFrom = startMonth + " " + startMonth + rangeFromText;
+        var rangeIsTo = endMonth + " " + endDay + ", " + endYear;
+        return rangeIsFrom + " – " + rangeIsTo;
     };
 
-    var weekNumber = $('.week-number').text();
-    $('.week-number').text('Week of ' + getDateRangeOfWeek(weekNumber)).addClass('show');
+    var weekNumber = $('.week-number').attr('data-number');
+    $('.week-number').text(getDateRangeOfWeek(weekNumber)).addClass('show');
 
     $('.view-display-id-block_3 .calendar-calendar tbody tr td.today').parent('tr').addClass('this-week-highlight');
     }

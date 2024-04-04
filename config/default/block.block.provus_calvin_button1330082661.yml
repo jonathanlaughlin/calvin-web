@@ -17,8 +17,8 @@ provider: null
 plugin: 'block_content:7e06d69f-8d57-43cf-a799-abb9062fe90c'
 settings:
   id: 'block_content:7e06d69f-8d57-43cf-a799-abb9062fe90c'
-  label: 'Events Calendar Buttons'
-  label_display: '0'
+  label: 'View as:'
+  label_display: visible
   provider: block_content
   status: true
   info: ''
@@ -27,4 +27,4 @@ visibility:
   request_path:
     id: request_path
     negate: false
-    pages: "/events/day\r\n/events/day/*\r\n/events/week\r\n/events/week/*\r\n/events/month\r\n/events/month/*"
+    pages: "/events/day\r\n/events/day/*\r\n/events/day?*\r\n/events/week\r\n/events/week/*\r\n/events/week?*\r\n/events/month\r\n/events/month/*\r\n/events/month?*"

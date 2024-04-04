@@ -6,10 +6,12 @@ dependencies:
     - field.storage.node.body
     - field.storage.node.field_provus_media_image
     - node.type.provus_event
+    - taxonomy.vocabulary.event_type
   module:
     - better_exposed_filters
     - calendar
     - node
+    - taxonomy
     - text
     - user
 id: provus_advanced_calendar
@@ -282,6 +284,7 @@ display:
         row: false
         arguments: false
         header: false
+        footer: false
       use_ajax: true
       display_description: ''
       header:
@@ -297,6 +300,18 @@ display:
           tokenize: 1
           content: '{{ arguments.field_provus_smartdate_value_year_month }}'
           pager_embed: 1
+      footer:
+        area_text_custom:
+          id: area_text_custom
+          table: views
+          field: area_text_custom
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text_custom
+          empty: true
+          content: '<a href="/events/day" class="btn btn-primary">View Today</a>'
+          tokenize: false
       display_extenders: {  }
     cache_metadata:
       max-age: 0
@@ -699,12 +714,12 @@ display:
                   placeholder_text: 'Search calendar'
                   collapsible: false
                   is_secondary: false
-              field_provus_event_type_target_id:
+              field_event_type_target_id:
                 plugin_id: default
                 advanced:
                   sort_options: false
                   rewrite:
-                    filter_rewrite_values: ''
+                    filter_rewrite_values: '- Any -|Event Type'
                   collapsible: false
                   is_secondary: false
       empty:
@@ -787,7 +802,7 @@ display:
               administrator: '0'
               content_writer: '0'
               content_approver: '0'
-            placeholder: 'Event title'
+            placeholder: 'Search calendar'
           is_grouped: false
           group_info:
             label: ''
@@ -821,6 +836,55 @@ display:
           value:
             provus_event: provus_event
           group: 1
+        field_event_type_target_id:
+          id: field_event_type_target_id
+          table: node__field_event_type
+          field: field_event_type_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: taxonomy_index_tid
+          operator: or
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_event_type_target_id_op
+            label: 'Event type'
+            description: ''
+            use_operator: false
+            operator: field_event_type_target_id_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: event_type
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_writer: '0'
+              content_approver: '0'
+            reduce: false
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+          vid: event_type
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: true
       filter_groups:
         operator: AND
         groups:
@@ -875,6 +939,7 @@ display:
         - 'languages:language_content'
         - 'languages:language_interface'
         - url
+        - user
         - 'user.node_grants:view'
         - user.permissions
       tags:
@@ -1390,12 +1455,12 @@ display:
                   placeholder_text: 'Search calendar'
                   collapsible: false
                   is_secondary: false
-              field_provus_event_type_target_id:
+              field_event_type_target_id:
                 plugin_id: default
                 advanced:
                   sort_options: false
                   rewrite:
-                    filter_rewrite_values: ''
+                    filter_rewrite_values: '- Any -|Event Type'
                   collapsible: false
                   is_secondary: false
       empty: {  }
@@ -1480,7 +1545,7 @@ display:
               administrator: '0'
               content_writer: '0'
               content_approver: '0'
-            placeholder: 'Event title'
+            placeholder: 'Search calendar'
           is_grouped: false
           group_info:
             label: ''
@@ -1514,6 +1579,55 @@ display:
           value:
             provus_event: provus_event
           group: 1
+        field_event_type_target_id:
+          id: field_event_type_target_id
+          table: node__field_event_type
+          field: field_event_type_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: taxonomy_index_tid
+          operator: or
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_event_type_target_id_op
+            label: 'Event Type'
+            description: ''
+            use_operator: false
+            operator: field_event_type_target_id_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: event_type
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_writer: '0'
+              content_approver: '0'
+            reduce: false
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+          vid: event_type
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: true
       filter_groups:
         operator: AND
         groups:
@@ -1557,7 +1671,7 @@ display:
           admin_label: ''
           plugin_id: text_custom
           empty: true
-          content: "{% set week = raw_arguments.field_provus_smartdate_value_week %}\r\n{% set weekBefore = week - 1 %}\r\n{% if weekBefore < 10 %}\r\n   {% set weekBefore = '0' ~ weekBefore %}\r\n{% endif %}\r\n{% if weekBefore < 1 %}\r\n   {% set weekBefore = 52 %}\r\n{% endif %}\r\n{% set weekAfter = week + 1 %}\r\n{% if weekAfter < 10 %}\r\n   {% set weekAfter = '0' ~ weekAfter %}\r\n{% endif %}\r\n{% if weekAfter > 52 %}\r\n   {% set weekBefore = 01 %}\r\n{% endif %}\r\n\r\n<nav class=\"pager pager-calendar\" role=\"navigation\" aria-labelledby=\"pagination-heading\">\r\n        <h4 class=\"visually-hidden\">Pagination</h4>\r\n        <ul class=\"js-pager__items\">\r\n                            <li class=\"pager__item pager__item--previous\">\r\n                    <a href=\"/events/week/{{ weekBefore }}\" aria-label=\"Go to previous page\" title=\"Go to previous page\" rel=\"prev\">\r\n                        <i aria-hidden=\"true\" class=\"fa-solid fa-arrow-left\"></i>\r\n                    </a>\r\n                </li>\r\n                                        <li class=\"pager__item pager__item--current week-number\">{{ raw_arguments.field_provus_smartdate_value_week }}</li>\r\n                                        <li class=\"pager__item pager__item--next\">\r\n                    <a href=\"/events/week/{{ weekAfter }}\" aria-label=\"Go to next page\" title=\"Go to next page\" rel=\"next\">\r\n                        <i aria-hidden=\"true\" class=\"fa-solid fa-arrow-right\"></i>\r\n                    </a>\r\n                </li>\r\n                    </ul>\r\n    </nav>"
+          content: "{% set week = raw_arguments.field_provus_smartdate_value_week %}\r\n{% set weekBefore = week - 1 %}\r\n{% if weekBefore < 10 %}\r\n  {% set weekBefore = '0' ~ weekBefore %}\r\n{% endif %}\r\n{% if weekBefore < 1 %}\r\n  {% set weekBefore = 52 %}\r\n{% endif %}\r\n{% set weekAfter = week + 1 %}\r\n{% if weekAfter < 10 %}\r\n  {% set weekAfter = '0' ~ weekAfter %}\r\n{% endif %}\r\n{% if weekAfter > 52 %}\r\n  {% set weekBefore = 01 %}\r\n{% endif %}\r\n\r\n<nav class=\"pager pager-calendar\" role=\"navigation\" aria-labelledby=\"pagination-heading\">\r\n  <h4 class=\"visually-hidden\">Pagination</h4>\r\n  <ul class=\"js-pager__items\">\r\n    <li class=\"pager__item pager__item--previous\">\r\n      <a href=\"/events/week/{{ weekBefore }}\" aria-label=\"Go to previous page\" title=\"Go to previous page\" rel=\"prev\">\r\n        <i aria-hidden=\"true\" class=\"fa-solid fa-arrow-left\"></i>\r\n      </a>\r\n    </li>\r\n    <li class=\"pager__item pager__item--current week-number\" data-number=\"{{ week }}\">{{ week }}</li>\r\n    <li class=\"pager__item pager__item--next\">\r\n      <a href=\"/events/week/{{ weekAfter }}\" aria-label=\"Go to next page\" title=\"Go to next page\" rel=\"next\">\r\n        <i aria-hidden=\"true\" class=\"fa-solid fa-arrow-right\"></i>\r\n      </a>\r\n    </li>\r\n  </ul>\r\n</nav>"
           tokenize: true
       exposed_block: true
       display_extenders: {  }
@@ -1568,6 +1682,7 @@ display:
         - 'languages:language_content'
         - 'languages:language_interface'
         - url
+        - user
         - 'user.node_grants:view'
         - user.permissions
       tags:

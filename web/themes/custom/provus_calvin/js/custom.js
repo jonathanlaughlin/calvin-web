@@ -198,6 +198,13 @@
       // Search focus.
       $('.path-search input[type="search"]').focus();
 
+      // Calendar active button.
+      $('#block-provus-calvin-button1330082661 a').each(function () {
+        if (location.pathname.indexOf($(this).attr('href')) >= 0) {
+          $(this).addClass('active');
+        }
+      });
+
       $(window).resize(function(){
         if ($(this).width() > 991) {
           $('.header__primary-menu').insertAfter($('.region-header'));
