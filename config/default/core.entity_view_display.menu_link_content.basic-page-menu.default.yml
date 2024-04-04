@@ -1,0 +1,18 @@
+uuid: 55569f0a-fa3f-4305-8726-8f135fdb33f0
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.basic-page-menu
+id: menu_link_content.basic-page-menu.default
+targetEntityType: menu_link_content
+bundle: basic-page-menu
+mode: default
+content:
+  children:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  search_api_excerpt: true
