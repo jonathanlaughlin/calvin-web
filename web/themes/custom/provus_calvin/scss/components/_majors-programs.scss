@@ -74,6 +74,10 @@
     font-weight: 400;
     line-height: rem-calc(15);
     color: $gray;
+
+    .field--type-entity-reference {
+      margin: 0;
+    }
   }
 
   &__search {
