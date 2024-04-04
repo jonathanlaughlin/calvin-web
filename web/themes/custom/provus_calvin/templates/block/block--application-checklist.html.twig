@@ -1,0 +1,58 @@
+<div {{ attributes.addClass(classes) }}>
+  {{ title_suffix }}
+  <div class="container application-check-list">
+    <div class="application-check-list__header">
+      <h2>{{ 'Admissions checklist for'|t }}…</h2>
+      <select id="application-check-list">
+        {% if content.app_checklist_items %}
+          {% for item in content.app_checklist_items %}
+            <option value="{{ item.id }}">{{ item.title }}</option>
+          {% endfor %}
+        {% endif %}
+      </select>
+    </div>
+    <div class="application-check-list__content">
+      {% if content.app_checklist_items %}
+        {% for item in content.app_checklist_items %}
+          {% set checklist_step_items = item.data.checklist_step_items %}
+          <div class="row application-check-list-{{ item.id }}">
+            <div class="col-lg-8 col-md-8 col-12 node-body">
+              <ul>
+                {% if checklist_step_items %}
+                  {% for item in checklist_step_items %}
+                    <li>
+                      <h3>{{ item.title }}</h3>
+                      <div class="content">
+                        {{ item.body|raw }}
+                      </div>
+                    </li>
+                  {% endfor %}
+                {% endif %}
+              </ul>
+            </div>
+            <div class="col-lg-4 col-md-4 col-12 node-sidebar">
+              <h3>{{ item.data.information_title }}</h3>
+              {% set other_info_items = item.data.other_info_items %}
+              <ul>
+              {% if other_info_items %}
+                {% for item in other_info_items %}
+                  <li>
+                    {% if item.link.description %}
+                      {# TODO #}
+                      <i class="icon"></i>
+                    {% endif %}
+                    <a href="{{ item.link.uri }}">{{ item.link.title }}</a>
+                    {% if item.link.description %}
+                      <p>{{ item.link.description }}</p>
+                    {% endif %}
+                  </li>
+                {% endfor %}
+              {% endif %}
+              </ul>
+            </div>
+          </div>
+        {% endfor %}
+      {% endif %}
+    </div>
+  </div>
+</div>

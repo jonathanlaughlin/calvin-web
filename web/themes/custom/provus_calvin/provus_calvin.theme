@@ -255,6 +255,70 @@ function provus_calvin_preprocess_block__provus_multi_image(&$variables) {
 /**
  * Implements hook_preprocess_HOOK() for block templates.
  */
+function provus_calvin_preprocess_block__application_checklist(&$variables) {
+  // Get the block content.
+  $block_content = $variables['elements']['content']['#block_content'];
+
+  if ($block_content) {
+    // Get checklist items.
+    $checklist_items = $block_content->field_app_checklist_items;
+    $data = [];
+    if ($checklist_items) {
+      foreach ($checklist_items as $checklist_item) {
+        // Get checklist item title.
+        $checklist_item_title = $checklist_item->entity->field_provus_title->value;
+        
+        // Get checklist step items.
+        $checklist_step_items = $checklist_item->entity->field_app_checklist_step_items;
+
+        // Get checklist other info items.
+        $checklist_info_items = $checklist_item->entity->field_app_checklist_other_info_i;
+
+        $checklist_step_items_data = [];
+        if ($checklist_step_items) {
+          foreach ($checklist_step_items as $step_item) {
+            // Get checklist step item data.
+            $checklist_step_items_data[] = [
+              'title' => $step_item->entity->field_provus_title->value,
+              'body' => $step_item->entity->body->value
+            ];
+          }
+        }
+
+        $checklist_info_items_data = [];
+        if ($checklist_info_items) {
+          foreach ($checklist_info_items as $info_item) {
+            // Get checklist info item data.
+            $link = $info_item->entity->field_provus_link->getValue();
+            $icon = $info_item->entity->field_provus_icon->getValue();
+
+            $checklist_info_items_data[] = [
+              'link' => $link ? $link[0] : null,
+              'icon' => $icon ? $icon[0] : null,
+              'description' => $info_item->entity->field_provus_description->value
+            ];
+          }
+        }
+
+        // Populate data array.
+        $data[] = [
+          'id' => $checklist_item->target_id,
+          'title' => $checklist_item_title,
+          'data' => [
+            'checklist_step_items' => $checklist_step_items_data,
+            'information_title' => $checklist_item->entity->field_information_title->value,
+            'other_info_items' => $checklist_info_items_data,
+          ]
+        ];
+      }
+    }
+    $variables['content']['app_checklist_items'] = $data;
+  }
+}
+
+/**
+ * Implements hook_preprocess_HOOK() for block templates.
+ */
 function provus_calvin_preprocess_block__page_title_block(&$variables) {
   // Get the entity or node object of the current page if available.
   $node = \Drupal::routeMatch()->getParameter('entity');
