@@ -35,6 +35,10 @@
         padding: 0;
       }
 
+      &.slick-dotted {
+        flex-direction: column;
+      }
+
       .slick-track {
         display: flex;
         gap: rem-calc(21);
