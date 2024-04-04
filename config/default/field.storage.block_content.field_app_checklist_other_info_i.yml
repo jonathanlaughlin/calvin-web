@@ -1,0 +1,19 @@
+uuid: cba07090-c4ee-49f0-b8ae-f6e6ba22fad2
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+id: block_content.field_app_checklist_other_info_i
+field_name: field_app_checklist_other_info_i
+entity_type: block_content
+type: entity_reference
+settings:
+  target_type: block_content
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

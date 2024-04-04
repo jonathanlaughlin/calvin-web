@@ -1,0 +1,23 @@
+uuid: 2699bd44-e808-423c-a841-27843d15d0b9
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.application_checklist
+    - field.field.block_content.application_checklist.field_app_checklist_items
+id: block_content.application_checklist.default
+targetEntityType: block_content
+bundle: application_checklist
+mode: default
+content:
+  field_app_checklist_items:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  search_api_excerpt: true

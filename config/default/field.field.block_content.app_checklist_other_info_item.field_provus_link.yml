@@ -1,0 +1,23 @@
+uuid: 28593aec-6f1c-439e-9922-d0b00ddac8eb
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.app_checklist_other_info_item
+    - field.storage.block_content.field_provus_link
+  module:
+    - link
+id: block_content.app_checklist_other_info_item.field_provus_link
+field_name: field_provus_link
+entity_type: block_content
+bundle: app_checklist_other_info_item
+label: Link
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 2
+  link_type: 17
+field_type: link

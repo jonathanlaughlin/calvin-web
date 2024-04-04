@@ -1,0 +1,11 @@
+uuid: 9436f33b-feae-44d0-a006-cb1bfc97ccb4
+langcode: en
+status: true
+dependencies: {  }
+id: application_checklist
+block_id: 'inline_block:application_checklist'
+category: provus_complex_content
+label: 'Application checklist'
+image_path: ''
+image_alt: ''
+weight: -100
