@@ -125,16 +125,20 @@
       margin-bottom: rem-calc(50);
 
       .d-flex.flex-wrap {
+        justify-content: center;
+        @media only screen and (min-width: 768px) {
+          justify-content: flex-start;
+        }
         @include media-breakpoint-up(xl) {
           padding: 0 rem-calc(15);
         }
 
         > .js-form-item {
-          flex: 50%;
-          @include media-breakpoint-up(xl) {
-            flex: 1;
+          @media only screen and (min-width: 991px) and (max-width: 1199px) {
+            flex: 50%;
           }
         }
+
         .js-form-item-title {
           margin: auto 0 auto auto !important;
           width: 100%;
@@ -228,6 +232,13 @@
               &:last-child {
                 padding: 0;
               }
+
+              a {
+                @media (max-width: 375px) {
+                  min-width: rem-calc(140);
+                  font-size: rem-calc(12);
+                }
+              }
             }
           }
         }
@@ -240,7 +251,9 @@
           padding: rem-calc(15) 0;
           justify-content: center;
           display: block;
-          @include media-breakpoint-up(md) {
+          max-width: rem-calc(425);
+
+          @media only screen and (min-width: 875px) {
             min-width: rem-calc(400);
             justify-content: flex-start;
             display: flex;
