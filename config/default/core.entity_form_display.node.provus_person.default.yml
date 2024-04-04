@@ -49,9 +49,9 @@ third_party_settings:
   field_group:
     group_campus_address:
       children:
-        - field_building
         - field_room
         - field_person_address
+        - field_building
       label: 'Campus Address'
       region: content
       parent_name: ''
@@ -196,7 +196,7 @@ content:
         generational: Generational
         credentials: Credentials
       widget_layout: inline
-      show_component_required_marker: false
+      show_component_required_marker: true
       credentials_inline: false
       size:
         title: 6
@@ -208,7 +208,7 @@ content:
       title_display:
         title: description
         given: description
-        middle: none
+        middle: description
         family: description
         generational: description
         credentials: description

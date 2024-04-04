@@ -110,13 +110,13 @@ process:
   field_alternate_title: alt_title
   field_provus_smartdate/value:
     -
-      plugin: calvin_transform_to_timestamp
+      plugin: format_date
       source: start_date
       from_format: 'n/j/Y G:i:s'
       to_format: 'U'
   field_provus_smartdate/end_value:
     -
-      plugin: calvin_transform_to_timestamp
+      plugin: format_date
       source: end_date
       from_format: 'n/j/Y G:i:s'
       to_format: 'U'
@@ -126,7 +126,7 @@ process:
   field_register/uri: registration_link
   field_register_deadline:
     -
-      plugin: calvin_transform_to_timestamp
+      plugin: format_date
       source: registration_deadline
       from_format: 'n/j/Y G:i:s'
       to_format: 'Y-m-d\TH:i:s'

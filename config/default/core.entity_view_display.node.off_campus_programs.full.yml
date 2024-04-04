@@ -476,7 +476,7 @@ third_party_settings:
             weight: 1
             additional:
               layout_builder_styles_style:
-                summary_only: summary_only
+                summary: summary
           -
             uuid: c0b1eb29-5d83-4242-a830-ba4774a4a393
             region: blb_region_col_1

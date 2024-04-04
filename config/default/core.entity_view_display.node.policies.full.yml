@@ -133,7 +133,7 @@ third_party_settings:
             weight: 3
             additional:
               layout_builder_styles_style:
-                summary_only: summary_only
+                summary: summary
           -
             uuid: 5ee6b8ba-773d-4123-9e41-70e99122d2c1
             region: blb_region_col_1

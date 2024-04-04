@@ -55,6 +55,9 @@ process:
   title: title
   body/value: long_description
   body/summary: short_description
+  body/format:
+    plugin: default_value
+    default_value: full_html
   field_identifier: id
   field_facebook_link/uri: field_facebook_link
   field_instagram_link/uri: field_instagram_link

@@ -12,6 +12,7 @@ dependencies:
     - field.field.node.student_organization.field_twitter_link
     - field.field.node.student_organization.field_website
     - field.field.node.student_organization.field_youtube_channel
+    - field.field.node.student_organization.layout_builder__layout
     - node.type.student_organization
   module:
     - text
@@ -43,4 +44,5 @@ hidden:
   field_twitter_link: true
   field_website: true
   field_youtube_channel: true
+  layout_builder__layout: true
   search_api_excerpt: true

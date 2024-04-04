@@ -186,7 +186,9 @@ third_party_settings:
                   trim_length: '600'
                 third_party_settings: {  }
             weight: 1
-            additional: {  }
+            additional:
+              layout_builder_styles_style:
+                summary: summary
           -
             uuid: b4cde912-1f3e-4890-9b84-b847888251ca
             region: blb_region_col_1
