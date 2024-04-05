@@ -255,6 +255,7 @@
 
         li {
           padding: 0;
+          font-family: $font-heading;
           color: $black;
           font-size: rem-calc(28);
           line-height: rem-calc(38);
@@ -314,6 +315,7 @@
           font-size: rem-calc(28);
           line-height: rem-calc(38);
           font-weight: 600;
+          font-family: $font-heading;
 
           a {
             svg {
@@ -331,5 +333,136 @@
   // Full calendar.
   #block-provus-calvin-fullcalendarblock {
     width: 100%;
+    margin-bottom: rem-calc(120);
+
+    .fc {
+      &-scrollgrid {
+        border: 0;
+
+        thead {
+          th {
+            border: 0;
+            padding-bottom: rem-calc(5);
+            a {
+              color: #A3A3A3;
+              font-size: rem-calc(16);
+              line-height: rem-calc(28);
+              text-transform: uppercase;
+            }
+          }
+        }
+
+        tbody {
+          box-shadow: 0 rem-calc(3) rem-calc(8) rem-calc(2) rgba(0, 0, 0, 0.1);
+
+          td {
+            border-color: #E0E0E0;
+          }
+        }
+      }
+
+      &-header-toolbar {
+        background-color: $background-grey-v2;
+        padding: rem-calc(25);
+        margin-bottom: rem-calc(20);
+        display: block;
+      }
+
+      &-toolbar-chunk {
+        display: flex;
+        margin: 0;
+        justify-content: center;
+
+        > * {
+          color: $black;
+          font-size: rem-calc(28);
+          line-height: rem-calc(38);
+          font-weight: 600;
+        }
+
+        h2 {
+          font-family: $font-heading;
+          margin-left: rem-calc(25);
+          padding-left: rem-calc(15);
+        }
+      }
+
+      &-button {
+        background: none;
+        border: none;
+        padding: 0 0 0 rem-calc(15);
+        outline: none;
+        box-shadow: none;
+
+        span {
+          display: none;
+        }
+      }
+
+      &-prev-button {
+        &::before {
+          content: '\f060';
+          font-family: "Font Awesome 5 Free";
+          font-weight: 900;
+          font-size: rem-calc(28);
+          -webkit-text-stroke: rem-calc(2) $background-grey-v2;
+        }
+      }
+
+      &-next-button {
+        &::before {
+          content: '\f061';
+          font-family: "Font Awesome 5 Free";
+          font-weight: 900;
+          font-size: rem-calc(28);
+          -webkit-text-stroke: rem-calc(2) $background-grey-v2;
+        }
+      }
+
+      &-daygrid {
+        a {
+          font-size: rem-calc(19);
+          line-height: rem-calc(11);
+          color: $black;
+          text-decoration: none;
+          font-weight: 300;
+
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+
+        &-day {
+          &-frame {
+            padding: rem-calc(15) rem-calc(10);
+          }
+
+          &-top {
+            flex-direction: row;
+            margin-bottom: rem-calc(15);
+          }
+        }
+      }
+
+      // Event.
+      &-daygrid-event {
+        background: none;
+        border: none;
+        margin-bottom: rem-calc(8);
+        .fc-event-main {
+          .fc-event-title {
+            white-space: pre-line;
+            color: $black;
+            font-size: rem-calc(10);
+            line-height: rem-calc(12);
+            color: $gray;
+
+            &::first-line {
+              font-weight: 600;
+            }
+          }
+        }
+      }
+    }
   }
 }
