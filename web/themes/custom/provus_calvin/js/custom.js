@@ -165,6 +165,20 @@
         });
       });
 
+      // App check list.
+      $('.block-application-checklist').each(function () {
+        $(this).find('#application-check-list').change(function () {
+          const rows = $(this).parent().next().find('.row');
+          const row_id = $(this).val();
+          rows.each(function() {
+            $(this).hide();
+          });
+
+          // Show active item.
+          $(this).parent().next().find('.application-check-list-' + row_id).show();
+        });
+      });
+
       // Majors and Programs Search.
       $('#views-exposed-form-majors-and-programs-majors-and-programs .js-form-item-title').wrap("<div class='majors-programs__search'></div>");
       const resetButton = document.createElement('button');

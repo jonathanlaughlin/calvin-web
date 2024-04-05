@@ -6,7 +6,11 @@
       <select id="application-check-list">
         {% if content.app_checklist_items %}
           {% for item in content.app_checklist_items %}
-            <option value="{{ item.id }}">{{ item.title }}</option>
+            {% if loop.first %}
+              <option value="{{ item.id }}" selected>{{ item.title }}</option>
+            {% else %}
+              <option value="{{ item.id }}">{{ item.title }}</option>
+            {% endif %}
           {% endfor %}
         {% endif %}
       </select>
@@ -15,7 +19,10 @@
       {% if content.app_checklist_items %}
         {% for item in content.app_checklist_items %}
           {% set checklist_step_items = item.data.checklist_step_items %}
-          <div class="row application-check-list-{{ item.id }}">
+          {% if not loop.first %}
+            {% set style_hidden = "display:none;" %}
+          {% endif %}
+          <div class="row application-check-list-{{ item.id }}" style="{{ style_hidden }}">
             <div class="col-lg-8 col-md-8 col-12 node-body">
               <ul>
                 {% if checklist_step_items %}
@@ -37,9 +44,8 @@
               {% if other_info_items %}
                 {% for item in other_info_items %}
                   <li>
-                    {% if item.link.description %}
-                      {# TODO #}
-                      <i class="icon"></i>
+                    {% if item.icon.icon_name %}
+                      <i class="fa-solid fa-{{ item.icon.icon_name }}"></i>
                     {% endif %}
                     <a href="{{ item.link.uri }}">{{ item.link.title }}</a>
                     {% if item.link.description %}
