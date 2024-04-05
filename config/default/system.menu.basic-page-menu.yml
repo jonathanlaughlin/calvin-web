@@ -1,0 +1,8 @@
+uuid: e6471f32-f6b2-4c76-a6ee-ea6be5ec9653
+langcode: en
+status: true
+dependencies: {  }
+id: basic-page-menu
+label: 'Basic Page Menu'
+description: ''
+locked: false
