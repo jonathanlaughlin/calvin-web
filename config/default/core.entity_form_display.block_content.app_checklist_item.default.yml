@@ -34,7 +34,7 @@ bundle: app_checklist_item
 mode: default
 content:
   field_app_checklist_other_info_i:
-    type: inline_entity_form_simple
+    type: inline_entity_form_complex
     weight: 4
     region: content
     settings:
@@ -42,12 +42,17 @@ content:
       override_labels: false
       label_singular: ''
       label_plural: ''
+      allow_new: true
+      allow_existing: false
+      match_operator: CONTAINS
+      allow_duplicate: false
       collapsible: false
       collapsed: false
       revision: false
+      removed_reference: optional
     third_party_settings: {  }
   field_app_checklist_step_items:
-    type: inline_entity_form_simple
+    type: inline_entity_form_complex
     weight: 1
     region: content
     settings:
@@ -55,9 +60,14 @@ content:
       override_labels: false
       label_singular: ''
       label_plural: ''
+      allow_new: true
+      allow_existing: false
+      match_operator: CONTAINS
+      allow_duplicate: false
       collapsible: false
       collapsed: false
       revision: false
+      removed_reference: optional
     third_party_settings: {  }
   field_information_title:
     type: string_textfield

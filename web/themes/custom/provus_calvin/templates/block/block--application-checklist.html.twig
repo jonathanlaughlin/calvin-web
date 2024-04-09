@@ -24,10 +24,10 @@
           {% endif %}
           <div class="row application-check-list-{{ item.id }}" style="{{ style_hidden }}">
             <div class="col-lg-8 col-md-8 col-12 node-body">
-              <ul>
+              <ul class="nav-timeline">
                 {% if checklist_step_items %}
                   {% for item in checklist_step_items %}
-                    <li>
+                    <li class="item">
                       <h3>{{ item.title }}</h3>
                       <div class="content">
                         {{ item.body|raw }}
@@ -40,17 +40,24 @@
             <div class="col-lg-4 col-md-4 col-12 node-sidebar">
               <h3>{{ item.data.information_title }}</h3>
               {% set other_info_items = item.data.other_info_items %}
-              <ul>
+              <ul class="nav other-items">
               {% if other_info_items %}
                 {% for item in other_info_items %}
-                  <li>
-                    {% if item.icon.icon_name %}
-                      <i class="fa-solid fa-{{ item.icon.icon_name }}"></i>
+                  <li class="item">
+                    {% if item.icon %}
+                      {{ item.icon }}
                     {% endif %}
-                    <a href="{{ item.link.uri }}">{{ item.link.title }}</a>
-                    {% if item.link.description %}
-                      <p>{{ item.link.description }}</p>
-                    {% endif %}
+                    <div class="content">
+                      {% if item.link %}
+                        {% set is_external = item.link['#url'].external %}
+                        <a class="{{ is_external ? 'external-link' : '' }}" href="{{ item.link['#url'] }}">
+                          {{ item.link['#title'] }}
+                        </a>
+                      {% endif %}
+                      {% if item.description %}
+                        <p>{{ item.description }}</p>
+                      {% endif %}
+                    </div>
                   </li>
                 {% endfor %}
               {% endif %}

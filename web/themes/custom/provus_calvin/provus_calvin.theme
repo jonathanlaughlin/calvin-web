@@ -289,12 +289,13 @@ function provus_calvin_preprocess_block__application_checklist(&$variables) {
         if ($checklist_info_items) {
           foreach ($checklist_info_items as $info_item) {
             // Get checklist info item data.
-            $link = $info_item->entity->field_provus_link->getValue();
-            $icon = $info_item->entity->field_provus_icon->getValue();
-
+            $link = $info_item->entity->field_provus_link->view();
+            $icon = $info_item->entity->field_provus_icon->view();
+            $icon['#label_display'] = 'hidden';
+            $link = $link ? $link[0] : null;
             $checklist_info_items_data[] = [
-              'link' => $link ? $link[0] : null,
-              'icon' => $icon ? $icon[0] : null,
+              'link' => $link,
+              'icon' => $icon,
               'description' => $info_item->entity->field_provus_description->value
             ];
           }
