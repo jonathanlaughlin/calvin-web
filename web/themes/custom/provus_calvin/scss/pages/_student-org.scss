@@ -1,4 +1,9 @@
 .node--type-student-organization {
+  .node-body{
+    iframe {
+      max-width: -webkit-fill-available;
+    }
+  }
   
   .node-sidebar {
     .student-org-social-links {

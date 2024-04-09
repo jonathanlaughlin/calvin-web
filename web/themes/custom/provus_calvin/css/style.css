@@ -22352,6 +22352,61 @@ body.node--type-research-scholarship #navbar-main {
   padding-top: 3.125rem;
   padding-bottom: 5.625rem; }
 
+.menu-blockbasic-page-menu {
+  border: var(--Padding-padding-0, 0.0625rem) solid #EDEDED;
+  -webkit-box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.1);
+          box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.1);
+  margin-top: 1rem; }
+  .menu-blockbasic-page-menu h2, .menu-blockbasic-page-menu .h2 {
+    background-color: #F6F6F6;
+    margin: 0;
+    font-size: 0.9375rem;
+    line-height: 1.9375rem;
+    text-align: center;
+    color: #8C2131;
+    padding: 0.625rem; }
+  .menu-blockbasic-page-menu ul {
+    display: block;
+    margin: 0; }
+    .menu-blockbasic-page-menu ul li {
+      list-style: none;
+      border: solid 0.0625rem #EDEDED; }
+      .menu-blockbasic-page-menu ul li a {
+        font-size: 0.75rem;
+        line-height: 2.5rem;
+        font-weight: 500;
+        color: #000000 !important;
+        text-decoration: none;
+        padding: 0 1.5625rem;
+        display: block;
+        position: relative; }
+        .menu-blockbasic-page-menu ul li a:hover {
+          text-decoration: underline;
+          font-weight: 600; }
+      .menu-blockbasic-page-menu ul li ul.menu li::before {
+        content: none !important; }
+      .menu-blockbasic-page-menu ul li.with-submenu > a::after {
+        content: " ";
+        background: url("../images/caret-right.svg");
+        background-repeat: no-repeat;
+        position: absolute;
+        height: 0.6875rem;
+        width: 0.9375rem;
+        top: 50%;
+        -webkit-transform: translateY(-50%);
+             -o-transform: translateY(-50%);
+                transform: translateY(-50%);
+        right: 15px;
+        -webkit-transition: all 0.3s ease-in-out;
+        -o-transition: all 0.3s ease-in-out;
+        transition: all 0.3s ease-in-out; }
+      .menu-blockbasic-page-menu ul li.with-submenu > a.expanded::after {
+        -webkit-transform: rotate(90deg);
+             -o-transform: rotate(90deg);
+                transform: rotate(90deg); }
+      .menu-blockbasic-page-menu ul li.with-submenu ul {
+        display: none; }
+
 .node--type-provus-person #block-provus-calvin-page-title {
   margin-bottom: 0; }
   @media (min-width: 87.5rem) {
@@ -22683,6 +22738,9 @@ body.node--type-research-scholarship #navbar-main {
   .region-header-form .form-item-sort-bef-combine,
   .region-header-form .form-actions {
     display: none; }
+
+.node--type-student-organization .node-body iframe {
+  max-width: -webkit-fill-available; }
 
 .node--type-student-organization .node-sidebar .student-org-social-links ul {
   display: -webkit-box;
