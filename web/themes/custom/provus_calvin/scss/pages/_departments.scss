@@ -24,6 +24,22 @@
       .row {
         margin: 0;
       }
+
+      .column_3 {
+        .col {
+          @include media-breakpoint-up(md) {
+            width: 100%;
+
+            > div {
+              max-width: none;
+            }
+          }
+
+          @include media-breakpoint-up(lg) {
+            width: 33%;
+          }
+        }
+      }
     }
   }
 
@@ -87,7 +103,7 @@
     width: 100vw;
     left: calc(-1*(100vw - 100%) / 2);
     border-bottom: rem-calc(1) solid #DCDCDC;
-    margin: rem-calc(30 0 70 0);
+    margin: rem-calc(0 0 70 0);
   }
 
   .card-wrapper {
