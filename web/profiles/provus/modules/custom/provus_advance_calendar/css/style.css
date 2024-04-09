@@ -149,14 +149,6 @@
   padding: 0;
   margin: 0; }
 
-#views-exposed-form-provus-advanced-calendar-events-day .js-form-item,
-#views-exposed-form-provus-advanced-calendar-events-day .form-actions,
-#views-exposed-form-provus-advanced-calendar-events-week .js-form-item,
-#views-exposed-form-provus-advanced-calendar-events-week .form-actions,
-#views-exposed-form-provus-events-calendar-feed-page-1 .js-form-item,
-#views-exposed-form-provus-events-calendar-feed-page-1 .form-actions {
-  margin: 0 1.875rem 0 0 !important; }
-
 #views-exposed-form-provus-advanced-calendar-events-day .form-actions,
 #views-exposed-form-provus-advanced-calendar-events-week .form-actions,
 #views-exposed-form-provus-events-calendar-feed-page-1 .form-actions {

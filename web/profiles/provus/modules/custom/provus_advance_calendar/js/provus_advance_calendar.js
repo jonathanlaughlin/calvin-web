@@ -46,7 +46,7 @@
         d1.setDate(d1.getDate() + eval( 7 * weeksInTheFuture ));
         // Store start of the week dates.
         var startMonth = d1.toLocaleString('default', { month: 'short' });
-        var startMonth = d1.getDate();
+        var startDay = d1.getDate();
         var startYear = d1.getFullYear();
         // Get end of the week dates.
         d1.setDate(d1.getDate() + 6);
@@ -56,7 +56,7 @@
         // Logic to append year if not the same year.
         var rangeFromText = startYear == endYear ? '' : ", " + startYear;
         // Concatenate texts.
-        var rangeIsFrom = startMonth + " " + startMonth + rangeFromText;
+        var rangeIsFrom = startMonth + " " + startDay + rangeFromText;
         var rangeIsTo = endMonth + " " + endDay + ", " + endYear;
         return rangeIsFrom + " – " + rangeIsTo;
     };

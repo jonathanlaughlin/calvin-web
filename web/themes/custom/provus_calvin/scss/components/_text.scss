@@ -68,6 +68,10 @@ ol, ul, ul:not(.nav):not(.contextual-links) {
         -webkit-text-stroke: rem-calc(0.9) $white;
         margin-right: rem-calc(20);
       }
+
+      * {
+        display: contents;
+      }
     }
     .ck-list-bogus-paragraph {
       display: inline;

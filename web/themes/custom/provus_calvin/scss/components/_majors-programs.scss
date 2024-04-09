@@ -433,6 +433,10 @@
               background: none !important;
               width: initial !important;
             }
+
+            * {
+              display: contents;
+            }
           }
           .ck-list-bogus-paragraph {
             display: inline;

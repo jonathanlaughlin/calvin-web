@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e1ac261204974cc1fafd39e55755ecd9",
+    "content-hash": "cae1f94327d4717a31334c8fd2d135e5",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -7023,7 +7023,7 @@
             "extra": {
                 "drupal": {
                     "version": "8.x-1.12",
-                    "datestamp": "1696776683",
+                    "datestamp": "1712319355",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"

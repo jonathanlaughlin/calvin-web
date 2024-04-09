@@ -1,0 +1,36 @@
+uuid: eabd639f-2614-4597-b953-8ae1a9c1df78
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.helpful-links
+  module:
+    - menu_block
+    - system
+  theme:
+    - provus_calvin
+id: provus_calvin_helpfullinks
+theme: provus_calvin
+region: sidebar_first
+weight: 0
+provider: null
+plugin: 'menu_block:helpful-links'
+settings:
+  id: 'menu_block:helpful-links'
+  label: 'Helpful Links:'
+  label_display: visible
+  provider: menu_block
+  follow: false
+  follow_parent: child
+  label_link: false
+  label_type: block
+  level: 1
+  depth: 0
+  expand_all_items: false
+  parent: 'helpful-links:'
+  suggestion: helpful_links
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/events/week\r\n/events/week/*\r\n/events/week?*\r\n/events/day\r\n/events/day/*\r\n/events/day?*"
