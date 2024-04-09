@@ -176,6 +176,18 @@
 
           // Show active item.
           $(this).parent().next().find('.application-check-list-' + row_id).show();
+
+      // Sidebar Menu.
+      $('.menu--basic-page-menu').each(function () {
+        $(this).find("li.with-submenu a").click(function(e) {
+          e.preventDefault();
+          if ($(this).hasClass('expanded')) {
+            $(this).removeClass('expanded');
+          } else {
+            $(this).addClass('expanded');
+          }
+          $(this).siblings('ul.menu').slideToggle("fast");
+
         });
       });
 

@@ -15162,36 +15162,187 @@ body.js-off-canvas-dialog-open::after {
       .accordion-item .accordion-collapse {
         padding: 1.25rem 2.25rem 1.25rem 2.25rem; } }
 
-.block-application-checklist .application-check-list__header {
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
-  display: flex;
-  -webkit-box-align: center;
-  -webkit-align-items: center;
-      -ms-flex-align: center;
-          align-items: center;
-  -webkit-column-gap: 0.9375rem;
-     -moz-column-gap: 0.9375rem;
-          column-gap: 0.9375rem; }
-  .block-application-checklist .application-check-list__header select {
-    border-color: #979797;
-    height: 2.875rem;
-    background: -webkit-gradient(linear, left top, left bottom, color-stop(20.75%, #FFF), to(#D4D4D4));
-    background: -webkit-linear-gradient(top, #FFF 20.75%, #D4D4D4 100%);
-    background: -o-linear-gradient(top, #FFF 20.75%, #D4D4D4 100%);
-    background: linear-gradient(180deg, #FFF 20.75%, #D4D4D4 100%);
-    -webkit-box-shadow: 0px 2px 0px 0px #FFF inset;
-            box-shadow: 0px 2px 0px 0px #FFF inset;
-    -webkit-filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.2));
-            filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.2));
-    padding: 0 0.9375rem;
-    font-size: 1rem;
-    font-family: "Montserrat", sans-serif; }
-
-.block-application-checklist .application-check-list__content h3, .block-application-checklist .application-check-list__content .h3 {
-  font-size: 1.5rem;
-  line-height: 1.9375rem; }
+.block-application-checklist {
+  margin-bottom: 3.75rem; }
+  .block-application-checklist .application-check-list__header {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -webkit-align-items: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-column-gap: 0.9375rem;
+       -moz-column-gap: 0.9375rem;
+            column-gap: 0.9375rem;
+    -webkit-box-pack: center;
+    -webkit-justify-content: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    margin-bottom: 2.5rem;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -webkit-flex-direction: column;
+        -ms-flex-direction: column;
+            flex-direction: column; }
+    @media (min-width: 48rem) {
+      .block-application-checklist .application-check-list__header {
+        -webkit-box-orient: horizontal;
+        -webkit-box-direction: normal;
+        -webkit-flex-direction: row;
+            -ms-flex-direction: row;
+                flex-direction: row; } }
+    .block-application-checklist .application-check-list__header select {
+      border-color: #979797;
+      height: 2.875rem;
+      background: url("../images/Triangles.png"), -webkit-gradient(linear, left top, left bottom, color-stop(20.75%, #FFF), to(#D4D4D4));
+      background: url("../images/Triangles.png"), -webkit-linear-gradient(top, #FFF 20.75%, #D4D4D4 100%);
+      background: url("../images/Triangles.png"), -o-linear-gradient(top, #FFF 20.75%, #D4D4D4 100%);
+      background: url("../images/Triangles.png"), linear-gradient(180deg, #FFF 20.75%, #D4D4D4 100%);
+      background-repeat: no-repeat;
+      background-position: center right;
+      background-position-x: 95%;
+      width: 16.3125rem;
+      -webkit-box-shadow: 0px 2px 0px 0px #FFF inset;
+              box-shadow: 0px 2px 0px 0px #FFF inset;
+      -webkit-filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.2));
+              filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.2));
+      padding: 0 0.9375rem;
+      font-size: 1rem;
+      font-family: "Montserrat", sans-serif;
+      position: relative;
+      appearance: none;
+      -moz-appearance: none;
+      -webkit-appearance: none;
+      outline: none;
+      padding-right: 1.25rem; }
+      .block-application-checklist .application-check-list__header select::-ms-expand {
+        display: none; }
+      .block-application-checklist .application-check-list__header select::after {
+        /* Set background image */
+        content: url("../images/Triangles.png");
+        content: "test";
+        right: 0.625rem;
+        top: 50%;
+        -webkit-transform: translateY(-50%);
+             -o-transform: translateY(-50%);
+                transform: translateY(-50%); }
+  .block-application-checklist .application-check-list__content h3, .block-application-checklist .application-check-list__content .h3 {
+    font-size: 1.5rem;
+    line-height: 1.9375rem; }
+  .block-application-checklist .application-check-list__content .node-body ul.nav-timeline {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    overflow: hidden;
+    z-index: 12;
+    counter-reset: section; }
+    .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item {
+      padding-bottom: 1.875rem;
+      border-left: 0.0625rem solid rgba(201, 201, 201, 0.7);
+      position: relative;
+      padding-left: 3.75rem;
+      margin-left: 1.9375rem;
+      padding-top: 0.75rem; }
+      .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item:last-child {
+        border: 0;
+        padding-bottom: 0;
+        padding-top: 0.0625rem; }
+      .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item:before {
+        content: counter(section);
+        /* Display the incremented counter */
+        counter-increment: section;
+        /* Increment the counter */
+        font-size: 2.25rem;
+        line-height: 3.125rem;
+        font-family: "Fjalla One", sans-serif;
+        color: white;
+        width: 3.75rem;
+        height: 3.75rem;
+        background: #8C2131;
+        border-radius: 50%;
+        position: absolute;
+        left: -1.9375rem;
+        top: 0;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: center;
+        -webkit-justify-content: center;
+            -ms-flex-pack: center;
+                justify-content: center;
+        -webkit-box-align: center;
+        -webkit-align-items: center;
+            -ms-flex-align: center;
+                align-items: center;
+        padding-top: 0.1875rem; }
+      .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item h3, .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item .h3 {
+        margin-top: 0;
+        margin-bottom: 0.625rem;
+        text-decoration: underline; }
+      .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item .content p {
+        font-size: 1rem;
+        line-height: 1.625rem; }
+      .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item .content ol, .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item .content ul, .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item .content ul:not(.nav):not(.contextual-links) {
+        padding-left: 0 !important; }
+        .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item .content ol.styled li, .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item .content ul.styled li, .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item .content ul:not(.nav):not(.contextual-links).styled li {
+          list-style: none;
+          padding-left: 0;
+          display: -webkit-box;
+          display: -webkit-flex;
+          display: -ms-flexbox;
+          display: flex;
+          line-height: 2rem; }
+          .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item .content ol.styled li::before, .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item .content ul.styled li::before, .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item .content ul:not(.nav):not(.contextual-links).styled li::before {
+            font-family: "Font Awesome 5 Free";
+            content: '\f00c';
+            color: #F3CD01;
+            position: initial;
+            background: none;
+            font-weight: 900;
+            -webkit-text-stroke: 0.05625rem white;
+            margin-right: 1.25rem; }
+        .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item .content ol.styled .ck-list-bogus-paragraph, .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item .content ul.styled .ck-list-bogus-paragraph, .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item .content ul:not(.nav):not(.contextual-links).styled .ck-list-bogus-paragraph {
+          display: inline; }
+      .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item .content a {
+        color: #000000;
+        text-decoration: underline; }
+  .block-application-checklist .application-check-list__content .node-sidebar h3, .block-application-checklist .application-check-list__content .node-sidebar .h3 {
+    line-height: 1.9375rem; }
+  .block-application-checklist .application-check-list__content .node-sidebar ul li {
+    all: unset;
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    line-height: normal;
+    margin-bottom: 0.625rem; }
+    .block-application-checklist .application-check-list__content .node-sidebar ul li svg {
+      margin-top: 0.3125rem;
+      height: 1.9375rem;
+      color: #000000; }
+    .block-application-checklist .application-check-list__content .node-sidebar ul li .content {
+      margin-left: 0.9375rem; }
+      .block-application-checklist .application-check-list__content .node-sidebar ul li .content a {
+        font-size: 1rem;
+        line-height: 1.5625rem;
+        text-decoration: underline;
+        font-weight: 500;
+        display: block;
+        margin-bottom: 0.3125rem; }
+        .block-application-checklist .application-check-list__content .node-sidebar ul li .content a.external-link::after {
+          content: '';
+          height: 1.125rem;
+          width: 1.125rem;
+          background-image: url("../images/event-body-link-black.svg");
+          right: 0;
+          bottom: 0.1875rem;
+          position: relative;
+          display: inline-block;
+          margin-left: 0.3125rem;
+          margin-bottom: -0.25rem; }
 
 /* Banner */
 .short-banner {
@@ -22382,6 +22533,61 @@ body.node--type-research-scholarship #navbar-main {
   text-align: center;
   padding-top: 3.125rem;
   padding-bottom: 5.625rem; }
+
+.menu-blockbasic-page-menu {
+  border: var(--Padding-padding-0, 0.0625rem) solid #EDEDED;
+  -webkit-box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.1);
+          box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.1);
+  margin-top: 1rem; }
+  .menu-blockbasic-page-menu h2, .menu-blockbasic-page-menu .h2 {
+    background-color: #F6F6F6;
+    margin: 0;
+    font-size: 0.9375rem;
+    line-height: 1.9375rem;
+    text-align: center;
+    color: #8C2131;
+    padding: 0.625rem; }
+  .menu-blockbasic-page-menu ul {
+    display: block;
+    margin: 0; }
+    .menu-blockbasic-page-menu ul li {
+      list-style: none;
+      border: solid 0.0625rem #EDEDED; }
+      .menu-blockbasic-page-menu ul li a {
+        font-size: 0.75rem;
+        line-height: 2.5rem;
+        font-weight: 500;
+        color: #000000 !important;
+        text-decoration: none;
+        padding: 0 1.5625rem;
+        display: block;
+        position: relative; }
+        .menu-blockbasic-page-menu ul li a:hover {
+          text-decoration: underline;
+          font-weight: 600; }
+      .menu-blockbasic-page-menu ul li ul.menu li::before {
+        content: none !important; }
+      .menu-blockbasic-page-menu ul li.with-submenu > a::after {
+        content: " ";
+        background: url("../images/caret-right.svg");
+        background-repeat: no-repeat;
+        position: absolute;
+        height: 0.6875rem;
+        width: 0.9375rem;
+        top: 50%;
+        -webkit-transform: translateY(-50%);
+             -o-transform: translateY(-50%);
+                transform: translateY(-50%);
+        right: 15px;
+        -webkit-transition: all 0.3s ease-in-out;
+        -o-transition: all 0.3s ease-in-out;
+        transition: all 0.3s ease-in-out; }
+      .menu-blockbasic-page-menu ul li.with-submenu > a.expanded::after {
+        -webkit-transform: rotate(90deg);
+             -o-transform: rotate(90deg);
+                transform: rotate(90deg); }
+      .menu-blockbasic-page-menu ul li.with-submenu ul {
+        display: none; }
 
 .node--type-provus-person #block-provus-calvin-page-title {
   margin-bottom: 0; }
