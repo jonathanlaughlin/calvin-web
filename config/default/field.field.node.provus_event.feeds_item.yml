@@ -1,0 +1,23 @@
+uuid: 941021d4-52eb-44ef-81fe-42c0f0fe1d08
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.feeds_item
+    - node.type.provus_event
+  module:
+    - feeds
+id: node.provus_event.feeds_item
+field_name: feeds_item
+entity_type: node
+bundle: provus_event
+label: 'Feeds item'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:feeds_feed'
+  handler_settings: {  }
+field_type: feeds_item
