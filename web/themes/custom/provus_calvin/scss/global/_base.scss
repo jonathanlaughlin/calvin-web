@@ -82,3 +82,17 @@ a > .layout-builder__link-wrapped {
     padding: 0;
   }
 }
+
+.alert {
+  margin-bottom: rem-calc(30);
+  hr {
+    margin: rem-calc(10) 0;
+    color: $black;
+  }
+
+  h2 {
+    font-size: rem-calc(28);
+    margin: 0;
+    line-height: normal;
+  }
+}
