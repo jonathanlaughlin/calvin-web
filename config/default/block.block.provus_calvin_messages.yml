@@ -10,8 +10,8 @@ _core:
   default_config_hash: w-T6UcXfvueyhmyTSzkKVnYwsyOdJYABI5mnHvGg8RM
 id: provus_calvin_messages
 theme: provus_calvin
-region: highlighted
-weight: 0
+region: title
+weight: -5
 provider: null
 plugin: system_messages_block
 settings:
