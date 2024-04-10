@@ -127,7 +127,6 @@
 
     @include media-breakpoint-up(lg) {
       padding: 0;
-      padding-left: 35px;
       margin-bottom: rem-calc(70);
     }
   }
@@ -160,16 +159,20 @@
     .large-banner-tags {
       margin-bottom: rem-calc(20);
       margin-top: rem-calc(13);
+      display: flex;
+      flex-wrap: wrap;
+      flex-direction: row;
 
       span {
         font-family: $font-body-secondary;
         font-size: rem-calc(12);
         line-height: rem-calc(15);
         color: $white;
+        margin-bottom: rem-calc(5);
 
         &.location {
           position: relative;
-          padding-left: rem-calc(5);
+          padding-left: rem-calc(15);
           &::before {
             color: $primary-hover;
             content: '';
@@ -180,13 +183,13 @@
             border-radius: 50%;
             position: absolute;
             top: 50%;
-            left: -.65em;
+            left: 0;
             transform: translateY(-50%);
           }
         }
 
-        &:not(:first-child) {
-          margin-left: rem-calc(30);
+        &:not(:last-child) {
+          margin-right: rem-calc(20);
         }
       }
     }

@@ -4,25 +4,34 @@
     $('.views-news-slider > .view-content').each(function() {
       const sliderSpeed = $(this).attr('data-slide-speed');
       $(this).slick({
-        slidesToShow: 1,
+        slidesToShow: 2,
         infinite: false,
         variableWidth: true,
         arrows: true,
-        dots: true,
+        dots: false,
         fade: false,
         speed: 1000,
         pauseOnHover: false,
         autoplay: false,
         autoplaySpeed: sliderSpeed,
-        centerMode: true,
+        centerMode: false,
         responsive: [
           {
             breakpoint: 991,
             settings: {
               arrows: false,
               dots: false,
-              slidesToShow: 3,
+              slidesToShow: 2,
               centerMode: false
+            }
+          },
+          {
+            breakpoint: 767,
+            settings: {
+              arrows: false,
+              dots: true,
+              slidesToShow: 1,
+              centerMode: true
             }
           }
         ]
@@ -36,7 +45,7 @@
       let dots = false;
       let slidesToShow = 3;
 
-      if (window.matchMedia("(max-width: 990px)").matches) { 
+      if (window.matchMedia("(max-width: 990px)").matches) {
         dots = true;
         slidesToShow = 1;
       }

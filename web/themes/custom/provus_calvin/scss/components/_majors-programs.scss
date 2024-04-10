@@ -483,7 +483,7 @@
 
         .slick-arrow {
           position: absolute;
-          top: 0;
+          top: rem-calc(-180);
           height: 100%;
           background: $white;
           box-shadow: $white 0 0 rem-calc(20) rem-calc(20);
