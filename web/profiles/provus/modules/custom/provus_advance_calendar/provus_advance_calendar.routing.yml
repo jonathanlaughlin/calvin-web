@@ -1,0 +1,7 @@
+provus_advance_calendar.events_month:
+  path: '/events/month'
+  defaults:
+    _controller: '\Drupal\provus_advance_calendar\Controller\EventsMonth::page'
+    _title: 'Events Month'
+  requirements:
+    _permission: 'access content'

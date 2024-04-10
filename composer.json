@@ -76,6 +76,7 @@
         "drupal/bootstrap_layout_builder": "2.1.2",
         "drupal/bootstrap_sass": "5.0.6",
         "drupal/bootstrap_site_alert": "2.0.0-beta11",
+        "drupal/calendar": "^1.0@beta",
         "drupal/calendar_link": "^3.0",
         "drupal/ckeditor_pastefromword": "^2.0",
         "drupal/conditional_fields": "^4.0@alpha",
@@ -210,6 +211,13 @@
             },
             "drupal/default_content_deploy": {
                 "3376835: Fix layout builder references to inline blocks": "https://www.drupal.org/files/issues/2023-07-25/default_content_deploy-layout-builder-inline-blocks-reference-3376835-2.patch"
+            },
+            "drupal/calendar": {
+                "3177761": "https://www.drupal.org/files/issues/2022-06-13/3177761-6.calendar.Support-for-Smart-Date.patch",
+                "#3396700: Creation of dynamic properties is deprecated": "https://www.drupal.org/files/issues/2023-10-26/calendar-dynamic-properties-3396700-5.patch"
+            },
+            "drupal/smart_date": {
+                "3177760: Smart Date patch to work with calendar.": "https://www.drupal.org/files/issues/2023-09-30/smart_date-support_calendar_module-3177760-13.patch"
             }
         }
     },

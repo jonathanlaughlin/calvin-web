@@ -1,0 +1,84 @@
+.event-calendar {
+  border: rem-calc(1) solid $gray-lightest3;
+  padding: rem-calc(30) rem-calc(35);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: rem-calc(23);
+  flex-direction: column;
+
+  @include media-breakpoint-up(md) {
+    flex-direction: row-reverse;
+  }
+
+  &__left {
+    @include media-breakpoint-up(md) {
+      max-width: rem-calc(455);
+    }
+  }
+
+  &__date {
+    padding: rem-calc(4) rem-calc(20);
+    display: inline-block;
+    background-color: $blue;
+    font-size: rem-calc(12);
+    line-height: rem-calc(27);
+    font-family: $font-body;
+    color: $white;
+    text-transform: uppercase;
+    margin-bottom: rem-calc(15);
+  }
+
+  &__title {
+    margin: 0 0 rem-calc(15) 0;
+    a {
+      font-size: rem-calc(19);
+      font-family: $font-body;
+      line-height: rem-calc(28);
+      font-weight: 500;
+      color: $black;
+    }
+  }
+
+  &__date-location {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: rem-calc(15);
+    flex-direction: column;
+
+    @include media-breakpoint-up(md) {
+      flex-direction: row;
+    }
+
+    svg {
+      color: $black;
+      margin-right: rem-calc(8);
+      padding-top: rem-calc(3);
+    }
+
+    &__location,
+    &__date {
+      display: flex;
+      align-items: flex-start;
+      padding-right: rem-calc(20);
+      color: $gray;
+      font-size: rem-calc(16);
+      line-height: rem-calc(24);
+      font-family: $font-body;
+      margin-bottom: rem-calc(9);
+    }
+  }
+
+  &__image {
+    padding: 0 0 rem-calc(15) 0;
+    @include media-breakpoint-up(md) {
+      padding: 0 0 0 rem-calc(30);
+    }
+
+    img {
+      object-fit: cover;
+      width: rem-calc(260);
+      height: rem-calc(195);
+    }
+  }
+}

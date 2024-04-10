@@ -1,0 +1,7 @@
+name: 'Provus Content: Advance Calendar'
+type: module
+description: 'Advance Calendar'
+core_version_requirement: ^9 || ^10
+package: 'Provus'
+dependencies:
+  - provus_events

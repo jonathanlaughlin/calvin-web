@@ -1,0 +1,10 @@
+uuid: fb05a3e1-f149-41be-86fe-bf0d1efcf7f7
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.calendar
+label: Calendar
+targetEntityType: node
+cache: true

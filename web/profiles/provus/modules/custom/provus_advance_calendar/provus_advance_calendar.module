@@ -1,0 +1,55 @@
+<?php
+
+/**
+ * @file
+ * Contains provus_advance_calendar.module.
+ */
+
+
+/**
+ * Implements hook_theme_suggestions_alter().
+ */
+function provus_advance_calendar_theme_suggestions_alter(array &$suggestions, array $variables, $hook) {
+    // Use switch so we can easily add another hook in the future.
+    switch ($hook) {
+      case 'smart_date_recurring_formatter':
+        $suggestions[] = $hook . '__' . 'custom';
+        break;
+    }
+  }
+
+ /**
+  * Implements hook_theme().
+  */
+ function provus_advance_calendar_theme() {
+    return [
+        'node__provus_event__provus_advanced_calendar_day_week' => [
+            'template' => 'node--provus-advanced-calendar-day-week',
+            'base hook' => 'node'
+        ],
+        'views_view_fields__provus_advanced_calendar__events_day' => [
+            'base hook' => 'views fields'
+        ],
+        'views_view_fields__provus_advanced_calendar__events_week' => [
+            'base hook' => 'views fields'
+        ],
+        'smart_date_recurring_formatter__custom' => [
+            'base hook' => 'smart_date_recurring_formatter',
+            'template' => 'smart-date-recurring-formatter--custom',
+        ],
+   ];
+ }
+
+ // Top of the file.
+use Drupal\views\ViewExecutable;
+
+// ...
+
+/**
+* Implements hook_views_pre_render().
+*/
+function provus_advance_calendar_views_pre_render(ViewExecutable $view) {
+  if (isset($view) && ($view->storage->id() == 'provus_advanced_calendar')) {
+    $view->element['#attached']['library'][] = 'provus_advance_calendar/provus_advance_calendar';
+  }
+}
