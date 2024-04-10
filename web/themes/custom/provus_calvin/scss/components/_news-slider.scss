@@ -129,7 +129,7 @@
           }
 
           &:not(:last-child) {
-            margin-right: rem-calc(30);
+            padding-right: rem-calc(30);
           }
 
           @include media-breakpoint-up(lg) {
