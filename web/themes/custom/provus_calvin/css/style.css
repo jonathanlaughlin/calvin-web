@@ -13772,7 +13772,6 @@ body.js-off-canvas-dialog-open::after {
     @media (min-width: 62rem) {
       .component__large-banner-inner {
         padding: 0;
-        padding-left: 2.1875rem;
         margin-bottom: 4.375rem; } }
   .component__large-banner-content {
     max-width: 28.4375rem; }
@@ -13807,15 +13806,28 @@ body.js-off-canvas-dialog-open::after {
           margin-bottom: 0.625rem; } }
     .component__large-banner-content .large-banner-tags {
       margin-bottom: 1.25rem;
-      margin-top: 0.8125rem; }
+      margin-top: 0.8125rem;
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -ms-flexbox;
+      display: flex;
+      -webkit-flex-wrap: wrap;
+          -ms-flex-wrap: wrap;
+              flex-wrap: wrap;
+      -webkit-box-orient: horizontal;
+      -webkit-box-direction: normal;
+      -webkit-flex-direction: row;
+          -ms-flex-direction: row;
+              flex-direction: row; }
       .component__large-banner-content .large-banner-tags span {
         font-family: "Montserrat", sans-serif;
         font-size: 0.75rem;
         line-height: 0.9375rem;
-        color: white; }
+        color: white;
+        margin-bottom: 0.3125rem; }
         .component__large-banner-content .large-banner-tags span.location {
           position: relative;
-          padding-left: 0.3125rem; }
+          padding-left: 0.9375rem; }
           .component__large-banner-content .large-banner-tags span.location::before {
             color: #C2002F;
             content: '';
@@ -13826,12 +13838,12 @@ body.js-off-canvas-dialog-open::after {
             border-radius: 50%;
             position: absolute;
             top: 50%;
-            left: -.65em;
+            left: 0;
             -webkit-transform: translateY(-50%);
                  -o-transform: translateY(-50%);
                     transform: translateY(-50%); }
-        .component__large-banner-content .large-banner-tags span:not(:first-child) {
-          margin-left: 1.875rem; }
+        .component__large-banner-content .large-banner-tags span:not(:last-child) {
+          margin-right: 1.25rem; }
     .component__large-banner-content .large-banner-body p {
       color: white;
       font-size: 1rem;
@@ -16433,7 +16445,7 @@ a.list-group-item {
     padding: 0 0.9375rem; }
   .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs .slick-arrow {
     position: absolute;
-    top: 0;
+    top: -11.25rem;
     height: 100%;
     background: white;
     -webkit-box-shadow: white 0 0 1.25rem 1.25rem;
@@ -16895,7 +16907,7 @@ a.list-group-item {
           line-height: 1.6875rem; }
         .block-views-blockprovus-news-news-slider .view-content .slick-list .slick-track .views-row:not(:last-child),
         .block-views-blockprovus-events-admission-events-slider .view-content .slick-list .slick-track .views-row:not(:last-child) {
-          margin-right: 1.875rem; }
+          padding-right: 1.875rem; }
         @media (min-width: 62rem) {
           .block-views-blockprovus-news-news-slider .view-content .slick-list .slick-track .views-row:first-child,
           .block-views-blockprovus-events-admission-events-slider .view-content .slick-list .slick-track .views-row:first-child {
