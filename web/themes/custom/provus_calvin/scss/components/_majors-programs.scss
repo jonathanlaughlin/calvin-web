@@ -261,6 +261,7 @@
             min-width: rem-calc(400);
             justify-content: flex-start;
             display: flex;
+            flex-direction: row;
             padding: rem-calc(40);
           }
           legend {
@@ -272,6 +273,7 @@
 
             @include media-breakpoint-up(md) {
               width: auto;
+              display: contents;
             }
 
             * {
