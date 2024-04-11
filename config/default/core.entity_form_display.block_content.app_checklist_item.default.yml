@@ -1,0 +1,89 @@
+uuid: 57538546-3729-40c7-90a6-0ffc992c1cf1
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.app_checklist_item
+    - field.field.block_content.app_checklist_item.field_app_checklist_other_info_i
+    - field.field.block_content.app_checklist_item.field_app_checklist_step_items
+    - field.field.block_content.app_checklist_item.field_information_title
+    - field.field.block_content.app_checklist_item.field_provus_title
+  module:
+    - field_group
+    - inline_entity_form
+third_party_settings:
+  field_group:
+    group_other_information:
+      children:
+        - field_information_title
+        - field_app_checklist_other_info_i
+      label: 'Other Information'
+      region: content
+      parent_name: ''
+      weight: 2
+      format_type: fieldset
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        description: ''
+        required_fields: true
+id: block_content.app_checklist_item.default
+targetEntityType: block_content
+bundle: app_checklist_item
+mode: default
+content:
+  field_app_checklist_other_info_i:
+    type: inline_entity_form_complex
+    weight: 4
+    region: content
+    settings:
+      form_mode: default
+      override_labels: false
+      label_singular: ''
+      label_plural: ''
+      allow_new: true
+      allow_existing: false
+      match_operator: CONTAINS
+      allow_duplicate: false
+      collapsible: false
+      collapsed: false
+      revision: false
+      removed_reference: optional
+    third_party_settings: {  }
+  field_app_checklist_step_items:
+    type: inline_entity_form_complex
+    weight: 1
+    region: content
+    settings:
+      form_mode: default
+      override_labels: false
+      label_singular: ''
+      label_plural: ''
+      allow_new: true
+      allow_existing: false
+      match_operator: CONTAINS
+      allow_duplicate: false
+      collapsible: false
+      collapsed: false
+      revision: false
+      removed_reference: optional
+    third_party_settings: {  }
+  field_information_title:
+    type: string_textfield
+    weight: 3
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_provus_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  info: true

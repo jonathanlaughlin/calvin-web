@@ -164,6 +164,7 @@ third_party_settings:
       denylisted_blocks: {  }
       allowlisted_blocks:
         'Custom block types':
+          - application_checklist
           - call_out
           - oembed_iframe
           - provus_accordion
@@ -194,6 +195,7 @@ third_party_settings:
           - video
         'Inline blocks':
           - 'inline_block:provus_accordion'
+          - 'inline_block:application_checklist'
           - 'inline_block:provus_basic_text'
           - 'inline_block:provus_button'
           - 'inline_block:call_out'

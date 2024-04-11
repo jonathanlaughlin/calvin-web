@@ -1,0 +1,41 @@
+uuid: 081fd14b-e7ab-4c49-bc55-5f0d34175582
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.app_checklist_other_info_item
+    - field.field.block_content.app_checklist_other_info_item.field_provus_description
+    - field.field.block_content.app_checklist_other_info_item.field_provus_icon
+    - field.field.block_content.app_checklist_other_info_item.field_provus_link
+  module:
+    - fontawesome_iconpicker_widget
+    - link
+id: block_content.app_checklist_other_info_item.default
+targetEntityType: block_content
+bundle: app_checklist_other_info_item
+mode: default
+content:
+  field_provus_description:
+    type: string_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_provus_icon:
+    type: fontawesome_iconpicker_widget
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_provus_link:
+    type: link_default
+    weight: 1
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+hidden:
+  info: true

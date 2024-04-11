@@ -1,0 +1,19 @@
+uuid: 4429efe8-4baf-446c-bb28-dbf2d02bf8f8
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.app_checklist_item
+    - field.storage.block_content.field_information_title
+id: block_content.app_checklist_item.field_information_title
+field_name: field_information_title
+entity_type: block_content
+bundle: app_checklist_item
+label: 'Information Title'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string
