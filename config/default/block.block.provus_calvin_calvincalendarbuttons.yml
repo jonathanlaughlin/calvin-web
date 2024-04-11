@@ -1,0 +1,25 @@
+uuid: 5bd90bc5-40c7-4f8d-9aa6-a2b85778dc82
+langcode: en
+status: true
+dependencies:
+  module:
+    - calvin_blocks
+    - system
+  theme:
+    - provus_calvin
+id: provus_calvin_calvincalendarbuttons
+theme: provus_calvin
+region: featured_top
+weight: 0
+provider: null
+plugin: calvin_calendar_buttons
+settings:
+  id: calvin_calendar_buttons
+  label: 'Calvin Calendar Buttons'
+  label_display: '0'
+  provider: calvin_blocks
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/events/day\r\n/events/day?*\r\n/events/day/*\r\n/events/week\r\n/events/week?*\r\n/events/week/*\r\n/events/month\r\n/events/month?*\r\n/events/month/*"
