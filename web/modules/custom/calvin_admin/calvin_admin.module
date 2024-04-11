@@ -85,14 +85,23 @@ function calvin_admin_form_node_form_alter(&$form, FormStateInterface &$form_sta
     $form['field_migrated_author']['widget'][0]['value']['#attributes']['readonly'] = 'readonly';
   }
 
-  // Remove default helptext.
-  if (in_array($form_id, ['node_student_organization_form', 'node_student_organization_edit_form'])) {
-    $form['field_facebook_link']['widget'][0]['uri']['#description'] = '';
-    $form['field_instagram_link']['widget'][0]['uri']['#description'] = '';
-    $form['field_twitter_link']['widget'][0]['uri']['#description'] = '';
-    $form['field_website']['widget'][0]['uri']['#description'] = '';
-    $form['field_youtube_channel']['widget'][0]['uri']['#description'] = '';
+  // Remove default helptext for the ff fields.
+  $fields = [
+    'field_facebook_link',
+    'field_instagram_link',
+    'field_twitter_link',
+    'field_website',
+    'field_youtube_channel',
+    'field_facebook_page',
+    'field_twitter_page'
+  ];
+
+  foreach($fields as $field_name) {
+    if (isset($form[$field_name])) {
+      $form[$field_name]['widget'][0]['uri']['#description'] = '';
+    }
   }
+
 }
 
 /**

@@ -1,0 +1,72 @@
+uuid: 48916faa-a56e-4342-9e1e-2d7de4ce047c
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.sidebar_contact
+    - field.field.node.department.body
+    - field.field.node.department.field_academic_division
+    - field.field.node.department.field_banner_image
+    - field.field.node.department.field_banner_subtitle
+    - field.field.node.department.field_banner_title
+    - field.field.node.department.field_code
+    - field.field.node.department.field_department_email
+    - field.field.node.department.field_department_fax
+    - field.field.node.department.field_department_phone
+    - field.field.node.department.field_events
+    - field.field.node.department.field_facebook_page
+    - field.field.node.department.field_faculty_view_description
+    - field.field.node.department.field_identifier
+    - field.field.node.department.field_instagram_link
+    - field.field.node.department.field_majors_and_programs
+    - field.field.node.department.field_questions_contact
+    - field.field.node.department.field_related_news
+    - field.field.node.department.field_twitter_page
+    - field.field.node.department.layout_builder__layout
+    - node.type.department
+  module:
+    - link
+    - user
+id: node.department.sidebar_contact
+targetEntityType: node
+bundle: department
+mode: sidebar_contact
+content:
+  field_instagram_link:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  addtoany: true
+  body: true
+  field_academic_division: true
+  field_banner_image: true
+  field_banner_subtitle: true
+  field_banner_title: true
+  field_code: true
+  field_department_email: true
+  field_department_fax: true
+  field_department_phone: true
+  field_events: true
+  field_facebook_page: true
+  field_faculty_view_description: true
+  field_identifier: true
+  field_majors_and_programs: true
+  field_questions_contact: true
+  field_related_news: true
+  field_twitter_page: true
+  layout_builder__layout: true
+  search_api_excerpt: true
