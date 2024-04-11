@@ -176,6 +176,8 @@
 
           // Show active item.
           $(this).parent().next().find('.application-check-list-' + row_id).show();
+        });
+      });
 
       // Sidebar Menu.
       $('.menu--basic-page-menu').each(function () {
