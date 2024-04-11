@@ -36,6 +36,9 @@ module:
   default_content_deploy: 0
   editor: 0
   exclude_node_title: 0
+  feeds: 0
+  feeds_ex: 0
+  feeds_tamper: 0
   field: 0
   field_group: 0
   field_ui: 0
@@ -135,6 +138,7 @@ module:
   svg_image: 0
   svg_image_responsive: 0
   system: 0
+  tamper: 0
   taxonomy: 0
   tb_megamenu: 0
   telephone: 0

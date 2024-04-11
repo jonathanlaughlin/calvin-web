@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.node.provus_event.body
+    - field.field.node.provus_event.feeds_item
     - field.field.node.provus_event.field_address
     - field.field.node.provus_event.field_alternate_title
     - field.field.node.provus_event.field_banner_image
@@ -286,6 +287,7 @@ content:
     region: content
 hidden:
   addtoany: true
+  feeds_item: true
   field_featured: true
   layout_builder__layout: true
   search_api_excerpt: true

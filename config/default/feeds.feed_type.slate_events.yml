@@ -1,0 +1,175 @@
+uuid: 3c1c4c94-7e09-4f84-8562-f2d3b2589298
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.provus_event.body
+    - field.field.node.provus_event.field_alternate_title
+    - field.field.node.provus_event.field_event_type
+    - field.field.node.provus_event.field_provus_smartdate
+    - field.field.node.provus_event.field_register
+    - node.type.provus_event
+  module:
+    - feeds_ex
+    - feeds_tamper
+    - node
+    - smart_date
+third_party_settings:
+  feeds_tamper:
+    tampers:
+      c36cc62c-2dfd-4d50-965b-c504d2b1d0e1:
+        find: CONFIRMED
+        replace: published
+        case_sensitive: false
+        word_boundaries: false
+        whole: true
+        uuid: c36cc62c-2dfd-4d50-965b-c504d2b1d0e1
+        plugin: find_replace
+        source: status
+        weight: 3
+        label: 'Find replace'
+      1529bf9b-0143-4a27-bfaa-fd82ef92e514:
+        default_value: Admission
+        only_if_empty: false
+        uuid: 1529bf9b-0143-4a27-bfaa-fd82ef92e514
+        plugin: default_value
+        source: type
+        weight: 0
+        label: 'Set value or default value'
+      0d2e8e11-6497-4f02-8f73-7a666882f2cf:
+        uuid: 0d2e8e11-6497-4f02-8f73-7a666882f2cf
+        plugin: strtotime
+        source: sort_date
+        weight: 0
+        label: 'String to Unix Timestamp'
+label: 'Slate events'
+id: slate_events
+description: ''
+help: ''
+import_period: 43200
+fetcher: http
+fetcher_configuration:
+  auto_detect_feeds: false
+  use_pubsubhubbub: false
+  always_download: false
+  fallback_hub: ''
+  request_timeout: 30
+parser: jsonpath
+parser_configuration:
+  context:
+    value: '$.row.*'
+  source_encoding:
+    - auto
+  display_errors: false
+  line_limit: 100
+processor: 'entity:node'
+processor_configuration:
+  values:
+    type: provus_event
+  langcode: en
+  insert_new: 1
+  update_existing: 0
+  update_non_existent: _delete
+  skip_hash_check: false
+  authorize: true
+  revision: false
+  expire: -1
+  owner_feed_author: false
+  owner_id: 1
+custom_sources:
+  title:
+    value: title
+    label: title
+    machine_name: title
+    type: json
+  '':
+    value: ''
+    label: ''
+    machine_name: ''
+    type: blank
+  description:
+    value: description
+    label: description
+    machine_name: description
+    type: json
+  url:
+    value: url
+    label: url
+    machine_name: url
+    type: json
+  status:
+    value: status
+    label: status
+    machine_name: status
+    type: json
+  type:
+    value: type
+    label: type
+    machine_name: type
+    type: blank
+  category:
+    value: category
+    label: category
+    machine_name: category
+    type: json
+  sort_date:
+    value: sort-date
+    label: sort-date
+    machine_name: sort_date
+    type: json
+mappings:
+  -
+    target: title
+    map:
+      value: title
+    settings:
+      language: null
+    unique: {  }
+  -
+    target: body
+    map:
+      value: description
+      summary: ''
+    settings:
+      language: null
+      format: plain_text
+  -
+    target: field_register
+    map:
+      uri: url
+      title: ''
+    settings:
+      language: null
+  -
+    target: field_provus_smartdate
+    map:
+      value: sort_date
+      end_value: ''
+      rrule: ''
+      duration: ''
+      timezone: ''
+    settings:
+      language: null
+  -
+    target: moderation_state
+    map:
+      value: status
+    settings:
+      language: null
+    unique: {  }
+  -
+    target: field_event_type
+    map:
+      target_id: type
+    settings:
+      language: ''
+      reference_by: name
+      autocreate: 0
+      autocreate_bundle: event_type
+  -
+    target: field_alternate_title
+    map:
+      value: category
+    settings:
+      language: null
+    unique: {  }
