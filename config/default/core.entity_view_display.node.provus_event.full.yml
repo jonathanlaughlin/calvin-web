@@ -32,6 +32,7 @@ dependencies:
     - field.field.node.provus_event.field_video_expires
     - field.field.node.provus_event.layout_builder__layout
     - node.type.provus_event
+    - views.view.provus_advanced_calendar
     - views.view.provus_events
   module:
     - address
@@ -68,7 +69,7 @@ third_party_settings:
               context_mapping: {  }
               views_label: ''
               items_per_page: none
-            weight: 0
+            weight: 1
             additional: {  }
           -
             uuid: ca04489f-40a0-432b-8438-5ab37a9a5e64
@@ -94,7 +95,7 @@ third_party_settings:
               context_mapping: {  }
               views_label: ''
               items_per_page: none
-            weight: 1
+            weight: 2
             additional: {  }
           -
             uuid: 451ae27e-8fa6-4e54-8602-d3455864dbdc
@@ -105,8 +106,23 @@ third_party_settings:
               label_display: '0'
               provider: provus_core
               context_mapping: {  }
-            weight: 2
+            weight: 3
             additional: {  }
+          -
+            uuid: 0cb7db25-43fd-4896-9d29-966331c2e105
+            region: first
+            configuration:
+              id: 'views_block:provus_advanced_calendar-block_3'
+              label: ''
+              label_display: '0'
+              provider: views
+              context_mapping: {  }
+              views_label: ''
+              items_per_page: none
+            weight: 0
+            additional:
+              layout_builder_styles_style:
+                summary: 0
         third_party_settings: {  }
 _core:
   default_config_hash: Qc793-GfeU6YUI3_c5jCXXqfcWsMvoopvV3OLQ9MHtY

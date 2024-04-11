@@ -1,0 +1,29 @@
+uuid: 7f311a8c-9471-457f-9fa8-de438bba739e
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.app_checklist_item
+    - block_content.type.application_checklist
+    - field.storage.block_content.field_app_checklist_items
+id: block_content.application_checklist.field_app_checklist_items
+field_name: field_app_checklist_items
+entity_type: block_content
+bundle: application_checklist
+label: 'Application checklist items'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      app_checklist_item: app_checklist_item
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

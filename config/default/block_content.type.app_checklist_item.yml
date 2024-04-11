@@ -1,0 +1,8 @@
+uuid: aedf367e-db05-45f9-859e-4cb5c0491b15
+langcode: en
+status: true
+dependencies: {  }
+id: app_checklist_item
+label: 'Application checklist item'
+revision: 0
+description: ''

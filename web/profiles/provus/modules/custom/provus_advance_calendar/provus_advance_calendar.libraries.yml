@@ -1,0 +1,9 @@
+# provus_advance_calendar.libraries.yml
+
+provus_advance_calendar:
+  version: VERSION
+  css:
+    theme:
+      css/style.css: {}
+  js:
+    js/provus_advance_calendar.js: {}

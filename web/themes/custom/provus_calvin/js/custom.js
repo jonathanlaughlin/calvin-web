@@ -165,6 +165,20 @@
         });
       });
 
+      // App check list.
+      $('.block-application-checklist').each(function () {
+        $(this).find('#application-check-list').change(function () {
+          const rows = $(this).parent().next().find('.row');
+          const row_id = $(this).val();
+          rows.each(function() {
+            $(this).hide();
+          });
+
+          // Show active item.
+          $(this).parent().next().find('.application-check-list-' + row_id).show();
+        });
+      });
+
       // Sidebar Menu.
       $('.menu--basic-page-menu').each(function () {
         $(this).find("li.with-submenu a").click(function(e) {
@@ -175,6 +189,7 @@
             $(this).addClass('expanded');
           }
           $(this).siblings('ul.menu').slideToggle("fast");
+
         });
       });
 
@@ -210,6 +225,13 @@
 
       // Search focus.
       $('.path-search input[type="search"]').focus();
+
+      // Calendar active button.
+      $('#block-provus-calvin-button1330082661 a').each(function () {
+        if (location.pathname.indexOf($(this).attr('href')) >= 0) {
+          $(this).addClass('active');
+        }
+      });
 
       $(window).resize(function(){
         if ($(this).width() > 991) {

@@ -261,6 +261,7 @@
             min-width: rem-calc(400);
             justify-content: flex-start;
             display: flex;
+            flex-direction: row;
             padding: rem-calc(40);
           }
           legend {
@@ -272,6 +273,7 @@
 
             @include media-breakpoint-up(md) {
               width: auto;
+              display: contents;
             }
 
             * {
@@ -437,6 +439,10 @@
               background: none !important;
               width: initial !important;
             }
+
+            * {
+              display: contents;
+            }
           }
           .ck-list-bogus-paragraph {
             display: inline;
@@ -483,7 +489,7 @@
 
         .slick-arrow {
           position: absolute;
-          top: 0;
+          top: rem-calc(-180);
           height: 100%;
           background: $white;
           box-shadow: $white 0 0 rem-calc(20) rem-calc(20);

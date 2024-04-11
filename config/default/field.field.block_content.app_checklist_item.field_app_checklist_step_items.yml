@@ -1,0 +1,29 @@
+uuid: edd80320-182f-4048-9e33-400d7f82e26e
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.app_checklist_item
+    - block_content.type.app_checklist_step_item
+    - field.storage.block_content.field_app_checklist_step_items
+id: block_content.app_checklist_item.field_app_checklist_step_items
+field_name: field_app_checklist_step_items
+entity_type: block_content
+bundle: app_checklist_item
+label: 'Application checklist Step items'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      app_checklist_step_item: app_checklist_step_item
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

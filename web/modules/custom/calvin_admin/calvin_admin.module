@@ -171,6 +171,47 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
       $view->display_handler->overrideOption('filters', $filters); // override filter options.
     }
   }
+
+  if ($display_id == 'admission_events_slider') {
+    $display_handler = $view->display_handler;
+    $filters = $display_handler->getOption('filters'); // Get filters of view block
+    if (!empty($filters['field_event_type_target_id'])) { // loop through filters of view block
+      // Query the Undergraduate id.
+      $term_query = \Drupal::entityQuery('taxonomy_term')
+        ->accessCheck(TRUE)
+        ->condition('vid', 'event_type')
+        ->condition('name', 'Admission');
+      $result = $term_query->execute();
+      if (!empty($result)) {
+        $filters['field_event_type_target_id']['value'] = [];
+        $filters['field_event_type_target_id']['value'][] = reset($result);
+      }
+      $display_handler->overrideOption('filters', $filters); // override filter options.
+    }
+    // Get the entity or node object of the current page if available.
+    $node = \Drupal::routeMatch()->getParameter('entity');
+    if (\Drupal::routeMatch()->getParameter('node')) {
+      $node = \Drupal::routeMatch()->getParameter('node');
+    }
+    elseif (\Drupal::routeMatch()->getParameter('node_preview')) {
+      $node = \Drupal::routeMatch()->getParameter('node_preview');
+    }
+    
+    if ($node && $node->bundle() != 'department') {
+      $arguments = $display_handler->getOption('arguments');
+      // Remove contextual filter for non department content.
+      if (isset($arguments['field_departments_target_id'])) {
+        unset($arguments['field_departments_target_id']);
+        unset($display_handler->handlers['argument']);
+        $display_handler->overrideOption('arguments', $arguments);
+      }
+    } else {
+      // Append department query param to more url.
+      $more_url = $view->display_handler->getOption('link_url');
+      $more_url .= "?department=" . $node->id();
+      $display_handler->overrideOption('link_url', $more_url);
+    }
+  }
 }
 
 function calvin_admin_form_alter(&$form, FormStateInterface &$form_state, $form_id) {

@@ -1,0 +1,21 @@
+uuid: bd5e9eb5-18eb-4ce2-8147-3394731fc482
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.app_checklist_other_info_item
+    - field.storage.block_content.field_provus_icon
+  module:
+    - fontawesome
+id: block_content.app_checklist_other_info_item.field_provus_icon
+field_name: field_provus_icon
+entity_type: block_content
+bundle: app_checklist_other_info_item
+label: Icon
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: fontawesome_icon

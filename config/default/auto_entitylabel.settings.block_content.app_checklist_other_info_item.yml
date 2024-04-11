@@ -1,0 +1,9 @@
+status: 1
+pattern: '[block_content:field_provus_link:title] (Application checklist Other info item) - [random:number]'
+escape: false
+preserve_titles: false
+save: false
+chunk: 50
+dependencies:
+  config:
+    - block_content.type.app_checklist_other_info_item

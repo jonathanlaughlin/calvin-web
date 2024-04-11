@@ -16,6 +16,8 @@ module:
   bootstrap_layout_builder: 0
   bootstrap_site_alert: 0
   breakpoint: 0
+  calendar: 0
+  calendar_datetime: 0
   calendar_link: 0
   calvin_admin: 0
   calvin_blocks: 0
@@ -103,6 +105,7 @@ module:
   path: 0
   path_alias: 0
   phone_number: 0
+  provus_advance_calendar: 0
   provus_alerts: 0
   provus_blocks: 0
   provus_blog: 0
@@ -147,6 +150,7 @@ module:
   twig_tweak: 0
   user: 0
   views_bootstrap: 0
+  views_templates: 0
   views_ui: 0
   webp: 0
   workflows: 0
