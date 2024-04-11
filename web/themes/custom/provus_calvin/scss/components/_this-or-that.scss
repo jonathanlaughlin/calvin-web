@@ -78,10 +78,11 @@
         transform: translateX(-50%);
         color: $white;
         font-size: rem-calc(19);
-        line-height: rem-calc(46);
+        line-height: 2.875;
         background: $primary;
         border-radius: 50%;
         padding: rem-calc(16);
+        aspect-ratio: 1; /* ensure square or circle shapes */
 
         @include media-breakpoint-up(md) {
           top: calc(50% - 30px);
