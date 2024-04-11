@@ -227,7 +227,7 @@
       $('.path-search input[type="search"]').focus();
 
       // Calendar active button.
-      $('#block-provus-calvin-calvincalendarbuttons a').each(function () {
+      $('.calvin_calendar_buttons a').each(function () {
         if (location.pathname.indexOf($(this).attr('href')) >= 0) {
           $(this).addClass('active');
         }

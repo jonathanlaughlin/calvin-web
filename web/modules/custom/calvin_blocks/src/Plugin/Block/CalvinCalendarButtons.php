@@ -21,29 +21,12 @@ class CalvinCalendarButtons extends BlockBase {
     */
   public function build() {
     return [
-      '#markup' => '
-        <h2>' . $this->t('View As:') . '</h2>
-        <div class="field field--name-field-provus-links field--type-link field--label-hidden field__items">
-          <div class="field__item">
-            <a href="/events/day" title="Day" class="btn btn-primary">
-              <i class="fa fa-bars"></i>
-              ' . $this->t('Day') . '
-            </a>
-          </div>
-          <div class="field__item">
-            <a href="/events/week" title="Week" class="btn btn-primary">
-              <i class="fa fa-list"></i>
-              ' . $this->t('Week') . '
-            </a>
-          </div>
-          <div class="field__item">
-            <a href="/events/month" title="Month" class="btn btn-primary">
-              <i class="fa fa-calendar"></i>
-              ' . $this->t('Month') . '
-            </a>
-          </div>
-        </div>
-      ',
+      '#theme' => 'calvin_calendar_buttons',
+      '#contextual_links' => [
+        'block' => [
+          'route_parameters' => ['block' => $this->getPluginId()],
+        ],
+      ],
     ];
   }
 }
