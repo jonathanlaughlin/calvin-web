@@ -16579,6 +16579,11 @@ a.list-group-item {
           display: -webkit-flex;
           display: -ms-flexbox;
           display: flex;
+          -webkit-box-orient: horizontal;
+          -webkit-box-direction: normal;
+          -webkit-flex-direction: row;
+              -ms-flex-direction: row;
+                  flex-direction: row;
           padding: 2.5rem; } }
       .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .form-composite legend {
         width: auto;
@@ -16588,7 +16593,8 @@ a.list-group-item {
         width: 100%; }
         @media (min-width: 48rem) {
           .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .form-composite legend {
-            width: auto; } }
+            width: auto;
+            display: contents; } }
         .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .form-composite legend * {
           color: white; }
       .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .form-composite .form-radios > .js-form-item {
@@ -17614,73 +17620,6 @@ body.lg-on {
         padding: 2.5rem 0; } }
     .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .form-item-event-type select {
       height: 2.5rem !important; }
-  .calendar-events-page .featured-top .block-provus-button {
-    display: -webkit-box;
-    display: -webkit-flex;
-    display: -ms-flexbox;
-    display: flex;
-    -webkit-box-align: center;
-    -webkit-align-items: center;
-        -ms-flex-align: center;
-            align-items: center;
-    -webkit-box-pack: center;
-    -webkit-justify-content: center;
-        -ms-flex-pack: center;
-            justify-content: center;
-    padding: 1.25rem 0.9375rem;
-    -webkit-box-orient: vertical;
-    -webkit-box-direction: normal;
-    -webkit-flex-direction: column;
-        -ms-flex-direction: column;
-            flex-direction: column; }
-    @media (min-width: 62rem) {
-      .calendar-events-page .featured-top .block-provus-button {
-        -webkit-box-pack: start;
-        -webkit-justify-content: flex-start;
-            -ms-flex-pack: start;
-                justify-content: flex-start;
-        -webkit-box-orient: horizontal;
-        -webkit-box-direction: normal;
-        -webkit-flex-direction: row;
-            -ms-flex-direction: row;
-                flex-direction: row;
-        padding: 1.875rem 0; } }
-    .calendar-events-page .featured-top .block-provus-button > h2, .calendar-events-page .featured-top .block-provus-button > .h2, .calendar-events-page .featured-top .text-long .block-provus-button > h2 {
-      font-family: "Montserrat", sans-serif;
-      font-size: 1rem;
-      line-height: 1.9375rem;
-      font-weight: 400;
-      margin: 0 1.625rem 0 0; }
-    .calendar-events-page .featured-top .block-provus-button .field--type-link a {
-      min-width: initial;
-      font-size: 0.75rem;
-      padding: 0.625rem 1.875rem 0.625rem 0.9375rem;
-      text-align: left;
-      border-color: white;
-      background: transparent;
-      position: relative; }
-      @media (min-width: 48rem) {
-        .calendar-events-page .featured-top .block-provus-button .field--type-link a {
-          min-width: 7.4375rem;
-          font-size: 0.875rem; } }
-      .calendar-events-page .featured-top .block-provus-button .field--type-link a.active, .calendar-events-page .featured-top .block-provus-button .field--type-link a:hover {
-        background: #F3CD01;
-        color: #000000;
-        border-color: #F3CD01; }
-        .calendar-events-page .featured-top .block-provus-button .field--type-link a.active::after, .calendar-events-page .featured-top .block-provus-button .field--type-link a:hover::after {
-          content: "\f00c";
-          font-family: "Font Awesome 5 Free";
-          font-weight: 900;
-          font-size: 0.875rem;
-          color: #000000;
-          position: absolute;
-          top: 0.625rem;
-          right: 0.625rem; }
-          @media (min-width: 48rem) {
-            .calendar-events-page .featured-top .block-provus-button .field--type-link a.active::after, .calendar-events-page .featured-top .block-provus-button .field--type-link a:hover::after {
-              top: 0.75rem; } }
-      .calendar-events-page .featured-top .block-provus-button .field--type-link a svg {
-        color: #979797; }
 
 .calendar-events-page .view-display-id-events_day {
   padding: 0; }
@@ -17763,6 +17702,81 @@ body.lg-on {
       .calendar-events-page .view-display-id-events_week .view-content > h3, .calendar-events-page .view-display-id-events_week .view-content > .h3, .calendar-events-page .view-display-id-events_week .text-long .view-content > h3 {
         font-size: 1.75rem; } }
 
+.calvin_calendar_buttons {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+  -webkit-justify-content: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  padding: 1.25rem 0.9375rem;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -webkit-flex-direction: column;
+      -ms-flex-direction: column;
+          flex-direction: column; }
+  @media (min-width: 62rem) {
+    .calvin_calendar_buttons {
+      -webkit-box-pack: start;
+      -webkit-justify-content: flex-start;
+          -ms-flex-pack: start;
+              justify-content: flex-start;
+      -webkit-box-orient: horizontal;
+      -webkit-box-direction: normal;
+      -webkit-flex-direction: row;
+          -ms-flex-direction: row;
+              flex-direction: row;
+      padding: 1.875rem 0; } }
+  .calvin_calendar_buttons h2, .calvin_calendar_buttons .h2 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1rem;
+    line-height: 1.9375rem;
+    font-weight: 400;
+    margin: 0 1.625rem 0 0; }
+  .calvin_calendar_buttons .field--type-link {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex; }
+    .calvin_calendar_buttons .field--type-link .field__item {
+      margin-right: 0.9375rem; }
+      .calvin_calendar_buttons .field--type-link .field__item a {
+        min-width: initial;
+        font-size: 0.75rem;
+        padding: 0.625rem 1.875rem 0.625rem 0.9375rem;
+        text-align: left;
+        border-color: white;
+        background: transparent;
+        position: relative; }
+        @media (min-width: 48rem) {
+          .calvin_calendar_buttons .field--type-link .field__item a {
+            min-width: 7.4375rem;
+            font-size: 0.875rem; } }
+        .calvin_calendar_buttons .field--type-link .field__item a.active, .calvin_calendar_buttons .field--type-link .field__item a:hover {
+          background: #F3CD01;
+          color: #000000;
+          border-color: #F3CD01; }
+          .calvin_calendar_buttons .field--type-link .field__item a.active::after, .calvin_calendar_buttons .field--type-link .field__item a:hover::after {
+            content: "\f00c";
+            font-family: "Font Awesome 5 Free";
+            font-weight: 900;
+            font-size: 0.875rem;
+            color: #000000;
+            position: absolute;
+            top: 0.625rem;
+            right: 0.625rem; }
+            @media (min-width: 48rem) {
+              .calvin_calendar_buttons .field--type-link .field__item a.active::after, .calvin_calendar_buttons .field--type-link .field__item a:hover::after {
+                top: 0.75rem; } }
+        .calvin_calendar_buttons .field--type-link .field__item a svg {
+          color: #979797; }
+
 .view-id-provus_advanced_calendar.view-display-id-block_3 {
   -webkit-box-shadow: 0 0.125rem 0.3125rem rgba(0, 0, 0, 0.5);
           box-shadow: 0 0.125rem 0.3125rem rgba(0, 0, 0, 0.5);
@@ -17787,7 +17801,7 @@ body.lg-on {
           -ms-flex-pack: justify;
               justify-content: space-between; }
       .view-id-provus_advanced_calendar.view-display-id-block_3 .view-header .js-pager__items li {
-        padding: 0;
+        padding-left: 0 !important;
         color: #000000;
         font-size: 0.875rem;
         line-height: 1.75rem;
@@ -17812,7 +17826,7 @@ body.lg-on {
         .view-id-provus_advanced_calendar.view-display-id-block_3 .view-header .js-pager__items li.pager__item--next span {
           display: none; }
   .view-id-provus_advanced_calendar.view-display-id-block_3 .view-content .month-view {
-    padding: 0 1.25rem 1.25rem; }
+    padding: 0 0 1.25rem 0; }
     .view-id-provus_advanced_calendar.view-display-id-block_3 .view-content .month-view thead tr {
       position: relative; }
       .view-id-provus_advanced_calendar.view-display-id-block_3 .view-content .month-view thead tr::after {
