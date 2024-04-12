@@ -93,10 +93,10 @@ function calvin_admin_form_node_form_alter(&$form, FormStateInterface &$form_sta
     'field_website',
     'field_youtube_channel',
     'field_facebook_page',
-    'field_twitter_page'
+    'field_twitter_page',
   ];
 
-  foreach($fields as $field_name) {
+  foreach ($fields as $field_name) {
     if (isset($form[$field_name])) {
       $form[$field_name]['widget'][0]['uri']['#description'] = '';
     }
