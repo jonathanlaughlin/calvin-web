@@ -2,7 +2,7 @@
   {{ title_suffix }}
   <div class="container application-check-list">
     <div class="application-check-list__header">
-      <h2>{{ 'Admissions checklist for'|t }}…</h2>
+      <h2>{{ 'Application checklist for'|t }}…</h2>
       <select id="application-check-list">
         {% if content.app_checklist_items %}
           {% for item in content.app_checklist_items %}
@@ -50,7 +50,7 @@
                     <div class="content">
                       {% if item.link %}
                         {% set is_external = item.link['#url'].external %}
-                        <a class="{{ is_external ? 'external-link' : '' }}" href="{{ item.link['#url'] }}">
+                        <a class="{{ is_external ? 'external-link' : '' }}" href="{{ item.link['#url'] }}" target="{{ is_external ? '_blank' : '_self' }}">
                           {{ item.link['#title'] }}
                         </a>
                       {% endif %}

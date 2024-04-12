@@ -4,17 +4,19 @@
     &__header {
       display: flex;
       align-items: center;
-      column-gap: rem-calc(15);
       justify-content: center;
       margin-bottom: rem-calc(40);
       flex-direction: column;
 
       @include media-breakpoint-up(md) {
         flex-direction: row;
+        h2 {
+          margin-right: rem-calc(15px);
+        }
       }
 
       select {
-        border-color: $footer-hr-color;
+        border: 1px solid $footer-hr-color;
         height: rem-calc(46);
         background: url('../images/Triangles.png'),linear-gradient(180deg, #FFF 20.75%, #D4D4D4 100%);
         background-repeat: no-repeat;
@@ -31,17 +33,14 @@
         -moz-appearance: none;
         -webkit-appearance: none;  
         outline: none;  
-
+        color: $text-light-grey;
         padding-right: rem-calc(20);
 
         &::-ms-expand { 
           display: none 
         }
         &::after {          
-          // position: absolute;
-          /* Set background image */
           content: url('../images/Triangles.png');
-          content: "test";
           right: rem-calc(10);
           top: 50%;
           transform: translateY(-50%);
@@ -56,6 +55,7 @@
       }
 
       .node-body {
+        border-right: 1px solid $gray-separator;
         ul.nav-timeline {
           margin: 0;
           padding: 0;
@@ -142,6 +142,7 @@
 
       .node-sidebar {
         h3 {
+          font-size: rem-calc(21);
           line-height: rem-calc(31);
         }
 
@@ -184,8 +185,12 @@
                   }
                 }
               }
+
+              p {
+                font-size: rem-calc(14);
+                line-height: rem-calc(21);
+              }
             }
-            
           }
         }
       }
