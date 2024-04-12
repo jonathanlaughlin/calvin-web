@@ -21,6 +21,7 @@ module:
   calendar_link: 0
   calvin_admin: 0
   calvin_blocks: 0
+  calvin_ems_event: 0
   calvin_migrate: 0
   ckeditor5: 0
   comment: 0
@@ -148,6 +149,7 @@ module:
   toolbar: 0
   tour: 0
   twig_tweak: 0
+  ultimate_cron: 0
   user: 0
   views_bootstrap: 0
   views_templates: 0

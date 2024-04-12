@@ -1,0 +1,8 @@
+services:
+  calvin_ems_event.connector:
+    class: Drupal\calvin_ems_event\Service\CalvinEmsEventConnector
+    arguments: ['@config.factory', '@settings', '@http_client', '@logger.channel.calvin_ems_event', '@entity_type.manager']
+  logger.channel.calvin_ems_event:
+    class: Drupal\Core\Logger\LoggerChannel
+    factory: ['@logger.factory', 'get']
+    arguments: ['calvin_ems_event']

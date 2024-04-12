@@ -1,0 +1,7 @@
+calvin_ems_event.feeds:
+  path: '/api/v1/ems-event-feeds'
+  defaults:
+    _controller: '\Drupal\calvin_ems_event\Controller\CalvinEmsEventFeed::feeds'
+    _title: 'Calvin EMS Event Feeds'
+  requirements:
+    _access: 'TRUE'

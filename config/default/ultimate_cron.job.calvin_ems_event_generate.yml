@@ -1,0 +1,29 @@
+uuid: 599a2521-9294-4a93-b370-9e2a2ccaef10
+langcode: en
+status: true
+dependencies:
+  module:
+    - calvin_ems_event
+title: 'Generate EMS Events'
+id: calvin_ems_event_generate
+weight: 0
+module: calvin_ems_event
+callback: calvin_ems_event_generate
+scheduler:
+  id: simple
+  configuration:
+    rules:
+      - '0+@ 0 * * *'
+launcher:
+  id: serial
+  configuration:
+    timeouts:
+      lock_timeout: 3600
+    launcher:
+      thread: 0
+logger:
+  id: database
+  configuration:
+    method: '3'
+    expire: 1209600
+    retain: 1000

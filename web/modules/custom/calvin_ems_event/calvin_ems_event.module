@@ -1,0 +1,19 @@
+<?php
+
+/**
+ * @file
+ * Contains calvin_ems_Event.module.
+ */
+
+/**
+ * Generate EMS Events.
+ */
+function calvin_ems_event_generate() {
+  // Request token.
+  $request_token = \Drupal::service('calvin_ems_event.connector')->requestToken();
+  $token = !empty($request_token['clientToken']) ? $request_token['clientToken'] : '';
+  // Get events.
+  $output = !empty(\Drupal::service('calvin_ems_event.connector')->request($token)) ? \Drupal::service('calvin_ems_event.connector')->request($token)['results'] : [];
+  // Process events.
+  \Drupal::service('calvin_ems_event.connector')->createEvents($output);
+}
