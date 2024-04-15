@@ -1,0 +1,5 @@
+name: 'Calvin EMS Event Integration'
+type: module
+description: 'EMS Integration for Calvin Web University.'
+core_version_requirement: ^8 || ^9 || ^10
+package: 'Calvin Web University'

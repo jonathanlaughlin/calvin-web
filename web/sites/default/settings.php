@@ -44,3 +44,9 @@ if (getenv('IS_DDEV_PROJECT') == 'true' && is_readable($ddev_settings)) {
 
 // Increase Guzzle request time.
 $settings['http_client_config']['timeout'] = 120;
+
+/**
+ * EMS Event settings.
+ */
+$settings['ems_event_client_id'] = 'yfcUXnpvQo-rJfUXNh2Nxw';
+$settings['ems_event_secret'] = 'JQHpkSFTvnnlat5KwWeUrz2QHBloL97-hBKnZbF4syo';

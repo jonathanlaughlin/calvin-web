@@ -1,0 +1,17 @@
+uuid: f464c2cb-f42a-4d8c-9346-f160f67b4bbf
+langcode: en
+status: true
+dependencies:
+  module:
+    - file
+title: 'Deletes temporary files'
+id: file_cron
+weight: 0
+module: file
+callback: file_cron
+scheduler:
+  id: simple
+launcher:
+  id: serial
+logger:
+  id: database

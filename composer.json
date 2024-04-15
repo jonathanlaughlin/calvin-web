@@ -144,6 +144,7 @@
         "drupal/tb_megamenu": "^3.0@alpha",
         "drupal/toastify": "1.0.0-beta6",
         "drupal/twig_tweak": "3.2.1",
+        "drupal/ultimate_cron": "^2.0@alpha",
         "drupal/views_bootstrap": "4.4",
         "drupal/webform": "^6.2",
         "drupal/webp": "^1.0@RC",
