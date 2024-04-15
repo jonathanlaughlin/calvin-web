@@ -74,6 +74,9 @@ source:
     -
       name: homepage_copy
       label: 'Homepage Copy'
+    -
+      name: instagram_page_name
+      label: 'Instagram Page Name'
   constants:
     DEFAULT_URI: '#'
 process:
@@ -109,6 +112,8 @@ process:
   field_facebook_page/title: facebook_page_name
   field_twitter_page/uri: constants/DEFAULT_URI
   field_twitter_page/title: twitter_feed
+  field_instagram_link/uri: constants/DEFAULT_URI
+  field_instagram_link/title: instagram_page_name
   field_related_news:
     -
       plugin: calvin_get_identifier_reference

@@ -16,11 +16,10 @@ dependencies:
     - field.field.node.department.field_facebook_page
     - field.field.node.department.field_faculty_view_description
     - field.field.node.department.field_identifier
+    - field.field.node.department.field_instagram_link
     - field.field.node.department.field_majors_and_programs
     - field.field.node.department.field_questions_contact
     - field.field.node.department.field_related_news
-    - field.field.node.department.field_social_media_name
-    - field.field.node.department.field_social_media_url
     - field.field.node.department.field_twitter_page
     - field.field.node.department.layout_builder__layout
     - node.type.department
@@ -137,6 +136,18 @@ content:
     third_party_settings: {  }
     weight: 137
     region: content
+  field_instagram_link:
+    type: link_separate
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 105
+    region: content
   field_majors_and_programs:
     type: entity_reference_label
     label: above
@@ -160,26 +171,6 @@ content:
       link: true
     third_party_settings: {  }
     weight: 16
-    region: content
-  field_social_media_name:
-    type: string
-    label: above
-    settings:
-      link_to_entity: false
-    third_party_settings: {  }
-    weight: 127
-    region: content
-  field_social_media_url:
-    type: link
-    label: above
-    settings:
-      trim_length: 80
-      url_only: false
-      url_plain: false
-      rel: ''
-      target: ''
-    third_party_settings: {  }
-    weight: 128
     region: content
   field_twitter_page:
     type: link
