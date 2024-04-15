@@ -121,6 +121,7 @@
   }
 }
 
+// View block.
 .view-display-id-majors_and_programs {
   .view-filters {
     .views-exposed-form {
@@ -309,6 +310,7 @@
   }
 }
 
+// Related Programs.
 .view-id-programs.view-display-id-related_programs {
   padding: 0;
   .views-row {
@@ -327,10 +329,12 @@
   }
 }
 
+// Header.
 .view-id-majors_and_programs.view-display-id-majors_and_programs_header {
   padding: 0;
 }
 
+// Related Interests.
 .view-id-programs.view-display-id-related_interests {
   padding: 0 rem-calc(15);
   margin-bottom: rem-calc(30);
@@ -349,7 +353,15 @@
   }
 }
 
+// Node.
 .node--type-majors-and-programs {
+  #main {
+    @media only screen and (min-width: 1190px) and (max-width: 1250px){
+      max-width: rem-calc(1270);
+      padding: 0 rem-calc(25);
+    }
+  }
+
   article {
     &.node--view-mode-full {
       > header {
@@ -489,14 +501,15 @@
 
         .slick-arrow {
           position: absolute;
-          top: rem-calc(-180);
+          top: 0;
           height: 100%;
           background: $white;
-          box-shadow: $white 0 0 rem-calc(20) rem-calc(20);
+          box-shadow: $white 0 0 rem-calc(60) rem-calc(60);
           z-index: 3;
           transition: all 0.3s;
           transform: none;
           width: rem-calc(100);
+          pointer-events: none;
 
           &::before {
             color: $black;
@@ -507,27 +520,31 @@
             opacity: 1;
             background: #8C2131;
             padding: rem-calc(18) rem-calc(19);
+            position: absolute;
+            top: rem-calc(200);
+            pointer-events: all;
+            z-index: 2;
           }
 
           &.slick-prev {
             left: rem-calc(-15);
             @include media-breakpoint-up(lg) {
-              left: rem-calc(-100);
+              left: rem-calc(-80);
             }
             &::before {
               content: '\f060';
-              float: right;
+              right: rem-calc(-30);
             }
           }
 
           &.slick-next {
             right: rem-calc(-15);
             @include media-breakpoint-up(lg) {
-              right: rem-calc(-100);
+              right: rem-calc(-80);
             }
             &::before {
               content: '\f061';
-              float: left;
+              left: rem-calc(-30);
             }
           }
 
@@ -638,6 +655,7 @@
   }
 }
 
+// View page.
 .page-view-majors-and-programs {
   .views-exposed-form {
     .d-flex.flex-wrap {

@@ -17,10 +17,10 @@
         centerMode: false,
         responsive: [
           {
-            breakpoint: 991,
+            breakpoint: 1191,
             settings: {
               arrows: false,
-              dots: false,
+              dots: true,
               slidesToShow: 2,
               centerMode: false
             }

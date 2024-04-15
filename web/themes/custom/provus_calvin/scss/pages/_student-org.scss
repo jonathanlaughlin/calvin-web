@@ -1,10 +1,10 @@
 .node--type-student-organization {
   .node-body{
     iframe {
-      max-width: -webkit-fill-available;
+      max-width: stretch;
     }
   }
-  
+
   .node-sidebar {
     .student-org-social-links {
       ul {

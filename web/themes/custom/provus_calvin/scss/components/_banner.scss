@@ -126,7 +126,7 @@
     padding: rem-calc(0 25);
 
     @include media-breakpoint-up(lg) {
-      padding: 0;
+      max-width: rem-calc(1270);
       margin-bottom: rem-calc(70);
     }
   }

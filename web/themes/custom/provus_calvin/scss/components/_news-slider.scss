@@ -52,12 +52,13 @@
       position: absolute;
       top: 0;
       height: 100%;
-      background: white;
-      box-shadow: white 0 0 20px 20px;
+      background: $white;
+      box-shadow: $white 0 0 rem-calc(60) rem-calc(60);
       z-index: 3;
       transition: all 0.3s;
       transform: none;
       width: rem-calc(100);
+      pointer-events: none;
 
       &::before {
         color: $black;
@@ -68,27 +69,31 @@
         opacity: 1;
         background: #8C2131;
         padding: 18px 19px;
+        position: absolute;
+        top: rem-calc(200);
+        pointer-events: all;
+        z-index: 2;
       }
 
       &.slick-prev {
         left: rem-calc(-15);
         @include media-breakpoint-up(lg) {
-          left: rem-calc(-100);
+          left: rem-calc(-80);
         }
         &::before {
           content: '\f060';
-          float: right;
+          right: rem-calc(-30);
         }
       }
 
       &.slick-next {
         right: rem-calc(-15);
         @include media-breakpoint-up(lg) {
-          right: rem-calc(-100);
+          right: rem-calc(-80);
         }
         &::before {
           content: '\f061';
-          float: left;
+          left: rem-calc(-30);
         }
       }
 
@@ -129,7 +134,7 @@
           }
 
           &:not(:last-child) {
-            padding-right: rem-calc(30);
+            margin-right: rem-calc(30);
           }
 
           @include media-breakpoint-up(lg) {
