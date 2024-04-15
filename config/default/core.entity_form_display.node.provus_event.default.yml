@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.node.provus_event.body
+    - field.field.node.provus_event.feeds_item
     - field.field.node.provus_event.field_address
     - field.field.node.provus_event.field_alternate_title
     - field.field.node.provus_event.field_banner_image
@@ -572,14 +573,11 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_provus_smartdate:
-    type: smartdate_timezone
+    type: smartdate_default
     weight: 12
     region: content
     settings:
       modal: false
-      default_tz: ''
-      custom_tz: ''
-      allowed_timezones: {  }
       default_duration: 60
       default_duration_increments: |-
         30
@@ -587,12 +585,10 @@ content:
         90
         120|2 hours
         custom
-      show_extra: true
-      hide_date: true
-      allday: true
+      show_extra: false
+      hide_date: false
+      allday: false
       remove_seconds: false
-      separator: to
-      add_abbreviations: ''
     third_party_settings:
       smart_date_recur:
         modal: true
@@ -747,6 +743,7 @@ content:
     settings: {  }
     third_party_settings: {  }
 hidden:
+  feeds_item: true
   field_identifier: true
   field_metatags: true
   layout_builder__layout: true

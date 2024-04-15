@@ -5,6 +5,7 @@ dependencies:
   config:
     - core.entity_view_mode.node.events_appearances
     - field.field.node.provus_event.body
+    - field.field.node.provus_event.feeds_item
     - field.field.node.provus_event.field_address
     - field.field.node.provus_event.field_alternate_title
     - field.field.node.provus_event.field_banner_image
@@ -117,6 +118,7 @@ content:
 hidden:
   addtoany: true
   content_moderation_control: true
+  feeds_item: true
   field_address: true
   field_alternate_title: true
   field_departments: true

@@ -416,6 +416,7 @@ display:
       link_display: custom_url
       link_url: /events
       display_extenders: {  }
+      block_hide_empty: true
     cache_metadata:
       max-age: -1
       contexts:
