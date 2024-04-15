@@ -53,3 +53,15 @@ function provus_advance_calendar_views_pre_render(ViewExecutable $view) {
     $view->element['#attached']['library'][] = 'provus_advance_calendar/provus_advance_calendar';
   }
 }
+
+/**
+ * Implements hook_views_pre_view().
+ */
+function provus_advance_calendar_views_pre_view($view, $display_id, &$args) {
+  if ($view->storage->id() == 'provus_advanced_calendar' && $display_id == 'block_3') {
+    $current_path = \Drupal::service('path.current')->getPath();
+    $date = !empty(explode('/', $current_path)[3]) ? explode('/', $current_path)[3] : '';
+    $year_month = !empty($date) ? substr($date, 0, 6) : NULL;
+    $view->setArguments([$year_month]);
+  }
+}

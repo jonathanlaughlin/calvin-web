@@ -59,12 +59,12 @@
         var rangeIsFrom = startMonth + " " + startDay + rangeFromText;
         var rangeIsTo = endMonth + " " + endDay + ", " + endYear;
         return rangeIsFrom + " – " + rangeIsTo;
-    };
+      };
 
-    var weekNumber = $('.week-number').attr('data-number');
-    $('.week-number').text(getDateRangeOfWeek(weekNumber)).addClass('show');
+      var weekNumber = $('.week-number').attr('data-number');
+      $('.week-number').text(getDateRangeOfWeek(weekNumber)).addClass('show');
 
-    $('.view-display-id-block_3 .calendar-calendar tbody tr td.today').parent('tr').addClass('this-week-highlight');
+      $('.view-display-id-block_3 .calendar-calendar tbody tr td.today').parent('tr').addClass('this-week-highlight');
     }
   }
 
