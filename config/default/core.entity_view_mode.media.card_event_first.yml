@@ -1,0 +1,10 @@
+uuid: 420070bb-6a62-4ae3-a284-3e7223d872c4
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.card_event_first
+label: 'Card Event first'
+targetEntityType: media
+cache: true

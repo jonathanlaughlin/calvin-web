@@ -31,11 +31,9 @@ dependencies:
     - field.field.node.provus_event.field_underwriters
     - field.field.node.provus_event.field_video_expires
     - field.field.node.provus_event.layout_builder__layout
-    - image.style.card_news_first_desktop
     - node.type.provus_event
   module:
     - layout_builder
-    - media
     - smart_date
     - text
     - user
@@ -64,13 +62,11 @@ content:
     weight: 0
     region: content
   field_banner_image:
-    type: media_thumbnail
+    type: entity_reference_entity_view
     label: hidden
     settings:
-      image_link: ''
-      image_style: card_news_first_desktop
-      image_loading:
-        attribute: lazy
+      view_mode: card_event_first
+      link: false
     third_party_settings: {  }
     weight: 4
     region: content

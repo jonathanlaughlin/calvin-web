@@ -205,7 +205,7 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
         unset($display_handler->handlers['argument']);
         $display_handler->overrideOption('arguments', $arguments);
       }
-    } else {
+    } elseif ($node && $node->bundle() == 'department') {
       // Append department query param to more url.
       $more_url = $view->display_handler->getOption('link_url');
       $more_url .= "?department=" . $node->id();
