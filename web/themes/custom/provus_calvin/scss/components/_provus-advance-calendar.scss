@@ -110,6 +110,9 @@
           select {
             border-color: $footer-hr-color;
             height: rem-calc(40) !important;
+            color: #4a4a4a;
+            background-image: url('../images/Triangles.png');
+            background-size: auto;
           }
         }
       }
@@ -195,10 +198,6 @@
         }
       }
     }
-
-    .views-row {
-      margin-bottom: rem-calc(23);
-    }
   }
 
   // Events week.
@@ -240,10 +239,11 @@
         @include media-breakpoint-up(md) {
           font-size: rem-calc(28);
         }
+
+        &:not(:first-of-type) {
+          margin-top: rem-calc(38);
+        }
       }
-    }
-    .views-row {
-      margin-bottom: rem-calc(23);
     }
   }
 }

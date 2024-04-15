@@ -15504,7 +15504,7 @@ body.js-off-canvas-dialog-open::after {
   -webkit-flex-direction: column;
       -ms-flex-direction: column;
           flex-direction: column;
-  margin-bottom: 0;
+  margin-bottom: 1.4375rem;
   -webkit-box-shadow: 0 0.1875rem 0.5rem 0 rgba(0, 0, 0, 0.1);
           box-shadow: 0 0.1875rem 0.5rem 0 rgba(0, 0, 0, 0.1); }
   @media only screen and (min-width: 26.625rem) {
@@ -17672,7 +17672,11 @@ body.lg-on {
         padding: 2.5rem 0; } }
     .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .form-item-event-type select {
       border-color: #979797;
-      height: 2.5rem !important; }
+      height: 2.5rem !important;
+      color: #4a4a4a;
+      background-image: url("../images/Triangles.png");
+      -webkit-background-size: auto auto;
+              background-size: auto; }
 
 .calendar-events-page .view-display-id-events_day {
   padding: 0; }
@@ -17730,8 +17734,6 @@ body.lg-on {
     @media (min-width: 48rem) {
       .calendar-events-page .view-display-id-events_day .view-content > h3, .calendar-events-page .view-display-id-events_day .view-content > .h3, .calendar-events-page .view-display-id-events_day .text-long .view-content > h3 {
         font-size: 1.75rem; } }
-  .calendar-events-page .view-display-id-events_day .views-row {
-    margin-bottom: 1.4375rem; }
 
 .calendar-events-page .view-display-id-events_week {
   padding: 0; }
@@ -17756,8 +17758,8 @@ body.lg-on {
     @media (min-width: 48rem) {
       .calendar-events-page .view-display-id-events_week .view-content > h3, .calendar-events-page .view-display-id-events_week .view-content > .h3, .calendar-events-page .view-display-id-events_week .text-long .view-content > h3 {
         font-size: 1.75rem; } }
-  .calendar-events-page .view-display-id-events_week .views-row {
-    margin-bottom: 1.4375rem; }
+    .calendar-events-page .view-display-id-events_week .view-content > h3:not(:first-of-type), .calendar-events-page .view-display-id-events_week .view-content > .h3:not(:first-of-type), .calendar-events-page .view-display-id-events_week .text-long .view-content > h3:not(:first-of-type) {
+      margin-top: 2.375rem; }
 
 .calvin_calendar_buttons {
   display: -webkit-box;

@@ -6,7 +6,7 @@
   align-items: flex-start;
   margin-bottom: rem-calc(23);
   flex-direction: column;
-  margin-bottom: 0;
+  margin-bottom: rem-calc(23);
   box-shadow: 0 rem-calc(3) rem-calc(8) 0 rgba(0, 0, 0, 0.1);
 
   @media only screen and (min-width: 426px) {
