@@ -123,6 +123,7 @@
           height: auto;
           display: flex;
           max-width: calc(100vw - 100px);
+          margin-bottom: rem-calc(20);
 
           @include media-breakpoint-up(md) {
             max-width: rem-calc(385);

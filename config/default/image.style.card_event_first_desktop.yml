@@ -1,0 +1,17 @@
+uuid: c7de2c2d-2100-43c6-b74e-0ce21b12fbe5
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: card_event_first_desktop
+label: 'Card Event First | Desktop'
+effects:
+  e01904a9-25e7-4b85-a0a0-86fce6b727f4:
+    uuid: e01904a9-25e7-4b85-a0a0-86fce6b727f4
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 611
+      height: 289
+      crop_type: focal_point

@@ -14989,10 +14989,12 @@ body.js-off-canvas-dialog-open::after {
   color: #8C2131; }
 
 .node--view-mode-card-news-first .card-img-top,
+.node--view-mode-card-events-first .card-img-top,
 .node--view-mode-featured-news .card-img-top,
 .node--view-mode-provus-card-news .card-img-top {
   height: 18.0625rem; }
   .node--view-mode-card-news-first .card-img-top img,
+  .node--view-mode-card-events-first .card-img-top img,
   .node--view-mode-featured-news .card-img-top img,
   .node--view-mode-provus-card-news .card-img-top img {
     -o-object-fit: cover;
@@ -15000,6 +15002,7 @@ body.js-off-canvas-dialog-open::after {
     height: 18.0625rem; }
 
 .node--view-mode-card-news-first .card-subtitle,
+.node--view-mode-card-events-first .card-subtitle,
 .node--view-mode-featured-news .card-subtitle,
 .node--view-mode-provus-card-news .card-subtitle {
   margin: 0;
@@ -15013,6 +15016,7 @@ body.js-off-canvas-dialog-open::after {
           align-items: center;
   margin-bottom: 0.9375rem; }
   .node--view-mode-card-news-first .card-subtitle__type,
+  .node--view-mode-card-events-first .card-subtitle__type,
   .node--view-mode-featured-news .card-subtitle__type,
   .node--view-mode-provus-card-news .card-subtitle__type {
     padding-left: 0.625rem;
@@ -15020,10 +15024,12 @@ body.js-off-canvas-dialog-open::after {
     position: relative;
     text-decoration: underline; }
     .node--view-mode-card-news-first .card-subtitle__type .field__item,
+    .node--view-mode-card-events-first .card-subtitle__type .field__item,
     .node--view-mode-featured-news .card-subtitle__type .field__item,
     .node--view-mode-provus-card-news .card-subtitle__type .field__item {
       text-decoration: underline; }
     .node--view-mode-card-news-first .card-subtitle__type::before,
+    .node--view-mode-card-events-first .card-subtitle__type::before,
     .node--view-mode-featured-news .card-subtitle__type::before,
     .node--view-mode-provus-card-news .card-subtitle__type::before {
       content: '';
@@ -17205,7 +17211,8 @@ a.list-group-item {
         display: -webkit-flex;
         display: -ms-flexbox;
         display: flex;
-        max-width: calc(100vw - 100px); }
+        max-width: calc(100vw - 100px);
+        margin-bottom: 1.25rem; }
         @media (min-width: 48rem) {
           .block-views-blockprovus-news-news-slider .view-content .slick-list .slick-track .views-row,
           .block-views-blockprovus-events-admission-events-slider .view-content .slick-list .slick-track .views-row {
@@ -21264,7 +21271,8 @@ body.node--type-research-scholarship #navbar-main {
 .node--type-department .menu-blockdepartment-menu {
   border: var(--Padding-padding-0, 0.0625rem) solid #EDEDED;
   -webkit-box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.1);
-          box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.1); }
+          box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.1);
+  margin-bottom: 3.125rem; }
   @media (min-width: 48rem) {
     .node--type-department .menu-blockdepartment-menu {
       margin-left: 1.5625rem; } }
