@@ -32,9 +32,9 @@ class CalvinEmsEventFeed extends ControllerBase {
    */
   public static function create(ContainerInterface $container) {
     return new static(
-        $container->get('calvin_ems_event.connector'),
-        $container->get('request_stack')
-      );
+      $container->get('calvin_ems_event.connector'),
+      $container->get('request_stack')
+    );
   }
 
   /**

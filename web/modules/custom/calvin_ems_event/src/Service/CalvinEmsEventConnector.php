@@ -68,12 +68,12 @@ class CalvinEmsEventConnector {
    *   The entity type manager service.
    */
   public function __construct(
-      ConfigFactoryInterface $config_service,
-      Settings $settings,
-      Client $http_client,
-      LoggerInterface $logger,
-      EntityTypeManager $entityTypeManager
-    ) {
+    ConfigFactoryInterface $config_service,
+    Settings $settings,
+    Client $http_client,
+    LoggerInterface $logger,
+    EntityTypeManager $entityTypeManager
+  ) {
     $this->configSettings = $config_service;
     $this->settings = $settings;
     $this->httpClient = $http_client;
@@ -186,7 +186,7 @@ class CalvinEmsEventConnector {
       77 => 'Normal',
       8 => 'Other campus events',
       3 => 'Lectures & Seminars',
-      5 => 'Sports'
+      5 => 'Sports',
     ];
 
     // Loop through events.
