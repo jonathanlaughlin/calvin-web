@@ -1,0 +1,181 @@
+uuid: 7a7e7370-b338-486f-bb53-0cb23a168925
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.student_orgs_staff
+    - field.field.node.provus_person.field_academic_interests
+    - field.field.node.provus_person.field_academic_title
+    - field.field.node.provus_person.field_awards
+    - field.field.node.provus_person.field_biography
+    - field.field.node.provus_person.field_building
+    - field.field.node.provus_person.field_degrees
+    - field.field.node.provus_person.field_departments
+    - field.field.node.provus_person.field_education
+    - field.field.node.provus_person.field_facebook_link
+    - field.field.node.provus_person.field_id
+    - field.field.node.provus_person.field_identifier
+    - field.field.node.provus_person.field_instagram_link
+    - field.field.node.provus_person.field_job_function
+    - field.field.node.provus_person.field_metatag
+    - field.field.node.provus_person.field_name
+    - field.field.node.provus_person.field_pedagogy
+    - field.field.node.provus_person.field_performances_or_exhibition
+    - field.field.node.provus_person.field_person_publications
+    - field.field.node.provus_person.field_personal_website
+    - field.field.node.provus_person.field_professional_associations
+    - field.field.node.provus_person.field_professional_experience
+    - field.field.node.provus_person.field_professional_services
+    - field.field.node.provus_person.field_provus_email
+    - field.field.node.provus_person.field_provus_media_image
+    - field.field.node.provus_person.field_research
+    - field.field.node.provus_person.field_research_and_scholarship
+    - field.field.node.provus_person.field_room
+    - field.field.node.provus_person.field_student_organization
+    - field.field.node.provus_person.field_telephone
+    - field.field.node.provus_person.field_twitter_link
+    - field.field.node.provus_person.field_type_of_profile
+    - node.type.provus_person
+  module:
+    - layout_builder
+    - link
+    - name
+    - options
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+_core:
+  default_config_hash: U7yHWfJLDBftstqjSX252-luiD3Wn1SLTFUkuVjLHV8
+id: node.provus_person.student_orgs_staff
+targetEntityType: node
+bundle: provus_person
+mode: student_orgs_staff
+content:
+  field_academic_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  field_degrees:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_departments:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 11
+    region: content
+  field_id:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_job_function:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_name:
+    type: name_default
+    label: hidden
+    settings:
+      format: default
+      markup: none
+      list_format: ''
+      link_target: ''
+      preferred_field_reference: ''
+      preferred_field_reference_separator: ', '
+      alternative_field_reference: ''
+      alternative_field_reference_separator: ', '
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_personal_website:
+    type: link_separate
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_provus_email:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_provus_media_image:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: persons_publications
+      link: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_room:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_telephone:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  addtoany: true
+  content_moderation_control: true
+  field_academic_interests: true
+  field_awards: true
+  field_biography: true
+  field_building: true
+  field_education: true
+  field_facebook_link: true
+  field_identifier: true
+  field_instagram_link: true
+  field_metatag: true
+  field_pedagogy: true
+  field_performances_or_exhibition: true
+  field_person_publications: true
+  field_professional_associations: true
+  field_professional_experience: true
+  field_professional_services: true
+  field_research: true
+  field_research_and_scholarship: true
+  field_student_organization: true
+  field_twitter_link: true
+  field_type_of_profile: true
+  search_api_excerpt: true

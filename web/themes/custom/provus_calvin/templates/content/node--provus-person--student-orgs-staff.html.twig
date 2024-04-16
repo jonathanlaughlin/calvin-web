@@ -1,0 +1,46 @@
+<div class="main-content">
+  {% if  content.field_provus_media_image|render %}
+  <div class="image">
+    {{ content.field_provus_media_image.0 }}
+  </div>
+  {% endif %}
+  <div class="other">
+    {{ label }}
+    {% if content.field_academic_title|render %}
+      <span><i>{{ content.field_academic_title.0 }}</i></span>
+    {% endif %}
+    <a href="{{ url }}">{{ 'Full profile'|t }}</a>
+  </div>
+</div>
+<div class="other-info">
+  {% if content.field_telephone|render %}
+    <div class="phone">
+      <i class="fa-solid fa-phone"></i>
+      <span>{{ content.field_telephone.0 }}</span>
+    </div>
+  {% endif %}
+  {% if content.field_provus_email|render %}
+    <div class="email">
+      <i class="fa-solid fa-envelope"></i>
+      <a href="mailto:{{ content.field_provus_email.0 }}">{{ content.field_provus_email.0 }}</a>
+    </div>
+  {% endif %}
+  {% if content.field_departments|render %}
+    <div class="departments">
+      <i class="fa-solid fa-users"></i>
+      <span>
+        {% for key, value in content.field_departments %}
+          {% if key|slice(0, 1) != '#' %}
+            {{ value }}
+          {% endif %}
+        {% endfor %}
+      </span>
+    </div>
+  {% endif %}
+  {% if content.field_room %}
+    <div class="room">
+      <i class="fa-solid fa-location-dot"></i>
+      <span>{{ content.field_room.0 }}</span>
+    </div>
+  {% endif %}
+</div>

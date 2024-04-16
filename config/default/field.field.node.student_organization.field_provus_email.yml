@@ -1,0 +1,19 @@
+uuid: 33ead2c7-ac20-4603-98be-7173d0082d1f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_provus_email
+    - node.type.student_organization
+id: node.student_organization.field_provus_email
+field_name: field_provus_email
+entity_type: node
+bundle: student_organization
+label: Email
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: email

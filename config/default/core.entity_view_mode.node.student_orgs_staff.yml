@@ -1,0 +1,10 @@
+uuid: 22ef6ac4-539f-4ce4-ae3e-469929fe948e
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.student_orgs_staff
+label: "Student Org's Staff"
+targetEntityType: node
+cache: true

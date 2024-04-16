@@ -1,0 +1,29 @@
+uuid: d21f7ed6-6709-4e7f-a70f-f9fdddab241c
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.student_leadership_item
+    - field.storage.node.field_student_leadership
+    - node.type.student_organization
+id: node.student_organization.field_student_leadership
+field_name: field_student_leadership
+entity_type: node
+bundle: student_organization
+label: 'Student Leadership'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      student_leadership_item: student_leadership_item
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -1,0 +1,19 @@
+uuid: 54a8757c-2463-43d4-9b1c-e15b49ecbd34
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.student_leadership_item
+    - field.storage.block_content.field_name
+id: block_content.student_leadership_item.field_name
+field_name: field_name
+entity_type: block_content
+bundle: student_leadership_item
+label: Name
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

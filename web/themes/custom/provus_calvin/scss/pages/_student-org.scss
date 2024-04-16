@@ -26,4 +26,90 @@
       }
     }
   }
+  
+  .field-blocknodestudent-organizationfield-provus-email {
+    margin-bottom: rem-calc(30);
+    h2 {
+      margin-bottom: 0;
+    }
+  }
+  
+  .field-blocknodestudent-organizationfield-student-leadership {
+    margin-bottom: rem-calc(30);
+    h2 {
+      margin-bottom: 0;
+    }
+    ul.student-leadership-items {
+      list-style: disc !important;
+      margin-left: rem-calc(20);
+      li {
+        line-height: rem-calc(30);
+        padding-left: 0 !important;
+
+        &::before {
+          content: none !important;
+        }
+      }
+    }
+  }
+ 
+  .field-blocknodestudent-organizationfield-faculty-staff {
+    margin-bottom: rem-calc(30);
+    .field__item {
+      display: flex;
+      color: $black;
+      margin-bottom: rem-calc(50);
+      flex-direction: column;
+      @include media-breakpoint-up(lg) {
+        flex-direction: row;
+        margin-bottom: rem-calc(30);
+      }
+
+      .main-content {
+        width: 100%;
+        margin-right: rem-calc(20);
+        margin-bottom: rem-calc(10);
+        display: flex;
+
+        @include media-breakpoint-up(lg) {
+          width: 50%;
+        }
+        .image {
+          width: rem-calc(175);
+          float: left;
+          margin-right: rem-calc(25);
+          @include media-breakpoint-up(lg) {
+            width: rem-calc(100);
+          }
+          .field__item,
+          img {
+            margin-bottom: 0;
+          }
+        }
+        .other {
+          flex: 1;
+        }
+        .field--name-title {
+          font-family: $font-heading;
+          font-size: rem-calc(20);
+          text-transform: uppercase;
+          display: block;
+        }
+        span {
+          display: block;
+        }
+      }
+
+      .other-info {
+        > div {
+          display: flex;
+          margin-bottom: rem-calc(5);
+          svg {
+            margin-right: rem-calc(5);
+            margin-top: rem-calc(3);
+          }
+        }
+      }
+    }
+  }
 }
