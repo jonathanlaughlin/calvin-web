@@ -1,0 +1,79 @@
+langcode: en
+status: true
+dependencies: {  }
+id: spark_redirect_import
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: spark
+label: 'Import Spark Redirect'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/news_stories/spark.csv
+  delimiter: ','
+  enclosure: '"'
+  header_offset: 0
+  ids:
+    - id
+  fields:
+    -
+      name: id
+      label: 'Unique ID'
+    -
+      name: title
+      label: Title
+    -
+      name: url_title
+      label: 'Url Title'
+    -
+      name: day
+      label: 'Day'
+    -
+      name: month
+      label: 'Month'
+    -
+      name: year
+      label: 'Year'
+    -
+      name: news_type
+      label: 'News Type'
+  constants:
+    source_prefix: publication/spark/
+    slash: /
+    redirect_prefix: 'internal:/node/'
+    uid_admin: 1
+    status_code: 301
+process:
+  temp_nid:
+    plugin: migration_lookup
+    source: id
+    migration: news_and_stories_csv_import
+  redirect_source:
+    -
+      plugin: skip_on_empty
+      source: url_title
+      method: row
+    -
+      plugin: concat
+      source:
+        - constants/source_prefix
+        - year
+        - constants/slash
+        - month
+        - constants/slash
+        - day
+        - constants/slash
+        - url_title
+  redirect_redirect:
+    plugin: concat
+    source:
+      - constants/redirect_prefix
+      - '@temp_nid'
+  uid: constants/uid_admin
+  status_code: constants/status_code
+destination:
+  plugin: 'entity:redirect'
+migration_dependencies:
+  required:
+    - news_and_stories_csv_import
