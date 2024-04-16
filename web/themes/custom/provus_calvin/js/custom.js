@@ -224,7 +224,9 @@
       });
 
       // Search focus.
-      $('.path-search input[type="search"]').focus();
+      setTimeout(function () {
+        $('.path-search input[type="search"]').focus();
+      }, 500);
 
       // Calendar active button.
       $('.calvin_calendar_buttons a').each(function () {
