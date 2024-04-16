@@ -7,8 +7,11 @@ dependencies:
     - field.field.node.student_organization.body
     - field.field.node.student_organization.field_banner_image
     - field.field.node.student_organization.field_facebook_link
+    - field.field.node.student_organization.field_faculty_staff
     - field.field.node.student_organization.field_identifier
     - field.field.node.student_organization.field_instagram_link
+    - field.field.node.student_organization.field_provus_email
+    - field.field.node.student_organization.field_student_leadership
     - field.field.node.student_organization.field_twitter_link
     - field.field.node.student_organization.field_website
     - field.field.node.student_organization.field_youtube_channel
@@ -98,24 +101,6 @@ third_party_settings:
           context_mapping: {  }
         components:
           -
-            uuid: 80fc6a8b-bd88-439b-8cc0-2018bf1c9b21
-            region: blb_region_col_1
-            configuration:
-              id: 'field_block:node:student_organization:body'
-              label: Body
-              label_display: '0'
-              provider: layout_builder
-              context_mapping:
-                entity: layout_builder.entity
-                view_mode: view_mode
-              formatter:
-                type: text_default
-                label: hidden
-                settings: {  }
-                third_party_settings: {  }
-            weight: 4
-            additional: {  }
-          -
             uuid: 67e62855-e6fd-42a2-bf79-1c95bd808525
             region: blb_region_col_2
             configuration:
@@ -156,6 +141,108 @@ third_party_settings:
               context_mapping: {  }
             weight: 17
             additional: {  }
+          -
+            uuid: 80fc6a8b-bd88-439b-8cc0-2018bf1c9b21
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:student_organization:body'
+              label: Body
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: text_default
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 5
+            additional: {  }
+          -
+            uuid: 7c1bde12-21d2-4fcd-92c1-f9cfd03116d7
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:student_organization:body'
+              label: Body
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: text_summary_only
+                label: hidden
+                settings:
+                  trim_summary: 0
+                  trim_length: '600'
+                third_party_settings: {  }
+            weight: 4
+            additional:
+              layout_builder_styles_style:
+                summary: 0
+          -
+            uuid: f659ee36-229b-4e63-8a07-872b1f22b685
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:student_organization:field_provus_email'
+              label: 'Contact us'
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: basic_string
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 7
+            additional:
+              layout_builder_styles_style:
+                summary: 0
+          -
+            uuid: c84383eb-15dc-4a56-847e-a51708176144
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:student_organization:field_student_leadership'
+              label: 'Student Leadership'
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_entity_view
+                label: hidden
+                settings:
+                  view_mode: default
+                third_party_settings: {  }
+            weight: 8
+            additional:
+              layout_builder_styles_style:
+                summary: 0
+          -
+            uuid: 7b9052fb-d86e-4bc8-a0f1-5b477313cc76
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:student_organization:field_faculty_staff'
+              label: 'Faculty/staff advisor(s)'
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_entity_view
+                label: hidden
+                settings:
+                  view_mode: student_orgs_staff
+                third_party_settings: {  }
+            weight: 10
+            additional:
+              layout_builder_styles_style:
+                summary: 0
         third_party_settings: {  }
       -
         layout_id: layout_onecol
@@ -258,6 +345,9 @@ content:
     region: content
 hidden:
   addtoany: true
+  field_faculty_staff: true
   field_identifier: true
+  field_provus_email: true
+  field_student_leadership: true
   layout_builder__layout: true
   search_api_excerpt: true

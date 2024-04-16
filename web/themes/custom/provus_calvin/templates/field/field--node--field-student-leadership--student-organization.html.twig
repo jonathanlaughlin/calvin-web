@@ -1,0 +1,23 @@
+{%
+  set classes = [
+    'field',
+    'field--name-' ~ field_name|clean_class,
+    'field--type-' ~ field_type|clean_class,
+    'field--label-' ~ label_display
+  ]
+%}
+<div{{ attributes.addClass(classes) }}>
+  <ul class="student-leadership-items">
+    {%- for item in items -%}
+      <li>
+        {{ item.content.field_name.0}},
+        {% if (item.content.field_provus_title|render) %}
+          <i>{{ item.content.field_provus_title.0 }}</i>:
+        {% endif %}
+        {% if (item.content.field_email|render) %}
+          <a href="mailto:{{ item.content.field_email.0 }}">{{ item.content.field_email.0 }}</a>
+        {% endif %}
+      </li>
+      {%- endfor -%}
+    </ul>
+</div>

@@ -1,0 +1,29 @@
+uuid: f89bbba3-6dff-4ec5-902a-f442a3d3aa3e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_faculty_staff
+    - node.type.provus_person
+    - node.type.student_organization
+id: node.student_organization.field_faculty_staff
+field_name: field_faculty_staff
+entity_type: node
+bundle: student_organization
+label: Faculty/Staff
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      provus_person: provus_person
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

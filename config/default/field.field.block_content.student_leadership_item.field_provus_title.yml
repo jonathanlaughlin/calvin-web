@@ -1,0 +1,19 @@
+uuid: a6075b1d-7304-4bd5-8c76-eca8852084dc
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.student_leadership_item
+    - field.storage.block_content.field_provus_title
+id: block_content.student_leadership_item.field_provus_title
+field_name: field_provus_title
+entity_type: block_content
+bundle: student_leadership_item
+label: Title
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string
