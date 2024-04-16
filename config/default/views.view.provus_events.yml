@@ -414,7 +414,7 @@ display:
       use_more_always: true
       use_more_text: 'See all events'
       link_display: custom_url
-      link_url: /events
+      link_url: /events/day
       display_extenders: {  }
       block_hide_empty: true
     cache_metadata:

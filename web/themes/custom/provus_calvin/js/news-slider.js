@@ -58,7 +58,7 @@
           {
             breakpoint: 991,
             settings: {
-              arrows: false,
+              arrows: true,
               dots: false,
               slidesToShow: 2,
               centerMode: false
