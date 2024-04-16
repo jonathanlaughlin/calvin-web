@@ -6,9 +6,18 @@
   align-items: flex-start;
   margin-bottom: rem-calc(23);
   flex-direction: column;
+  margin-bottom: rem-calc(23);
+  box-shadow: 0 rem-calc(3) rem-calc(8) 0 rgba(0, 0, 0, 0.1);
 
-  @include media-breakpoint-up(md) {
+  @media only screen and (min-width: 426px) {
     flex-direction: row-reverse;
+  }
+
+  &__right {
+    @media only screen and (min-width: 426px) {
+      min-width: rem-calc(260);
+      max-width: rem-calc(260);
+    }
   }
 
   &__left {
@@ -35,7 +44,7 @@
       font-size: rem-calc(19);
       font-family: $font-body;
       line-height: rem-calc(28);
-      font-weight: 500;
+      font-weight: 600;
       color: $black;
     }
   }
@@ -77,8 +86,12 @@
 
     img {
       object-fit: cover;
-      width: rem-calc(260);
+      width: 100%;
       height: rem-calc(195);
+
+      @include media-breakpoint-up(xl) {
+        width: rem-calc(260);
+      }
     }
   }
 }

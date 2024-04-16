@@ -119,3 +119,7 @@ faculty-slider:
     js/faculty-slider.js : { minified: true }
   dependencies:
     - provus_calvin/slick
+
+full-calendar:
+  js:
+    js/full-calendar.js : { minified: true }

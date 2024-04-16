@@ -67,6 +67,7 @@
     &__date-time {
       display: flex;
       flex-wrap: wrap;
+      align-items: baseline;
       margin: 0 0 rem-calc(15);
 
       > div {

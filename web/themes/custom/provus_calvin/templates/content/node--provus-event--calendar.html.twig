@@ -78,6 +78,10 @@
   'event-calendar',
 ]
 %}
+{% set ongoing = '' %}
+{% if (content.field_provus_smartdate.0.start.date.value['#markup'] == 'now'|date('M d Y')) or (content.field_provus_smartdate.0.end.date.value['#markup'] == 'now'|date('M d Y')) %}
+  {% set ongoing = 'Ongoing: ' %}
+{% endif %}
 <div{{ attributes.addClass(classes) }}>
   {% block content %}
     <div class="event-calendar__right">
@@ -88,12 +92,12 @@
       {% endif %}
     </div>
     <div class="event-calendar__left">
-      <div class="event-calendar__date">{{ content.field_provus_smartdate.0.value|date('M d, Y') }}</div>
+      <div class="event-calendar__date">{{ content.field_provus_smartdate.0.start.date.value['#markup']|date('M d, Y') }}</div>
       <h4 class="event-calendar__title"><a href="{{ url }}">{{ label }}</a></h4>
       <div class="event-calendar__date-location">
         <div class="event-calendar__date-location__date">
           <i class="fa-solid fa-clock"></i>
-          {{ content.field_provus_smartdate.0.value|date('g:ia') }}
+          {{ ongoing ~ content.field_provus_smartdate.0.start.time.value['#markup'] ~ content.field_provus_smartdate.0.separator['#markup'] ~ content.field_provus_smartdate.0.end.time.value['#markup'] }}
         </div>
         {% if content.field_on_campus_location|render %}
           <div class="event-calendar__date-location__location">
