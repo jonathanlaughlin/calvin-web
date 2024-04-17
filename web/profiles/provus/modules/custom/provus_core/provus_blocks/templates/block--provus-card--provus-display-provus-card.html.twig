@@ -46,7 +46,7 @@
   {% endif %}
   {{ title_suffix }}
   {% block content %}
-    <div{{ content_attributes.addClass('card', 'test') }}>
+    <div{{ content_attributes.addClass('card') }}>
       {% if content.field_provus_header|render %}
         <div class="card-header">
           {{ content.field_provus_header }}

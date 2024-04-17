@@ -20677,7 +20677,12 @@ body[class*="layout"] .header {
             width: 100%;
             position: relative;
             margin-bottom: 1.25rem;
-            grid-column: 1 / -1; }
+            grid-column: 1 / -1;
+            width: 100%;
+            min-width: -webkit-max-content;
+            min-width: -moz-max-content;
+            min-width: max-content;
+            padding-right: 2.5rem; }
             body[class*="layout"] .header .tbm-submenu > .tbm-row > .tbm-column.header::after {
               content: '';
               background: #000000;
@@ -20824,6 +20829,10 @@ body[class*="layout"] .header {
         margin-bottom: 1.25rem; }
         body[class*="layout"] .header .tbm-block .card-title * {
           color: white; }
+      body[class*="layout"] .header .tbm-block .card-text {
+        color: white; }
+        body[class*="layout"] .header .tbm-block .card-text * {
+          color: white; }
       body[class*="layout"] .header .tbm-block .card .btn, body[class*="layout"] .header .tbm-block .card .layout-builder-active .button--primary, .layout-builder-active body[class*="layout"] .header .tbm-block .card .button--primary, body[class*="layout"] .header .tbm-block .card .layout-builder-active #edit-discard-changes, .layout-builder-active body[class*="layout"] .header .tbm-block .card #edit-discard-changes, body[class*="layout"] .header .tbm-block .card .layout-builder-active #edit-revert, .layout-builder-active body[class*="layout"] .header .tbm-block .card #edit-revert, body[class*="layout"] .header .tbm-block .card .view-footer .more-link a, .view-footer .more-link body[class*="layout"] .header .tbm-block .card a, body[class*="layout"] .header .tbm-block .card .horizontal-tabs ul.nav.nav-tabs li.nav-item a.nav-link, .horizontal-tabs ul.nav.nav-tabs li.nav-item body[class*="layout"] .header .tbm-block .card a.nav-link {
         font-family: "Fjalla One", sans-serif;
         padding: 1.0625rem 0.3125rem;
@@ -20950,7 +20959,8 @@ body[class*="layout"] .header {
           display: none; }
         body[class*="layout"] .header .tbm--mobile .tbm-item.open .tbm-group.active .tbm-subnav .header,
         body[class*="layout"] .header .tbm--mobile .tbm-item.open > .tbm-submenu .header {
-          margin-bottom: 0 !important; }
+          margin-bottom: 0 !important;
+          padding-right: 0; }
           body[class*="layout"] .header .tbm--mobile .tbm-item.open .tbm-group.active .tbm-subnav .header::after,
           body[class*="layout"] .header .tbm--mobile .tbm-item.open > .tbm-submenu .header::after {
             background: #6e232c !important; }
