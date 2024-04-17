@@ -17,6 +17,7 @@ regions:
   header_form: 'Header form'
   primary_menu: 'Primary menu'
   secondary_menu: 'Secondary menu'
+  menu_blocks: 'Menu Blocks'
   megamenu: 'Megamenu'
   popular_search: 'Popular search'
   page_top: 'Page top'

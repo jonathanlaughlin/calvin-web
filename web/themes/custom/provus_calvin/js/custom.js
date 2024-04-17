@@ -142,15 +142,31 @@
 
       // Block in megamenu.
       $('.tbm-block').each(function() {
-        const submenuHeight = $(this).parents('.tbm-submenu').outerHeight();
-        const submenuOffset = $(this).parents('.tbm-submenu').offset().top;
-        const blockOffset = $(this).offset().top;
-        const offset = submenuOffset - blockOffset;
-        const line = document.createElement('div');
+        $(this).parents('.tbm-row').addClass('has-block');
+      });
 
-        $(line).addClass('tbm-block__line');
-        $(line).css({'height': submenuHeight, 'top': offset});
-        $(this).prepend(line);
+      // Megamenu observer.
+      new MutationObserver((mutations, observer) => {
+        $(mutations).each((key, mutation) => {
+          // Submenu offset.
+          if (mutation.target.className !== null && mutation.target.className.includes('tbm-item--has-dropdown')) {
+            const megamenuWidth = $('.open .tbm-submenu').outerWidth();
+            const windowWidth = $(window).width();
+            const offsetLeft = $('.open .tbm-submenu').offset()?.left;
+            const totalOffset = megamenuWidth + offsetLeft;
+            // Adjust offset if off view.
+            if (totalOffset > windowWidth) {
+              const newOffset = -Math.abs(totalOffset - windowWidth);
+              $('.open .tbm-submenu').css('left', newOffset);
+            }
+          }
+        });
+      }).observe($('.tbm-main')[0], {
+        attributes: true,
+        attributeFilter: ['class'],
+        attributeOldValue: true,
+        childList: true,
+        subtree: true,
       });
 
       // Mobile menu.
