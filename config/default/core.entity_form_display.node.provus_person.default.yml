@@ -30,12 +30,12 @@ dependencies:
     - field.field.node.provus_person.field_research
     - field.field.node.provus_person.field_research_and_scholarship
     - field.field.node.provus_person.field_room
+    - field.field.node.provus_person.field_short_description
     - field.field.node.provus_person.field_student_organization
     - field.field.node.provus_person.field_telephone
     - field.field.node.provus_person.field_twitter_link
     - field.field.node.provus_person.field_type_of_profile
     - node.type.provus_person
-    - workflows.workflow.basic
   module:
     - content_moderation
     - field_group
@@ -311,6 +311,14 @@ content:
     region: content
     settings:
       size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_short_description:
+    type: text_textarea
+    weight: 13
+    region: content
+    settings:
+      rows: 5
       placeholder: ''
     third_party_settings: {  }
   field_student_organization:

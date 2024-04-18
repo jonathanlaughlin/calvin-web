@@ -1,0 +1,22 @@
+uuid: 26f35988-9e4e-4f6d-9691-082451be2823
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_short_description
+    - node.type.provus_person
+  module:
+    - text
+id: node.provus_person.field_short_description
+field_name: field_short_description
+entity_type: node
+bundle: provus_person
+label: 'Short Bio'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

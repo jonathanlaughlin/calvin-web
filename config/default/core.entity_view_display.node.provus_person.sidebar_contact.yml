@@ -31,6 +31,7 @@ dependencies:
     - field.field.node.provus_person.field_research
     - field.field.node.provus_person.field_research_and_scholarship
     - field.field.node.provus_person.field_room
+    - field.field.node.provus_person.field_short_description
     - field.field.node.provus_person.field_student_organization
     - field.field.node.provus_person.field_telephone
     - field.field.node.provus_person.field_twitter_link
@@ -306,5 +307,6 @@ hidden:
   addtoany: true
   field_building: true
   field_person_publications: true
+  field_short_description: true
   field_student_organization: true
   search_api_excerpt: true

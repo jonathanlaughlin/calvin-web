@@ -122,6 +122,9 @@ source:
     -
       name: student_organizations
       label: 'Student Organizations'
+    -
+      name: short_bio
+      label: 'Short Bio'
 process:
   field_identifier: id
   field_id: field_id
@@ -203,6 +206,7 @@ process:
       plugin: callback
       callable: strip_tags
       source: pedagogy
+  field_short_description/value: short_bio
 destination:
   plugin: 'entity:node'
   default_bundle: provus_person
