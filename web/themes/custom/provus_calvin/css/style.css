@@ -19168,7 +19168,7 @@ main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled) {
     main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled) li:before {
       content: '';
       position: absolute;
-      top: 1rem;
+      top: 1.125rem;
       left: 0.1875rem;
       width: 0.125rem;
       height: 0.125rem;
@@ -22172,75 +22172,6 @@ body.node--type-research-scholarship #navbar-main {
     @media (min-width: 62rem) {
       .place-node .main-content {
         padding-right: 3.125rem; } }
-    .place-node .main-content .place-header {
-      display: -webkit-box;
-      display: -webkit-flex;
-      display: -ms-flexbox;
-      display: flex;
-      -webkit-box-orient: vertical;
-      -webkit-box-direction: normal;
-      -webkit-flex-direction: column;
-          -ms-flex-direction: column;
-              flex-direction: column; }
-      @media (min-width: 48rem) {
-        .place-node .main-content .place-header {
-          -webkit-box-orient: horizontal;
-          -webkit-box-direction: normal;
-          -webkit-flex-direction: row;
-              -ms-flex-direction: row;
-                  flex-direction: row; } }
-      .place-node .main-content .place-header h1, .place-node .main-content .place-header .h1 {
-        margin-bottom: 0; }
-      .place-node .main-content .place-header h4, .place-node .main-content .place-header .h4 {
-        font-family: "Montserrat", sans-serif;
-        font-size: 1.5rem;
-        line-height: 1.8125rem;
-        font-weight: 500;
-        font-style: italic;
-        color: #616161;
-        margin-top: 0; }
-      .place-node .main-content .place-header .type {
-        margin-top: 1.875rem;
-        display: -webkit-box;
-        display: -webkit-flex;
-        display: -ms-flexbox;
-        display: flex;
-        -webkit-box-align: baseline;
-        -webkit-align-items: baseline;
-            -ms-flex-align: baseline;
-                align-items: baseline;
-        padding-right: 1.875rem; }
-        @media (min-width: 48rem) {
-          .place-node .main-content .place-header .type {
-            margin-top: 0; } }
-        .place-node .main-content .place-header .type label {
-          font-size: 0.8125rem;
-          line-height: 1.875rem;
-          font-weight: 500;
-          color: #000000;
-          margin-right: 0.3125rem; }
-          @media (min-width: 62rem) {
-            .place-node .main-content .place-header .type label {
-              font-size: 1rem;
-              line-height: 2.375rem; } }
-        .place-node .main-content .place-header .type div.field {
-          display: inline-block;
-          margin: 0; }
-          .place-node .main-content .place-header .type div.field .field__item {
-            float: left;
-            margin-right: 0.3125rem; }
-            .place-node .main-content .place-header .type div.field .field__item:not(:last-child)::after {
-              content: "|";
-              color: #C9C9C9;
-              margin-left: 0.3125rem; }
-            .place-node .main-content .place-header .type div.field .field__item a {
-              color: #8C2131;
-              font-size: 0.8125rem;
-              line-height: 1.875rem; }
-              @media (min-width: 62rem) {
-                .place-node .main-content .place-header .type div.field .field__item a {
-                  font-size: 1rem;
-                  line-height: 2.375rem; } }
     .place-node .main-content .content-body > div {
       margin-bottom: 3.125rem; }
       .place-node .main-content .content-body > div ul li {
@@ -22294,6 +22225,67 @@ body.node--type-research-scholarship #navbar-main {
           color: #8C2131;
           width: 1.4375rem;
           height: 1.4375rem; }
+  .place-node .place-header {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -webkit-flex-direction: column;
+        -ms-flex-direction: column;
+            flex-direction: column; }
+    .place-node .place-header h1, .place-node .place-header .h1 {
+      margin-bottom: 0; }
+    .place-node .place-header h4, .place-node .place-header .h4 {
+      font-family: "Montserrat", sans-serif;
+      font-size: 1.5rem;
+      line-height: 1.8125rem;
+      font-weight: 500;
+      font-style: italic;
+      color: #616161;
+      margin-top: 0; }
+    .place-node .place-header .type {
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -ms-flexbox;
+      display: flex;
+      -webkit-box-align: baseline;
+      -webkit-align-items: baseline;
+          -ms-flex-align: baseline;
+              align-items: baseline; }
+      .place-node .place-header .type label {
+        font-size: 0.8125rem;
+        line-height: 1.875rem;
+        font-weight: 500;
+        color: #000000;
+        margin-right: 0.3125rem; }
+        @media (min-width: 62rem) {
+          .place-node .place-header .type label {
+            font-size: 1rem;
+            line-height: 2.375rem; } }
+      .place-node .place-header .type div.field {
+        display: inline-block;
+        margin: 0; }
+        .place-node .place-header .type div.field .field__item {
+          float: left;
+          margin-right: 0.3125rem; }
+          .place-node .place-header .type div.field .field__item:not(:last-child)::after {
+            content: "|";
+            color: #C9C9C9;
+            margin-left: 0.3125rem; }
+          .place-node .place-header .type div.field .field__item a {
+            color: #8C2131;
+            font-size: 0.8125rem;
+            line-height: 1.875rem; }
+            @media (min-width: 62rem) {
+              .place-node .place-header .type div.field .field__item a {
+                font-size: 1rem;
+                line-height: 2.375rem; } }
+  .place-node .place-image img {
+    width: 100%;
+    max-width: 53.125rem;
+    margin: 0 auto 1rem auto; }
 
 .view-provus-basic-search .views-row {
   margin-bottom: 2rem; }

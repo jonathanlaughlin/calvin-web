@@ -87,22 +87,10 @@
     <div class="article-body-wrapper place-node">
       <div class="row">
         <div class="main-content">
-          <div class="place-header">
-            {% if content.field_type|render %}
-              <div class="type">
-                <label>{{ 'Type'|t }}:</label>
-                {{ content.field_type }}
-              </div>
-            {% endif %}
-            {% if content.field_primary_function|render %}
-              <div class="type">
-                <label>{{ 'Primary Function'|t }}:</label>
-                {{ content.field_primary_function }}
-              </div>
-            {% endif %}
-          </div>
-          <hr>
           <div class="node__content clearfix">
+            <div class="place-image">
+              {{ content.field_banner_image }}
+            </div>
             <div class="content-body">
               {% if content.field_streaming_video|render %}
                 <div class="video">
@@ -116,7 +104,6 @@
               {% endif %}
               {% if content.body|render %}
                 <div class="description">
-                  <h3>{{ 'Description'|t }}</h3>
                   <div>{{ content.body[0]['#text']|raw }}</div>
                 </div>
               {% endif %}
@@ -144,9 +131,23 @@
         <div class="sidebar-content">
           <hr class="d-block d-lg-none">
           <div class="sidebar-content__group">
-            <div class="place-image">
-              {{ content.field_banner_image }}
+            <div class="place-header">
+              {% if content.field_type|render %}
+                <div class="type">
+                  <label>{{ 'Type'|t }}:</label>
+                  {{ content.field_type }}
+                </div>
+              {% endif %}
+              {% if content.field_primary_function|render %}
+                <div class="type">
+                  <label>{{ 'Primary Function'|t }}:</label>
+                  {{ content.field_primary_function }}
+                </div>
+              {% endif %}
             </div>
+          </div>
+          <hr>
+          <div class="sidebar-content__group">
             <h3>{{ 'Contact'|t }}</h3>
             {% if content.field_contact_phone|render %}
             <div class="phone with-icon">
@@ -161,20 +162,22 @@
           </div>
           <hr>
           <div class="sidebar-content__group">
-            {% if content.field_office_hours|render %}
+            {% if content.field_office_hours|render or content.field_hours_description|render %}
             <div class="office-hours">
-              <h3>{{ 'Office Hours'|t }}</h3>
+              <h3>{{ 'Hours'|t }}</h3>
               {% if content.field_hours_description|render %}
                 <div class="office-hours-description">
                   {{ content.field_hours_description }}
                 </div>
               {% endif %}
+              {% if content.field_office_hours|render %}
               {% set lists = content.field_office_hours.0['#context'].value|split(',') %}
-              <ul>
-                {% for list in lists %}
-                  <li>{{ list }}</li>
-                {% endfor %}
-              </ul>
+                <ul>
+                  {% for list in lists %}
+                    <li>{{ list }}</li>
+                  {% endfor %}
+                </ul>
+              {% endif %}
             </div>
             {% endif %}
           </div>

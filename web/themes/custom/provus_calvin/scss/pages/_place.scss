@@ -14,78 +14,6 @@
       padding-right: rem-calc(50);
     }
 
-    .place-header {
-      display: flex;
-      flex-direction: column;
-
-      @include media-breakpoint-up(md) {
-        flex-direction: row;
-      }
-
-      h1 {
-        margin-bottom: 0;
-      }
-      h4 {
-        font-family: $font-heading-secondary;
-        font-size: rem-calc(24);
-        line-height: rem-calc(29);
-        font-weight: 500;
-        font-style: italic;
-        color: $gray;
-        margin-top: 0;
-      }
-
-      .type {
-        margin-top: rem-calc(30);
-        display: flex;
-        align-items: baseline;
-        padding-right: rem-calc(30);
-
-        @include media-breakpoint-up(md) {
-          margin-top: 0;
-        }
-
-        label {
-          font-size: rem-calc(13);
-          line-height: rem-calc(30);
-          font-weight: 500;
-          color: $black;
-          margin-right: rem-calc(5);
-
-          @include media-breakpoint-up(lg) {
-            font-size: rem-calc(16);
-            line-height: rem-calc(38);
-          }
-        }
-
-        div.field  {
-          display: inline-block;
-          margin: 0;
-          .field__item {
-            float: left;
-            margin-right: rem-calc(5);
-
-            &:not(:last-child)::after {
-              content: "|";
-              color: $gray-separator;
-              margin-left: rem-calc(5);
-            }
-
-            a {
-              color: $primary;
-              font-size: rem-calc(13);
-              line-height: rem-calc(30);
-
-              @include media-breakpoint-up(lg) {
-                font-size: rem-calc(16);
-                line-height: rem-calc(38);
-              }
-            }
-          }
-        }
-      }
-    }
-
     .content-body {
 
       > div {
@@ -169,6 +97,75 @@
           }
         }
       }
+    }
+  }
+
+  .place-header {
+    display: flex;
+    flex-direction: column;
+    h1 {
+      margin-bottom: 0;
+    }
+    h4 {
+      font-family: $font-heading-secondary;
+      font-size: rem-calc(24);
+      line-height: rem-calc(29);
+      font-weight: 500;
+      font-style: italic;
+      color: $gray;
+      margin-top: 0;
+    }
+
+    .type {
+      display: flex;
+      align-items: baseline;
+
+      label {
+        font-size: rem-calc(13);
+        line-height: rem-calc(30);
+        font-weight: 500;
+        color: $black;
+        margin-right: rem-calc(5);
+
+        @include media-breakpoint-up(lg) {
+          font-size: rem-calc(16);
+          line-height: rem-calc(38);
+        }
+      }
+
+      div.field  {
+        display: inline-block;
+        margin: 0;
+        .field__item {
+          float: left;
+          margin-right: rem-calc(5);
+
+          &:not(:last-child)::after {
+            content: "|";
+            color: $gray-separator;
+            margin-left: rem-calc(5);
+          }
+
+          a {
+            color: $primary;
+            font-size: rem-calc(13);
+            line-height: rem-calc(30);
+
+            @include media-breakpoint-up(lg) {
+              font-size: rem-calc(16);
+              line-height: rem-calc(38);
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .place-image {
+    img {
+      width: 100%;
+      max-width: rem-calc(850);
+      margin: 0 auto rem-calc(16) auto;
     }
   }
 }
