@@ -209,7 +209,7 @@ class CalvinEmsEventConnector {
 
       // Event Type.
       $tid = '';
-      $event_type = !empty($event_types[$event['eventTypeId']]) ? $event_types[$event['eventTypeId']] : '';
+      $event_type = !empty($event_types[$event['eventTypeId']]) ? $event_types[$event['eventTypeId']] : $event_types[8];
       if (!empty($event_type)) {
         $term = $this->entityTypeManager
           ->getStorage('taxonomy_term')
