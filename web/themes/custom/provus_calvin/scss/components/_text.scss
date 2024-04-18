@@ -129,29 +129,74 @@ blockquote,
 .blockquote {
   position: relative;
   padding-left: rem-calc(14);
-  border-top: rem-calc(2) solid $primary;
+  margin-bottom: rem-calc(30);
   padding-top: rem-calc(26);
-  margin-bottom: rem-calc(22);
+  border-top: rem-calc(2) solid $primary !important;
+  border-left: none;
+  font-style: normal !important;
 
-  &:after {
-    content: '"';
-    font-family: $font-body;
-    font-size: rem-calc(24);
-    font-weight: 400;
-    line-height: rem-calc(35);
-    position: absolute;
-    left: 0;
-    top: rem-calc(26);
+  &::before {
+    content: none !important;
   }
 
-  * {
-    font-family: $font-body;
-    font-style: normal;
-    margin: 0 0 rem-calc(22) 0;
-    color: $text-primary;
-    font-size: rem-calc(24);
-    font-weight: 400;
-    line-height: rem-calc(35);
+  p {
+    &:first-child {
+      font-family: $font-heading;
+      position: relative;
+      display: inline;
+      font-weight: 500;
+      font-size: rem-calc(21);
+      line-height: rem-calc(31);
+      margin-bottom: rem-calc(40);
+      color: $black;
+
+      @include media-breakpoint-up(md) {
+        font-size: rem-calc(28);
+        line-height: rem-calc(38);
+      }
+
+      &:before,
+      &:after {
+        display: inline-block;
+        line-height: 35px;
+        width: 24px;
+
+      }
+
+      &:before {
+        content: open-quote;
+        position: absolute;
+        left: rem-calc(-16);
+      }
+
+      &:after {
+        content: close-quote;
+        right: rem-calc(-22);
+      }
+    }
+
+    &.blockquote-author {
+      font-family: $font-body-secondary;
+      font-size: rem-calc(18);
+      line-height: rem-calc(27);
+      font-weight: 600;
+      margin-bottom: 0;
+      margin-top: rem-calc(15);
+
+      @include media-breakpoint-up (lg) {
+        font-size: rem-calc(19);
+        line-height: rem-calc(28);
+      }
+    }
+
+    &.blockquote-position {
+      font-family: $font-body-secondary;
+      font-weight: 400;
+      font-size: rem-calc(14);
+      line-height: rem-calc(24);
+      margin-bottom: rem-calc(30);
+      margin-top: 0;
+    }
   }
 }
 
