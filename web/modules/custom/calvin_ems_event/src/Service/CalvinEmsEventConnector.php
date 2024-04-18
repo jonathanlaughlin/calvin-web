@@ -232,6 +232,8 @@ class CalvinEmsEventConnector {
       $node->field_provus_smartdate->value = strtotime($event['eventStartTime']);
       $node->field_provus_smartdate->end_value = strtotime($event['eventEndTime']);
       $node->set('field_on_campus_location', $location);
+      $node->set('moderation_state', 'published');
+      $node->setPublished();
       $node->save();
     }
   }
