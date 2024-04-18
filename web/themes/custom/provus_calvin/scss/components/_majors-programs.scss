@@ -89,6 +89,10 @@
     background-color: $background-grey-v2;
     display: flex;
     align-items: center;
+
+    @include media-breakpoint-up(lg) {
+      padding: 0 rem-calc(30);
+    }
   }
 
   &__header {
@@ -134,9 +138,6 @@
         @media only screen and (min-width: 768px) {
           justify-content: flex-start;
         }
-        @include media-breakpoint-up(xl) {
-          padding: 0 rem-calc(15);
-        }
 
         > .js-form-item {
           @media only screen and (min-width: 991px) and (max-width: 1199px) {
@@ -147,7 +148,7 @@
         .js-form-item-title {
           margin: auto 0 auto auto !important;
           width: 100%;
-          max-width: rem-calc(950);
+          max-width: rem-calc(995);
           padding: rem-calc(40) rem-calc(30);
 
           @include media-breakpoint-up(xl) {
@@ -226,6 +227,7 @@
               justify-content: flex-start;
             }
             li {
+              padding-left: 0 !important;
               &:first-child {
                 display: none;
               }
@@ -662,13 +664,6 @@
       .bef-links {
         border-color: #d8d8d840 !important;
         border-radius: 0;
-        ul {
-          li {
-            a {
-              color: $black;
-            }
-          }
-        }
       }
 
       select {

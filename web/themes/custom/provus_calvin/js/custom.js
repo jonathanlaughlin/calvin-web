@@ -217,7 +217,8 @@
       resetButton.innerHTML = Drupal.t('Reset');
       $('.majors-programs__search').append(resetButton);
       $('#majors-programs__reset').click(function () {
-        $('#edit-reset').click();
+        window.location.href = window.location.origin + window.location.pathname;
+        return false;
       })
 
       // Exposed Form Search submit.
