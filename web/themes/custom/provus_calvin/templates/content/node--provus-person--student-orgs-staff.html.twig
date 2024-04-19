@@ -37,7 +37,7 @@
       </span>
     </div>
   {% endif %}
-  {% if content.field_room %}
+  {% if content.field_room|render %}
     <div class="room">
       <i class="fa-solid fa-location-dot"></i>
       <span>{{ content.field_room.0 }}</span>
