@@ -110,7 +110,7 @@ third_party_settings:
                 label: hidden
                 settings: {  }
                 third_party_settings: {  }
-            weight: 5
+            weight: 7
             additional: {  }
           -
             uuid: 45649cad-7589-4318-ba73-966532945a14
@@ -130,7 +130,7 @@ third_party_settings:
                   trim_summary: 0
                   trim_length: '600'
                 third_party_settings: {  }
-            weight: 3
+            weight: 4
             additional:
               layout_builder_styles_style:
                 summary: summary
@@ -228,7 +228,7 @@ third_party_settings:
                 label: hidden
                 settings: {  }
                 third_party_settings: {  }
-            weight: 7
+            weight: 9
             additional: {  }
           -
             uuid: 731f7dec-cd54-482a-9cfa-a1e1a7c89744
@@ -309,7 +309,7 @@ third_party_settings:
               label_display: '0'
               provider: calvin_blocks
               context_mapping: {  }
-            weight: 6
+            weight: 8
             additional: {  }
           -
             uuid: 97078fa1-0b05-4460-b01d-168ef5451775
@@ -320,10 +320,23 @@ third_party_settings:
               label_display: '0'
               provider: calvin_blocks
               context_mapping: {  }
-            weight: 4
+            weight: 6
             additional:
               layout_builder_styles_style:
                 summary_only: 0
+          -
+            uuid: bbfa6f1e-9997-4747-a6bc-dd3aa247fbd9
+            region: blb_region_col_1
+            configuration:
+              id: calvin_toc_blocks
+              label: 'Calvin Table of Contents Block'
+              label_display: '0'
+              provider: calvin_blocks
+              context_mapping: {  }
+            weight: 5
+            additional:
+              layout_builder_styles_style:
+                summary: 0
         third_party_settings: {  }
   layout_builder_restrictions:
     allowed_block_categories: {  }

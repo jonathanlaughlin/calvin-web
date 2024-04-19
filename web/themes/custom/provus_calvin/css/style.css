@@ -21153,6 +21153,40 @@ blockquote,
         .timeline__contents.is-expanded .timeline__contents__wrapper .show-more .gradient {
           display: none; }
 
+.calvin-toc-blocks {
+  margin-top: 3.125rem; }
+  .calvin-toc-blocks #toc-component {
+    /* Resetting all counters */
+    /* Incrementing the first-level counter (Roman numerals) */
+    /* Incrementing the second-level counter (Uppercase letters) */
+    /* Incrementing the third-level counter (Numbers) */
+    /* Incrementing the fourth-level counter (Lowercase letters) */
+    /* Displaying the counters */ }
+    .calvin-toc-blocks #toc-component .toc {
+      counter-reset: section; }
+      .calvin-toc-blocks #toc-component .toc li {
+        padding-left: 1.875rem; }
+        .calvin-toc-blocks #toc-component .toc li::before {
+          content: none;
+          background: none;
+          top: 0; }
+    .calvin-toc-blocks #toc-component .toc > li {
+      counter-increment: section; }
+    .calvin-toc-blocks #toc-component .toc > li > ul > li {
+      counter-increment: subsection; }
+    .calvin-toc-blocks #toc-component .toc > li > ul > li > ul > li {
+      counter-increment: subsubsection; }
+    .calvin-toc-blocks #toc-component .toc > li > ul > li > ul > li > ul > li {
+      counter-increment: subsubsubsection; }
+    .calvin-toc-blocks #toc-component .toc > li:before {
+      content: counter(section, upper-roman) ". "; }
+    .calvin-toc-blocks #toc-component .toc > li > ul > li:before {
+      content: counter(subsection, upper-alpha) ". "; }
+    .calvin-toc-blocks #toc-component .toc > li > ul > li > ul > li:before {
+      content: counter(subsubsection) ". "; }
+    .calvin-toc-blocks #toc-component .toc > li > ul > li > ul > li > ul > li:before {
+      content: counter(subsubsubsection, lower-alpha) ". "; }
+
 .video-component {
   position: relative;
   margin-bottom: 3.75rem; }

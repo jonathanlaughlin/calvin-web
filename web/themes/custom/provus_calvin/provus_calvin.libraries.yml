@@ -123,3 +123,7 @@ faculty-slider:
 full-calendar:
   js:
     js/full-calendar.js : { minified: true }
+
+table-of-contents:
+  js:
+    js/table-of-contents.js : { minified: true }
