@@ -17255,9 +17255,12 @@ body.js-off-canvas-dialog-open::after {
     .views-exposed-form {
       padding: 0; } }
   .views-exposed-form .d-flex.flex-wrap {
-    max-width: 76.25rem;
+    max-width: 80rem;
     width: 100%;
     margin: auto; }
+    @media (min-width: 62rem) {
+      .views-exposed-form .d-flex.flex-wrap {
+        padding: 0 1.875rem; } }
     .views-exposed-form .d-flex.flex-wrap select,
     .views-exposed-form .d-flex.flex-wrap input[type="text"] {
       height: 2.5rem;
@@ -17940,6 +17943,9 @@ a.list-group-item {
     -webkit-align-items: center;
         -ms-flex-align: center;
             align-items: center; }
+    @media (min-width: 62rem) {
+      .majors-programs__search {
+        padding: 0 1.875rem; } }
   .majors-programs__header {
     display: -webkit-box;
     display: -webkit-flex;
@@ -17987,9 +17993,6 @@ a.list-group-item {
         -webkit-justify-content: flex-start;
             -ms-flex-pack: start;
                 justify-content: flex-start; } }
-    @media (min-width: 75rem) {
-      .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap {
-        padding: 0 0.9375rem; } }
     @media only screen and (min-width: 61.9375rem) and (max-width: 74.9375rem) {
       .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap > .js-form-item {
         -webkit-box-flex: 50%;
@@ -17999,7 +18002,7 @@ a.list-group-item {
     .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .js-form-item-title {
       margin: auto 0 auto auto !important;
       width: 100%;
-      max-width: 59.375rem;
+      max-width: 62.1875rem;
       padding: 2.5rem 1.875rem; }
       @media (min-width: 75rem) {
         .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .js-form-item-title {
@@ -18087,17 +18090,19 @@ a.list-group-item {
             -webkit-justify-content: flex-start;
                 -ms-flex-pack: start;
                     justify-content: flex-start; } }
-        .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .bef-links ul li:first-child {
-          display: none; }
-        @media (max-width: 47.99875rem) {
-          .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .bef-links ul li:nth-child(2) {
-            padding-left: 0; } }
-        .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .bef-links ul li:last-child {
-          padding: 0; }
-        @media (max-width: 23.4375rem) {
-          .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .bef-links ul li a {
-            min-width: 8.75rem;
-            font-size: 0.75rem; } }
+        .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .bef-links ul li {
+          padding-left: 0 !important; }
+          .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .bef-links ul li:first-child {
+            display: none; }
+          @media (max-width: 47.99875rem) {
+            .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .bef-links ul li:nth-child(2) {
+              padding-left: 0; } }
+          .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .bef-links ul li:last-child {
+            padding: 0; }
+          @media (max-width: 23.4375rem) {
+            .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .bef-links ul li a {
+              min-width: 8.75rem;
+              font-size: 0.75rem; } }
     .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .js-form-type-radio label {
       color: white; }
     .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .form-composite {
@@ -18395,8 +18400,6 @@ a.list-group-item {
 .page-view-majors-and-programs .views-exposed-form .d-flex.flex-wrap .bef-links {
   border-color: #d8d8d840 !important;
   border-radius: 0; }
-  .page-view-majors-and-programs .views-exposed-form .d-flex.flex-wrap .bef-links ul li a {
-    color: #000000; }
 
 .page-view-majors-and-programs .views-exposed-form .d-flex.flex-wrap select {
   color: #4a4a4a;

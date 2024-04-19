@@ -12,9 +12,13 @@
   }
 
   .d-flex.flex-wrap {
-    max-width: rem-calc(1220);
+    max-width: rem-calc(1280);
     width: 100%;
     margin: auto;
+
+    @include media-breakpoint-up(lg) {
+      padding: 0 rem-calc(30);
+    }
 
     select,
     input[type="text"] {
