@@ -10,10 +10,11 @@ weight: 0
 module: calvin_ems_event
 callback: calvin_ems_event_generate
 scheduler:
-  id: simple
+  id: crontab
   configuration:
     rules:
-      - '0+@ 0 * * *'
+      - '30 1 * * *'
+    catch_up: 0
 launcher:
   id: serial
   configuration:
