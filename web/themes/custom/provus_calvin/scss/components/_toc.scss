@@ -1,0 +1,56 @@
+.calvin-toc-blocks {
+  margin-top: rem-calc(50);
+  #toc-component {
+    /* Resetting all counters */
+    .toc {
+      counter-reset: section;
+      
+      li {
+        padding-left: rem-calc(30);
+        &::before {
+          content: none ;
+          background: none;
+          top: 0;
+        }
+      }
+    }
+
+    /* Incrementing the first-level counter (Roman numerals) */
+    .toc > li {
+      counter-increment: section;
+    }
+
+    /* Incrementing the second-level counter (Uppercase letters) */
+    .toc > li > ul > li {
+      counter-increment: subsection;
+    }
+
+    /* Incrementing the third-level counter (Numbers) */
+    .toc > li > ul > li > ul > li {
+      counter-increment: subsubsection;
+    }
+
+    /* Incrementing the fourth-level counter (Lowercase letters) */
+    .toc > li > ul > li > ul > li > ul > li {
+      counter-increment: subsubsubsection;
+    }
+
+    /* Displaying the counters */
+    .toc > li:before {
+      content: counter(section, upper-roman)". ";
+    }
+
+    .toc > li > ul > li:before {
+      content: counter(subsection, upper-alpha)". ";
+    }
+
+    .toc > li > ul > li > ul > li:before {
+      content: counter(subsubsection)". ";
+    }
+
+    .toc > li > ul > li > ul > li > ul > li:before {
+      content: counter(subsubsubsection, lower-alpha)". ";
+    }
+  }
+
+}

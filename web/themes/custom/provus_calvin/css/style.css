@@ -19261,28 +19261,65 @@ blockquote,
 .blockquote {
   position: relative;
   padding-left: 0.875rem;
-  border-top: 0.125rem solid #8C2131;
+  margin-bottom: 1.875rem;
   padding-top: 1.625rem;
-  margin-bottom: 1.375rem; }
-  blockquote:after,
-  .blockquote:after {
-    content: '"';
+  border-top: 0.125rem solid #8C2131 !important;
+  border-left: none;
+  font-style: normal !important; }
+  blockquote::before,
+  .blockquote::before {
+    content: none !important; }
+  blockquote p:first-child,
+  .blockquote p:first-child {
+    font-family: "Fjalla One", sans-serif;
+    position: relative;
+    display: inline;
+    font-weight: 500;
+    font-size: 1.3125rem;
+    line-height: 1.9375rem;
+    margin-bottom: 2.5rem;
+    color: #000000; }
+    @media (min-width: 48rem) {
+      blockquote p:first-child,
+      .blockquote p:first-child {
+        font-size: 1.75rem;
+        line-height: 2.375rem; } }
+    blockquote p:first-child:before, blockquote p:first-child:after,
+    .blockquote p:first-child:before,
+    .blockquote p:first-child:after {
+      display: inline-block;
+      line-height: 2.1875rem;
+      width: 24px; }
+    blockquote p:first-child:before,
+    .blockquote p:first-child:before {
+      content: open-quote;
+      position: absolute;
+      left: -1rem; }
+    blockquote p:first-child:after,
+    .blockquote p:first-child:after {
+      content: close-quote;
+      right: -1.375rem; }
+  blockquote p.blockquote-author,
+  .blockquote p.blockquote-author {
     font-family: "Montserrat", sans-serif;
-    font-size: 1.5rem;
-    font-weight: 400;
-    line-height: 2.1875rem;
-    position: absolute;
-    left: 0;
-    top: 1.625rem; }
-  blockquote *,
-  .blockquote * {
+    font-size: 1.125rem;
+    line-height: 1.6875rem;
+    font-weight: 600;
+    margin-bottom: 0;
+    margin-top: 0.9375rem; }
+    @media (min-width: 62rem) {
+      blockquote p.blockquote-author,
+      .blockquote p.blockquote-author {
+        font-size: 1.1875rem;
+        line-height: 1.75rem; } }
+  blockquote p.blockquote-position,
+  .blockquote p.blockquote-position {
     font-family: "Montserrat", sans-serif;
-    font-style: normal;
-    margin: 0 0 1.375rem 0;
-    color: #000000;
-    font-size: 1.5rem;
     font-weight: 400;
-    line-height: 2.1875rem; }
+    font-size: 0.875rem;
+    line-height: 1.5rem;
+    margin-bottom: 1.875rem;
+    margin-top: 0; }
 
 .node-sidebar .field--label-above {
   margin-bottom: 0.9375rem; }
@@ -19595,6 +19632,40 @@ blockquote,
         margin-top: 1.875rem; }
         .timeline__contents.is-expanded .timeline__contents__wrapper .show-more .gradient {
           display: none; }
+
+.calvin-toc-blocks {
+  margin-top: 3.125rem; }
+  .calvin-toc-blocks #toc-component {
+    /* Resetting all counters */
+    /* Incrementing the first-level counter (Roman numerals) */
+    /* Incrementing the second-level counter (Uppercase letters) */
+    /* Incrementing the third-level counter (Numbers) */
+    /* Incrementing the fourth-level counter (Lowercase letters) */
+    /* Displaying the counters */ }
+    .calvin-toc-blocks #toc-component .toc {
+      counter-reset: section; }
+      .calvin-toc-blocks #toc-component .toc li {
+        padding-left: 1.875rem; }
+        .calvin-toc-blocks #toc-component .toc li::before {
+          content: none;
+          background: none;
+          top: 0; }
+    .calvin-toc-blocks #toc-component .toc > li {
+      counter-increment: section; }
+    .calvin-toc-blocks #toc-component .toc > li > ul > li {
+      counter-increment: subsection; }
+    .calvin-toc-blocks #toc-component .toc > li > ul > li > ul > li {
+      counter-increment: subsubsection; }
+    .calvin-toc-blocks #toc-component .toc > li > ul > li > ul > li > ul > li {
+      counter-increment: subsubsubsection; }
+    .calvin-toc-blocks #toc-component .toc > li:before {
+      content: counter(section, upper-roman) ". "; }
+    .calvin-toc-blocks #toc-component .toc > li > ul > li:before {
+      content: counter(subsection, upper-alpha) ". "; }
+    .calvin-toc-blocks #toc-component .toc > li > ul > li > ul > li:before {
+      content: counter(subsubsection) ". "; }
+    .calvin-toc-blocks #toc-component .toc > li > ul > li > ul > li > ul > li:before {
+      content: counter(subsubsubsection, lower-alpha) ". "; }
 
 .video-component {
   position: relative;
@@ -22381,6 +22452,10 @@ body.node--type-research-scholarship #navbar-main {
   max-width: -webkit-fill-available;
   max-width: -moz-available;
   max-width: stretch; }
+
+.node--type-student-organization .node-body .field-blocknodestudent-organizationbody {
+  font-size: 1.0625rem;
+  line-height: 1.5625rem; }
 
 .node--type-student-organization .node-sidebar .student-org-social-links ul {
   display: -webkit-box;

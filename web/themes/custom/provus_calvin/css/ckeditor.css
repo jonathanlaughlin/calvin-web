@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Fjalla+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fjalla+One&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+blockquote,
+.blockquote {
+  position: relative;
+  padding-left: 14px;
+  margin-bottom: 30px;
+  padding-top: 26px;
+  border-top: 2px solid #8C2131 !important;
+  border-left: none;
+  font-style: normal !important;
+}
+
+blockquote::before {
+  content: none !important;
+}
+
+blockquote p:first-child {
+  font-family: 'Fjalla One', sans-serif;
+  position: relative;
+  display: inline;
+  font-weight: 500;
+  font-size: 21px;
+  line-height: 31px;
+  margin-bottom: 40px;
+  color: #000000;
+}
+
+blockquote p:first-child:before,
+blockquote p:first-child:after {
+  display: inline-block;
+  line-height: 35px;
+  width: 24px;
+}
+
+blockquote p:first-child:before {
+  content: open-quote;
+  position: absolute;
+  left: -16px;
+}
+
+blockquote p:first-child:after {
+  content: close-quote;
+  right: -22px;
+}
+
+blockquote p.blockquote-author {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 18px;
+  line-height: 27px;
+  font-weight: 600;
+  margin-bottom: 0;
+  margin-top: 15px;
+}
+
+blockquote p.blockquote-author:after {
+  font-size: 19px;
+  line-height: 28px;
+}
+
+blockquote p.blockquote-position {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px;
+  margin-bottom: 30px;
+  margin-top: 0;
+}
+
+.node-sidebar .field--label-above {
+  margin-bottom: 15px;
+}
+
+.node-sidebar .field--label-above .field__label,
+.node-sidebar .field--label-above > div:first-child {
+  font-weight: bold;
+}
+
+.highlighted {
+  font-size: 21px;
+  line-height: 31px;
+}
