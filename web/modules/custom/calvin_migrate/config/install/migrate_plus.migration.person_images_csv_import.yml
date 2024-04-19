@@ -75,17 +75,17 @@ source:
       name: room_number
       label: 'Room Number'
     -
-      name: education
+      name: professional_experience
       label: 'Educational Background'
     -
       name: degrees
       label: Degrees
     -
-      name: story
-      label: Story
-    -
       name: biography
-      label: Biography
+      label: 'Full Profile'
+    -
+      name: education
+      label: Story
     -
       name: interests
       label: Interests
@@ -122,41 +122,44 @@ source:
     -
       name: student_organizations
       label: 'Student Organizations'
+    -
+      name: short_bio
+      label: 'Short Bio'
   constants:
-    DRUPAL_FILE_DIRECTORY: 'public://images/'
+    DRUPAL_FILE_DIRECTORY: 'public://images/people/'
 process:
   pseudo_destination_filename:
-    -
-      plugin: skip_on_404
-      method: row
-      source: image
-    -
-      plugin: callback
-      callable: basename
-      source: image
     -
       plugin: skip_on_empty
       method: row
       source: image
+    -
+      plugin: skip_on_empty
+      method: row
+      message: 'Cannot import empty image filename.'
   pseudo_destination_path:
     -
       plugin: concat
       source:
         - constants/DRUPAL_FILE_DIRECTORY
         - '@pseudo_destination_filename'
+  pseudo_image:
+    -
+      plugin: calvin_redirect_checker
+      source: image
   uri:
     -
       plugin: skip_on_empty
       method: row
-      source: image
+      source: '@pseudo_image'
     -
       plugin: skip_on_404
       method: row
-      source: image
+      source: '@pseudo_image'
     -
       plugin: file_copy
       source:
-        - image
+        - '@pseudo_image'
         - '@pseudo_destination_path'
       file_exists: rename
       move: false

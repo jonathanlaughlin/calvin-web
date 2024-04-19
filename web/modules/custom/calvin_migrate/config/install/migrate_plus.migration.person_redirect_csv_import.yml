@@ -72,17 +72,17 @@ source:
       name: room_number
       label: 'Room Number'
     -
-      name: education
+      name: professional_experience
       label: 'Educational Background'
     -
       name: degrees
       label: Degrees
     -
-      name: story
-      label: Story
-    -
       name: biography
-      label: Biography
+      label: 'Full Profile'
+    -
+      name: education
+      label: Story
     -
       name: interests
       label: Interests
@@ -119,6 +119,9 @@ source:
     -
       name: student_organizations
       label: 'Student Organizations'
+    -
+      name: short_bio
+      label: 'Short Bio'
   constants:
     source_prefix: directory/people/
     redirect_prefix: 'internal:/node/'
