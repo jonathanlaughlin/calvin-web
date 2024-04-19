@@ -5,6 +5,7 @@ dependencies:
   module:
     - blazy
     - editor
+    - media
     - slick
 _core:
   default_config_hash: UYo7BtaHqiFqOmcgrDuUTXokDh8phZae1Nz1bvC9AVE
@@ -42,7 +43,7 @@ filters:
     status: false
     weight: -10
     settings:
-      allowed_html: '<a class="btn btn-primary btn-secondary btn-tertiary cta-link">'
+      allowed_html: '<a class="btn btn-primary btn-secondary btn-tertiary cta-link"> <ol class="styled"> <ul class="styled"> <p class="blockquote-author blockquote-position">'
       filter_html_help: true
       filter_html_nofollow: false
   slick_filter:
@@ -104,3 +105,14 @@ filters:
         img: img
         iframe: iframe
       use_data_uri: '0'
+  media_embed:
+    id: media_embed
+    provider: media
+    status: true
+    weight: 100
+    settings:
+      default_view_mode: default
+      allowed_view_modes:
+        default: default
+      allowed_media_types:
+        image: image
