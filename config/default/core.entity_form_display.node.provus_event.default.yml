@@ -40,6 +40,7 @@ dependencies:
     - field_group
     - geolocation_address
     - geolocation_google_maps
+    - inline_entity_form
     - link
     - media_library
     - metatag
@@ -56,6 +57,7 @@ third_party_settings:
         - field_live_streaming
         - field_underwriters
         - field_partnership_with
+        - field_presenters
       label: 'January Series'
       region: content
       parent_name: ''
@@ -495,7 +497,7 @@ content:
           postal-code: false
   field_live_streaming:
     type: link_default
-    weight: 36
+    weight: 34
     region: content
     settings:
       placeholder_url: ''
@@ -529,7 +531,7 @@ content:
     third_party_settings: {  }
   field_partnership_with:
     type: text_textarea
-    weight: 38
+    weight: 36
     region: content
     settings:
       rows: 5
@@ -555,14 +557,22 @@ content:
             effect_options: {  }
             selector: ''
   field_presenters:
-    type: entity_reference_autocomplete
-    weight: 23
+    type: inline_entity_form_complex
+    weight: 37
     region: content
     settings:
+      form_mode: default
+      override_labels: false
+      label_singular: ''
+      label_plural: ''
+      allow_new: true
+      allow_existing: true
       match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+      allow_duplicate: false
+      collapsible: true
+      collapsed: true
+      revision: false
+      removed_reference: keep
     third_party_settings: {  }
   field_price:
     type: string_textfield
@@ -631,7 +641,7 @@ content:
     third_party_settings: {  }
   field_underwriters:
     type: text_textarea
-    weight: 37
+    weight: 35
     region: content
     settings:
       rows: 5
