@@ -209,7 +209,7 @@ class CalvinEmsEventConnector {
 
       // Event Type.
       $tid = '';
-      $event_type = !empty($event_types[$event['eventTypeId']]) ? $event_types[$event['eventTypeId']] : '';
+      $event_type = !empty($event_types[$event['eventTypeId']]) ? $event_types[$event['eventTypeId']] : $event_types[8];
       if (!empty($event_type)) {
         $term = $this->entityTypeManager
           ->getStorage('taxonomy_term')
@@ -232,6 +232,8 @@ class CalvinEmsEventConnector {
       $node->field_provus_smartdate->value = strtotime($event['eventStartTime']);
       $node->field_provus_smartdate->end_value = strtotime($event['eventEndTime']);
       $node->set('field_on_campus_location', $location);
+      $node->set('moderation_state', 'published');
+      $node->setPublished();
       $node->save();
     }
   }
