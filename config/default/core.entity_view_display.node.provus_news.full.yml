@@ -16,12 +16,14 @@ dependencies:
     - field.field.node.provus_news.field_podcast_link
     - field.field.node.provus_news.field_provus_publish_date
     - field.field.node.provus_news.field_provus_tags
+    - field.field.node.provus_news.field_related_issue
     - field.field.node.provus_news.field_related_news
     - field.field.node.provus_news.field_story_type
     - node.type.provus_news
     - views.view.provus_news
   module:
     - bootstrap_layout_builder
+    - calvin_blocks
     - ctools
     - datetime
     - layout_builder
@@ -505,6 +507,76 @@ third_party_settings:
             weight: 0
             additional: {  }
         third_party_settings: {  }
+      -
+        layout_id: 'bootstrap_layout_builder:blb_col_1'
+        layout_settings:
+          label: ''
+          container_wrapper_classes: ''
+          container_wrapper_attributes: null
+          container_wrapper:
+            bootstrap_styles:
+              background:
+                background_type: null
+              background_color:
+                class: null
+              background_media:
+                image:
+                  media_id: null
+                video:
+                  media_id: null
+                background_options:
+                  background_position: center
+                  background_repeat: no-repeat
+                  background_attachment: not_fixed
+                  background_size: cover
+              padding:
+                class: _none
+              padding_left:
+                class: _none
+              padding_top:
+                class: _none
+              padding_right:
+                class: _none
+              padding_bottom:
+                class: _none
+              margin:
+                class: _none
+              margin_left:
+                class: _none
+              margin_top:
+                class: _none
+              margin_right:
+                class: _none
+              margin_bottom:
+                class: _none
+          container_wrapper_bg_color_class: ''
+          container_wrapper_bg_media: null
+          container: container
+          section_classes: ''
+          section_attributes: null
+          regions_classes:
+            blb_region_col_1: ''
+          regions_attributes:
+            blb_region_col_1: null
+          breakpoints: {  }
+          layout_regions_classes: {  }
+          remove_gutters: '0'
+          context_mapping: {  }
+        components:
+          -
+            uuid: ca122eda-a811-498f-8e99-27cd62a41b1d
+            region: blb_region_col_1
+            configuration:
+              id: calvin_related_sparks
+              label: 'Calvin Related Sparks'
+              label_display: '0'
+              provider: calvin_blocks
+              context_mapping: {  }
+            weight: 0
+            additional:
+              layout_builder_styles_style:
+                summary: 0
+        third_party_settings: {  }
 _core:
   default_config_hash: bXRXrsT4oe76cKZwWr2OO68X5Ex4SjyXuADgGJaL57Y
 id: node.provus_news.full
@@ -633,5 +705,7 @@ content:
 hidden:
   field_migrated_author: true
   field_provus_tags: true
+  field_related_issue: true
+  field_related_issues: true
   links: true
   search_api_excerpt: true

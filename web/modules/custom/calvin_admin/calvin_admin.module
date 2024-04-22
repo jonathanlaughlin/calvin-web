@@ -81,9 +81,29 @@ function calvin_admin_form_node_form_alter(&$form, FormStateInterface &$form_sta
       }
     }
 
+    // Query the  and story id.
+    $term_query = \Drupal::entityQuery('taxonomy_term')
+      ->accessCheck(TRUE)
+      ->condition('vid', 'news_type')
+      ->condition('name', 'spark');
+    $result = $term_query->execute();
+    $spark_id = null;
+    if (!empty($result)) {
+      $spark_id = reset($result);
+      
+      $form['field_related_issue']['#states'] = [
+        'visible' => [
+          '#edit-field-news-type' => [
+            'value' => $spark_id
+          ]
+        ]
+      ];
+    }
+
     // Make this field readonly.
     $form['field_migrated_author']['widget'][0]['value']['#attributes']['readonly'] = 'readonly';
   }
+
 
   // Remove default helptext for the ff fields.
   $fields = [
@@ -220,6 +240,15 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
       $more_url .= "?department=" . $node->id();
       $display_handler->overrideOption('link_url', $more_url);
     }
+  }
+
+  if ($display_id == 'news_articles_spark') {
+    // $display_handler = $view->display_handler;
+    // $arguments = $display_handler->getOption('arguments');
+    // $arguments['field_related_issue_target_id']['default_argument_options']['argument'] = 22781;
+    // // unset($arguments['field_related_issue_target_id']);
+    // $display_handler->overrideOption('arguments', $arguments);
+    // dd($arguments);
   }
 }
 

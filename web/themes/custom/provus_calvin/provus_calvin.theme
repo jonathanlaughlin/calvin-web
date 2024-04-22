@@ -197,7 +197,6 @@ function provus_calvin_preprocess_breadcrumb(&$variables) {
   if (!($node && $node instanceof NodeInterface)) {
     return;
   }
-
   if ($node && $variables['breadcrumb']) {
     // Events
     if ($node->bundle() == 'provus_event') {
@@ -213,12 +212,37 @@ function provus_calvin_preprocess_breadcrumb(&$variables) {
         'url' => '/majors-and-programs'
       ];
     }
+    
+    if ($node && $node->bundle() == 'provus_news') {
+      $news_type = $node->field_news_type->entity->getName();
+      array_pop($variables['breadcrumb']);
+      if ($news_type == 'Spark') {
+        $variables['breadcrumb'][] = [
+          'text' => t('Spark'),
+          'url' => '/spark'
+        ];
 
-    if (\Drupal::routeMatch()->getParameter('node_preview') && 
-      $node->bundle() == 'provus_news') {
+        $variables['breadcrumb'][] = [
+          'text' => t('Articles'),
+          'url' => '/spark/articles'
+        ];
+      } else {
+        $variables['breadcrumb'][] = [
+          'text' => t('News'),
+          'url' => '/news'
+        ];
+      }
+    }
+
+    if ($node && $node->bundle() == 'issue') {
       $variables['breadcrumb'][] = [
-        'text' => t('News'),
-        'url' => '/news'
+        'text' => t('Spark'),
+        'url' => '/spark'
+      ];
+
+      $variables['breadcrumb'][] = [
+        'text' => t('Issue'),
+        'url' => '/spark/issue'
       ];
     }
 
@@ -587,11 +611,9 @@ function provus_calvin_preprocess_field(&$variables) {
   $element = $variables['element'];
   $field_name = $element['#field_name'];
   // Check if the field is the body field and it has a WYSIWYG editor.
-  if ($field_name == 'body' && $element['#object']->body->format == 'full_html') {
+  if ($field_name == 'body' && $element['#object']->body->format == 'full_html' && isset($variables['items'][0]['content']['#text'])) {
     $content = $variables['items'][0]['content']['#text'];
-    if (!empty($content)) {
-      $variables['items'][0]['content']['#text'] = _provus_calvin_add_heading_id_attribute($content);
-    }
+    $variables['items'][0]['content']['#text'] = _provus_calvin_add_heading_id_attribute($content);
   }
 }
 
