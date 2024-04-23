@@ -23,6 +23,7 @@ dependencies:
     - taxonomy.vocabulary.event_type
   content:
     - 'taxonomy_term:news_type:49b18687-4c8d-47a4-aeef-8f8bf133f90c'
+    - 'taxonomy_term:event_type:38fee397-b77e-413b-8d2d-b8ba227ef2a3'
   module:
     - address
     - datetime
@@ -2973,7 +2974,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "{% if field_register_deadline_1 > 'now'|date('U') %}\r\n<a href=\"{{ field_register__uri }}\" class=\"btn btn-primary\">Register Now</a>\r\n{% endif %}"
+            text: "{% if field_register__uri is not empty and (field_register_deadline_1 is empty or field_register_deadline_1 > 'now'|date('U')) %}\r\n<a href=\"{{ field_register__uri }}\" class=\"btn btn-primary\">Register Now</a>\r\n{% endif %}"
             make_link: false
             path: ''
             absolute: false
@@ -3040,7 +3041,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "{% if field_buy_tickets_deadline_1 > 'now'|date('U') %}\r\n<a href=\"{{ field_buy_tickets__uri }}\" class=\"btn btn-primary\">Buy Tickets</a>\r\n{% endif %}"
+            text: "{% if field_buy_tickets__uri is not empty and (field_buy_tickets_deadline_1 is empty or field_buy_tickets_deadline_1 > 'now'|date('U')) %}\r\n  <a href=\"{{ field_buy_tickets__uri }}\" class=\"btn btn-primary\">Buy Tickets</a>\r\n{% endif %}"
             make_link: false
             path: ''
             absolute: false
