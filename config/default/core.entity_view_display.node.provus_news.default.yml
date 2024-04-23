@@ -17,6 +17,7 @@ dependencies:
     - field.field.node.provus_news.field_provus_tags
     - field.field.node.provus_news.field_related_issue
     - field.field.node.provus_news.field_related_news
+    - field.field.node.provus_news.field_spark_sub_type
     - field.field.node.provus_news.field_story_type
     - node.type.provus_news
   module:
@@ -159,6 +160,14 @@ content:
       link: true
     third_party_settings: {  }
     weight: 16
+    region: content
+  field_spark_sub_type:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 141
     region: content
   field_story_type:
     type: list_default

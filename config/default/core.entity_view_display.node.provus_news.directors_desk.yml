@@ -1,0 +1,82 @@
+uuid: 3540d526-02b9-416c-b38e-127aded8c39b
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.directors_desk
+    - field.field.node.provus_news.body
+    - field.field.node.provus_news.field_feature_image
+    - field.field.node.provus_news.field_feature_image_caption
+    - field.field.node.provus_news.field_featured
+    - field.field.node.provus_news.field_identifier
+    - field.field.node.provus_news.field_metatag
+    - field.field.node.provus_news.field_migrated_author
+    - field.field.node.provus_news.field_news_type
+    - field.field.node.provus_news.field_person
+    - field.field.node.provus_news.field_podcast_link
+    - field.field.node.provus_news.field_provus_publish_date
+    - field.field.node.provus_news.field_provus_tags
+    - field.field.node.provus_news.field_related_issue
+    - field.field.node.provus_news.field_related_news
+    - field.field.node.provus_news.field_spark_sub_type
+    - field.field.node.provus_news.field_story_type
+    - node.type.provus_news
+  module:
+    - layout_builder
+    - text
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+_core:
+  default_config_hash: bXRXrsT4oe76cKZwWr2OO68X5Ex4SjyXuADgGJaL57Y
+id: node.provus_news.directors_desk
+targetEntityType: node
+bundle: provus_news
+mode: directors_desk
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_feature_image:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_person:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  addtoany: true
+  content_moderation_control: true
+  field_feature_image_caption: true
+  field_featured: true
+  field_identifier: true
+  field_metatag: true
+  field_migrated_author: true
+  field_news_type: true
+  field_podcast_link: true
+  field_provus_publish_date: true
+  field_provus_tags: true
+  field_related_issue: true
+  field_related_news: true
+  field_spark_sub_type: true
+  field_story_type: true
+  links: true
+  search_api_excerpt: true

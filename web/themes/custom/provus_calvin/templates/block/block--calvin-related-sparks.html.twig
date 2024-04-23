@@ -1,6 +1,10 @@
 {% if content.sparks %}
   <div class="row related-sparks">
-    <h2>Related Sparks</h2>
+    {{ title_prefix }}
+    {% if label %}
+      <h2{{ title_attributes }}>{{ label }}</h2>
+    {% endif %}
+    {{ title_suffix }}
     <div class="row related-sparks__content">
       {% for spark in content.sparks %}
         {% set item_class = "col-md-6 col-lg-4" %}
@@ -11,6 +15,9 @@
           {{ spark }}
         </div>
       {% endfor %}
+    </div>
+    <div class="row related-sparks__footer">
+      <a class="btn btn-primary" href="/spark/articles">{{ 'View all'|t }}</a>
     </div>
   </div>
 {% endif %}

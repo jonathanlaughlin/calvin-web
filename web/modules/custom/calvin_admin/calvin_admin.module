@@ -91,13 +91,20 @@ function calvin_admin_form_node_form_alter(&$form, FormStateInterface &$form_sta
     if (!empty($result)) {
       $spark_id = reset($result);
       
-      $form['field_related_issue']['#states'] = [
-        'visible' => [
-          '#edit-field-news-type' => [
-            'value' => $spark_id
-          ]
-        ]
+      $fields = [
+        'field_spark_sub_type',
+        'field_related_issue',
       ];
+
+      foreach($fields as $field) {
+        $form[$field]['#states'] = [
+          'visible' => [
+            '#edit-field-news-type' => [
+              'value' => $spark_id
+            ]
+          ]
+        ];
+      }
     }
 
     // Make this field readonly.

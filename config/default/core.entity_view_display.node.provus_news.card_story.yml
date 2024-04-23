@@ -18,6 +18,7 @@ dependencies:
     - field.field.node.provus_news.field_provus_tags
     - field.field.node.provus_news.field_related_issue
     - field.field.node.provus_news.field_related_news
+    - field.field.node.provus_news.field_spark_sub_type
     - field.field.node.provus_news.field_story_type
     - node.type.provus_news
   module:
@@ -116,5 +117,6 @@ hidden:
   field_provus_tags: true
   field_related_issue: true
   field_related_news: true
+  field_spark_sub_type: true
   links: true
   search_api_excerpt: true

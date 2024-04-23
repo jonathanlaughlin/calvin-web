@@ -23,11 +23,12 @@ class CalvinRelatedSparks extends BlockBase {
     $term = \Drupal::entityTypeManager()
     ->getStorage('taxonomy_term')
     ->loadByProperties([
-    'name' => 'spark',
+      'name' => 'spark',
       'vid' => 'news_type',
     ]);
 
     $sparks = [];
+    $current_id = null;
 
     // Get the entity or node object of the current page if available.
     $node = \Drupal::routeMatch()->getParameter('entity');
@@ -38,21 +39,34 @@ class CalvinRelatedSparks extends BlockBase {
       $node = \Drupal::routeMatch()->getParameter('node_preview');
     }
 
-    if ($node && $node->bundle() !== 'provus_news') {
-      return;
-    }
+    
 
     if (!empty($term)) {
-      $issue_id = $node->field_related_issue->target_id;
+      if ($node) {
+        if ($node->bundle() === 'provus_news') {
+          $current_id = $node->id();
+          $issue_id = $node->field_related_issue->target_id;
+        }
+
+        if ($node->bundle() === 'provus_page') {
+          // Latest issue.
+          $issue_id = $this->getLatestIssue();
+        }
+      }
+
       $term = reset($term);
       // Query publications associated with the current user.
       $query = \Drupal::entityQuery('node')
-        ->condition('nid', $node->id(), '!=') //Exclude active node.
         ->condition('type', 'provus_news')
         ->condition('field_news_type', $term->id())
         ->condition('field_related_issue', $issue_id)
         ->sort('field_provus_publish_date', 'DESC')
         ->accessCheck(TRUE);
+
+      if (!empty($current_id)) {
+        //Exclude active node.
+        $query->condition('nid', $current_id, '!=');
+      }
 
       $nids = $query->execute();
       if (!empty($nids)) {
@@ -83,5 +97,18 @@ class CalvinRelatedSparks extends BlockBase {
         ],
       ],
     ];
+  }
+
+  private function getLatestIssue() {
+    $query = \Drupal::entityQuery('node')
+      ->condition('type', 'issue')
+      ->sort('created', 'DESC')
+      ->sort('field_provus_publish_date', 'DESC')
+      ->range(0, 1)
+      ->accessCheck(TRUE);
+
+    $nids = $query->execute();
+
+    return !empty($nids) ? reset($nids) : null;
   }
 }
