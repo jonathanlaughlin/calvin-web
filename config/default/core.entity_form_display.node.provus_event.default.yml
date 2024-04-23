@@ -22,6 +22,7 @@ dependencies:
     - field.field.node.provus_event.field_identifier
     - field.field.node.provus_event.field_metatag
     - field.field.node.provus_event.field_metatags
+    - field.field.node.provus_event.field_more_information_link
     - field.field.node.provus_event.field_on_campus_location
     - field.field.node.provus_event.field_partnership_with
     - field.field.node.provus_event.field_places
@@ -605,6 +606,14 @@ content:
     settings:
       sidebar: true
       use_details: true
+    third_party_settings: {  }
+  field_more_information_link:
+    type: link_default
+    weight: 35
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
     third_party_settings: {  }
   field_on_campus_location:
     type: string_textfield

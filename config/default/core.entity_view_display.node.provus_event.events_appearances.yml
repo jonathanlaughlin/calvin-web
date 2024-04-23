@@ -23,6 +23,7 @@ dependencies:
     - field.field.node.provus_event.field_identifier
     - field.field.node.provus_event.field_metatag
     - field.field.node.provus_event.field_metatags
+    - field.field.node.provus_event.field_more_information_link
     - field.field.node.provus_event.field_on_campus_location
     - field.field.node.provus_event.field_partnership_with
     - field.field.node.provus_event.field_places
@@ -142,6 +143,7 @@ hidden:
   field_identifier: true
   field_metatag: true
   field_metatags: true
+  field_more_information_link: true
   field_partnership_with: true
   field_places: true
   field_presenters: true

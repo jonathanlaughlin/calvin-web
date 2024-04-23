@@ -234,6 +234,25 @@
         });
       });
 
+      // Event full view.
+      $('.event__date-time__item-orig').each(function () {
+        $(this).html($(this).html().replace(" - ", " &#8211; "));
+        var time = $(this).find("time");
+
+        // Target the second <time> element inside .smart-date--date
+        var secondTimeElement = $(this).find('.smart-date--date time').eq(1);
+
+        if (secondTimeElement) {
+          // Get the current content of the <time> element
+          var dateText = secondTimeElement.text();
+          // Modify the text to add a comma before the year
+          var modifiedDateText = dateText.replace(/(\d{2})(\s)(\d{4})$/, '$1, $3');
+
+          // Set the modified text back to the <time> element
+          secondTimeElement.text(modifiedDateText);
+        }
+      });
+
       // Program Accordion.
       $('.field--name-field-program-details-accordion .field--name-field-provus-title').each(function () {
         $(this).click(function() {

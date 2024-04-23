@@ -559,9 +559,9 @@ display:
           columns:
             node_bulk_form: node_bulk_form
             title: title
-            field_news_type: field_news_type
+            field_provus_smartdate_value: field_provus_smartdate_value
+            type: type
             name: name
-            field_provus_publish_date: field_provus_publish_date
             status: status
             changed: changed
             operations: operations
@@ -579,7 +579,14 @@ display:
               separator: ''
               empty_column: false
               responsive: ''
-            field_news_type:
+            field_provus_smartdate_value:
+              sortable: true
+              default_sort_order: asc
+              align: ''
+              separator: ''
+              empty_column: false
+              responsive: ''
+            type:
               sortable: false
               default_sort_order: asc
               align: ''
@@ -593,13 +600,6 @@ display:
               separator: ''
               empty_column: false
               responsive: priority-low
-            field_provus_publish_date:
-              sortable: true
-              default_sort_order: asc
-              align: ''
-              separator: ''
-              empty_column: false
-              responsive: ''
             status:
               sortable: true
               default_sort_order: asc
