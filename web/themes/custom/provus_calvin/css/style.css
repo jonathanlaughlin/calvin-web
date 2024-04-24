@@ -96,7 +96,7 @@ hr {
 hr:not([size]) {
   height: 1px; }
 
-h1, .h1, .text-long h1, h2, .h2, .text-long h2, h3, .h3, .text-long h3, h4, .h4, .text-long h4, h5, .h5, .text-long h5, h6, .h6, .text-long h6 {
+h1, .h1, .text-long h1, h2, .h2, .text-long h2, h3, .h3, .text-long h3, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, h4, .h4, .text-long h4, h5, .h5, .text-long h5, h6, .h6, .text-long h6 {
   margin-top: 0;
   margin-bottom: 0.5rem;
   font-weight: 500;
@@ -114,10 +114,10 @@ h2, .h2, .text-long h2 {
     h2, .h2, .text-long h2 {
       font-size: 2.25rem; } }
 
-h3, .h3, .text-long h3 {
+h3, .h3, .text-long h3, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2 {
   font-size: calc(1.3rem + 0.6vw); }
   @media (min-width: 75rem) {
-    h3, .h3, .text-long h3 {
+    h3, .h3, .text-long h3, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2 {
       font-size: 1.75rem; } }
 
 h4, .h4, .text-long h4 {
@@ -10527,7 +10527,7 @@ textarea.form-control-lg {
   margin-right: 0;
   margin-left: -0.0625rem; }
 
-.comment__content h3, .comment__content .h3 {
+.comment__content h3, .comment__content .h3, .comment__content .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .comment__content h2, .comment__content .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .comment__content .h2 {
   margin-top: 0.94em;
   margin-bottom: 0.45em;
   font-size: 0.625rem; }
@@ -12151,9 +12151,11 @@ h2, .h2, .text-long h2,
     .h2__link:hover {
       color: inherit; }
 
-h3, .h3, .text-long h3,
+h3, .h3, .text-long h3, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2,
 .h3,
-.text-long h3 {
+.text-long h3,
+.node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2,
+.node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2 {
   color: #000000;
   font-family: "Fjalla One", sans-serif;
   font-weight: 400;
@@ -12225,22 +12227,22 @@ h6, .h6, .text-long h6,
     .h6__link:hover {
       color: inherit; }
 
-a h2, a .h2, a .text-long h2, .text-long a h2, a h3, a .h3, a .text-long h3, .text-long a h3, a h4, a .h4, a .text-long h4, .text-long a h4, a h5, a .h5, a .text-long h5, .text-long a h5, a h6, a .h6, a .text-long h6, .text-long a h6 {
+a h2, a .h2, a .text-long h2, .text-long a h2, a h3, a .h3, a .text-long h3, .text-long a h3, a .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs a h2, a .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs a .h2, a h4, a .h4, a .text-long h4, .text-long a h4, a h5, a .h5, a .text-long h5, .text-long a h5, a h6, a .h6, a .text-long h6, .text-long a h6 {
   color: #000000; }
 
-a:hover h2, a:hover .h2, a:hover h3, a:hover .h3, a:hover h4, a:hover .h4, a:hover h5, a:hover .h5, a:hover h6, a:hover .h6, a:focus h2, a:focus .h2, a:focus h3, a:focus .h3, a:focus h4, a:focus .h4, a:focus h5, a:focus .h5, a:focus h6, a:focus .h6 {
+a:hover h2, a:hover .h2, a:hover h3, a:hover .h3, a:hover .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs a:hover h2, a:hover .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs a:hover .h2, a:hover h4, a:hover .h4, a:hover h5, a:hover .h5, a:hover h6, a:hover .h6, a:focus h2, a:focus .h2, a:focus h3, a:focus .h3, a:focus .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs a:focus h2, a:focus .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs a:focus .h2, a:focus h4, a:focus .h4, a:focus h5, a:focus .h5, a:focus h6, a:focus .h6 {
   color: #C2002F; }
 
-.block-provus-heading h1, .block-provus-heading .h1, .block-provus-heading h2, .block-provus-heading .h2, .block-provus-heading h3, .block-provus-heading .h3, .block-provus-heading h4, .block-provus-heading .h4, .block-provus-heading h5, .block-provus-heading .h5, .block-provus-heading h6, .block-provus-heading .h6 {
+.block-provus-heading h1, .block-provus-heading .h1, .block-provus-heading h2, .block-provus-heading .h2, .block-provus-heading h3, .block-provus-heading .h3, .block-provus-heading .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-provus-heading h2, .block-provus-heading .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-provus-heading .h2, .block-provus-heading h4, .block-provus-heading .h4, .block-provus-heading h5, .block-provus-heading .h5, .block-provus-heading h6, .block-provus-heading .h6 {
   position: relative; }
-  .block-provus-heading h1 div.field, .block-provus-heading .h1 div.field, .block-provus-heading h2 div.field, .block-provus-heading .h2 div.field, .block-provus-heading h3 div.field, .block-provus-heading .h3 div.field, .block-provus-heading h4 div.field, .block-provus-heading .h4 div.field, .block-provus-heading h5 div.field, .block-provus-heading .h5 div.field, .block-provus-heading h6 div.field, .block-provus-heading .h6 div.field {
+  .block-provus-heading h1 div.field, .block-provus-heading .h1 div.field, .block-provus-heading h2 div.field, .block-provus-heading .h2 div.field, .block-provus-heading h3 div.field, .block-provus-heading .h3 div.field, .block-provus-heading .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2 div.field, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-provus-heading h2 div.field, .block-provus-heading .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2 div.field, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-provus-heading .h2 div.field, .block-provus-heading h4 div.field, .block-provus-heading .h4 div.field, .block-provus-heading h5 div.field, .block-provus-heading .h5 div.field, .block-provus-heading h6 div.field, .block-provus-heading .h6 div.field {
     position: relative;
     display: inline-block;
     z-index: 2; }
 
-.block-provus-heading .line-on h1, .block-provus-heading .line-on .h1, .block-provus-heading .line-on h2, .block-provus-heading .line-on .h2, .block-provus-heading .line-on h3, .block-provus-heading .line-on .h3, .block-provus-heading .line-on h4, .block-provus-heading .line-on .h4, .block-provus-heading .line-on h5, .block-provus-heading .line-on .h5, .block-provus-heading .line-on h6, .block-provus-heading .line-on .h6 {
+.block-provus-heading .line-on h1, .block-provus-heading .line-on .h1, .block-provus-heading .line-on h2, .block-provus-heading .line-on .h2, .block-provus-heading .line-on h3, .block-provus-heading .line-on .h3, .block-provus-heading .line-on .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-provus-heading .line-on h2, .block-provus-heading .line-on .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-provus-heading .line-on .h2, .block-provus-heading .line-on h4, .block-provus-heading .line-on .h4, .block-provus-heading .line-on h5, .block-provus-heading .line-on .h5, .block-provus-heading .line-on h6, .block-provus-heading .line-on .h6 {
   background: white; }
-  .block-provus-heading .line-on h1:before, .block-provus-heading .line-on .h1:before, .block-provus-heading .line-on h2:before, .block-provus-heading .line-on .h2:before, .block-provus-heading .line-on h3:before, .block-provus-heading .line-on .h3:before, .block-provus-heading .line-on h4:before, .block-provus-heading .line-on .h4:before, .block-provus-heading .line-on h5:before, .block-provus-heading .line-on .h5:before, .block-provus-heading .line-on h6:before, .block-provus-heading .line-on .h6:before {
+  .block-provus-heading .line-on h1:before, .block-provus-heading .line-on .h1:before, .block-provus-heading .line-on h2:before, .block-provus-heading .line-on .h2:before, .block-provus-heading .line-on h3:before, .block-provus-heading .line-on .h3:before, .block-provus-heading .line-on .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2:before, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-provus-heading .line-on h2:before, .block-provus-heading .line-on .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2:before, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-provus-heading .line-on .h2:before, .block-provus-heading .line-on h4:before, .block-provus-heading .line-on .h4:before, .block-provus-heading .line-on h5:before, .block-provus-heading .line-on .h5:before, .block-provus-heading .line-on h6:before, .block-provus-heading .line-on .h6:before {
     width: 100%;
     height: 0.125rem;
     top: 50%;
@@ -12248,12 +12250,12 @@ a:hover h2, a:hover .h2, a:hover h3, a:hover .h3, a:hover h4, a:hover .h4, a:hov
     background: #C2002F;
     z-index: 1;
     position: absolute; }
-  .block-provus-heading .line-on h1 div.field, .block-provus-heading .line-on .h1 div.field, .block-provus-heading .line-on h2 div.field, .block-provus-heading .line-on .h2 div.field, .block-provus-heading .line-on h3 div.field, .block-provus-heading .line-on .h3 div.field, .block-provus-heading .line-on h4 div.field, .block-provus-heading .line-on .h4 div.field, .block-provus-heading .line-on h5 div.field, .block-provus-heading .line-on .h5 div.field, .block-provus-heading .line-on h6 div.field, .block-provus-heading .line-on .h6 div.field {
+  .block-provus-heading .line-on h1 div.field, .block-provus-heading .line-on .h1 div.field, .block-provus-heading .line-on h2 div.field, .block-provus-heading .line-on .h2 div.field, .block-provus-heading .line-on h3 div.field, .block-provus-heading .line-on .h3 div.field, .block-provus-heading .line-on .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2 div.field, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-provus-heading .line-on h2 div.field, .block-provus-heading .line-on .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2 div.field, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-provus-heading .line-on .h2 div.field, .block-provus-heading .line-on h4 div.field, .block-provus-heading .line-on .h4 div.field, .block-provus-heading .line-on h5 div.field, .block-provus-heading .line-on .h5 div.field, .block-provus-heading .line-on h6 div.field, .block-provus-heading .line-on .h6 div.field {
     background: white; }
 
 .block-provus-heading .header-align-left {
   text-align: left; }
-  .block-provus-heading .header-align-left h1:before, .block-provus-heading .header-align-left .h1:before, .block-provus-heading .header-align-left h2:before, .block-provus-heading .header-align-left .h2:before, .block-provus-heading .header-align-left h3:before, .block-provus-heading .header-align-left .h3:before, .block-provus-heading .header-align-left h4:before, .block-provus-heading .header-align-left .h4:before, .block-provus-heading .header-align-left h5:before, .block-provus-heading .header-align-left .h5:before, .block-provus-heading .header-align-left h6:before, .block-provus-heading .header-align-left .h6:before {
+  .block-provus-heading .header-align-left h1:before, .block-provus-heading .header-align-left .h1:before, .block-provus-heading .header-align-left h2:before, .block-provus-heading .header-align-left .h2:before, .block-provus-heading .header-align-left h3:before, .block-provus-heading .header-align-left .h3:before, .block-provus-heading .header-align-left .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2:before, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-provus-heading .header-align-left h2:before, .block-provus-heading .header-align-left .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2:before, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-provus-heading .header-align-left .h2:before, .block-provus-heading .header-align-left h4:before, .block-provus-heading .header-align-left .h4:before, .block-provus-heading .header-align-left h5:before, .block-provus-heading .header-align-left .h5:before, .block-provus-heading .header-align-left h6:before, .block-provus-heading .header-align-left .h6:before {
     left: 0; }
   .block-provus-heading .header-align-left div.field {
     padding-right: 3.75rem; }
@@ -12262,7 +12264,7 @@ a:hover h2, a:hover .h2, a:hover h3, a:hover .h3, a:hover h4, a:hover .h4, a:hov
   text-align: right; }
   .block-provus-heading .header-align-right div.field {
     padding-left: 3.75rem; }
-  .block-provus-heading .header-align-right.line-on h1:before, .block-provus-heading .header-align-right.line-on .h1:before, .block-provus-heading .header-align-right.line-on h2:before, .block-provus-heading .header-align-right.line-on .h2:before, .block-provus-heading .header-align-right.line-on h3:before, .block-provus-heading .header-align-right.line-on .h3:before, .block-provus-heading .header-align-right.line-on h4:before, .block-provus-heading .header-align-right.line-on .h4:before, .block-provus-heading .header-align-right.line-on h5:before, .block-provus-heading .header-align-right.line-on .h5:before, .block-provus-heading .header-align-right.line-on h6:before, .block-provus-heading .header-align-right.line-on .h6:before {
+  .block-provus-heading .header-align-right.line-on h1:before, .block-provus-heading .header-align-right.line-on .h1:before, .block-provus-heading .header-align-right.line-on h2:before, .block-provus-heading .header-align-right.line-on .h2:before, .block-provus-heading .header-align-right.line-on h3:before, .block-provus-heading .header-align-right.line-on .h3:before, .block-provus-heading .header-align-right.line-on .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2:before, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-provus-heading .header-align-right.line-on h2:before, .block-provus-heading .header-align-right.line-on .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2:before, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-provus-heading .header-align-right.line-on .h2:before, .block-provus-heading .header-align-right.line-on h4:before, .block-provus-heading .header-align-right.line-on .h4:before, .block-provus-heading .header-align-right.line-on h5:before, .block-provus-heading .header-align-right.line-on .h5:before, .block-provus-heading .header-align-right.line-on h6:before, .block-provus-heading .header-align-right.line-on .h6:before {
     right: 0; }
 
 .block-provus-heading .header-align-center {
@@ -12271,11 +12273,11 @@ a:hover h2, a:hover .h2, a:hover h3, a:hover .h3, a:hover h4, a:hover .h4, a:hov
   margin-bottom: 3.125rem; }
   .block-provus-heading .header-align-center .subheading {
     text-align: center; }
-  .block-provus-heading .header-align-center h1, .block-provus-heading .header-align-center .h1, .block-provus-heading .header-align-center h2, .block-provus-heading .header-align-center .h2, .block-provus-heading .header-align-center h3, .block-provus-heading .header-align-center .h3, .block-provus-heading .header-align-center h4, .block-provus-heading .header-align-center .h4, .block-provus-heading .header-align-center h5, .block-provus-heading .header-align-center .h5, .block-provus-heading .header-align-center h6, .block-provus-heading .header-align-center .h6 {
+  .block-provus-heading .header-align-center h1, .block-provus-heading .header-align-center .h1, .block-provus-heading .header-align-center h2, .block-provus-heading .header-align-center .h2, .block-provus-heading .header-align-center h3, .block-provus-heading .header-align-center .h3, .block-provus-heading .header-align-center .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-provus-heading .header-align-center h2, .block-provus-heading .header-align-center .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-provus-heading .header-align-center .h2, .block-provus-heading .header-align-center h4, .block-provus-heading .header-align-center .h4, .block-provus-heading .header-align-center h5, .block-provus-heading .header-align-center .h5, .block-provus-heading .header-align-center h6, .block-provus-heading .header-align-center .h6 {
     text-align: center; }
-    .block-provus-heading .header-align-center h1:before, .block-provus-heading .header-align-center .h1:before, .block-provus-heading .header-align-center h2:before, .block-provus-heading .header-align-center .h2:before, .block-provus-heading .header-align-center h3:before, .block-provus-heading .header-align-center .h3:before, .block-provus-heading .header-align-center h4:before, .block-provus-heading .header-align-center .h4:before, .block-provus-heading .header-align-center h5:before, .block-provus-heading .header-align-center .h5:before, .block-provus-heading .header-align-center h6:before, .block-provus-heading .header-align-center .h6:before {
+    .block-provus-heading .header-align-center h1:before, .block-provus-heading .header-align-center .h1:before, .block-provus-heading .header-align-center h2:before, .block-provus-heading .header-align-center .h2:before, .block-provus-heading .header-align-center h3:before, .block-provus-heading .header-align-center .h3:before, .block-provus-heading .header-align-center .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2:before, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-provus-heading .header-align-center h2:before, .block-provus-heading .header-align-center .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2:before, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-provus-heading .header-align-center .h2:before, .block-provus-heading .header-align-center h4:before, .block-provus-heading .header-align-center .h4:before, .block-provus-heading .header-align-center h5:before, .block-provus-heading .header-align-center .h5:before, .block-provus-heading .header-align-center h6:before, .block-provus-heading .header-align-center .h6:before {
       left: 0; }
-    .block-provus-heading .header-align-center h1 div.field, .block-provus-heading .header-align-center .h1 div.field, .block-provus-heading .header-align-center h2 div.field, .block-provus-heading .header-align-center .h2 div.field, .block-provus-heading .header-align-center h3 div.field, .block-provus-heading .header-align-center .h3 div.field, .block-provus-heading .header-align-center h4 div.field, .block-provus-heading .header-align-center .h4 div.field, .block-provus-heading .header-align-center h5 div.field, .block-provus-heading .header-align-center .h5 div.field, .block-provus-heading .header-align-center h6 div.field, .block-provus-heading .header-align-center .h6 div.field {
+    .block-provus-heading .header-align-center h1 div.field, .block-provus-heading .header-align-center .h1 div.field, .block-provus-heading .header-align-center h2 div.field, .block-provus-heading .header-align-center .h2 div.field, .block-provus-heading .header-align-center h3 div.field, .block-provus-heading .header-align-center .h3 div.field, .block-provus-heading .header-align-center .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2 div.field, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-provus-heading .header-align-center h2 div.field, .block-provus-heading .header-align-center .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2 div.field, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-provus-heading .header-align-center .h2 div.field, .block-provus-heading .header-align-center h4 div.field, .block-provus-heading .header-align-center .h4 div.field, .block-provus-heading .header-align-center h5 div.field, .block-provus-heading .header-align-center .h5 div.field, .block-provus-heading .header-align-center h6 div.field, .block-provus-heading .header-align-center .h6 div.field {
       padding-left: 3.75rem;
       padding-right: 3.75rem; }
 
@@ -13716,7 +13718,7 @@ body.js-off-canvas-dialog-open::after {
         -webkit-transform: translateY(-50%);
              -o-transform: translateY(-50%);
                 transform: translateY(-50%); }
-  .block-application-checklist .application-check-list__content h3, .block-application-checklist .application-check-list__content .h3 {
+  .block-application-checklist .application-check-list__content h3, .block-application-checklist .application-check-list__content .h3, .block-application-checklist .application-check-list__content .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-application-checklist .application-check-list__content h2, .block-application-checklist .application-check-list__content .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-application-checklist .application-check-list__content .h2 {
     font-size: 1.5rem;
     line-height: 1.9375rem; }
   .block-application-checklist .application-check-list__content .node-body {
@@ -13768,7 +13770,7 @@ body.js-off-canvas-dialog-open::after {
               -ms-flex-align: center;
                   align-items: center;
           padding-top: 0.1875rem; }
-        .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item h3, .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item .h3 {
+        .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item h3, .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item .h3, .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item h2, .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item .h2 {
           margin-top: 0;
           margin-bottom: 0.625rem;
           text-decoration: underline; }
@@ -13799,7 +13801,7 @@ body.js-off-canvas-dialog-open::after {
         .block-application-checklist .application-check-list__content .node-body ul.nav-timeline .item .content a {
           color: #000000;
           text-decoration: underline; }
-  .block-application-checklist .application-check-list__content .node-sidebar h3, .block-application-checklist .application-check-list__content .node-sidebar .h3 {
+  .block-application-checklist .application-check-list__content .node-sidebar h3, .block-application-checklist .application-check-list__content .node-sidebar .h3, .block-application-checklist .application-check-list__content .node-sidebar .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-application-checklist .application-check-list__content .node-sidebar h2, .block-application-checklist .application-check-list__content .node-sidebar .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-application-checklist .application-check-list__content .node-sidebar .h2 {
     font-size: 1.3125rem;
     line-height: 1.9375rem; }
   .block-application-checklist .application-check-list__content .node-sidebar ul li {
@@ -14420,7 +14422,7 @@ body.js-off-canvas-dialog-open::after {
   -webkit-transition: all 0.3s;
   -o-transition: all 0.3s;
   transition: all 0.3s; }
-  .card-wrapper.provus-card-bg .card-img-overlay h2, .card-wrapper.provus-card-bg .card-img-overlay .h2, .card-wrapper.provus-card-bg .card-img-overlay h3, .card-wrapper.provus-card-bg .card-img-overlay .h3, .card-wrapper.provus-card-bg .card-img-overlay h4, .card-wrapper.provus-card-bg .card-img-overlay .h4, .card-wrapper.provus-card-bg .card-img-overlay h5, .card-wrapper.provus-card-bg .card-img-overlay .h5, .card-wrapper.provus-card-bg .card-img-overlay h6, .card-wrapper.provus-card-bg .card-img-overlay .h6 {
+  .card-wrapper.provus-card-bg .card-img-overlay h2, .card-wrapper.provus-card-bg .card-img-overlay .h2, .card-wrapper.provus-card-bg .card-img-overlay h3, .card-wrapper.provus-card-bg .card-img-overlay .h3, .card-wrapper.provus-card-bg .card-img-overlay .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .card-wrapper.provus-card-bg .card-img-overlay h2, .card-wrapper.provus-card-bg .card-img-overlay .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .card-wrapper.provus-card-bg .card-img-overlay .h2, .card-wrapper.provus-card-bg .card-img-overlay h4, .card-wrapper.provus-card-bg .card-img-overlay .h4, .card-wrapper.provus-card-bg .card-img-overlay h5, .card-wrapper.provus-card-bg .card-img-overlay .h5, .card-wrapper.provus-card-bg .card-img-overlay h6, .card-wrapper.provus-card-bg .card-img-overlay .h6 {
     color: white; }
 
 .card-wrapper.provus-card-bg a:hover .card-img-overlay {
@@ -14942,7 +14944,7 @@ body.js-off-canvas-dialog-open::after {
   padding-left: 0;
   padding-right: 0; }
 
-.contact-card h3, .contact-card .h3 {
+.contact-card h3, .contact-card .h3, .contact-card .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .contact-card h2, .contact-card .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .contact-card .h2 {
   font-family: "Montserrat", sans-serif;
   font-size: 1rem;
   font-style: normal;
@@ -14980,7 +14982,7 @@ body.js-off-canvas-dialog-open::after {
     color: #000000;
     margin-right: 0.3125rem; }
 
-.location-sidebar h3.card-title, .location-sidebar .card-title.h3 {
+.location-sidebar h3.card-title, .location-sidebar .card-title.h3, .location-sidebar .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2.card-title, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .location-sidebar h2.card-title, .location-sidebar .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .card-title.h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .location-sidebar .card-title.h2 {
   font-family: "Montserrat", sans-serif;
   font-size: 1rem;
   font-style: normal;
@@ -15638,13 +15640,13 @@ body.js-off-canvas-dialog-open::after {
       text-align: center;
       letter-spacing: 0.0625rem;
       color: #000000; }
-  .mini-date-right .mini-date-title h3, .mini-date-right .mini-date-title .h3 {
+  .mini-date-right .mini-date-title h3, .mini-date-right .mini-date-title .h3, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title h2, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title .h2 {
     margin-top: 0;
     margin-bottom: 0.5rem; }
-    .mini-date-right .mini-date-title h3 a, .mini-date-right .mini-date-title .h3 a {
+    .mini-date-right .mini-date-title h3 a, .mini-date-right .mini-date-title .h3 a, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2 a, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title h2 a, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2 a, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title .h2 a {
       color: #000000;
       text-decoration: none; }
-      .mini-date-right .mini-date-title h3 a:hover, .mini-date-right .mini-date-title .h3 a:hover, .mini-date-right .mini-date-title h3 a:focus, .mini-date-right .mini-date-title .h3 a:focus {
+      .mini-date-right .mini-date-title h3 a:hover, .mini-date-right .mini-date-title .h3 a:hover, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2 a:hover, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title h2 a:hover, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2 a:hover, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title .h2 a:hover, .mini-date-right .mini-date-title h3 a:focus, .mini-date-right .mini-date-title .h3 a:focus, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2 a:focus, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title h2 a:focus, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2 a:focus, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title .h2 a:focus {
         text-decoration: underline;
         color: #8C2131; }
   .mini-date-right .mini-date-fulldate {
@@ -15699,12 +15701,12 @@ body.js-off-canvas-dialog-open::after {
       font-size: 2.625rem;
       line-height: 1.6875rem;
       letter-spacing: 0.0625rem; }
-  .card.card-event-mini h3, .card.card-event-mini .h3 {
+  .card.card-event-mini h3, .card.card-event-mini .h3, .card.card-event-mini .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .card.card-event-mini h2, .card.card-event-mini .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .card.card-event-mini .h2 {
     margin-top: 1.875rem; }
-    .card.card-event-mini h3 a, .card.card-event-mini .h3 a {
+    .card.card-event-mini h3 a, .card.card-event-mini .h3 a, .card.card-event-mini .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2 a, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .card.card-event-mini h2 a, .card.card-event-mini .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2 a, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .card.card-event-mini .h2 a {
       color: #000000;
       text-decoration: none; }
-      .card.card-event-mini h3 a:hover, .card.card-event-mini .h3 a:hover, .card.card-event-mini h3 a:focus, .card.card-event-mini .h3 a:focus {
+      .card.card-event-mini h3 a:hover, .card.card-event-mini .h3 a:hover, .card.card-event-mini .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2 a:hover, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .card.card-event-mini h2 a:hover, .card.card-event-mini .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2 a:hover, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .card.card-event-mini .h2 a:hover, .card.card-event-mini h3 a:focus, .card.card-event-mini .h3 a:focus, .card.card-event-mini .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2 a:focus, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .card.card-event-mini h2 a:focus, .card.card-event-mini .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2 a:focus, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .card.card-event-mini .h2 a:focus {
         text-decoration: underline;
         color: #8C2131; }
   .card.card-event-mini .card-full-date {
@@ -16644,13 +16646,7 @@ a.list-group-item {
 .view-id-programs.view-display-id-related_programs {
   padding: 0; }
   .view-id-programs.view-display-id-related_programs .views-row {
-    margin-bottom: 0.625rem; }
-    .view-id-programs.view-display-id-related_programs .views-row a {
-      font-family: "Montserrat", sans-serif;
-      font-size: 0.875rem;
-      font-weight: 400;
-      line-height: 2rem;
-      color: #8C2131; }
+    margin-bottom: 0.9375rem; }
   .view-id-programs.view-display-id-related_programs .view-footer {
     margin: 1.875rem 0; }
 
@@ -16853,12 +16849,6 @@ a.list-group-item {
           color: rgba(0, 0, 0, 0.25); }
       .node--type-majors-and-programs .layout .layout__region .block-views-blockprovus-people-faculty-majors-programs ul.slick-dots li.slick-active button::before {
         color: #8C2131; }
-  .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2 {
-    font-family: "Fjalla One", sans-serif;
-    font-size: 1.125rem;
-    font-weight: 400;
-    line-height: 1.9375rem;
-    margin-top: 0; }
   .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-interests h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-interests .h2 {
     margin: 0 auto 2.8125rem auto;
     text-align: center;
@@ -17230,9 +17220,13 @@ a.list-group-item {
           .block-views-blockprovus-news-news-slider .view-content .slick-list .slick-track .views-row,
           .block-views-blockprovus-events-admission-events-slider .view-content .slick-list .slick-track .views-row {
             max-width: 24.0625rem; } }
-        .block-views-blockprovus-news-news-slider .view-content .slick-list .slick-track .views-row h3.card-title, .block-views-blockprovus-news-news-slider .view-content .slick-list .slick-track .views-row .card-title.h3,
+        .block-views-blockprovus-news-news-slider .view-content .slick-list .slick-track .views-row h3.card-title, .block-views-blockprovus-news-news-slider .view-content .slick-list .slick-track .views-row .card-title.h3, .block-views-blockprovus-news-news-slider .view-content .slick-list .slick-track .views-row .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2.card-title, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-views-blockprovus-news-news-slider .view-content .slick-list .slick-track .views-row h2.card-title, .block-views-blockprovus-news-news-slider .view-content .slick-list .slick-track .views-row .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .card-title.h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-views-blockprovus-news-news-slider .view-content .slick-list .slick-track .views-row .card-title.h2,
         .block-views-blockprovus-events-admission-events-slider .view-content .slick-list .slick-track .views-row h3.card-title,
-        .block-views-blockprovus-events-admission-events-slider .view-content .slick-list .slick-track .views-row .card-title.h3 {
+        .block-views-blockprovus-events-admission-events-slider .view-content .slick-list .slick-track .views-row .card-title.h3,
+        .block-views-blockprovus-events-admission-events-slider .view-content .slick-list .slick-track .views-row .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2.card-title,
+        .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-views-blockprovus-events-admission-events-slider .view-content .slick-list .slick-track .views-row h2.card-title,
+        .block-views-blockprovus-events-admission-events-slider .view-content .slick-list .slick-track .views-row .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .card-title.h2,
+        .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .block-views-blockprovus-events-admission-events-slider .view-content .slick-list .slick-track .views-row .card-title.h2 {
           text-decoration: underline;
           line-height: 1.6875rem; }
         .block-views-blockprovus-news-news-slider .view-content .slick-list .slick-track .views-row:not(:last-child),
@@ -17733,10 +17727,10 @@ body.lg-on {
           -webkit-text-stroke: 0.125rem #F6F6F6; }
         .calendar-events-page .view-display-id-events_day .view-header .js-pager__items li.pager__item--next span {
           display: none; }
-  .calendar-events-page .view-display-id-events_day .view-content > h3, .calendar-events-page .view-display-id-events_day .view-content > .h3, .calendar-events-page .view-display-id-events_day .text-long .view-content > h3 {
+  .calendar-events-page .view-display-id-events_day .view-content > h3, .calendar-events-page .view-display-id-events_day .view-content > .h3, .calendar-events-page .view-display-id-events_day .text-long .view-content > h3, .calendar-events-page .view-display-id-events_day .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .view-content > h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .calendar-events-page .view-display-id-events_day .view-content > h2, .calendar-events-page .view-display-id-events_day .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .view-content > .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .calendar-events-page .view-display-id-events_day .view-content > .h2 {
     font-size: 1.25rem; }
     @media (min-width: 48rem) {
-      .calendar-events-page .view-display-id-events_day .view-content > h3, .calendar-events-page .view-display-id-events_day .view-content > .h3, .calendar-events-page .view-display-id-events_day .text-long .view-content > h3 {
+      .calendar-events-page .view-display-id-events_day .view-content > h3, .calendar-events-page .view-display-id-events_day .view-content > .h3, .calendar-events-page .view-display-id-events_day .text-long .view-content > h3, .calendar-events-page .view-display-id-events_day .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .view-content > h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .calendar-events-page .view-display-id-events_day .view-content > h2, .calendar-events-page .view-display-id-events_day .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .view-content > .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .calendar-events-page .view-display-id-events_day .view-content > .h2 {
         font-size: 1.75rem; } }
 
 .calendar-events-page .view-display-id-events_week {
@@ -17757,12 +17751,12 @@ body.lg-on {
     .calendar-events-page .view-display-id-events_week .view-header .js-pager__items li a svg path {
       stroke: #F6F6F6;
       stroke-width: 1.25rem; }
-  .calendar-events-page .view-display-id-events_week .view-content > h3, .calendar-events-page .view-display-id-events_week .view-content > .h3, .calendar-events-page .view-display-id-events_week .text-long .view-content > h3 {
+  .calendar-events-page .view-display-id-events_week .view-content > h3, .calendar-events-page .view-display-id-events_week .view-content > .h3, .calendar-events-page .view-display-id-events_week .text-long .view-content > h3, .calendar-events-page .view-display-id-events_week .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .view-content > h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .calendar-events-page .view-display-id-events_week .view-content > h2, .calendar-events-page .view-display-id-events_week .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .view-content > .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .calendar-events-page .view-display-id-events_week .view-content > .h2 {
     font-size: 1.25rem; }
     @media (min-width: 48rem) {
-      .calendar-events-page .view-display-id-events_week .view-content > h3, .calendar-events-page .view-display-id-events_week .view-content > .h3, .calendar-events-page .view-display-id-events_week .text-long .view-content > h3 {
+      .calendar-events-page .view-display-id-events_week .view-content > h3, .calendar-events-page .view-display-id-events_week .view-content > .h3, .calendar-events-page .view-display-id-events_week .text-long .view-content > h3, .calendar-events-page .view-display-id-events_week .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .view-content > h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .calendar-events-page .view-display-id-events_week .view-content > h2, .calendar-events-page .view-display-id-events_week .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .view-content > .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .calendar-events-page .view-display-id-events_week .view-content > .h2 {
         font-size: 1.75rem; } }
-    .calendar-events-page .view-display-id-events_week .view-content > h3:not(:first-of-type), .calendar-events-page .view-display-id-events_week .view-content > .h3:not(:first-of-type), .calendar-events-page .view-display-id-events_week .text-long .view-content > h3:not(:first-of-type) {
+    .calendar-events-page .view-display-id-events_week .view-content > h3:not(:first-of-type), .calendar-events-page .view-display-id-events_week .view-content > .h3:not(:first-of-type), .calendar-events-page .view-display-id-events_week .text-long .view-content > h3:not(:first-of-type), .calendar-events-page .view-display-id-events_week .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .view-content > h2:not(:first-of-type), .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .calendar-events-page .view-display-id-events_week .view-content > h2:not(:first-of-type), .calendar-events-page .view-display-id-events_week .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .view-content > .h2:not(:first-of-type), .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .calendar-events-page .view-display-id-events_week .view-content > .h2:not(:first-of-type) {
       margin-top: 2.375rem; }
 
 .calvin_calendar_buttons {
@@ -18130,7 +18124,7 @@ body.lg-on {
       @media (min-width: 75rem) {
         .request-more-info-form .container .header {
           width: 30%; } }
-      .request-more-info-form .container .header h3, .request-more-info-form .container .header .h3 {
+      .request-more-info-form .container .header h3, .request-more-info-form .container .header .h3, .request-more-info-form .container .header .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .request-more-info-form .container .header h2, .request-more-info-form .container .header .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .request-more-info-form .container .header .h2 {
         font-size: 1.75rem;
         line-height: 2.375rem;
         color: white;
@@ -20142,7 +20136,7 @@ blockquote,
       font-size: 1.25rem;
       content: "\f05a";
       background: none; }
-    .bs-site-alert.alert-primary p, .bs-site-alert.alert-primary h2, .bs-site-alert.alert-primary .h2, .bs-site-alert.alert-primary h3, .bs-site-alert.alert-primary .h3, .bs-site-alert.alert-primary h4, .bs-site-alert.alert-primary .h4, .bs-site-alert.alert-primary h5, .bs-site-alert.alert-primary .h5, .bs-site-alert.alert-primary h6, .bs-site-alert.alert-primary .h6 {
+    .bs-site-alert.alert-primary p, .bs-site-alert.alert-primary h2, .bs-site-alert.alert-primary .h2, .bs-site-alert.alert-primary h3, .bs-site-alert.alert-primary .h3, .bs-site-alert.alert-primary .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .bs-site-alert.alert-primary h2, .bs-site-alert.alert-primary .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .bs-site-alert.alert-primary .h2, .bs-site-alert.alert-primary h4, .bs-site-alert.alert-primary .h4, .bs-site-alert.alert-primary h5, .bs-site-alert.alert-primary .h5, .bs-site-alert.alert-primary h6, .bs-site-alert.alert-primary .h6 {
       color: white; }
   .bs-site-alert.alert-secondary {
     color: white;
@@ -20155,7 +20149,7 @@ blockquote,
       font-size: 1.25rem;
       content: "\f05a";
       background: none; }
-    .bs-site-alert.alert-secondary p, .bs-site-alert.alert-secondary h2, .bs-site-alert.alert-secondary .h2, .bs-site-alert.alert-secondary h3, .bs-site-alert.alert-secondary .h3, .bs-site-alert.alert-secondary h4, .bs-site-alert.alert-secondary .h4, .bs-site-alert.alert-secondary h5, .bs-site-alert.alert-secondary .h5, .bs-site-alert.alert-secondary h6, .bs-site-alert.alert-secondary .h6 {
+    .bs-site-alert.alert-secondary p, .bs-site-alert.alert-secondary h2, .bs-site-alert.alert-secondary .h2, .bs-site-alert.alert-secondary h3, .bs-site-alert.alert-secondary .h3, .bs-site-alert.alert-secondary .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .bs-site-alert.alert-secondary h2, .bs-site-alert.alert-secondary .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .bs-site-alert.alert-secondary .h2, .bs-site-alert.alert-secondary h4, .bs-site-alert.alert-secondary .h4, .bs-site-alert.alert-secondary h5, .bs-site-alert.alert-secondary .h5, .bs-site-alert.alert-secondary h6, .bs-site-alert.alert-secondary .h6 {
       color: white; }
   .bs-site-alert.alert-success {
     color: white;
@@ -20168,7 +20162,7 @@ blockquote,
       font-size: 1.25rem;
       content: "\f14a";
       background: none; }
-    .bs-site-alert.alert-success p, .bs-site-alert.alert-success h2, .bs-site-alert.alert-success .h2, .bs-site-alert.alert-success h3, .bs-site-alert.alert-success .h3, .bs-site-alert.alert-success h4, .bs-site-alert.alert-success .h4, .bs-site-alert.alert-success h5, .bs-site-alert.alert-success .h5, .bs-site-alert.alert-success h6, .bs-site-alert.alert-success .h6 {
+    .bs-site-alert.alert-success p, .bs-site-alert.alert-success h2, .bs-site-alert.alert-success .h2, .bs-site-alert.alert-success h3, .bs-site-alert.alert-success .h3, .bs-site-alert.alert-success .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .bs-site-alert.alert-success h2, .bs-site-alert.alert-success .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .bs-site-alert.alert-success .h2, .bs-site-alert.alert-success h4, .bs-site-alert.alert-success .h4, .bs-site-alert.alert-success h5, .bs-site-alert.alert-success .h5, .bs-site-alert.alert-success h6, .bs-site-alert.alert-success .h6 {
       color: white; }
   .bs-site-alert.alert-danger {
     color: white;
@@ -20181,7 +20175,7 @@ blockquote,
       font-size: 1.25rem;
       content: "\f071";
       background: none; }
-    .bs-site-alert.alert-danger p, .bs-site-alert.alert-danger h2, .bs-site-alert.alert-danger .h2, .bs-site-alert.alert-danger h3, .bs-site-alert.alert-danger .h3, .bs-site-alert.alert-danger h4, .bs-site-alert.alert-danger .h4, .bs-site-alert.alert-danger h5, .bs-site-alert.alert-danger .h5, .bs-site-alert.alert-danger h6, .bs-site-alert.alert-danger .h6 {
+    .bs-site-alert.alert-danger p, .bs-site-alert.alert-danger h2, .bs-site-alert.alert-danger .h2, .bs-site-alert.alert-danger h3, .bs-site-alert.alert-danger .h3, .bs-site-alert.alert-danger .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .bs-site-alert.alert-danger h2, .bs-site-alert.alert-danger .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .bs-site-alert.alert-danger .h2, .bs-site-alert.alert-danger h4, .bs-site-alert.alert-danger .h4, .bs-site-alert.alert-danger h5, .bs-site-alert.alert-danger .h5, .bs-site-alert.alert-danger h6, .bs-site-alert.alert-danger .h6 {
       color: white; }
   .bs-site-alert.alert-warning {
     color: #000000;
@@ -20194,7 +20188,7 @@ blockquote,
       font-size: 1.25rem;
       content: "\f071";
       background: none; }
-    .bs-site-alert.alert-warning p, .bs-site-alert.alert-warning h2, .bs-site-alert.alert-warning .h2, .bs-site-alert.alert-warning h3, .bs-site-alert.alert-warning .h3, .bs-site-alert.alert-warning h4, .bs-site-alert.alert-warning .h4, .bs-site-alert.alert-warning h5, .bs-site-alert.alert-warning .h5, .bs-site-alert.alert-warning h6, .bs-site-alert.alert-warning .h6 {
+    .bs-site-alert.alert-warning p, .bs-site-alert.alert-warning h2, .bs-site-alert.alert-warning .h2, .bs-site-alert.alert-warning h3, .bs-site-alert.alert-warning .h3, .bs-site-alert.alert-warning .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .bs-site-alert.alert-warning h2, .bs-site-alert.alert-warning .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .bs-site-alert.alert-warning .h2, .bs-site-alert.alert-warning h4, .bs-site-alert.alert-warning .h4, .bs-site-alert.alert-warning h5, .bs-site-alert.alert-warning .h5, .bs-site-alert.alert-warning h6, .bs-site-alert.alert-warning .h6 {
       color: #000000; }
   .bs-site-alert.alert-info {
     color: white;
@@ -20207,7 +20201,7 @@ blockquote,
       font-size: 1.25rem;
       content: "\f05a";
       background: none; }
-    .bs-site-alert.alert-info p, .bs-site-alert.alert-info h2, .bs-site-alert.alert-info .h2, .bs-site-alert.alert-info h3, .bs-site-alert.alert-info .h3, .bs-site-alert.alert-info h4, .bs-site-alert.alert-info .h4, .bs-site-alert.alert-info h5, .bs-site-alert.alert-info .h5, .bs-site-alert.alert-info h6, .bs-site-alert.alert-info .h6 {
+    .bs-site-alert.alert-info p, .bs-site-alert.alert-info h2, .bs-site-alert.alert-info .h2, .bs-site-alert.alert-info h3, .bs-site-alert.alert-info .h3, .bs-site-alert.alert-info .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .bs-site-alert.alert-info h2, .bs-site-alert.alert-info .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .bs-site-alert.alert-info .h2, .bs-site-alert.alert-info h4, .bs-site-alert.alert-info .h4, .bs-site-alert.alert-info h5, .bs-site-alert.alert-info .h5, .bs-site-alert.alert-info h6, .bs-site-alert.alert-info .h6 {
       color: #000000; }
   .bs-site-alert.alert-light {
     color: #000000;
@@ -20220,7 +20214,7 @@ blockquote,
       font-size: 1.25rem;
       content: "\f05a";
       background: none; }
-    .bs-site-alert.alert-light p, .bs-site-alert.alert-light h2, .bs-site-alert.alert-light .h2, .bs-site-alert.alert-light h3, .bs-site-alert.alert-light .h3, .bs-site-alert.alert-light h4, .bs-site-alert.alert-light .h4, .bs-site-alert.alert-light h5, .bs-site-alert.alert-light .h5, .bs-site-alert.alert-light h6, .bs-site-alert.alert-light .h6 {
+    .bs-site-alert.alert-light p, .bs-site-alert.alert-light h2, .bs-site-alert.alert-light .h2, .bs-site-alert.alert-light h3, .bs-site-alert.alert-light .h3, .bs-site-alert.alert-light .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .bs-site-alert.alert-light h2, .bs-site-alert.alert-light .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .bs-site-alert.alert-light .h2, .bs-site-alert.alert-light h4, .bs-site-alert.alert-light .h4, .bs-site-alert.alert-light h5, .bs-site-alert.alert-light .h5, .bs-site-alert.alert-light h6, .bs-site-alert.alert-light .h6 {
       color: #000000; }
   .bs-site-alert.alert-dark {
     color: white;
@@ -20233,7 +20227,7 @@ blockquote,
       font-size: 1.25rem;
       content: "\f05a";
       background: none; }
-    .bs-site-alert.alert-dark p, .bs-site-alert.alert-dark h2, .bs-site-alert.alert-dark .h2, .bs-site-alert.alert-dark h3, .bs-site-alert.alert-dark .h3, .bs-site-alert.alert-dark h4, .bs-site-alert.alert-dark .h4, .bs-site-alert.alert-dark h5, .bs-site-alert.alert-dark .h5, .bs-site-alert.alert-dark h6, .bs-site-alert.alert-dark .h6 {
+    .bs-site-alert.alert-dark p, .bs-site-alert.alert-dark h2, .bs-site-alert.alert-dark .h2, .bs-site-alert.alert-dark h3, .bs-site-alert.alert-dark .h3, .bs-site-alert.alert-dark .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .bs-site-alert.alert-dark h2, .bs-site-alert.alert-dark .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .bs-site-alert.alert-dark .h2, .bs-site-alert.alert-dark h4, .bs-site-alert.alert-dark .h4, .bs-site-alert.alert-dark h5, .bs-site-alert.alert-dark .h5, .bs-site-alert.alert-dark h6, .bs-site-alert.alert-dark .h6 {
       color: white; }
   .bs-site-alert.alert-dismissible .btn-close {
     background: none;
@@ -20307,7 +20301,7 @@ footer.site-footer {
           footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper .phone-number,
           footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper .email {
             margin-bottom: 0.75rem; }
-          footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper h3, footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper .h3 {
+          footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper h3, footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper .h3, footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper h2, footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs footer.site-footer .site-footer__top-site-information .contact-information-wrapper .info-wrapper .h2 {
             font-size: 1.3125rem;
             margin-top: 0;
             line-height: 1.9375rem;
@@ -20920,7 +20914,7 @@ body[class*="layout"] .header {
         @media (min-width: 75rem) {
           body[class*="layout"] .header .tbm-block .card .btn, body[class*="layout"] .header .tbm-block .card .layout-builder-active .button--primary, .layout-builder-active body[class*="layout"] .header .tbm-block .card .button--primary, body[class*="layout"] .header .tbm-block .card .layout-builder-active #edit-discard-changes, .layout-builder-active body[class*="layout"] .header .tbm-block .card #edit-discard-changes, body[class*="layout"] .header .tbm-block .card .layout-builder-active #edit-revert, .layout-builder-active body[class*="layout"] .header .tbm-block .card #edit-revert, body[class*="layout"] .header .tbm-block .card .view-footer .more-link a, .view-footer .more-link body[class*="layout"] .header .tbm-block .card a, body[class*="layout"] .header .tbm-block .card .horizontal-tabs ul.nav.nav-tabs li.nav-item a.nav-link, .horizontal-tabs ul.nav.nav-tabs li.nav-item body[class*="layout"] .header .tbm-block .card a.nav-link {
             min-width: 14.375rem; } }
-    body[class*="layout"] .header .tbm-block h3, body[class*="layout"] .header .tbm-block .h3 {
+    body[class*="layout"] .header .tbm-block h3, body[class*="layout"] .header .tbm-block .h3, body[class*="layout"] .header .tbm-block .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs body[class*="layout"] .header .tbm-block h2, body[class*="layout"] .header .tbm-block .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs body[class*="layout"] .header .tbm-block .h2 {
       font-family: "Montserrat", sans-serif;
       color: white;
       font-weight: 500;
@@ -20930,7 +20924,7 @@ body[class*="layout"] .header {
       margin-top: 0;
       margin-bottom: 1.25rem; }
       @media (min-width: 62rem) {
-        body[class*="layout"] .header .tbm-block h3, body[class*="layout"] .header .tbm-block .h3 {
+        body[class*="layout"] .header .tbm-block h3, body[class*="layout"] .header .tbm-block .h3, body[class*="layout"] .header .tbm-block .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs body[class*="layout"] .header .tbm-block h2, body[class*="layout"] .header .tbm-block .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs body[class*="layout"] .header .tbm-block .h2 {
           color: #000000; } }
     body[class*="layout"] .header .tbm-block .block {
       padding: 0.625rem; }
@@ -21397,7 +21391,7 @@ body.node--type-research-scholarship #navbar-main {
 
 .background-local-video {
   height: 33.75rem !important; }
-  .background-local-video h1, .background-local-video .h1, .background-local-video h2, .background-local-video .h2, .background-local-video h3, .background-local-video .h3, .background-local-video h4, .background-local-video .h4, .background-local-video h5, .background-local-video .h5, .background-local-video h6, .background-local-video .h6, .background-local-video p, .background-local-video .subheading {
+  .background-local-video h1, .background-local-video .h1, .background-local-video h2, .background-local-video .h2, .background-local-video h3, .background-local-video .h3, .background-local-video .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .background-local-video h2, .background-local-video .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .background-local-video .h2, .background-local-video h4, .background-local-video .h4, .background-local-video h5, .background-local-video .h5, .background-local-video h6, .background-local-video .h6, .background-local-video p, .background-local-video .subheading {
     color: white;
     text-shadow: 0 0 0.5rem #000000, 0 0 1.25rem #000000;
     text-align: center; }
@@ -21420,7 +21414,7 @@ body.node--type-research-scholarship #navbar-main {
 .section-background-image {
   min-height: 21.875rem;
   padding: 6.25rem 0; }
-  .section-background-image h1, .section-background-image .h1, .section-background-image h2, .section-background-image .h2, .section-background-image h3, .section-background-image .h3, .section-background-image h4, .section-background-image .h4, .section-background-image h5, .section-background-image .h5, .section-background-image h6, .section-background-image .h6, .section-background-image p, .section-background-image .subheading {
+  .section-background-image h1, .section-background-image .h1, .section-background-image h2, .section-background-image .h2, .section-background-image h3, .section-background-image .h3, .section-background-image .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .section-background-image h2, .section-background-image .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .section-background-image .h2, .section-background-image h4, .section-background-image .h4, .section-background-image h5, .section-background-image .h5, .section-background-image h6, .section-background-image .h6, .section-background-image p, .section-background-image .subheading {
     color: white;
     text-shadow: 0 0 0.5rem #000000, 0 0 1.25rem #000000;
     text-align: center; }
@@ -22185,7 +22179,7 @@ body.node--type-research-scholarship #navbar-main {
       @media (min-width: 48rem) {
         .person-node .sidebar-content__group img {
           width: 18.875rem; } }
-    .person-node .sidebar-content__group h3, .person-node .sidebar-content__group .h3 {
+    .person-node .sidebar-content__group h3, .person-node .sidebar-content__group .h3, .person-node .sidebar-content__group .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .person-node .sidebar-content__group h2, .person-node .sidebar-content__group .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .person-node .sidebar-content__group .h2 {
       font-size: 1.3125rem;
       line-height: 1.9375rem; }
     .person-node .sidebar-content__group .with-icon {
@@ -22270,7 +22264,7 @@ body.node--type-research-scholarship #navbar-main {
       @media (min-width: 48rem) {
         .place-node .sidebar-content__group img {
           width: 18.875rem; } }
-    .place-node .sidebar-content__group h3, .place-node .sidebar-content__group .h3 {
+    .place-node .sidebar-content__group h3, .place-node .sidebar-content__group .h3, .place-node .sidebar-content__group .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .place-node .sidebar-content__group h2, .place-node .sidebar-content__group .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .place-node .sidebar-content__group .h2 {
       font-size: 1.3125rem;
       line-height: 1.9375rem; }
     .place-node .sidebar-content__group .with-icon {
