@@ -21,7 +21,7 @@ class CalvinTableOfContents extends BlockBase {
   */
   public function build() {
     $build = [
-      '#markup' => '<div id="toc-component"><h2>Table of Contents</h2></div>',
+      '#markup' => '<h2>Table of Contents</h2><div id="toc-component"></div>',
     ];
     // Attach the library to the block.
     $build['#attached']['library'][] = 'provus_calvin/table-of-contents';
