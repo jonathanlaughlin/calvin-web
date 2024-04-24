@@ -1,9 +1,16 @@
 .majors-programs {
-  display: table;
+  display: flex;
+  flex-direction: column;
   width: 100%;
   border-bottom: rem-calc(1) solid $hr-color;
-  padding-bottom: rem-calc(30);
-  margin-bottom: rem-calc(30);
+  padding-bottom: rem-calc(15);
+  margin-bottom: rem-calc(15);
+
+  @include media-breakpoint-up(md) {
+    display: table;
+    margin-bottom: rem-calc(30);
+    padding-bottom: rem-calc(30);
+  }
 
   > * {
     display: table-cell;
@@ -12,6 +19,11 @@
 
   &__title {
     padding-right: rem-calc(15);
+    margin: 0 0 rem-calc(8) 0;
+
+    @include media-breakpoint-up(md) {
+      margin: rem-calc(16) 0;
+    }
 
     a {
       font-family: $font-heading-secondary;
@@ -26,13 +38,17 @@
   }
 
   &__delivery {
-    width: 20%;
+    width: 100%;
     padding-right: rem-calc(15);
     font-family: $font-body-secondary;
     font-size: rem-calc(12);
     font-weight: 400;
     line-height: rem-calc(15);
     color: $gray;
+
+    @include media-breakpoint-up(md) {
+      width: 20%;
+    }
 
     .field__items {
       display: flex;
@@ -43,6 +59,7 @@
       position: relative;
       padding-left: rem-calc(15);
       margin-right: rem-calc(15);
+      color: #222;
 
       &::before {
         content: '';
@@ -68,15 +85,24 @@
   }
 
   &__degree {
-    width: 18%;
+    width: 100%;
     font-family: $font-body-secondary;
     font-size: rem-calc(12);
     font-weight: 400;
     line-height: rem-calc(15);
     color: $gray;
+    margin-top: rem-calc(8);
+    @include media-breakpoint-up(md) {
+      margin-top: 0;
+      width: 18%;
+    }
 
     .field--type-entity-reference {
       margin: 0;
+
+      .field__item {
+        color: #222;
+      }
     }
   }
 
@@ -306,7 +332,10 @@
     &:first-child {
       .majors-programs {
         border-top: rem-calc(1) solid $gray-lightest2;
-        padding-top: rem-calc(30);
+        padding-top: rem-calc(15);
+        @include media-breakpoint-up(md) {
+          padding-top: rem-calc(30);
+        }
       }
     }
   }
