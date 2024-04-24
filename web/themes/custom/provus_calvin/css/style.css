@@ -21679,16 +21679,29 @@ body.node--type-research-scholarship #navbar-main {
     -webkit-align-items: baseline;
         -ms-flex-align: baseline;
             align-items: baseline;
-    margin: 0 0 0.9375rem; }
+    margin: 0 0 0.9375rem;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -webkit-flex-direction: column;
+        -ms-flex-direction: column;
+            flex-direction: column; }
+    @media (min-width: 48rem) {
+      .view-provus-events.view-display-id-event_content .event__date-time {
+        -webkit-box-orient: horizontal;
+        -webkit-box-direction: normal;
+        -webkit-flex-direction: row;
+            -ms-flex-direction: row;
+                flex-direction: row; } }
     .view-provus-events.view-display-id-event_content .event__date-time > div {
-      border-left: 0.0625rem solid #DCDCDC; }
+      border-left: none; }
+      @media (min-width: 48rem) {
+        .view-provus-events.view-display-id-event_content .event__date-time > div {
+          border-left: 0.0625rem solid #DCDCDC; } }
       .view-provus-events.view-display-id-event_content .event__date-time > div:first-child {
         border: none; }
         .view-provus-events.view-display-id-event_content .event__date-time > div:first-child .event__date-time__item {
           padding-left: 0; }
       .view-provus-events.view-display-id-event_content .event__date-time > div:last-child {
-        border-left: none;
-        padding: 0.9375rem 0;
         -webkit-box-ordinal-group: 3;
         -webkit-order: 2;
             -ms-flex-order: 2;
@@ -21724,7 +21737,7 @@ body.node--type-research-scholarship #navbar-main {
       font-weight: 400;
       font-size: 1rem;
       line-height: 1.5rem;
-      padding: 0.9375rem 1.25rem;
+      padding: 0.625rem 0;
       display: -webkit-box;
       display: -webkit-flex;
       display: -ms-flexbox;
@@ -21734,12 +21747,12 @@ body.node--type-research-scholarship #navbar-main {
           -ms-flex-align: center;
               align-items: center;
       color: #616161; }
+      @media (min-width: 48rem) {
+        .view-provus-events.view-display-id-event_content .event__date-time__item {
+          padding: 0.9375rem 1.25rem; } }
       .view-provus-events.view-display-id-event_content .event__date-time__item svg {
-        margin-right: 0.625rem; }
-        .view-provus-events.view-display-id-event_content .event__date-time__item svg:not(.fa-clock) {
-          color: #8C2131; }
-        .view-provus-events.view-display-id-event_content .event__date-time__item svg.fa-clock {
-          color: #000000; }
+        margin-right: 0.625rem;
+        color: #8C2131; }
       .view-provus-events.view-display-id-event_content .event__date-time__item .datetime {
         text-align: center; }
   .view-provus-events.view-display-id-event_content .event__off-campus {
@@ -21763,7 +21776,7 @@ body.node--type-research-scholarship #navbar-main {
       color: #000000; }
     .view-provus-events.view-display-id-event_content .event__off-campus p {
       margin: 0;
-      text-decoration: underline;
+      text-decoration: none;
       color: #8C2131; }
   .view-provus-events.view-display-id-event_content .event__deadline {
     font-family: "Montserrat", sans-serif;
@@ -21784,10 +21797,9 @@ body.node--type-research-scholarship #navbar-main {
       color: #A2D683; }
     .view-provus-events.view-display-id-event_content .event__deadline p {
       margin: 0;
-      color: #000000;
-      text-decoration: underline; }
+      color: #000000; }
     .view-provus-events.view-display-id-event_content .event__deadline span {
-      color: #616161; }
+      color: #000000; }
   .view-provus-events.view-display-id-event_content .event__image {
     margin-bottom: 1.875rem; }
     .view-provus-events.view-display-id-event_content .event__image img {
@@ -21832,6 +21844,8 @@ body.node--type-research-scholarship #navbar-main {
     font-family: "Fjalla One", sans-serif;
     font-size: 0.9375rem;
     padding: 1.03125rem 1.875rem; }
+  .view-provus-events.view-display-id-event_content .views-field-field-register {
+    margin-bottom: 1rem; }
 
 .view-provus-events.view-display-id-event_share {
   padding: 0; }
@@ -21866,9 +21880,10 @@ body.node--type-research-scholarship #navbar-main {
     display: -webkit-flex;
     display: -ms-flexbox;
     display: flex;
-    -webkit-justify-content: space-around;
-        -ms-flex-pack: distribute;
-            justify-content: space-around;
+    -webkit-box-pack: justify;
+    -webkit-justify-content: space-between;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
     -webkit-flex-wrap: wrap;
         -ms-flex-wrap: wrap;
             flex-wrap: wrap; }
@@ -21879,7 +21894,13 @@ body.node--type-research-scholarship #navbar-main {
       font-weight: 400;
       line-height: 0.875rem;
       text-decoration: none;
-      color: #000000; }
+      color: #000000;
+      padding: 0.75rem 1.25rem;
+      border: 0.0625rem solid #000000;
+      min-width: 9.6875rem;
+      display: inline-block;
+      text-align: center;
+      position: relative; }
       .calendar-links .event__add-calendar__links a:hover {
         color: #8C2131;
         text-decoration: underline; }
