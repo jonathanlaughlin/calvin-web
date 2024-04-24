@@ -5,20 +5,19 @@ namespace Drupal\calvin_blocks\Plugin\Block;
 use Drupal\Core\Block\BlockBase;
 
 /**
-* Provides the Related Sparks block.
-*
-*
-* @Block(
-*   id = "calvin_related_sparks",
-*   admin_label = @Translation("Calvin Related Sparks"),
-*   category = @Translation("Programatic Blocks"),
-* )
-*/
+ * Provides the Related Sparks block.
+ *
+ * @Block(
+ *   id = "calvin_related_sparks",
+ *   admin_label = @Translation("Calvin Related Sparks"),
+ *   category = @Translation("Programatic Blocks"),
+ * )
+ */
 class CalvinRelatedSparks extends BlockBase {
 
   /**
-    * {@inheritdoc}
-    */
+   * {@inheritdoc}
+   */
   public function build() {
     $term = \Drupal::entityTypeManager()
     ->getStorage('taxonomy_term')
@@ -28,8 +27,8 @@ class CalvinRelatedSparks extends BlockBase {
     ]);
 
     $sparks = [];
-    $current_id = null;
-    $issue_id = null;
+    $current_id = NULL;
+    $issue_id = $this->getLatestIssue();
 
     // Get the entity or node object of the current page if available.
     $node = \Drupal::routeMatch()->getParameter('entity');
@@ -42,14 +41,10 @@ class CalvinRelatedSparks extends BlockBase {
 
     if (!empty($term)) {
       if ($node) {
+
         if ($node->bundle() === 'provus_news') {
           $current_id = $node->id();
           $issue_id = $node->field_related_issue->target_id;
-        }
-
-        if ($node->bundle() === 'provus_page') {
-          // Latest issue.
-          $issue_id = $this->getLatestIssue();
         }
       }
 
@@ -112,6 +107,6 @@ class CalvinRelatedSparks extends BlockBase {
 
     $nids = $query->execute();
 
-    return !empty($nids) ? reset($nids) : null;
+    return !empty($nids) ? reset($nids) : NULL;
   }
 }

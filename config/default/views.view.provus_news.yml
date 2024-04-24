@@ -2527,10 +2527,28 @@ display:
         options:
           offset: 0
           items_per_page: 5
+      style:
+        type: views_bootstrap_grid
+        options:
+          row_class: ''
+          default_row_class: false
+          uses_fields: false
+          col_xs: col-12
+          col_sm: none
+          col_md: col-md-4
+          col_lg: none
+          col_xl: none
+      row:
+        type: 'entity:node'
+        options:
+          relationship: none
+          view_mode: provus_card_news
       defaults:
         title: false
         css_class: false
         pager: false
+        style: false
+        row: false
         header: false
         footer: false
       css_class: container
@@ -2642,9 +2660,27 @@ display:
         operator: AND
         groups:
           1: AND
+      style:
+        type: views_bootstrap_grid
+        options:
+          row_class: ''
+          default_row_class: false
+          uses_fields: false
+          col_xs: col-12
+          col_sm: none
+          col_md: col-md-4
+          col_lg: none
+          col_xl: none
+      row:
+        type: 'entity:node'
+        options:
+          relationship: none
+          view_mode: provus_card_news
       defaults:
         title: false
         pager: false
+        style: false
+        row: false
         sorts: false
         filters: false
         filter_groups: false

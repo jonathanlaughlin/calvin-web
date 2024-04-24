@@ -14991,12 +14991,14 @@ body.js-off-canvas-dialog-open::after {
 .node--view-mode-card-news-first .card-img-top,
 .node--view-mode-card-events-first .card-img-top,
 .node--view-mode-featured-news .card-img-top,
-.node--view-mode-provus-card-news .card-img-top {
+.node--view-mode-provus-card-news .card-img-top,
+.node--view-mode-recent-publications .card-img-top {
   height: 18.0625rem; }
   .node--view-mode-card-news-first .card-img-top img,
   .node--view-mode-card-events-first .card-img-top img,
   .node--view-mode-featured-news .card-img-top img,
-  .node--view-mode-provus-card-news .card-img-top img {
+  .node--view-mode-provus-card-news .card-img-top img,
+  .node--view-mode-recent-publications .card-img-top img {
     -o-object-fit: cover;
        object-fit: cover;
     height: 18.0625rem; }
@@ -15004,7 +15006,8 @@ body.js-off-canvas-dialog-open::after {
 .node--view-mode-card-news-first .card-subtitle,
 .node--view-mode-card-events-first .card-subtitle,
 .node--view-mode-featured-news .card-subtitle,
-.node--view-mode-provus-card-news .card-subtitle {
+.node--view-mode-provus-card-news .card-subtitle,
+.node--view-mode-recent-publications .card-subtitle {
   margin: 0;
   display: -webkit-box;
   display: -webkit-flex;
@@ -15018,7 +15021,8 @@ body.js-off-canvas-dialog-open::after {
   .node--view-mode-card-news-first .card-subtitle__type,
   .node--view-mode-card-events-first .card-subtitle__type,
   .node--view-mode-featured-news .card-subtitle__type,
-  .node--view-mode-provus-card-news .card-subtitle__type {
+  .node--view-mode-provus-card-news .card-subtitle__type,
+  .node--view-mode-recent-publications .card-subtitle__type {
     padding-left: 0.625rem;
     margin-left: 0.625rem;
     position: relative;
@@ -15026,12 +15030,14 @@ body.js-off-canvas-dialog-open::after {
     .node--view-mode-card-news-first .card-subtitle__type .field__item,
     .node--view-mode-card-events-first .card-subtitle__type .field__item,
     .node--view-mode-featured-news .card-subtitle__type .field__item,
-    .node--view-mode-provus-card-news .card-subtitle__type .field__item {
+    .node--view-mode-provus-card-news .card-subtitle__type .field__item,
+    .node--view-mode-recent-publications .card-subtitle__type .field__item {
       text-decoration: underline; }
     .node--view-mode-card-news-first .card-subtitle__type::before,
     .node--view-mode-card-events-first .card-subtitle__type::before,
     .node--view-mode-featured-news .card-subtitle__type::before,
-    .node--view-mode-provus-card-news .card-subtitle__type::before {
+    .node--view-mode-provus-card-news .card-subtitle__type::before,
+    .node--view-mode-recent-publications .card-subtitle__type::before {
       content: '';
       left: 0;
       top: 0.375rem;
@@ -19960,24 +19966,39 @@ blockquote,
       text-decoration: none;
       border-radius: 0; }
 
-.views-blockprovus-news-recent-publications .view-header {
+.views-blockprovus-news-recent-publications .view-header,
+.views-blockissue-past-issues .view-header {
   margin-bottom: 3.125rem; }
-  .views-blockprovus-news-recent-publications .view-header .card-title {
+  .views-blockprovus-news-recent-publications .view-header .card-title,
+  .views-blockissue-past-issues .view-header .card-title {
     text-align: center;
     max-width: 34.1875rem;
     margin: 0 auto 0.6875rem auto; }
-  .views-blockprovus-news-recent-publications .view-header p {
+  .views-blockprovus-news-recent-publications .view-header p,
+  .views-blockissue-past-issues .view-header p {
     text-align: center;
     max-width: 100%;
     margin: 0 auto 1rem auto; }
     @media (min-width: 48rem) {
-      .views-blockprovus-news-recent-publications .view-header p {
+      .views-blockprovus-news-recent-publications .view-header p,
+      .views-blockissue-past-issues .view-header p {
         max-width: 42.375rem; } }
 
-.views-blockprovus-news-recent-publications .view-footer {
+.views-blockprovus-news-recent-publications .view-footer,
+.views-blockissue-past-issues .view-footer {
   text-align: center;
   margin-top: 0.9375rem; }
-  .views-blockprovus-news-recent-publications .view-footer .btn, .views-blockprovus-news-recent-publications .view-footer .layout-builder-active .button--primary, .layout-builder-active .views-blockprovus-news-recent-publications .view-footer .button--primary, .views-blockprovus-news-recent-publications .view-footer .layout-builder-active #edit-discard-changes, .layout-builder-active .views-blockprovus-news-recent-publications .view-footer #edit-discard-changes, .views-blockprovus-news-recent-publications .view-footer .layout-builder-active #edit-revert, .layout-builder-active .views-blockprovus-news-recent-publications .view-footer #edit-revert, .views-blockprovus-news-recent-publications .view-footer .more-link a, .views-blockprovus-news-recent-publications .view-footer .horizontal-tabs ul.nav.nav-tabs li.nav-item a.nav-link, .horizontal-tabs ul.nav.nav-tabs li.nav-item .views-blockprovus-news-recent-publications .view-footer a.nav-link {
+  .views-blockprovus-news-recent-publications .view-footer .btn, .views-blockprovus-news-recent-publications .view-footer .layout-builder-active .button--primary, .layout-builder-active .views-blockprovus-news-recent-publications .view-footer .button--primary, .views-blockprovus-news-recent-publications .view-footer .layout-builder-active #edit-discard-changes, .layout-builder-active .views-blockprovus-news-recent-publications .view-footer #edit-discard-changes, .views-blockprovus-news-recent-publications .view-footer .layout-builder-active #edit-revert, .layout-builder-active .views-blockprovus-news-recent-publications .view-footer #edit-revert, .views-blockprovus-news-recent-publications .view-footer .more-link a, .views-blockprovus-news-recent-publications .view-footer .horizontal-tabs ul.nav.nav-tabs li.nav-item a.nav-link, .horizontal-tabs ul.nav.nav-tabs li.nav-item .views-blockprovus-news-recent-publications .view-footer a.nav-link,
+  .views-blockissue-past-issues .view-footer .btn,
+  .views-blockissue-past-issues .view-footer .layout-builder-active .button--primary,
+  .layout-builder-active .views-blockissue-past-issues .view-footer .button--primary,
+  .views-blockissue-past-issues .view-footer .layout-builder-active #edit-discard-changes,
+  .layout-builder-active .views-blockissue-past-issues .view-footer #edit-discard-changes,
+  .views-blockissue-past-issues .view-footer .layout-builder-active #edit-revert,
+  .layout-builder-active .views-blockissue-past-issues .view-footer #edit-revert,
+  .views-blockissue-past-issues .view-footer .more-link a,
+  .views-blockissue-past-issues .view-footer .horizontal-tabs ul.nav.nav-tabs li.nav-item a.nav-link,
+  .horizontal-tabs ul.nav.nav-tabs li.nav-item .views-blockissue-past-issues .view-footer a.nav-link {
     padding: 1.0625rem 0.3125rem;
     font-size: 0.9375rem;
     line-height: 1rem;
@@ -19986,40 +20007,50 @@ blockquote,
     text-decoration: none;
     border-radius: 0; }
 
-.views-blockprovus-news-recent-publications .views-view-grid > .row {
+.views-blockprovus-news-recent-publications .views-view-grid > .row,
+.views-blockissue-past-issues .views-view-grid > .row {
   padding: 0 0.9375rem; }
   @media (min-width: 48rem) {
-    .views-blockprovus-news-recent-publications .views-view-grid > .row > [class*="col"] {
+    .views-blockprovus-news-recent-publications .views-view-grid > .row > [class*="col"],
+    .views-blockissue-past-issues .views-view-grid > .row > [class*="col"] {
       width: 50%;
       max-width: 18.75rem;
       margin: 0 auto; } }
   @media (min-width: 62rem) {
-    .views-blockprovus-news-recent-publications .views-view-grid > .row > [class*="col"] {
+    .views-blockprovus-news-recent-publications .views-view-grid > .row > [class*="col"],
+    .views-blockissue-past-issues .views-view-grid > .row > [class*="col"] {
       width: 20%; } }
 
-.views-blockprovus-news-recent-publications .card {
+.views-blockprovus-news-recent-publications .card,
+.views-blockissue-past-issues .card {
   -webkit-box-shadow: none;
           box-shadow: none;
   border-radius: 0; }
-  .views-blockprovus-news-recent-publications .card-img {
+  .views-blockprovus-news-recent-publications .card-img,
+  .views-blockissue-past-issues .card-img {
     border-radius: 0;
     position: relative;
     margin-bottom: 0.9375rem;
     text-align: center; }
     @media (min-width: 62rem) {
-      .views-blockprovus-news-recent-publications .card-img {
+      .views-blockprovus-news-recent-publications .card-img,
+      .views-blockissue-past-issues .card-img {
         text-align: left; } }
-    .views-blockprovus-news-recent-publications .card-img img {
+    .views-blockprovus-news-recent-publications .card-img img,
+    .views-blockissue-past-issues .card-img img {
       -o-object-fit: cover;
          object-fit: cover;
       width: 100%;
       margin: 0;
       aspect-ratio: 9 / 14; }
-  .views-blockprovus-news-recent-publications .card-body {
+  .views-blockprovus-news-recent-publications .card-body,
+  .views-blockissue-past-issues .card-body {
     padding: 0; }
-  .views-blockprovus-news-recent-publications .card-title {
+  .views-blockprovus-news-recent-publications .card-title,
+  .views-blockissue-past-issues .card-title {
     margin: 0 0 0.9375rem; }
-    .views-blockprovus-news-recent-publications .card-title * {
+    .views-blockprovus-news-recent-publications .card-title *,
+    .views-blockissue-past-issues .card-title * {
       font-family: "Montserrat", sans-serif;
       font-size: 1rem;
       font-weight: 600;
@@ -20028,11 +20059,13 @@ blockquote,
       color: #000000;
       -webkit-text-decoration-color: #000000;
               text-decoration-color: #000000; }
-      .views-blockprovus-news-recent-publications .card-title *:hover {
+      .views-blockprovus-news-recent-publications .card-title *:hover,
+      .views-blockissue-past-issues .card-title *:hover {
         color: #8C2131;
         -webkit-text-decoration-color: #8C2131;
                 text-decoration-color: #8C2131; }
-  .views-blockprovus-news-recent-publications .card-subheader {
+  .views-blockprovus-news-recent-publications .card-subheader,
+  .views-blockissue-past-issues .card-subheader {
     display: -webkit-box;
     display: -webkit-flex;
     display: -ms-flexbox;
@@ -20042,12 +20075,18 @@ blockquote,
     font-style: italic;
     font-weight: 400;
     line-height: 1.5rem; }
-    .views-blockprovus-news-recent-publications .card-subheader a {
+    .views-blockprovus-news-recent-publications .card-subheader a,
+    .views-blockissue-past-issues .card-subheader a {
       text-decoration: underline;
       color: #000000;
       padding-left: 0.3125rem; }
-      .views-blockprovus-news-recent-publications .card-subheader a:hover {
+      .views-blockprovus-news-recent-publications .card-subheader a:hover,
+      .views-blockissue-past-issues .card-subheader a:hover {
         color: #8C2131; }
+
+.block-views-blockissue-past-issues h2, .block-views-blockissue-past-issues .h2 {
+  text-align: center;
+  margin-bottom: 3.125rem; }
 
 .block-views-blockprovus-news-news-stories > h2, .block-views-blockprovus-news-news-stories > .h2, .text-long .block-views-blockprovus-news-news-stories > h2 {
   text-align: center; }
@@ -21917,6 +21956,9 @@ body.node--type-research-scholarship #navbar-main {
       .calendar-links .event__add-calendar__links a:hover {
         color: #8C2131;
         text-decoration: underline; }
+
+.node--type-provus-landing-page .component__large-banner {
+  margin-bottom: 0; }
 
 .section-provus-news .page-title-block {
   margin-bottom: 0; }
