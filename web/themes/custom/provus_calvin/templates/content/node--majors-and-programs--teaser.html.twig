@@ -80,11 +80,15 @@
 <div{{ attributes.addClass(classes) }}>
   {% block content %}
     <h4 class="majors-programs__title"><a href="{{ url }}">{{ label }}</a></h4>
+    <div class="majors-programs__delivery">
     {% if content.field_delivery_mode|render %}
-      <div class="majors-programs__delivery">{{ content.field_delivery_mode }}</div>
+      {{ content.field_delivery_mode }}
     {% endif %}
+    </div>
+    <div class="majors-programs__degree">
     {% if content.field_degree_options|render %}
-      <div class="majors-programs__degree">{{ content.field_degree_options }}</div>
+      {{ content.field_degree_options }}
     {% endif %}
+    </div>
   {% endblock %}
 </div>

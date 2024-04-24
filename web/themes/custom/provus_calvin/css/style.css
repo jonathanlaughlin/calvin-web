@@ -16344,16 +16344,33 @@ a.list-group-item {
   padding-left: 0; }
 
 .majors-programs {
-  display: table;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -webkit-flex-direction: column;
+      -ms-flex-direction: column;
+          flex-direction: column;
   width: 100%;
   border-bottom: 0.0625rem solid #DCDCDC;
-  padding-bottom: 1.875rem;
-  margin-bottom: 1.875rem; }
+  padding-bottom: 0.9375rem;
+  margin-bottom: 0.9375rem; }
+  @media (min-width: 48rem) {
+    .majors-programs {
+      display: table;
+      margin-bottom: 1.875rem;
+      padding-bottom: 1.875rem; } }
   .majors-programs > * {
     display: table-cell;
     vertical-align: middle; }
   .majors-programs__title {
-    padding-right: 0.9375rem; }
+    padding-right: 0.9375rem;
+    margin: 0 0 0.5rem 0; }
+    @media (min-width: 48rem) {
+      .majors-programs__title {
+        margin: 1rem 0; } }
     .majors-programs__title a {
       font-family: "Montserrat", sans-serif;
       font-size: 1.1875rem;
@@ -16362,13 +16379,16 @@ a.list-group-item {
       .majors-programs__title a:hover {
         color: #8C2131; }
   .majors-programs__delivery {
-    width: 20%;
+    width: 100%;
     padding-right: 0.9375rem;
     font-family: "Montserrat", sans-serif;
     font-size: 0.75rem;
     font-weight: 400;
     line-height: 0.9375rem;
     color: #616161; }
+    @media (min-width: 48rem) {
+      .majors-programs__delivery {
+        width: 20%; } }
     .majors-programs__delivery .field__items {
       display: -webkit-box;
       display: -webkit-flex;
@@ -16381,7 +16401,8 @@ a.list-group-item {
     .majors-programs__delivery .field__item {
       position: relative;
       padding-left: 0.9375rem;
-      margin-right: 0.9375rem; }
+      margin-right: 0.9375rem;
+      color: #222; }
       .majors-programs__delivery .field__item::before {
         content: '';
         position: absolute;
@@ -16398,14 +16419,21 @@ a.list-group-item {
       .majors-programs__delivery .field__item.online::before {
         background: #71B1C8; }
   .majors-programs__degree {
-    width: 18%;
+    width: 100%;
     font-family: "Montserrat", sans-serif;
     font-size: 0.75rem;
     font-weight: 400;
     line-height: 0.9375rem;
-    color: #616161; }
+    color: #616161;
+    margin-top: 0.5rem; }
+    @media (min-width: 48rem) {
+      .majors-programs__degree {
+        margin-top: 0;
+        width: 18%; } }
     .majors-programs__degree .field--type-entity-reference {
       margin: 0; }
+      .majors-programs__degree .field--type-entity-reference .field__item {
+        color: #222; }
   .majors-programs__search {
     width: 100vw;
     left: 50%;
@@ -16639,7 +16667,10 @@ a.list-group-item {
 
 .view-display-id-majors_and_programs .views-row:first-child .majors-programs {
   border-top: 0.0625rem solid #DCDCDC;
-  padding-top: 1.875rem; }
+  padding-top: 0.9375rem; }
+  @media (min-width: 48rem) {
+    .view-display-id-majors_and_programs .views-row:first-child .majors-programs {
+      padding-top: 1.875rem; } }
 
 .view-id-programs.view-display-id-related_programs {
   padding: 0; }
