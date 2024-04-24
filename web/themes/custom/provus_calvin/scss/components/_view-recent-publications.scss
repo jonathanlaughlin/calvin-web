@@ -106,4 +106,8 @@
     text-align: center;
     margin-bottom: rem-calc(50);
   }
+
+  .card-body {
+    min-height: auto;
+  }
 }

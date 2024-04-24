@@ -16,8 +16,7 @@ dependencies:
     - taxonomy.vocabulary.news_type
     - taxonomy.vocabulary.spark_sub_type
   content:
-    - 'taxonomy_term:news_type:4dd6e26b-bde8-40fb-9e25-73bd57a94721'
-    - 'taxonomy_term:spark_sub_type:0eedd89c-969d-4902-b2b3-6bdb83193a58'
+    - 'taxonomy_term:news_type:d83cf5c6-712e-4d32-a1d0-1f7e967ee05c'
   module:
     - better_exposed_filters
     - datetime
@@ -2596,24 +2595,11 @@ display:
     display_options:
       title: 'Related Sparks'
       pager:
-        type: none
+        type: some
         options:
           offset: 0
+          items_per_page: 10
       sorts:
-        field_provus_publish_date_value:
-          id: field_provus_publish_date_value
-          table: node__field_provus_publish_date
-          field: field_provus_publish_date_value
-          relationship: none
-          group_type: group
-          admin_label: ''
-          plugin_id: datetime
-          order: DESC
-          expose:
-            label: ''
-            field_identifier: ''
-          exposed: false
-          granularity: second
         created:
           id: created
           table: node_field_data
@@ -2630,6 +2616,91 @@ display:
             field_identifier: ''
           exposed: false
           granularity: second
+        field_provus_publish_date_value_1:
+          id: field_provus_publish_date_value_1
+          table: node__field_provus_publish_date
+          field: field_provus_publish_date_value
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: datetime
+          order: DESC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
+          granularity: second
+      arguments:
+        field_related_issue_target_id:
+          id: field_related_issue_target_id
+          table: node__field_related_issue
+          field: field_related_issue_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: numeric
+          default_action: ignore
+          exception:
+            value: all
+            title_enable: false
+            title: All
+          title_enable: false
+          title: ''
+          default_argument_type: node
+          default_argument_options: {  }
+          default_argument_skip_url: true
+          summary_options:
+            base_path: ''
+            count: true
+            override: false
+            items_per_page: 25
+          summary:
+            sort_order: asc
+            number_of_records: 0
+            format: default_summary
+          specify_validation: false
+          validate:
+            type: none
+            fail: 'not found'
+          validate_options: {  }
+          break_phrase: false
+          not: false
+        nid:
+          id: nid
+          table: node_field_data
+          field: nid
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: node
+          entity_field: nid
+          plugin_id: node_nid
+          default_action: default
+          exception:
+            value: all
+            title_enable: false
+            title: All
+          title_enable: false
+          title: ''
+          default_argument_type: node
+          default_argument_options: {  }
+          default_argument_skip_url: false
+          summary_options:
+            base_path: ''
+            count: true
+            override: false
+            items_per_page: 25
+          summary:
+            sort_order: asc
+            number_of_records: 0
+            format: default_summary
+          specify_validation: false
+          validate:
+            type: none
+            fail: 'not found'
+          validate_options: {  }
+          break_phrase: false
+          not: true
       filters:
         status:
           id: status
@@ -2656,6 +2727,96 @@ display:
           expose:
             operator_limit_selection: false
             operator_list: {  }
+        field_news_type_target_id:
+          id: field_news_type_target_id
+          table: node__field_news_type
+          field: field_news_type_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: taxonomy_index_tid
+          operator: or
+          value:
+            - 544
+          group: 1
+          exposed: false
+          expose:
+            operator_id: ''
+            label: ''
+            description: ''
+            use_operator: false
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: ''
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+          vid: news_type
+          type: textfield
+          hierarchy: false
+          limit: true
+          error_message: true
+        field_related_issue_target_id:
+          id: field_related_issue_target_id
+          table: node__field_related_issue
+          field: field_related_issue_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: numeric
+          operator: '='
+          value:
+            min: ''
+            max: ''
+            value: test
+          group: 1
+          exposed: false
+          expose:
+            operator_id: ''
+            label: ''
+            description: ''
+            use_operator: false
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: ''
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            min_placeholder: ''
+            max_placeholder: ''
+            placeholder: ''
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
       filter_groups:
         operator: AND
         groups:
@@ -2682,15 +2843,31 @@ display:
         style: false
         row: false
         sorts: false
+        arguments: false
         filters: false
         filter_groups: false
+        footer: false
       display_description: ''
+      footer:
+        area_text_custom:
+          id: area_text_custom
+          table: views
+          field: area_text_custom
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text_custom
+          empty: false
+          content: '<a href="/spark/articles" class="btn btn-primary">View All</a>'
+          tokenize: false
       display_extenders: {  }
     cache_metadata:
       max-age: -1
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
+        - url
+        - user
         - 'user.node_grants:view'
         - user.permissions
       tags:

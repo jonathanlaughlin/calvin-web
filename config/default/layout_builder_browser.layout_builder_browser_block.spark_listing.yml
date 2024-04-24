@@ -3,9 +3,9 @@ langcode: en
 status: true
 dependencies: {  }
 id: spark_listing
-block_id: calvin_related_sparks
+block_id: 'views_block:provus_news-related_sparks'
 category: provus_views
 label: 'Spark Listing'
-image_path: ''
+image_path: /themes/custom/provus_calvin/images/components/card.svg
 image_alt: ''
 weight: -10
