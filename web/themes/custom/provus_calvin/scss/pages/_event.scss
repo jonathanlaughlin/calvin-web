@@ -69,9 +69,17 @@
       flex-wrap: wrap;
       align-items: baseline;
       margin: 0 0 rem-calc(15);
+      flex-direction: column;
+
+      @include media-breakpoint-up(md) {
+        flex-direction: row;
+      }
 
       > div {
-        border-left: rem-calc(1) solid $gray-lightest2;
+        border-left: none;
+        @include media-breakpoint-up(md) {
+          border-left: rem-calc(1) solid $gray-lightest2;
+        }
 
         &:first-child {
           border: none;
@@ -82,8 +90,6 @@
         }
 
         &:last-child {
-          border-left: none;
-          padding: rem-calc(15) 0;
           order: 2;
           flex: 0 0 100%;
           @include media-breakpoint-up(md) {
@@ -110,19 +116,18 @@
 
       &__item {
         @include p-large;
-        padding: rem-calc(15) rem-calc(20);
+        padding: rem-calc(10) 0;
         display: flex;
         align-items: center;
         color: $gray;
 
+        @include media-breakpoint-up(md) {
+          padding: rem-calc(15) rem-calc(20);
+        }
+
         svg {
           margin-right: rem-calc(10);
-          &:not(.fa-clock) {
-            color: $primary;
-          }
-          &.fa-clock {
-            color: $black;
-          }
+          color: $primary;
         }
 
         .datetime {
@@ -146,7 +151,7 @@
 
       p {
         margin: 0;
-        text-decoration: underline;
+        text-decoration: none;
         color: $primary;
       }
     }
@@ -165,11 +170,10 @@
       p {
         margin: 0;
         color: $black;
-        text-decoration: underline;
       }
 
       span {
-        color: $gray;
+        color: $black;
       }
     }
 
@@ -237,6 +241,10 @@
     font-size: rem-calc(15);
     padding: rem-calc(16.5) rem-calc(30);
   }
+
+  .views-field-field-register {
+    margin-bottom: rem-calc(16);
+  }
 }
 
 .view-provus-events.view-display-id-event_share {
@@ -278,7 +286,7 @@
 
       &__links {
         display: flex;
-        justify-content: space-around;
+        justify-content: space-between;
         flex-wrap: wrap;
 
         a {
@@ -289,6 +297,12 @@
           line-height: rem-calc(14);
           text-decoration: none;
           color: $black;
+          padding: rem-calc(12) rem-calc(20);
+          border: rem-calc(1) solid $black;
+          min-width: rem-calc(155);
+          display: inline-block;
+          text-align: center;
+          position: relative;
 
           &:hover {
             color: $primary;
