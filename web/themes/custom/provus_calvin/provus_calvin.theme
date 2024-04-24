@@ -574,6 +574,27 @@ function provus_calvin_preprocess_node__provus_news(&$variables) {
   if (!empty($variables['elements']['#node']) && $variables['elements']['#node']->id()) {
     $variables['url'] = $variables['elements']['#node']->toUrl()->toString();
   }
+
+  if ($variables['view_mode'] == 'directors_desk') {
+    $node = $variables['elements']['#node'];
+
+    if ($node->field_feature_image->entity) {
+      $feature_media_image = $node->field_feature_image->entity;
+      $variables['content']['feature_image'] = \Drupal::entityTypeManager()
+        ->getViewBuilder('media', 'multi_image_landscape_portrait_first_image')
+        ->view($feature_media_image);
+    }
+    
+    if ($node->get('field_person')->entity) {
+      $person_entity = $node->get('field_person')->entity;
+      if ($person_entity->get('field_provus_media_image')->entity) {
+        $person_media = $person_entity->get('field_provus_media_image')->entity;
+        $variables['content']['person_image'] = \Drupal::entityTypeManager()
+          ->getViewBuilder('media', 'multi_image_landscape_portrait_second_image')
+          ->view($person_media);
+      }
+    }
+  }
 }
 
 /**

@@ -1,5 +1,15 @@
 {% if content.sparks %}
-  <div class="row related-sparks">
+{%
+  set classes = [
+    'block',
+    'block-' ~ configuration.provider|clean_class,
+    'block-' ~ plugin_id|clean_class,
+    'component',
+    'row',
+    'related-sparks',
+  ]
+%}
+  <div {{ attributes.addClass(classes) }}>
     {{ title_prefix }}
     {% if label %}
       <h2{{ title_attributes }}>{{ label }}</h2>

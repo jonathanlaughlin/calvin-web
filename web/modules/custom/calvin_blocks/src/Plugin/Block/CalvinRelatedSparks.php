@@ -29,6 +29,7 @@ class CalvinRelatedSparks extends BlockBase {
 
     $sparks = [];
     $current_id = null;
+    $issue_id = null;
 
     // Get the entity or node object of the current page if available.
     $node = \Drupal::routeMatch()->getParameter('entity');
@@ -38,8 +39,6 @@ class CalvinRelatedSparks extends BlockBase {
     elseif (\Drupal::routeMatch()->getParameter('node_preview')) {
       $node = \Drupal::routeMatch()->getParameter('node_preview');
     }
-
-    
 
     if (!empty($term)) {
       if ($node) {
@@ -59,13 +58,17 @@ class CalvinRelatedSparks extends BlockBase {
       $query = \Drupal::entityQuery('node')
         ->condition('type', 'provus_news')
         ->condition('field_news_type', $term->id())
-        ->condition('field_related_issue', $issue_id)
         ->sort('field_provus_publish_date', 'DESC')
         ->accessCheck(TRUE);
 
       if (!empty($current_id)) {
-        //Exclude active node.
+        // Exclude active node.
         $query->condition('nid', $current_id, '!=');
+      }
+
+      if (!empty($issue_id)) {
+        // Exclude active node.
+        $query->condition('field_related_issue', $issue_id);
       }
 
       $nids = $query->execute();

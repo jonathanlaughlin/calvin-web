@@ -249,13 +249,32 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
     }
   }
 
-  if ($display_id == 'news_articles_spark') {
-    // $display_handler = $view->display_handler;
-    // $arguments = $display_handler->getOption('arguments');
-    // $arguments['field_related_issue_target_id']['default_argument_options']['argument'] = 22781;
-    // // unset($arguments['field_related_issue_target_id']);
-    // $display_handler->overrideOption('arguments', $arguments);
-    // dd($arguments);
+  if ($display_id == 'directors_desk') {
+    $filters = $view->display_handler->getOption('filters'); // Get filters of view block
+    if (!empty($filters['field_news_type_target_id'])) { // loop through filters of view block
+      // Query the spark id.
+      $term_query = \Drupal::entityQuery('taxonomy_term')
+        ->accessCheck(TRUE)
+        ->condition('vid', 'news_type')
+        ->condition('name', 'spark');
+      $result = $term_query->execute();
+      if (!empty($result)) {
+        $filters['field_news_type_target_id']['value'] = [];
+        $filters['field_news_type_target_id']['value'][] = reset($result);
+      }
+
+      // Query the directors desk id.
+      $term_query = \Drupal::entityQuery('taxonomy_term')
+        ->accessCheck(TRUE)
+        ->condition('vid', 'spark_sub_type')
+        ->condition('name', "Director's Desk");
+      $result = $term_query->execute();
+      if (!empty($result)) {
+        $filters['field_spark_sub_type_target_id']['value'] = [];
+        $filters['field_spark_sub_type_target_id']['value'][] = reset($result);
+      }
+    }
+    $view->display_handler->overrideOption('filters', $filters); // override filter options.
   }
 }
 

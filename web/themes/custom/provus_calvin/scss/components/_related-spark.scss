@@ -1,0 +1,21 @@
+.related-sparks {
+  margin-bottom: rem-calc(40);
+  &__content {
+    > div:first-child {
+      .card-img-top {
+        height: rem-calc(500);
+        img {
+          height: rem-calc(500);
+        }
+      }
+    }
+  }
+  
+  &__footer {
+    padding: rem-calc(20) 0;
+    a {
+      width: rem-calc(200);
+      margin: 0 auto;
+    }
+  }
+}

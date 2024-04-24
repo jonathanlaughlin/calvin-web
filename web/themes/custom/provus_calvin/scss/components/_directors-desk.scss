@@ -1,0 +1,66 @@
+.block-views-blockprovus-news-directors-desk {
+  h2 {
+    text-align: center;
+    margin-bottom: rem-calc(30);
+  }
+}
+
+.directos-desk {
+  margin-bottom: rem-calc(60);
+
+  &__content {
+    .more-link {
+      a {
+        padding-right: rem-calc(40);
+        position: relative;
+        transition: .3s all;   
+
+        &:hover {
+          padding-right: rem-calc(30);
+        }
+        &:after {
+          content: '';
+          position: absolute;
+          height: rem-calc(11);
+          width: rem-calc(15);
+          background-image: url('../images/arrow-right.svg');
+          right: 0;
+          top: 50%;
+          transform: translateY(-50%);
+          color: $primary;
+        }
+      }
+    }
+  }
+  
+  &__images {
+    display: flex;
+    position: relative;
+    align-items: end;
+    
+    > div {
+      flex: 1;
+      position: relative;
+      .field {
+        .field__item {
+          
+          img {
+            width: 100%;
+            height: auto;
+            margin: 0;
+            
+          }
+        }
+      }
+
+      &:first-child {
+        z-index: 13;
+        margin-right: rem-calc(-50);
+        margin-bottom: rem-calc(30);
+      }
+      &:last-child {
+        z-index: 10;
+      }
+    }
+  }
+}

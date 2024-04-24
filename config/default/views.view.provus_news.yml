@@ -16,8 +16,8 @@ dependencies:
     - taxonomy.vocabulary.news_type
     - taxonomy.vocabulary.spark_sub_type
   content:
-    - 'taxonomy_term:news_type:d83cf5c6-712e-4d32-a1d0-1f7e967ee05c'
-    - 'taxonomy_term:spark_sub_type:2bd10967-6826-4e99-86eb-5570e477a238'
+    - 'taxonomy_term:news_type:4dd6e26b-bde8-40fb-9e25-73bd57a94721'
+    - 'taxonomy_term:spark_sub_type:0eedd89c-969d-4902-b2b3-6bdb83193a58'
   module:
     - better_exposed_filters
     - datetime
@@ -825,7 +825,7 @@ display:
           plugin_id: taxonomy_index_tid
           operator: or
           value:
-            - 544
+            - 43
           group: 1
           exposed: false
           expose:
@@ -871,7 +871,7 @@ display:
           plugin_id: taxonomy_index_tid
           operator: or
           value:
-            - 563
+            - 44
           group: 1
           exposed: false
           expose:
@@ -911,9 +911,27 @@ display:
         operator: AND
         groups:
           1: AND
+      style:
+        type: views_bootstrap_grid
+        options:
+          row_class: ''
+          default_row_class: false
+          uses_fields: false
+          col_xs: col-12
+          col_sm: none
+          col_md: none
+          col_lg: none
+          col_xl: none
+      row:
+        type: 'entity:node'
+        options:
+          relationship: none
+          view_mode: directors_desk
       defaults:
         title: false
         pager: false
+        style: false
+        row: false
         sorts: false
         filters: false
         filter_groups: false

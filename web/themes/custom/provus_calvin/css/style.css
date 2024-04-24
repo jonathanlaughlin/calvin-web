@@ -15483,6 +15483,59 @@ body.js-off-canvas-dialog-open::after {
         position: relative;
         text-decoration: none; }
 
+.block-views-blockprovus-news-directors-desk h2, .block-views-blockprovus-news-directors-desk .h2 {
+  text-align: center;
+  margin-bottom: 1.875rem; }
+
+.directos-desk {
+  margin-bottom: 3.75rem; }
+  .directos-desk__content .more-link a {
+    padding-right: 2.5rem;
+    position: relative;
+    -webkit-transition: .3s all;
+    -o-transition: .3s all;
+    transition: .3s all; }
+    .directos-desk__content .more-link a:hover {
+      padding-right: 1.875rem; }
+    .directos-desk__content .more-link a:after {
+      content: '';
+      position: absolute;
+      height: 0.6875rem;
+      width: 0.9375rem;
+      background-image: url("../images/arrow-right.svg");
+      right: 0;
+      top: 50%;
+      -webkit-transform: translateY(-50%);
+           -o-transform: translateY(-50%);
+              transform: translateY(-50%);
+      color: #8C2131; }
+  .directos-desk__images {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    position: relative;
+    -webkit-box-align: end;
+    -webkit-align-items: end;
+        -ms-flex-align: end;
+            align-items: end; }
+    .directos-desk__images > div {
+      -webkit-box-flex: 1;
+      -webkit-flex: 1;
+          -ms-flex: 1;
+              flex: 1;
+      position: relative; }
+      .directos-desk__images > div .field .field__item img {
+        width: 100%;
+        height: auto;
+        margin: 0; }
+      .directos-desk__images > div:first-child {
+        z-index: 13;
+        margin-right: -3.125rem;
+        margin-bottom: 1.875rem; }
+      .directos-desk__images > div:last-child {
+        z-index: 10; }
+
 .event-calendar {
   border: 0.0625rem solid #EDEDED;
   padding: 1.875rem 2.1875rem;
@@ -18098,6 +18151,18 @@ body.lg-on {
           -webkit-text-stroke: 0.0625rem white;
           position: absolute;
           right: 0; }
+
+.related-sparks {
+  margin-bottom: 2.5rem; }
+  .related-sparks__content > div:first-child .card-img-top {
+    height: 31.25rem; }
+    .related-sparks__content > div:first-child .card-img-top img {
+      height: 31.25rem; }
+  .related-sparks__footer {
+    padding: 1.25rem 0; }
+    .related-sparks__footer a {
+      width: 12.5rem;
+      margin: 0 auto; }
 
 .request-more-info-form {
   background-color: #8C2131;
@@ -21933,6 +21998,18 @@ body.node--type-research-scholarship #navbar-main {
   text-align: center;
   padding-top: 3.125rem;
   padding-bottom: 5.625rem; }
+
+.section-provus-news .related-sparks {
+  margin-bottom: 2.5rem; }
+  .section-provus-news .related-sparks__content > div:first-child .card-img-top {
+    height: 31.25rem; }
+    .section-provus-news .related-sparks__content > div:first-child .card-img-top img {
+      height: 31.25rem; }
+  .section-provus-news .related-sparks__footer {
+    padding: 1.25rem 0; }
+    .section-provus-news .related-sparks__footer a {
+      width: 12.5rem;
+      margin: 0 auto; }
 
 .menu-blockbasic-page-menu {
   border: var(--Padding-padding-0, 0.0625rem) solid #EDEDED;
