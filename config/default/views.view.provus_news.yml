@@ -3116,6 +3116,7 @@ display:
           content: '<a href="/spark/articles" class="btn btn-primary">View All</a>'
           tokenize: false
       display_extenders: {  }
+      block_hide_empty: true
     cache_metadata:
       max-age: -1
       contexts:

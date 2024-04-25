@@ -280,22 +280,31 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
   }
 
   if ($display_id == 'related_sparks') {
-    // Get the latest issue.
-    $query = \Drupal::entityQuery('node')
-      ->condition('type', 'issue')
-      ->sort('created', 'DESC')
-      ->sort('field_provus_publish_date', 'DESC')
-      ->range(0, 1)
-      ->accessCheck(TRUE);
-    $nids = $query->execute();
+    $issue_id = null;
 
-    $issue_id = !empty($nids) ? reset($nids) : null;
+    if (!empty($node) && $node->bundle() === 'issue') {
+      // Set the current issue id.
+      $issue_id = $node->id();
+    } else {
+      // Else get the latest issue.
+      $query = \Drupal::entityQuery('node')
+        ->condition('type', 'issue')
+        ->sort('created', 'DESC')
+        ->sort('field_provus_publish_date', 'DESC')
+        ->range(0, 1)
+        ->accessCheck(TRUE);
+      $nids = $query->execute();
+
+      $issue_id = !empty($nids) ? reset($nids) : null;
+    }
+
     // Remove contextual filter for non department content.
     if (!empty($issue_id)) {
       $filters['field_related_issue_target_id']['value']['value'] = $issue_id;
     } else {
       unset($filters['field_related_issue_target_id']);
     }
+
     $view->display_handler->overrideOption('filters', $filters); // override filter options.
   }
 

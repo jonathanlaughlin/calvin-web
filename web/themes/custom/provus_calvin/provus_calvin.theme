@@ -242,7 +242,7 @@ function provus_calvin_preprocess_breadcrumb(&$variables) {
 
       $variables['breadcrumb'][] = [
         'text' => t('Issue'),
-        'url' => '/spark/issue'
+        'url' => '/spark/issues'
       ];
     }
 

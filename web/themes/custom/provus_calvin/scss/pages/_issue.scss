@@ -1,0 +1,30 @@
+.node--type-issue,
+.node--type-policies {
+  .node__content  {
+    margin-bottom: rem-calc(60);
+  }
+
+  .node-body {
+    .field--type-text-with-summary {
+      margin-bottom: rem-calc(40);
+    }
+  }
+  .node-sidebar {
+    .field--type-entity-reference {
+      margin: 0;
+    }
+    .field--name-field-banner-image {
+      img {
+        width: 100%;
+      }
+    }
+    
+
+    .issue-link {
+      font-family: $font-heading;
+      position: relative;
+      width: 100%;
+      margin-top: rem-calc(20);
+    }
+  }
+}

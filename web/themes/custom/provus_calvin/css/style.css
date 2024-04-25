@@ -17342,7 +17342,8 @@ body.js-off-canvas-dialog-open::after {
       display: none; }
     .views-exposed-form .d-flex.flex-wrap .js-form-item-title {
       position: relative;
-      padding: 1.875rem 0 0.9375rem; }
+      margin-top: 0.9375rem;
+      padding: 0.9375rem 0; }
       @media (min-width: 48rem) {
         .views-exposed-form .d-flex.flex-wrap .js-form-item-title {
           width: 50%;
@@ -17356,10 +17357,13 @@ body.js-off-canvas-dialog-open::after {
         -webkit-transform: translateY(-50%);
              -o-transform: translateY(-50%);
                 transform: translateY(-50%);
-        right: 3.75rem;
+        right: 1.25rem;
         height: auto;
         pointer-events: all;
         cursor: pointer; }
+        @media (min-width: 48rem) {
+          .views-exposed-form .d-flex.flex-wrap .js-form-item-title .search-icon {
+            right: 3.75rem; } }
         .views-exposed-form .d-flex.flex-wrap .js-form-item-title .search-icon::before {
           content: "\f002";
           font-family: "Font Awesome 5 Free";
@@ -17392,7 +17396,8 @@ body.js-off-canvas-dialog-open::after {
             font-size: 1rem;
             font-weight: 500;
             line-height: 1.9375rem;
-            margin: 0 0.625rem 0; } }
+            margin: 0 0.625rem 0;
+            width: 6.875rem; } }
       @media (min-width: 75rem) {
         .views-exposed-form .d-flex.flex-wrap .js-form-item-news-type,
         .views-exposed-form .d-flex.flex-wrap .js-form-item-field-spark-sub-type-target-id {
@@ -19021,7 +19026,8 @@ a.list-group-item {
 .calendar-events-page .page-title-block,
 .page-view-provus-news .page-title-block,
 .path-news-hub .page-title-block,
-.node--type-student-organization .page-title-block {
+.node--type-student-organization .page-title-block,
+.node--type-issue .page-title-block {
   margin-bottom: 0; }
 
 .node--type-provus-event .page-title-block {
@@ -19687,6 +19693,8 @@ body.lg-on {
 
 .block-views-blockprovus-news-related-sparks {
   margin-bottom: 2.5rem; }
+  .block-views-blockprovus-news-related-sparks h2, .block-views-blockprovus-news-related-sparks .h2 {
+    text-align: center; }
   .block-views-blockprovus-news-related-sparks .g-4 > div:first-child {
     width: 100%; }
     .block-views-blockprovus-news-related-sparks .g-4 > div:first-child .card-img-top {
@@ -22962,7 +22970,8 @@ body[class*="layout"] #navbar-main {
 
 body.node--type-provus-page #navbar-main,
 body.node--type-policies #navbar-main,
-body.node--type-research-scholarship #navbar-main {
+body.node--type-research-scholarship #navbar-main,
+body.node--type-issue #navbar-main {
   position: relative;
   background: -webkit-gradient(linear, left bottom, left top, from(#892131), to(#28090e));
   background: -webkit-linear-gradient(bottom, #892131, #28090e);
@@ -23558,6 +23567,29 @@ body.node--type-research-scholarship #navbar-main {
       .calendar-links .event__add-calendar__links a:hover {
         color: #8C2131;
         text-decoration: underline; }
+
+.node--type-issue .node__content,
+.node--type-policies .node__content {
+  margin-bottom: 3.75rem; }
+
+.node--type-issue .node-body .field--type-text-with-summary,
+.node--type-policies .node-body .field--type-text-with-summary {
+  margin-bottom: 2.5rem; }
+
+.node--type-issue .node-sidebar .field--type-entity-reference,
+.node--type-policies .node-sidebar .field--type-entity-reference {
+  margin: 0; }
+
+.node--type-issue .node-sidebar .field--name-field-banner-image img,
+.node--type-policies .node-sidebar .field--name-field-banner-image img {
+  width: 100%; }
+
+.node--type-issue .node-sidebar .issue-link,
+.node--type-policies .node-sidebar .issue-link {
+  font-family: "Fjalla One", sans-serif;
+  position: relative;
+  width: 100%;
+  margin-top: 1.25rem; }
 
 .node--type-provus-landing-page .component__large-banner {
   margin-bottom: 0; }
