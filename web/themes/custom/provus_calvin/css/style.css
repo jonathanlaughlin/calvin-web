@@ -19289,11 +19289,12 @@ blockquote,
 .blockquote {
   position: relative;
   padding-left: 0.875rem;
-  margin-bottom: 1.875rem;
   padding-top: 1.625rem;
   border-top: 0.125rem solid #8C2131 !important;
   border-left: none;
-  font-style: normal !important; }
+  font-style: normal !important;
+  width: 85%;
+  margin: 2.5rem auto; }
   blockquote::before,
   .blockquote::before {
     content: none !important; }

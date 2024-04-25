@@ -129,12 +129,13 @@ blockquote,
 .blockquote {
   position: relative;
   padding-left: rem-calc(14);
-  margin-bottom: rem-calc(30);
   padding-top: rem-calc(26);
   border-top: rem-calc(2) solid $primary !important;
   border-left: none;
   font-style: normal !important;
-
+  width: 85%;
+  margin: 2.5rem auto;
+  
   &::before {
     content: none !important;
   }
