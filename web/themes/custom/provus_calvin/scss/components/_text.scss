@@ -9,10 +9,10 @@ main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled) {
     &:before {
       content: '';
       position: absolute;
-      top: rem-calc(18);
+      top: rem-calc(10);
       left: rem-calc(3);
-      width: rem-calc(2);
-      height: rem-calc(2);
+      width: rem-calc(3);
+      height: rem-calc(3);
       background-color: $gray;
     }
   }
