@@ -20082,6 +20082,78 @@ body.lg-on {
           .search-bar-popup__body .popular-searches ul li a.nav-link:hover {
             text-decoration: underline; }
 
+.menu-blockbasic-page-menu,
+.block-sidebar-custom-menu {
+  border: var(--Padding-padding-0, 0.0625rem) solid #EDEDED;
+  -webkit-box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.1);
+          box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.1);
+  margin-top: 1rem; }
+  .menu-blockbasic-page-menu h2, .menu-blockbasic-page-menu .h2,
+  .block-sidebar-custom-menu h2,
+  .block-sidebar-custom-menu .h2 {
+    background-color: #F6F6F6;
+    margin: 0;
+    font-size: 0.9375rem;
+    line-height: 1.9375rem;
+    text-align: center;
+    color: #8C2131;
+    padding: 0.625rem; }
+  .menu-blockbasic-page-menu ul,
+  .block-sidebar-custom-menu ul {
+    display: block;
+    margin: 0; }
+    .menu-blockbasic-page-menu ul li,
+    .block-sidebar-custom-menu ul li {
+      list-style: none;
+      border: solid 0.0625rem #EDEDED; }
+      .menu-blockbasic-page-menu ul li a,
+      .block-sidebar-custom-menu ul li a {
+        font-size: 0.75rem;
+        line-height: 2.5rem;
+        font-weight: 500;
+        color: #000000 !important;
+        text-decoration: none;
+        padding: 0 1.5625rem;
+        display: block;
+        position: relative; }
+        .menu-blockbasic-page-menu ul li a:hover,
+        .block-sidebar-custom-menu ul li a:hover {
+          text-decoration: underline;
+          font-weight: 600; }
+      .menu-blockbasic-page-menu ul li ul.menu li::before,
+      .block-sidebar-custom-menu ul li ul.menu li::before {
+        content: none !important; }
+      .menu-blockbasic-page-menu ul li.with-submenu > a::after, .menu-blockbasic-page-menu ul li.menu-item--expanded > a::after,
+      .block-sidebar-custom-menu ul li.with-submenu > a::after,
+      .block-sidebar-custom-menu ul li.menu-item--expanded > a::after {
+        content: " ";
+        background: url("../images/caret-right.svg");
+        background-repeat: no-repeat;
+        position: absolute;
+        height: 0.6875rem;
+        width: 0.9375rem;
+        top: 50%;
+        -webkit-transform: translateY(-50%);
+             -o-transform: translateY(-50%);
+                transform: translateY(-50%);
+        right: 15px;
+        -webkit-transition: all 0.3s ease-in-out;
+        -o-transition: all 0.3s ease-in-out;
+        transition: all 0.3s ease-in-out; }
+      .menu-blockbasic-page-menu ul li.with-submenu > a.expanded::after, .menu-blockbasic-page-menu ul li.menu-item--expanded > a.expanded::after,
+      .block-sidebar-custom-menu ul li.with-submenu > a.expanded::after,
+      .block-sidebar-custom-menu ul li.menu-item--expanded > a.expanded::after {
+        -webkit-transform: rotate(90deg);
+             -o-transform: rotate(90deg);
+                transform: rotate(90deg); }
+      .menu-blockbasic-page-menu ul li.with-submenu ul, .menu-blockbasic-page-menu ul li.menu-item--expanded ul,
+      .block-sidebar-custom-menu ul li.with-submenu ul,
+      .block-sidebar-custom-menu ul li.menu-item--expanded ul {
+        display: none; }
+
+.block-sidebar-custom-menu {
+  margin-top: 0; }
+
 .slideshow-with-items-container {
   margin-bottom: 3.75rem; }
   @media (min-width: 48rem) {
@@ -23574,61 +23646,6 @@ body.node--type-research-scholarship #navbar-main {
     .section-provus-news .related-sparks__footer a {
       width: 12.5rem;
       margin: 0 auto; }
-
-.menu-blockbasic-page-menu {
-  border: var(--Padding-padding-0, 0.0625rem) solid #EDEDED;
-  -webkit-box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.1);
-          box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.1);
-  margin-top: 1rem; }
-  .menu-blockbasic-page-menu h2, .menu-blockbasic-page-menu .h2 {
-    background-color: #F6F6F6;
-    margin: 0;
-    font-size: 0.9375rem;
-    line-height: 1.9375rem;
-    text-align: center;
-    color: #8C2131;
-    padding: 0.625rem; }
-  .menu-blockbasic-page-menu ul {
-    display: block;
-    margin: 0; }
-    .menu-blockbasic-page-menu ul li {
-      list-style: none;
-      border: solid 0.0625rem #EDEDED; }
-      .menu-blockbasic-page-menu ul li a {
-        font-size: 0.75rem;
-        line-height: 2.5rem;
-        font-weight: 500;
-        color: #000000 !important;
-        text-decoration: none;
-        padding: 0 1.5625rem;
-        display: block;
-        position: relative; }
-        .menu-blockbasic-page-menu ul li a:hover {
-          text-decoration: underline;
-          font-weight: 600; }
-      .menu-blockbasic-page-menu ul li ul.menu li::before {
-        content: none !important; }
-      .menu-blockbasic-page-menu ul li.with-submenu > a::after {
-        content: " ";
-        background: url("../images/caret-right.svg");
-        background-repeat: no-repeat;
-        position: absolute;
-        height: 0.6875rem;
-        width: 0.9375rem;
-        top: 50%;
-        -webkit-transform: translateY(-50%);
-             -o-transform: translateY(-50%);
-                transform: translateY(-50%);
-        right: 15px;
-        -webkit-transition: all 0.3s ease-in-out;
-        -o-transition: all 0.3s ease-in-out;
-        transition: all 0.3s ease-in-out; }
-      .menu-blockbasic-page-menu ul li.with-submenu > a.expanded::after {
-        -webkit-transform: rotate(90deg);
-             -o-transform: rotate(90deg);
-                transform: rotate(90deg); }
-      .menu-blockbasic-page-menu ul li.with-submenu ul {
-        display: none; }
 
 .node--type-provus-person #block-provus-calvin-page-title {
   margin-bottom: 0; }

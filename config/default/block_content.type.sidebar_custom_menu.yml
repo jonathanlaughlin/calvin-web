@@ -1,0 +1,8 @@
+uuid: 4962142e-1527-40e1-ab3c-a2face93cd51
+langcode: en
+status: true
+dependencies: {  }
+id: sidebar_custom_menu
+label: 'Sidebar Custom Menu'
+revision: 0
+description: ''
