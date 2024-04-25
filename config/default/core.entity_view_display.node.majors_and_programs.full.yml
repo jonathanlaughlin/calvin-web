@@ -29,6 +29,7 @@ dependencies:
     - views.view.provus_news
     - views.view.provus_people
   module:
+    - calvin_blocks
     - layout_builder
     - layout_builder_restrictions
     - layout_discovery
@@ -141,6 +142,19 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 2
             additional: {  }
+          -
+            uuid: ca727efa-b79d-433a-8a46-d88113e4c17b
+            region: second
+            configuration:
+              id: calvin_acalog_integration
+              label: 'Calvin ACALOG Integration'
+              label_display: '0'
+              provider: calvin_blocks
+              context_mapping: {  }
+            weight: 3
+            additional:
+              layout_builder_styles_style:
+                summary: 0
         third_party_settings: {  }
       -
         layout_id: layout_onecol

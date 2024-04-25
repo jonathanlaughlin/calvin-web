@@ -13587,6 +13587,96 @@ body.js-off-canvas-dialog-open::after {
   -webkit-box-shadow: 0 0 0 2px var(--color-white), 0 0 0 5px var(--color-focus);
           box-shadow: 0 0 0 2px var(--color-white), 0 0 0 5px var(--color-focus); }
 
+.acalog {
+  margin: 1.875rem 0; }
+  .acalog > li::before {
+    display: none; }
+  .acalog-program {
+    padding-left: 0 !important; }
+    .acalog-program > a {
+      color: #000000;
+      font-family: "Fjalla One", sans-serif;
+      font-weight: 400;
+      font-style: normal;
+      font-size: 1.75rem;
+      line-height: 2.375rem;
+      margin: 1rem 0;
+      width: auto;
+      color: #8C2131; }
+      .acalog-program > a__link {
+        color: inherit; }
+        .acalog-program > a__link:hover {
+          color: inherit; }
+    .acalog-program.acalog-program-open .acalog-program-container {
+      display: block;
+      padding: 1rem;
+      border: 0.0625rem solid #E6E6E6;
+      margin: 0.9375rem 0; }
+      .acalog-program.acalog-program-open .acalog-program-container h2, .acalog-program.acalog-program-open .acalog-program-container .h2 {
+        color: #000000;
+        font-family: "Fjalla One", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 1.3125rem;
+        line-height: 1.938rem;
+        margin: 1rem 0;
+        width: auto; }
+        .acalog-program.acalog-program-open .acalog-program-container h2__link {
+          color: inherit; }
+          .acalog-program.acalog-program-open .acalog-program-container h2__link:hover {
+            color: inherit; }
+      .acalog-program.acalog-program-open .acalog-program-container h3, .acalog-program.acalog-program-open .acalog-program-container .h3, .acalog-program.acalog-program-open .acalog-program-container .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .acalog-program.acalog-program-open .acalog-program-container h2, .acalog-program.acalog-program-open .acalog-program-container .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .acalog-program.acalog-program-open .acalog-program-container .h2 {
+        color: #000000;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+        font-style: normal;
+        font-size: 1.1875rem;
+        line-height: 1.688rem;
+        margin: 0;
+        margin-bottom: 1.1875rem;
+        width: auto; }
+        .acalog-program.acalog-program-open .acalog-program-container h3__link {
+          color: inherit; }
+          .acalog-program.acalog-program-open .acalog-program-container h3__link:hover {
+            color: inherit; }
+    .acalog-program:not(.acalog-program-open) .acalog-program-container {
+      display: none; }
+    .acalog-program-name {
+      display: none; }
+    .acalog-program-core-course-container {
+      display: none; }
+    .acalog-program-core-course-open .acalog-program-core-course-container {
+      display: block;
+      padding: 1rem;
+      margin: 0.9375rem 0;
+      border: 0.0625rem solid #444; }
+    .acalog-program-core-course-body hr {
+      margin: 1.25rem 0; }
+  .acalog-permalink {
+    display: inline-block; }
+    .acalog-permalink-tooltip .acalog-permalink-container {
+      padding: 1rem;
+      border: 0.0625rem solid #444;
+      margin: 0.9375rem 0; }
+      .acalog-permalink-tooltip .acalog-permalink-container .acalog-course-title {
+        color: #000000;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+        font-style: normal;
+        font-size: 1.1875rem;
+        line-height: 1.688rem;
+        margin: 0;
+        margin-bottom: 1.1875rem;
+        width: auto; }
+        .acalog-permalink-tooltip .acalog-permalink-container .acalog-course-title__link {
+          color: inherit; }
+          .acalog-permalink-tooltip .acalog-permalink-container .acalog-course-title__link:hover {
+            color: inherit; }
+    .acalog-permalink-tooltip.acalog-permalink-open .acalog-permalink-container {
+      display: block; }
+    .acalog-permalink-tooltip:not(.acalog-permalink-open) .acalog-permalink-container {
+      display: none; }
+
 .accordion-item {
   border: none;
   border-radius: 0; }
