@@ -157,7 +157,7 @@ third_party_settings:
                 label: hidden
                 settings: {  }
                 third_party_settings: {  }
-            weight: 5
+            weight: 6
             additional: {  }
           -
             uuid: 7c1bde12-21d2-4fcd-92c1-f9cfd03116d7
@@ -180,7 +180,7 @@ third_party_settings:
             weight: 4
             additional:
               layout_builder_styles_style:
-                summary: 0
+                summary: summary
           -
             uuid: f659ee36-229b-4e63-8a07-872b1f22b685
             region: blb_region_col_1
@@ -239,7 +239,20 @@ third_party_settings:
                 settings:
                   view_mode: student_orgs_staff
                 third_party_settings: {  }
-            weight: 10
+            weight: 9
+            additional:
+              layout_builder_styles_style:
+                summary: 0
+          -
+            uuid: 58d0e4b3-7293-4b9c-9d47-3f505535852f
+            region: blb_region_col_1
+            configuration:
+              id: calvin_divider_blocks
+              label: 'Calvin Divider Block'
+              label_display: '0'
+              provider: calvin_blocks
+              context_mapping: {  }
+            weight: 5
             additional:
               layout_builder_styles_style:
                 summary: 0

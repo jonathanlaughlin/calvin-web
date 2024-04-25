@@ -22508,10 +22508,6 @@ body.node--type-research-scholarship #navbar-main {
   max-width: -moz-available;
   max-width: stretch; }
 
-.node--type-student-organization .node-body .field-blocknodestudent-organizationbody {
-  font-size: 1.0625rem;
-  line-height: 1.5625rem; }
-
 .node--type-student-organization .node-sidebar .student-org-social-links ul {
   display: -webkit-box;
   display: -webkit-flex;
