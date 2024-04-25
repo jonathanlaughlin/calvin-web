@@ -1,6 +1,6 @@
 (($) => {
   $(function() {
-    $('.acalog').acalogWidgetize({
+    $('body:not(.path-admin) .acalog').acalogWidgetize({
       gateway: 'http://catalog.calvin.edu'
     });
     // ACALOG observer.
