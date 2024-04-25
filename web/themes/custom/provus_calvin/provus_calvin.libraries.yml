@@ -127,3 +127,8 @@ full-calendar:
 table-of-contents:
   js:
     js/table-of-contents.js : { minified: true }
+
+acalog:
+  js:
+    js/acalog.js : { minified: true }
+    http://catalog.calvin.edu/widget-api/widget-api.min.js: {}
