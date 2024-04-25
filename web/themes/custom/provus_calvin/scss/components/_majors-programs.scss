@@ -345,14 +345,7 @@
 .view-id-programs.view-display-id-related_programs {
   padding: 0;
   .views-row {
-    margin-bottom: rem-calc(10);
-    a {
-      font-family: $font-body-secondary;
-      font-size: rem-calc(14);
-      font-weight: 400;
-      line-height: rem-calc(32);
-      color: $primary;
-    }
+    margin-bottom: rem-calc(15);
   }
 
   .view-footer {
@@ -651,11 +644,7 @@
 
       .views-blockprograms-related-programs {
         h2 {
-          font-family: $font-heading;
-          font-size: rem-calc(18);
-          font-weight: 400;
-          line-height: rem-calc(31);
-          margin-top: 0;
+          @extend .h3;
         }
       }
 
