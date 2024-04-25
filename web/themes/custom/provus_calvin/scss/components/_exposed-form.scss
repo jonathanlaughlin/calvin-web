@@ -59,11 +59,11 @@
       }
 
       .search-icon {
-        float: right;
-        position: relative;
-        bottom: rem-calc(-18);
-        right: rem-calc(20);
-        height: 0;
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        right: rem-calc(60);
+        height: auto;
         pointer-events: all;
         cursor: pointer;
 
@@ -77,7 +77,8 @@
         }
       }
     }
-    .js-form-item-news-type {
+    .js-form-item-news-type,
+    .js-form-item-field-spark-sub-type-target-id  {
       position: relative;
       display: flex;
       align-items: center;

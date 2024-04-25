@@ -31,7 +31,8 @@
   }
 }
 
-.views-exposed-filter-blockprovus-news-page-news {
+.views-exposed-filter-blockprovus-news-page-news,
+.views-exposed-filter-blockprovus-news-page-spark {
   select {
     @include media-breakpoint-up(md) {
       max-width: rem-calc(319);

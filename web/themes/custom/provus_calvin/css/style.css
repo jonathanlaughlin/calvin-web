@@ -17351,11 +17351,13 @@ body.js-off-canvas-dialog-open::after {
         .views-exposed-form .d-flex.flex-wrap .js-form-item-title {
           width: 62.4%; } }
       .views-exposed-form .d-flex.flex-wrap .js-form-item-title .search-icon {
-        float: right;
-        position: relative;
-        bottom: -1.125rem;
-        right: 1.25rem;
-        height: 0;
+        position: absolute;
+        top: 50%;
+        -webkit-transform: translateY(-50%);
+             -o-transform: translateY(-50%);
+                transform: translateY(-50%);
+        right: 3.75rem;
+        height: auto;
         pointer-events: all;
         cursor: pointer; }
         .views-exposed-form .d-flex.flex-wrap .js-form-item-title .search-icon::before {
@@ -17365,7 +17367,8 @@ body.js-off-canvas-dialog-open::after {
           font-size: 1.125rem;
           color: #8C2131;
           -webkit-text-stroke: 0.0625rem white; }
-    .views-exposed-form .d-flex.flex-wrap .js-form-item-news-type {
+    .views-exposed-form .d-flex.flex-wrap .js-form-item-news-type,
+    .views-exposed-form .d-flex.flex-wrap .js-form-item-field-spark-sub-type-target-id {
       position: relative;
       display: -webkit-box;
       display: -webkit-flex;
@@ -17377,11 +17380,13 @@ body.js-off-canvas-dialog-open::after {
               align-items: center;
       padding: 0.9375rem 0 1.875rem; }
       @media (min-width: 48rem) {
-        .views-exposed-form .d-flex.flex-wrap .js-form-item-news-type {
+        .views-exposed-form .d-flex.flex-wrap .js-form-item-news-type,
+        .views-exposed-form .d-flex.flex-wrap .js-form-item-field-spark-sub-type-target-id {
           width: 50%;
           padding: 2.5rem 0 2.5rem 2.5rem;
           border-left: 0.0625rem solid #DCDCDC; }
-          .views-exposed-form .d-flex.flex-wrap .js-form-item-news-type::before {
+          .views-exposed-form .d-flex.flex-wrap .js-form-item-news-type::before,
+          .views-exposed-form .d-flex.flex-wrap .js-form-item-field-spark-sub-type-target-id::before {
             content: 'Filter by:';
             font-family: "Montserrat", sans-serif;
             font-size: 1rem;
@@ -17389,7 +17394,8 @@ body.js-off-canvas-dialog-open::after {
             line-height: 1.9375rem;
             margin: 0 0.625rem 0; } }
       @media (min-width: 75rem) {
-        .views-exposed-form .d-flex.flex-wrap .js-form-item-news-type {
+        .views-exposed-form .d-flex.flex-wrap .js-form-item-news-type,
+        .views-exposed-form .d-flex.flex-wrap .js-form-item-field-spark-sub-type-target-id {
           width: 37.6%; } }
     .views-exposed-form .d-flex.flex-wrap .form-check-input:checked {
       border-color: white; }
@@ -19027,7 +19033,8 @@ a.list-group-item {
   border: none;
   color: #000000;
   text-decoration: none;
-  font-weight: 600; }
+  font-weight: 600;
+  font-size: 1rem; }
   .page-link:hover, .page-link:focus {
     color: #8C2131;
     text-decoration: underline;
@@ -21506,7 +21513,8 @@ blockquote,
         font-size: 1.75rem; } }
 
 @media (min-width: 48rem) {
-  .views-exposed-filter-blockprovus-news-page-news select {
+  .views-exposed-filter-blockprovus-news-page-news select,
+  .views-exposed-filter-blockprovus-news-page-spark select {
     max-width: 19.9375rem; } }
 
 .view-id-provus_news.view-display-id-most_read {

@@ -298,6 +298,21 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
     }
     $view->display_handler->overrideOption('filters', $filters); // override filter options.
   }
+
+  if ($display_id == 'page_spark') {
+    // Query the spark id.
+    $term_query = \Drupal::entityQuery('taxonomy_term')
+      ->accessCheck(TRUE)
+      ->condition('vid', 'news_type')
+      ->condition('name', 'spark');
+    $result = $term_query->execute();
+    if (!empty($result)) {
+      $filters['field_news_type_target_id']['value'] = [];
+      $filters['field_news_type_target_id']['value'][] = reset($result);
+    }
+    $view->display_handler->overrideOption('filters', $filters); // override filter options.
+  }
+  
 }
 
 function calvin_admin_preprocess_views_view(&$variables) {
