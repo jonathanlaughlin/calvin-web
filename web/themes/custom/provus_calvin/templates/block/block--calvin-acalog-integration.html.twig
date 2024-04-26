@@ -1,0 +1,11 @@
+{{ attach_library('provus_calvin/acalog') }}
+<div{{ attributes.addClass(classes) }}>
+  {{ title_prefix }}
+  {% if label %}
+    <h1{{ title_attributes }}>{{ label }}</h1>
+  {% endif %}
+  {{ title_suffix }}
+  <ul class="acalog" data-acalog-display="dynamic" data-acalog-data="programs" data-acalog-catalog-type="Undergraduate" data-acalog-program-code="{{ content['#data'].code }}">
+    <li>{{ 'Loading...'|t }}</li>
+  </ul>
+</div>

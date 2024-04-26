@@ -358,6 +358,11 @@ display:
     position: 1
     display_options:
       title: 'Related Programs:'
+      pager:
+        type: some
+        options:
+          offset: 0
+          items_per_page: 7
       filters:
         status:
           id: status
@@ -433,9 +438,20 @@ display:
           1: AND
       defaults:
         title: false
+        pager: false
+        use_more: false
+        use_more_always: false
+        use_more_text: false
+        link_display: false
+        link_url: false
         filters: false
         filter_groups: false
       display_description: ''
+      use_more: true
+      use_more_always: false
+      use_more_text: 'All Programs'
+      link_display: custom_url
+      link_url: /majors-and-programs
       display_extenders: {  }
     cache_metadata:
       max-age: -1

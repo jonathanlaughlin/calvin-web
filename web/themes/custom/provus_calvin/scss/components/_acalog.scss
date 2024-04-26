@@ -1,0 +1,92 @@
+.acalog {
+  margin: rem-calc(30) 0;
+
+  > li {
+    &::before {
+      display: none;
+    }
+  }
+  // Program.
+  &-program {
+    padding-left: 0 !important;
+    > a {
+      @include heading-medium;
+      color: $primary;
+    }
+    // Opened program.
+    &.acalog-program-open {
+      .acalog-program-container {
+        display: block;
+        padding: rem-calc(16);
+        border: rem-calc(1) solid #E6E6E6;
+        margin: rem-calc(15) 0;
+        h2 {
+          @include heading-small;
+        }
+        h3 {
+          @include heading-xs;
+        }
+      }
+    }
+    // Closed program.
+    &:not(.acalog-program-open) {
+      .acalog-program-container {
+        display: none;
+      }
+    }
+    // Program name.
+    &-name {
+      display: none;
+    }
+    // Program core.
+    &-core {
+      &-course {
+        &-container {
+          display: none;
+        }
+        // Opened container.
+        &-open {
+          .acalog-program-core-course-container {
+            display: block;
+            padding: rem-calc(16);
+            margin: rem-calc(15) 0;
+            border: rem-calc(1) solid #444;
+          }
+        }
+        // Body
+        &-body {
+          hr {
+            margin: rem-calc(20) 0;
+          }
+        }
+      }
+    }
+  }
+  // Permalinks.
+  &-permalink {
+    display: inline-block;
+    // Tooltip.
+    &-tooltip {
+      .acalog-permalink-container {
+        padding: rem-calc(16);
+        border: rem-calc(1) solid #444;
+        margin: rem-calc(15) 0;
+        .acalog-course-title {
+          @include heading-xs;
+        }
+      }
+      // Opened.
+      &.acalog-permalink-open {
+        .acalog-permalink-container {
+          display: block;
+        }
+      }
+      // Closed.
+      &:not(.acalog-permalink-open) {
+        .acalog-permalink-container {
+          display: none;
+        }
+      }
+    }
+  }
+}
