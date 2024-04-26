@@ -26,7 +26,15 @@ settings:
   open_dialog: 0
   dialog_width: 800
   plugins: {  }
-  advanced: ''
+  advanced: |-
+    {
+      dayMaxEventRows: true,
+      views: {
+        dayGridMonth: {
+          dayMaxEventRows: 4
+        }
+      }
+    }
   advanced_drupal: ''
 visibility:
   request_path:
