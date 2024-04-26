@@ -1,0 +1,29 @@
+uuid: 069723cf-0398-49e9-bc14-49f5d1c0bbac
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_youtube_embed
+    - media.type.remote_video
+    - node.type.live_streams
+id: node.live_streams.field_youtube_embed
+field_name: field_youtube_embed
+entity_type: node
+bundle: live_streams
+label: 'Youtube Embed'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      remote_video: remote_video
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

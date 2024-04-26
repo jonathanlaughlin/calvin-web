@@ -1,0 +1,29 @@
+uuid: b8c514ce-69fa-47fc-9fcc-5c04cde625fb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_event
+    - node.type.live_streams
+    - node.type.provus_event
+id: node.live_streams.field_event
+field_name: field_event
+entity_type: node
+bundle: live_streams
+label: Event
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      provus_event: provus_event
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

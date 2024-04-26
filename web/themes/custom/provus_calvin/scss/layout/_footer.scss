@@ -3,6 +3,7 @@ footer.site-footer {
   padding: 0;
   color: $footer-link;
   font-size: rem-calc(14);
+  margin-top: rem-calc(30);
 
   .site-footer__top {
     max-width: rem-calc(1280px);
@@ -133,7 +134,7 @@ footer.site-footer {
           max-width: rem-calc(400);
           margin: 0 auto;
           padding: 0;
-  
+
           @include media-breakpoint-up(lg) {
             max-width: none;
           }
@@ -164,7 +165,7 @@ footer.site-footer {
                 padding: 0;
                 font-size: rem-calc(13);
                 line-height: rem-calc(10);
-                
+
                 @include media-breakpoint-up(lg) {
                   font-size: rem-calc(14);
                   line-height: rem-calc(21);
@@ -228,7 +229,7 @@ footer.site-footer {
   .site-footer__bottom {
     background-color: $background-black;
     padding: rem-calc(12 0);
-    
+
     .container {
       max-width: rem-calc(1280px);
       @include media-breakpoint-up(lg) {
@@ -270,7 +271,7 @@ footer.site-footer {
 
 // Footer spacing on certain contnet types.
 body.node--type-provus-page,
-body.node--type-policies, 
+body.node--type-policies,
 body.node--type-research-scholarship {
   footer {
     margin-top: rem-calc(100);

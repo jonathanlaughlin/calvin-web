@@ -1,0 +1,26 @@
+uuid: 10d581d5-4c2c-4a6d-9d45-1a1f3028b72c
+langcode: en
+status: true
+dependencies:
+  module:
+    - google_tag
+  theme:
+    - provus_calvin
+id: provus_calvin_pagetitle_2
+theme: provus_calvin
+region: title
+weight: 0
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title (403, 404)'
+  label_display: '0'
+  provider: core
+visibility:
+  response_code:
+    id: response_code
+    negate: false
+    response_codes: |-
+      403
+      404

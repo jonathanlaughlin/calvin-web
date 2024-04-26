@@ -1,0 +1,22 @@
+uuid: 29d6e563-75a4-456a-817c-655475326941
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: live_streams
+label: 'Live Streams'
+type: 'canonical_entities:node'
+pattern: '/live-streams/[node:created:html_year]/[random:hash:sha1]'
+selection_criteria:
+  276a0760-e085-4114-a341-92fe3af711c9:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: 276a0760-e085-4114-a341-92fe3af711c9
+    context_mapping:
+      node: node
+    bundles:
+      live_streams: live_streams
+selection_logic: and
+weight: -5
+relationships: {  }

@@ -1,0 +1,22 @@
+uuid: 3c021cc6-8d5f-48f6-acc0-11d69e5a37b4
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.live_streams
+id: node.live_streams.status
+field_name: status
+entity_type: node
+bundle: live_streams
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean
