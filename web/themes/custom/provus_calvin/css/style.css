@@ -12324,9 +12324,9 @@ a:hover h2, a:hover .h2, a:hover h3, a:hover .h3, a:hover .node--type-majors-and
     font-family: "Fjalla One", sans-serif;
     background: white;
     color: #000000;
-    border: 0.125rem solid #000000;
+    border: 0.0625rem solid #000000;
     padding: 0.9375rem 1.875rem;
-    margin: 0;
+    margin: 0 !important;
     text-transform: uppercase;
     text-decoration: none; }
     .btn-secondary:hover, .layout-builder-active #edit-discard-changes:hover, .btn-secondary:focus, .layout-builder-active #edit-discard-changes:focus {
@@ -12348,7 +12348,7 @@ a:hover h2, a:hover .h2, a:hover h3, a:hover .h3, a:hover .node--type-majors-and
       border-color: #B02D41; }
 
 .btn:not(.glb-button), .layout-builder-active .button--primary:not(.glb-button), .layout-builder-active #edit-discard-changes:not(.glb-button), .layout-builder-active #edit-revert:not(.glb-button), .view-footer .more-link a:not(.glb-button), .horizontal-tabs ul.nav.nav-tabs li.nav-item a.nav-link:not(.glb-button), .btn.form-control, .layout-builder-active .form-control.button--primary, .layout-builder-active .form-control#edit-discard-changes, .layout-builder-active .form-control#edit-revert, .view-footer .more-link a.form-control, .horizontal-tabs ul.nav.nav-tabs li.nav-item a.form-control.nav-link {
-  padding: 1.0625rem, 0.3125rem;
+  padding: 1.0625rem 0.3125rem;
   font-size: 0.9375rem;
   line-height: 1rem;
   font-weight: 400;
@@ -15537,11 +15537,23 @@ body.js-off-canvas-dialog-open::after {
               text-align: center;
               position: relative;
               width: 100%;
-              cursor: pointer; }
+              cursor: pointer;
+              border: 0.0625rem solid #000000; }
+              .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap .form-radios .js-form-item label:hover, .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap .form-radios .js-form-item label:focus {
+                background-color: #F3CD01;
+                border-color: #F3CD01; }
             .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap .form-radios .js-form-item .form-radio {
-              display: none; }
+              height: 0;
+              width: 0;
+              overflow: hidden;
+              opacity: 0; }
+              .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap .form-radios .js-form-item .form-radio:focus + label,
+              .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap .form-radios .js-form-item .form-radio label:hover {
+                background-color: #F3CD01;
+                border-color: #F3CD01; }
               .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap .form-radios .js-form-item .form-radio:checked + label {
-                background-color: #F3CD01; }
+                background-color: #F3CD01;
+                border-color: #F3CD01; }
                 .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap .form-radios .js-form-item .form-radio:checked + label::after {
                   content: '';
                   position: absolute;
@@ -15610,9 +15622,8 @@ body.js-off-canvas-dialog-open::after {
     .event-calendar__right {
       min-width: 16.25rem;
       max-width: 16.25rem; } }
-  @media (min-width: 48rem) {
-    .event-calendar__left {
-      max-width: 28.4375rem; } }
+  .event-calendar__left {
+    width: 100%; }
   .event-calendar__date {
     padding: 0.25rem 1.25rem;
     display: inline-block;
@@ -15654,7 +15665,7 @@ body.js-off-canvas-dialog-open::after {
             -ms-flex-direction: row;
                 flex-direction: row; } }
     .event-calendar__date-location svg {
-      color: #000000;
+      color: #8C2131;
       margin-right: 0.5rem;
       padding-top: 0.1875rem; }
     .event-calendar__date-location__location, .event-calendar__date-location__date {
@@ -17929,7 +17940,7 @@ body.lg-on {
         font-size: 0.75rem;
         padding: 0.625rem 1.875rem 0.625rem 0.9375rem;
         text-align: left;
-        border-color: white;
+        border-color: #000000;
         background: transparent;
         position: relative; }
         @media (min-width: 48rem) {
@@ -17951,7 +17962,9 @@ body.lg-on {
             right: 0.625rem; }
         .calvin_calendar_buttons .field--type-link .field__item a svg {
           margin-right: 0.625rem;
-          color: rgba(0, 0, 0, 0.2); }
+          color: #000000; }
+          .calvin_calendar_buttons .field--type-link .field__item a svg * {
+            opacity: 1; }
 
 .view-id-provus_advanced_calendar.view-display-id-block_3 {
   -webkit-box-shadow: 0 0.1875rem 0.5rem 0.125rem rgba(0, 0, 0, 0.1);
@@ -18050,8 +18063,6 @@ body.lg-on {
         border: 0.0625rem solid #8C2131; }
       .view-id-provus_advanced_calendar.view-display-id-block_3 .view-content .month-view tbody tr td.future-month .month, .view-id-provus_advanced_calendar.view-display-id-block_3 .view-content .month-view tbody tr td.past-month .month {
         opacity: 0.3; }
-    .view-id-provus_advanced_calendar.view-display-id-block_3 .view-content .month-view tr.this-week-highlight {
-      background: none; }
   .view-id-provus_advanced_calendar.view-display-id-block_3 .view-footer {
     position: absolute;
     bottom: -5rem;
@@ -18136,19 +18147,21 @@ body.lg-on {
     @media (min-width: 48rem) {
       #block-provus-calvin-fullcalendarblock .fc-next-button::before {
         font-size: 1.75rem; } }
-  #block-provus-calvin-fullcalendarblock .fc-daygrid a {
-    font-size: 1.1875rem;
-    line-height: 0.6875rem;
-    color: #000000;
-    text-decoration: none;
-    font-weight: 400; }
-    #block-provus-calvin-fullcalendarblock .fc-daygrid a:hover {
-      text-decoration: underline; }
+  #block-provus-calvin-fullcalendarblock .fc-daygrid-day-events {
+    padding: 0 0.625rem; }
   #block-provus-calvin-fullcalendarblock .fc-daygrid-day-frame {
     padding: 0.3125rem; }
     @media (min-width: 48rem) {
       #block-provus-calvin-fullcalendarblock .fc-daygrid-day-frame {
         padding: 0.9375rem 0.625rem; } }
+  #block-provus-calvin-fullcalendarblock .fc-daygrid-day-number {
+    font-size: 1.1875rem;
+    line-height: 0.6875rem;
+    color: #000000;
+    text-decoration: none;
+    font-weight: 400; }
+    #block-provus-calvin-fullcalendarblock .fc-daygrid-day-number:hover {
+      text-decoration: underline; }
   #block-provus-calvin-fullcalendarblock .fc-daygrid-day-top {
     -webkit-box-orient: horizontal;
     -webkit-box-direction: normal;
@@ -18156,7 +18169,7 @@ body.lg-on {
         -ms-flex-direction: row;
             flex-direction: row;
     margin-bottom: 0.9375rem; }
-  #block-provus-calvin-fullcalendarblock .fc-daygrid-show-more {
+  #block-provus-calvin-fullcalendarblock .fc-daygrid-more-link, #block-provus-calvin-fullcalendarblock .fc-daygrid-show-more {
     font-family: "Montserrat", sans-serif;
     background: none;
     border: none;
@@ -18165,8 +18178,6 @@ body.lg-on {
     font-weight: 600;
     color: #8C2131;
     text-decoration: underline; }
-  #block-provus-calvin-fullcalendarblock .fc-daygrid-event-harness {
-    position: relative !important; }
   #block-provus-calvin-fullcalendarblock .fc-daygrid-event {
     background: none;
     border: none;
@@ -19213,39 +19224,34 @@ nav.tabs ul li.nav-item.active a {
   text-align: center;
   max-width: 46.875rem; }
 
-.btn, .layout-builder-active .button--primary, .layout-builder-active #edit-discard-changes, .layout-builder-active #edit-revert, .view-footer .more-link a, .horizontal-tabs ul.nav.nav-tabs li.nav-item a.nav-link {
-  -webkit-box-shadow: none !important;
-          box-shadow: none !important;
-  border-color: transparent;
-  text-transform: uppercase; }
-  .btn-secondary, .layout-builder-active #edit-discard-changes {
-    position: relative;
-    display: inline-block;
-    margin: 0 0.625rem 0.625rem;
-    padding: 0.9375rem;
-    min-width: 10.6875rem; }
-    @media (min-width: 62rem) {
-      .btn-secondary, .layout-builder-active #edit-discard-changes {
-        min-width: 11.875rem;
-        max-width: 12.5rem; } }
-    .btn-secondary.active, .layout-builder-active .active#edit-discard-changes {
-      background-color: #F3CD01;
-      border-color: #F3CD01;
-      color: #000000; }
-      .btn-secondary.active::after, .layout-builder-active .active#edit-discard-changes::after {
-        content: '\f00c';
-        font-family: "Font Awesome 5 Free";
-        font-weight: 900;
-        top: initial;
-        color: #000000;
-        -webkit-text-stroke: 0.0625rem #F3CD01;
-        line-height: 1;
-        margin-left: 0.625rem; }
-      .btn-secondary.active:hover, .layout-builder-active .active#edit-discard-changes:hover {
-        border-color: #FFE141;
-        background-color: #FFE141; }
-        .btn-secondary.active:hover::after, .layout-builder-active .active#edit-discard-changes:hover::after {
-          -webkit-text-stroke: 0.0625rem #FFE141; }
+.btn-secondary, .layout-builder-active #edit-discard-changes {
+  position: relative;
+  display: inline-block;
+  margin: 0 0.625rem 0.625rem;
+  padding: 0.9375rem;
+  min-width: 10.6875rem; }
+  @media (min-width: 62rem) {
+    .btn-secondary, .layout-builder-active #edit-discard-changes {
+      min-width: 11.875rem;
+      max-width: 12.5rem; } }
+  .btn-secondary.active, .layout-builder-active .active#edit-discard-changes {
+    background-color: #F3CD01;
+    border-color: #F3CD01;
+    color: #000000; }
+    .btn-secondary.active::after, .layout-builder-active .active#edit-discard-changes::after {
+      content: '\f00c';
+      font-family: "Font Awesome 5 Free";
+      font-weight: 900;
+      top: initial;
+      color: #000000;
+      -webkit-text-stroke: 0.0625rem #F3CD01;
+      line-height: 1;
+      margin-left: 0.625rem; }
+    .btn-secondary.active:hover, .layout-builder-active .active#edit-discard-changes:hover {
+      border-color: #FFE141;
+      background-color: #FFE141; }
+      .btn-secondary.active:hover::after, .layout-builder-active .active#edit-discard-changes:hover::after {
+        -webkit-text-stroke: 0.0625rem #FFE141; }
 
 .tab-description {
   margin: 0 auto 2rem auto;
@@ -19286,10 +19292,10 @@ main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled) {
     main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled) li:before {
       content: '';
       position: absolute;
-      top: 1.125rem;
+      top: 0.625rem;
       left: 0.1875rem;
-      width: 0.125rem;
-      height: 0.125rem;
+      width: 0.1875rem;
+      height: 0.1875rem;
       background-color: #616161; }
 
 li {
@@ -19379,11 +19385,12 @@ blockquote,
 .blockquote {
   position: relative;
   padding-left: 0.875rem;
-  margin-bottom: 1.875rem;
   padding-top: 1.625rem;
   border-top: 0.125rem solid #8C2131 !important;
   border-left: none;
-  font-style: normal !important; }
+  font-style: normal !important;
+  width: 85%;
+  margin: 2.5rem auto; }
   blockquote::before,
   .blockquote::before {
     content: none !important; }
@@ -22456,7 +22463,10 @@ body.node--type-research-scholarship #navbar-main {
         .person-node .sidebar-content__group .social-media li svg {
           color: #8C2131;
           width: 1.4375rem;
-          height: 1.4375rem; }
+          height: 1.4375rem;
+          fill: #8C2131; }
+        .person-node .sidebar-content__group .social-media li .twitter-cta svg {
+          vertical-align: -0.125rem; }
     .person-node .sidebar-content__group .personal-website {
       font-family: "Fjalla One", sans-serif;
       position: relative;

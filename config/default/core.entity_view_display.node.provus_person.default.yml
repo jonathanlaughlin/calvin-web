@@ -25,6 +25,7 @@ dependencies:
     - field.field.node.provus_person.field_professional_associations
     - field.field.node.provus_person.field_professional_experience
     - field.field.node.provus_person.field_professional_services
+    - field.field.node.provus_person.field_provus_additional_info
     - field.field.node.provus_person.field_provus_email
     - field.field.node.provus_person.field_provus_media_image
     - field.field.node.provus_person.field_research
@@ -237,6 +238,13 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 149
+    region: content
+  field_provus_additional_info:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 154
     region: content
   field_provus_email:
     type: basic_string

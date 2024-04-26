@@ -84,13 +84,13 @@
 {% endif %}
 <div{{ attributes.addClass(classes) }}>
   {% block content %}
+    {% if content.field_banner_image|render %}
     <div class="event-calendar__right">
-      {% if content.field_banner_image|render %}
-        <div class="event-calendar__image">
-          {{ content.field_banner_image }}
-        </div>
-      {% endif %}
+      <div class="event-calendar__image">
+        {{ content.field_banner_image }}
+      </div>
     </div>
+    {% endif %}
     <div class="event-calendar__left">
       <div class="event-calendar__date">{{ content.field_provus_smartdate.0.start.date.value['#markup']|date('M d, Y') }}</div>
       <h4 class="event-calendar__title"><a href="{{ url }}">{{ label }}</a></h4>
