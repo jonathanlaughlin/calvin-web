@@ -15006,7 +15006,7 @@ a > .layout-builder__link-wrapped {
     padding: .5rem !important; } }
 
 body.js-off-canvas-dialog-open::after {
-  content: '';
+  content: none;
   background: rgba(255, 255, 255, 0.9);
   width: 100%;
   height: 100%;
@@ -20213,14 +20213,17 @@ body.lg-on {
             text-decoration: underline; }
 
 .menu-blockbasic-page-menu,
-.block-sidebar-custom-menu {
+.block-sidebar-custom-menu,
+.node-sidebar .block-menu {
   border: var(--Padding-padding-0, 0.0625rem) solid #EDEDED;
   -webkit-box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.1);
           box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.1);
   margin-top: 1rem; }
   .menu-blockbasic-page-menu h2, .menu-blockbasic-page-menu .h2,
   .block-sidebar-custom-menu h2,
-  .block-sidebar-custom-menu .h2 {
+  .block-sidebar-custom-menu .h2,
+  .node-sidebar .block-menu h2,
+  .node-sidebar .block-menu .h2 {
     background-color: #F6F6F6;
     margin: 0;
     font-size: 0.9375rem;
@@ -20229,15 +20232,18 @@ body.lg-on {
     color: #8C2131;
     padding: 0.625rem; }
   .menu-blockbasic-page-menu ul,
-  .block-sidebar-custom-menu ul {
+  .block-sidebar-custom-menu ul,
+  .node-sidebar .block-menu ul {
     display: block;
     margin: 0; }
     .menu-blockbasic-page-menu ul li,
-    .block-sidebar-custom-menu ul li {
+    .block-sidebar-custom-menu ul li,
+    .node-sidebar .block-menu ul li {
       list-style: none;
       border: solid 0.0625rem #EDEDED; }
       .menu-blockbasic-page-menu ul li a,
-      .block-sidebar-custom-menu ul li a {
+      .block-sidebar-custom-menu ul li a,
+      .node-sidebar .block-menu ul li a {
         font-size: 0.75rem;
         line-height: 2.5rem;
         font-weight: 500;
@@ -20247,15 +20253,19 @@ body.lg-on {
         display: block;
         position: relative; }
         .menu-blockbasic-page-menu ul li a:hover,
-        .block-sidebar-custom-menu ul li a:hover {
+        .block-sidebar-custom-menu ul li a:hover,
+        .node-sidebar .block-menu ul li a:hover {
           text-decoration: underline;
           font-weight: 600; }
       .menu-blockbasic-page-menu ul li ul.menu li::before,
-      .block-sidebar-custom-menu ul li ul.menu li::before {
+      .block-sidebar-custom-menu ul li ul.menu li::before,
+      .node-sidebar .block-menu ul li ul.menu li::before {
         content: none !important; }
       .menu-blockbasic-page-menu ul li.with-submenu > a::after, .menu-blockbasic-page-menu ul li.menu-item--expanded > a::after,
       .block-sidebar-custom-menu ul li.with-submenu > a::after,
-      .block-sidebar-custom-menu ul li.menu-item--expanded > a::after {
+      .block-sidebar-custom-menu ul li.menu-item--expanded > a::after,
+      .node-sidebar .block-menu ul li.with-submenu > a::after,
+      .node-sidebar .block-menu ul li.menu-item--expanded > a::after {
         content: " ";
         background: url("../images/caret-right.svg");
         background-repeat: no-repeat;
@@ -20272,13 +20282,17 @@ body.lg-on {
         transition: all 0.3s ease-in-out; }
       .menu-blockbasic-page-menu ul li.with-submenu > a.expanded::after, .menu-blockbasic-page-menu ul li.menu-item--expanded > a.expanded::after,
       .block-sidebar-custom-menu ul li.with-submenu > a.expanded::after,
-      .block-sidebar-custom-menu ul li.menu-item--expanded > a.expanded::after {
+      .block-sidebar-custom-menu ul li.menu-item--expanded > a.expanded::after,
+      .node-sidebar .block-menu ul li.with-submenu > a.expanded::after,
+      .node-sidebar .block-menu ul li.menu-item--expanded > a.expanded::after {
         -webkit-transform: rotate(90deg);
              -o-transform: rotate(90deg);
                 transform: rotate(90deg); }
       .menu-blockbasic-page-menu ul li.with-submenu ul, .menu-blockbasic-page-menu ul li.menu-item--expanded ul,
       .block-sidebar-custom-menu ul li.with-submenu ul,
-      .block-sidebar-custom-menu ul li.menu-item--expanded ul {
+      .block-sidebar-custom-menu ul li.menu-item--expanded ul,
+      .node-sidebar .block-menu ul li.with-submenu ul,
+      .node-sidebar .block-menu ul li.menu-item--expanded ul {
         display: none; }
 
 .block-sidebar-custom-menu {

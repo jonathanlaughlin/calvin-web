@@ -196,7 +196,7 @@
       });
 
       // Sidebar Menu.
-      $('.menu--basic-page-menu, .block-sidebar-custom-menu').each(function () {
+      $('.menu--basic-page-menu, .block-sidebar-custom-menu, .block-menu').each(function () {
         $(this).find("li.with-submenu a, li.menu-item--expanded a").click(function(e) {
           e.preventDefault();
           if ($(this).hasClass('expanded')) {

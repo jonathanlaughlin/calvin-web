@@ -1384,7 +1384,7 @@ a > .layout-builder__link-wrapped {
 }
 
 body.js-off-canvas-dialog-open::after {
-  content: '';
+  content: none;
   background: rgba(255,255,255,.9);
   width: 100%;
   height: 100%;

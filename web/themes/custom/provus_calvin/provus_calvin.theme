@@ -279,6 +279,24 @@ function provus_calvin_preprocess_block__provus_multi_image(&$variables) {
 /**
  * Implements hook_preprocess_HOOK() for block templates.
  */
+function provus_calvin_preprocess_block__sidebar_custom_menu(&$variables) {
+  $block = $variables['content']['#block_content'];
+  $menu_name = $block->get('field_custom_menu')->target_id;
+
+
+  // Load the menu.
+  $menu_tree = \Drupal::menuTree();
+  $parameters = $menu_tree->getCurrentRouteMenuTreeParameters($menu_name);
+  $parameters->expandedParents = array();
+  $tree = $menu_tree->load($menu_name, $parameters);
+
+  // Transform menu tree into renderable array.
+  $variables['content']['field_custom_menu'] = $menu_tree->build($tree);
+}
+
+/**
+ * Implements hook_preprocess_HOOK() for block templates.
+ */
 function provus_calvin_preprocess_block__application_checklist(&$variables) {
   // Get the block content.
   $block_content = $variables['elements']['content']['#block_content'];
