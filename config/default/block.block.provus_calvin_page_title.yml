@@ -26,7 +26,6 @@ visibility:
     context_mapping:
       node: '@node.node_route_context:node'
     bundles:
-      issue: issue
       place: place
       provus_blog: provus_blog
       provus_event: provus_event

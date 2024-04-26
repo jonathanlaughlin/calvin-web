@@ -47,7 +47,8 @@
     }
     .js-form-item-title {
       position: relative;
-      padding: rem-calc(30) 0 rem-calc(15);
+      margin-top: rem-calc(15);
+      padding: rem-calc(15) 0;
 
       @include media-breakpoint-up(md) {
         width: 50%;
@@ -59,13 +60,17 @@
       }
 
       .search-icon {
-        float: right;
-        position: relative;
-        bottom: rem-calc(-18);
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
         right: rem-calc(20);
-        height: 0;
+        height: auto;
         pointer-events: all;
         cursor: pointer;
+
+        @include media-breakpoint-up(md) {
+           right: rem-calc(60);
+        }
 
         &::before {
           content: "\f002";
@@ -77,7 +82,8 @@
         }
       }
     }
-    .js-form-item-news-type {
+    .js-form-item-news-type,
+    .js-form-item-field-spark-sub-type-target-id  {
       position: relative;
       display: flex;
       align-items: center;
@@ -95,6 +101,7 @@
           font-weight: 500;
           line-height: rem-calc(31);
           margin: 0 rem-calc(10) 0;
+          width: rem-calc(110);
         }
       }
 

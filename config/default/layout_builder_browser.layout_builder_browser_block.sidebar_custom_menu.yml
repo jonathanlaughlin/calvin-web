@@ -1,0 +1,11 @@
+uuid: 1c6b7268-3308-41e4-90b5-0ca91808ddaf
+langcode: en
+status: true
+dependencies: {  }
+id: sidebar_custom_menu
+block_id: 'inline_block:sidebar_custom_menu'
+category: provus_views
+label: 'Sidebar Custom Menu'
+image_path: ''
+image_alt: ''
+weight: -100
