@@ -505,8 +505,22 @@ function provus_calvin_preprocess_page(&$variables) {
 
     if ($node && $node instanceof NodeInterface) {
       $bundle = $node->bundle();
-      if ($bundle == 'provus_news') {
-        $variables['calvin_section'] = 'section-provus-news' ;
+      switch ($bundle) {
+        case 'provus_news':
+          $variables['calvin_section'] = 'section-provus-news';
+          break;
+        case 'provus_page':
+          // Update banner image.
+          if ($node->hasField('field_banner_image') && 
+            !$node->get('field_banner_image')->isEmpty()) {
+            $variables['background_transparent'] = 'background-transparent';
+            $media_builder = \Drupal::entityTypeManager()->getViewBuilder('media');
+            $media = \Drupal::entityTypeManager()->getStorage('media')->load(
+              $node->get('field_banner_image')->target_id
+            );
+            $variables['banner_image'] = $media_builder->view($media, 'banner_image');
+          }
+          break;
       }
     }
 }

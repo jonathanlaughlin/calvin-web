@@ -4,13 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.node.provus_page.body
-    - field.field.node.provus_page.field_approved_by
-    - field.field.node.provus_page.field_basic_page_type
-    - field.field.node.provus_page.field_departments
-    - field.field.node.provus_page.field_editors
-    - field.field.node.provus_page.field_location
-    - field.field.node.provus_page.field_provus_media_files
-    - field.field.node.provus_page.field_questions_contact
+    - field.field.node.provus_page.field_banner_image
     - field.field.node.provus_page.layout_builder__layout
     - node.type.provus_page
     - system.menu.basic-page-menu
@@ -156,6 +150,23 @@ third_party_settings:
             additional:
               layout_builder_styles_style:
                 summary: 0
+          -
+            uuid: 054f3c32-e3c3-49a1-b9ff-63ef2a5cd21d
+            region: content
+            configuration:
+              id: 'field_block:node:provus_page:field_banner_image'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_entity_view
+                label: above
+                settings:
+                  view_mode: default
+                  link: false
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
         third_party_settings: {  }
       -
         layout_id: 'bootstrap_layout_builder:blb_col_1'
@@ -239,60 +250,14 @@ content:
     third_party_settings: {  }
     weight: 101
     region: content
-  field_approved_by:
-    type: text_default
-    label: above
-    settings: {  }
-    third_party_settings: {  }
-    weight: 105
-    region: content
-  field_basic_page_type:
-    type: entity_reference_label
-    label: above
-    settings:
-      link: true
-    third_party_settings: {  }
-    weight: 106
-    region: content
-  field_departments:
-    type: entity_reference_label
-    label: above
-    settings:
-      link: true
-    third_party_settings: {  }
-    weight: 111
-    region: content
-  field_editors:
-    type: text_default
-    label: above
-    settings: {  }
-    third_party_settings: {  }
-    weight: 104
-    region: content
-  field_location:
-    type: entity_reference_label
-    label: above
-    settings:
-      link: true
-    third_party_settings: {  }
-    weight: 103
-    region: content
-  field_provus_media_files:
+  field_banner_image:
     type: entity_reference_entity_view
-    label: hidden
+    label: above
     settings:
       view_mode: default
       link: false
     third_party_settings: {  }
-    weight: 3
-    region: content
-  field_questions_contact:
-    type: entity_reference_label
-    label: above
-    settings:
-      link: true
-    third_party_settings: {  }
-    weight: 112
+    weight: 12
     region: content
   links:
     settings: {  }
