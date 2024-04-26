@@ -976,3 +976,21 @@ body.node--type-research-scholarship {
     background: linear-gradient(0deg, #892131, #28090e);
   }
 }
+
+// Remove Background if there is banner image.
+body.node--type-provus-page {
+  .background-transparent {
+    #navbar-main {
+      position: absolute;
+      background: transparent;
+    }
+    .banner-img-top {
+      overflow: hidden;
+      .field--name-field-media-image img {
+        width: 100vw !important;
+        max-width: 100vw !important;
+        margin-bottom: 0;
+      }
+    }
+  }
+}

@@ -74,10 +74,15 @@
         {{ page.alert_banner }}
       </div>
     {% endif %}
-    <header id="header" class="header" role="banner" aria-label="{{ 'Site header'|t}}">
+    <header id="header" class="header {{ background_transparent }}" role="banner" aria-label="{{ 'Site header'|t}}">
       {% block head %}
         {% include '@provus_calvin/templates/layout/header.html.twig' %}
       {% endblock %}
+      {% if banner_image %}
+        <div class="component__large-banner banner-img-top">
+          {{ banner_image }}
+        </div>
+      {% endif %}
     </header>
     {% if page.highlighted %}
       <div class="highlighted">
