@@ -1,0 +1,14 @@
+uuid: f7bc059f-e0aa-4013-9f2e-4fdc933d3dfc
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.azure_administrator
+  module:
+    - user
+id: user_add_role_action.azure_administrator
+label: 'Add the Azure Administrator role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: azure_administrator

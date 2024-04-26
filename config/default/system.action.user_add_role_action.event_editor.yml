@@ -1,0 +1,14 @@
+uuid: a5c4b0bc-d2bc-47c4-bee9-d358867e687e
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.event_editor
+  module:
+    - user
+id: user_add_role_action.event_editor
+label: 'Add the Event Editor role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: event_editor

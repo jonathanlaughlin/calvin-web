@@ -1,0 +1,40 @@
+uuid: 42150e17-90e9-44a1-8c08-8b150d87ce33
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.provus_news
+    - taxonomy.vocabulary.news_type
+    - taxonomy.vocabulary.provus_tags
+    - workflows.workflow.basic
+  module:
+    - content_moderation
+    - contextual
+    - node
+    - system
+    - taxonomy
+    - toolbar
+    - tour
+id: news_author
+label: 'News Author'
+weight: 6
+is_admin: null
+permissions:
+  - 'access content overview'
+  - 'access contextual links'
+  - 'access toolbar'
+  - 'access tour'
+  - 'create provus_news content'
+  - 'create terms in news_type'
+  - 'create terms in provus_tags'
+  - 'edit any provus_news content'
+  - 'edit own provus_news content'
+  - 'use basic transition create_new_draft'
+  - 'use basic transition publish'
+  - 'use basic transition send_to_draft'
+  - 'use basic transition send_to_needs_review'
+  - 'use basic transition unpublish'
+  - 'view any unpublished content'
+  - 'view latest version'
+  - 'view own unpublished content'
+  - 'view the administration theme'

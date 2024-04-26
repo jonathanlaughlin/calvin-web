@@ -1,0 +1,862 @@
+uuid: 3712dabe-71c2-4c81-b62a-99e98440103c
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.app_checklist_item
+    - block_content.type.app_checklist_other_info_item
+    - block_content.type.app_checklist_step_item
+    - block_content.type.application_checklist
+    - block_content.type.body_with_sidebar_menu
+    - block_content.type.call_out
+    - block_content.type.oembed_iframe
+    - block_content.type.photo_gallery_item
+    - block_content.type.provus_accordion
+    - block_content.type.provus_basic_text
+    - block_content.type.provus_button
+    - block_content.type.provus_card
+    - block_content.type.provus_cta
+    - block_content.type.provus_divider_line
+    - block_content.type.provus_faq_group
+    - block_content.type.provus_faq_item
+    - block_content.type.provus_files_list
+    - block_content.type.provus_group
+    - block_content.type.provus_group_automatic
+    - block_content.type.provus_heading
+    - block_content.type.provus_inline_anchor_menu
+    - block_content.type.provus_large_banner
+    - block_content.type.provus_list
+    - block_content.type.provus_list_item
+    - block_content.type.provus_media
+    - block_content.type.provus_multi_image
+    - block_content.type.provus_person_list
+    - block_content.type.provus_photo_gallery
+    - block_content.type.provus_short_banner
+    - block_content.type.provus_slideshow
+    - block_content.type.provus_slideshow_item
+    - block_content.type.provus_stat_group
+    - block_content.type.provus_stat_item
+    - block_content.type.provus_tab_item
+    - block_content.type.provus_tabs
+    - block_content.type.provus_testimonial
+    - block_content.type.provus_timeline
+    - block_content.type.provus_timeline_item
+    - block_content.type.schedule_events
+    - block_content.type.student_leadership_item
+    - block_content.type.this_or_that
+    - block_content.type.this_or_that_item
+    - block_content.type.video
+    - core.entity_view_display.node.department.full
+    - core.entity_view_display.node.majors_and_programs.full
+    - core.entity_view_display.node.off_campus_programs.full
+    - core.entity_view_display.node.policies.full
+    - core.entity_view_display.node.provus_event.full
+    - core.entity_view_display.node.provus_landing_page.default
+    - core.entity_view_display.node.provus_page.default
+    - core.entity_view_display.node.research_scholarship.full
+    - core.entity_view_display.node.student_organization.full
+    - feeds.feed_type.slate_events
+    - filter.format.basic_html
+    - filter.format.full_html
+    - media.type.document
+    - media.type.image
+    - media.type.local_video
+    - media.type.remote_video
+    - node.type.bootstrap_site_alert
+    - node.type.department
+    - node.type.issue
+    - node.type.majors_and_programs
+    - node.type.off_campus_programs
+    - node.type.place
+    - node.type.policies
+    - node.type.provus_blog
+    - node.type.provus_event
+    - node.type.provus_faq_page
+    - node.type.provus_landing_page
+    - node.type.provus_news
+    - node.type.provus_page
+    - node.type.provus_person
+    - node.type.research_scholarship
+    - node.type.student_organization
+    - taxonomy.vocabulary.academic_department
+    - taxonomy.vocabulary.academic_division
+    - taxonomy.vocabulary.academic_subjects
+    - taxonomy.vocabulary.audience
+    - taxonomy.vocabulary.basic_page_type
+    - taxonomy.vocabulary.degree_options
+    - taxonomy.vocabulary.delivery_mode
+    - taxonomy.vocabulary.department
+    - taxonomy.vocabulary.event_series
+    - taxonomy.vocabulary.event_type
+    - taxonomy.vocabulary.issue_source
+    - taxonomy.vocabulary.level_of_study
+    - taxonomy.vocabulary.location
+    - taxonomy.vocabulary.news_type
+    - taxonomy.vocabulary.off_campus_program_type
+    - taxonomy.vocabulary.place_type
+    - taxonomy.vocabulary.primary_function
+    - taxonomy.vocabulary.profile_type
+    - taxonomy.vocabulary.program
+    - taxonomy.vocabulary.provus_category_person
+    - taxonomy.vocabulary.provus_tags
+    - workflows.workflow.basic
+  module:
+    - addtoany
+    - auto_entitylabel
+    - block
+    - block_content
+    - bootstrap_layout_builder
+    - bootstrap_site_alert
+    - bootstrap_styles
+    - calendar
+    - comment
+    - conditional_fields
+    - config
+    - config_pages
+    - contact
+    - content_moderation
+    - contextual
+    - crop
+    - default_content_deploy
+    - exclude_node_title
+    - externalauth
+    - feeds
+    - feeds_tamper
+    - field_ui
+    - file
+    - filter
+    - fontawesome
+    - geolocation
+    - google_cse
+    - google_tag
+    - image
+    - layout_builder
+    - layout_builder_modal
+    - layout_builder_restrictions
+    - layout_builder_styles
+    - linkit
+    - media
+    - menu_link_content
+    - metatag
+    - metatag_ai
+    - migrate_tools
+    - node
+    - path
+    - pathauto
+    - redirect
+    - responsive_image
+    - rest
+    - samlauth
+    - search
+    - search_api
+    - section_library
+    - shortcut
+    - simple_sitemap
+    - sitemap
+    - slick_ui
+    - smart_date
+    - smart_date_recur
+    - statistics
+    - system
+    - taxonomy
+    - tb_megamenu
+    - toastify
+    - tour
+    - ultimate_cron
+    - views_ui
+    - workflows
+id: azure_administrator
+label: 'Azure Administrator'
+weight: 9
+is_admin: null
+permissions:
+  - 'access administration pages'
+  - 'access block library'
+  - 'access comments'
+  - 'access config_pages overview'
+  - 'access content'
+  - 'access content overview'
+  - 'access contextual links'
+  - 'access feed overview'
+  - 'access files overview'
+  - 'access fontawesome additional settings'
+  - 'access media overview'
+  - 'access shortcuts'
+  - 'access site in maintenance mode'
+  - 'access site reports'
+  - 'access site-wide contact form'
+  - 'access sitemap'
+  - 'access taxonomy overview'
+  - 'access tour'
+  - 'access user contact forms'
+  - 'access user profiles'
+  - 'add section library templates'
+  - 'administer account settings'
+  - 'administer addtoany'
+  - 'administer block content'
+  - 'administer block types'
+  - 'administer block_content display'
+  - 'administer block_content fields'
+  - 'administer block_content form display'
+  - 'administer block_content_type labels'
+  - 'administer blocks'
+  - 'administer bootstrap site alerts'
+  - 'administer calendar settings'
+  - 'administer comment display'
+  - 'administer comment fields'
+  - 'administer comment form display'
+  - 'administer comment types'
+  - 'administer comment_type labels'
+  - 'administer comments'
+  - 'administer config_pages display'
+  - 'administer config_pages fields'
+  - 'administer config_pages form display'
+  - 'administer config_pages types'
+  - 'administer config_pages_type labels'
+  - 'administer contact forms'
+  - 'administer contact_form labels'
+  - 'administer contact_message display'
+  - 'administer contact_message fields'
+  - 'administer contact_message form display'
+  - 'administer content types'
+  - 'administer crop'
+  - 'administer crop types'
+  - 'administer crop_type labels'
+  - 'administer display modes'
+  - 'administer exclude node title'
+  - 'administer feeds'
+  - 'administer feeds_feed display'
+  - 'administer feeds_feed fields'
+  - 'administer feeds_feed form display'
+  - 'administer feeds_feed_type labels'
+  - 'administer feeds_tamper'
+  - 'administer filters'
+  - 'administer google_tag_container'
+  - 'administer image styles'
+  - 'administer layout builder modal'
+  - 'administer linkit profiles'
+  - 'administer media'
+  - 'administer media display'
+  - 'administer media fields'
+  - 'administer media form display'
+  - 'administer media types'
+  - 'administer media_type labels'
+  - 'administer menu'
+  - 'administer menu labels'
+  - 'administer menu_link_content display'
+  - 'administer menu_link_content fields'
+  - 'administer menu_link_content form display'
+  - 'administer meta tags'
+  - 'administer metatag ai'
+  - 'administer migrations'
+  - 'administer modules'
+  - 'administer node display'
+  - 'administer node fields'
+  - 'administer node form display'
+  - 'administer node_type labels'
+  - 'administer nodes'
+  - 'administer pathauto'
+  - 'administer permissions'
+  - 'administer redirect settings'
+  - 'administer redirects'
+  - 'administer responsive images'
+  - 'administer rest resources'
+  - 'administer search'
+  - 'administer search_api'
+  - 'administer section library template entities'
+  - 'administer shortcut_set labels'
+  - 'administer shortcuts'
+  - 'administer site configuration'
+  - 'administer sitemap'
+  - 'administer sitemap settings'
+  - 'administer slick'
+  - 'administer smart date formats'
+  - 'administer software updates'
+  - 'administer statistics'
+  - 'administer taxonomy'
+  - 'administer taxonomy_term display'
+  - 'administer taxonomy_term fields'
+  - 'administer taxonomy_term form display'
+  - 'administer taxonomy_vocabulary labels'
+  - 'administer tb_megamenu'
+  - 'administer themes'
+  - 'administer toastify configuration'
+  - 'administer ultimate cron'
+  - 'administer url aliases'
+  - 'administer user display'
+  - 'administer user fields'
+  - 'administer user form display'
+  - 'administer users'
+  - 'administer views'
+  - 'administer workflows'
+  - 'bypass node access'
+  - 'cancel account'
+  - 'cancel smart date recur instances'
+  - 'change own username'
+  - 'clear own slate_events feeds'
+  - 'clear slate_events feeds'
+  - 'configure all department node layout overrides'
+  - 'configure all majors_and_programs node layout overrides'
+  - 'configure all off_campus_programs node layout overrides'
+  - 'configure all policies node layout overrides'
+  - 'configure all provus_event node layout overrides'
+  - 'configure all provus_landing_page node layout overrides'
+  - 'configure all provus_page node layout overrides'
+  - 'configure all research_scholarship node layout overrides'
+  - 'configure all student_organization node layout overrides'
+  - 'configure any layout'
+  - 'configure bootstrap layout builder'
+  - 'configure bootstrap styles'
+  - 'configure editable department node layout overrides'
+  - 'configure editable majors_and_programs node layout overrides'
+  - 'configure editable off_campus_programs node layout overrides'
+  - 'configure editable policies node layout overrides'
+  - 'configure editable provus_event node layout overrides'
+  - 'configure editable provus_landing_page node layout overrides'
+  - 'configure editable provus_page node layout overrides'
+  - 'configure editable research_scholarship node layout overrides'
+  - 'configure editable student_organization node layout overrides'
+  - 'configure geolocation'
+  - 'configure layout builder restrictions'
+  - 'configure saml'
+  - 'create and edit custom blocks'
+  - 'create app_checklist_item block content'
+  - 'create app_checklist_other_info_item block content'
+  - 'create app_checklist_step_item block content'
+  - 'create application_checklist block content'
+  - 'create body_with_sidebar_menu block content'
+  - 'create bootstrap_site_alert content'
+  - 'create call_out block content'
+  - 'create department content'
+  - 'create document media'
+  - 'create image media'
+  - 'create issue content'
+  - 'create local_video media'
+  - 'create majors_and_programs content'
+  - 'create media'
+  - 'create oembed_iframe block content'
+  - 'create off_campus_programs content'
+  - 'create photo_gallery_item block content'
+  - 'create place content'
+  - 'create policies content'
+  - 'create provus_accordion block content'
+  - 'create provus_basic_text block content'
+  - 'create provus_blog content'
+  - 'create provus_button block content'
+  - 'create provus_card block content'
+  - 'create provus_cta block content'
+  - 'create provus_divider_line block content'
+  - 'create provus_event content'
+  - 'create provus_faq_group block content'
+  - 'create provus_faq_item block content'
+  - 'create provus_faq_page content'
+  - 'create provus_files_list block content'
+  - 'create provus_group block content'
+  - 'create provus_group_automatic block content'
+  - 'create provus_heading block content'
+  - 'create provus_inline_anchor_menu block content'
+  - 'create provus_landing_page content'
+  - 'create provus_large_banner block content'
+  - 'create provus_list block content'
+  - 'create provus_list_item block content'
+  - 'create provus_media block content'
+  - 'create provus_multi_image block content'
+  - 'create provus_news content'
+  - 'create provus_page content'
+  - 'create provus_person content'
+  - 'create provus_person_list block content'
+  - 'create provus_photo_gallery block content'
+  - 'create provus_short_banner block content'
+  - 'create provus_slideshow block content'
+  - 'create provus_slideshow_item block content'
+  - 'create provus_stat_group block content'
+  - 'create provus_stat_item block content'
+  - 'create provus_tab_item block content'
+  - 'create provus_tabs block content'
+  - 'create provus_testimonial block content'
+  - 'create provus_timeline block content'
+  - 'create provus_timeline_item block content'
+  - 'create remote_video media'
+  - 'create research_scholarship content'
+  - 'create schedule_events block content'
+  - 'create slate_events feeds'
+  - 'create student_leadership_item block content'
+  - 'create student_organization content'
+  - 'create terms in academic_department'
+  - 'create terms in academic_division'
+  - 'create terms in academic_subjects'
+  - 'create terms in audience'
+  - 'create terms in basic_page_type'
+  - 'create terms in degree_options'
+  - 'create terms in delivery_mode'
+  - 'create terms in department'
+  - 'create terms in event_series'
+  - 'create terms in event_type'
+  - 'create terms in issue_source'
+  - 'create terms in level_of_study'
+  - 'create terms in location'
+  - 'create terms in news_type'
+  - 'create terms in off_campus_program_type'
+  - 'create terms in place_type'
+  - 'create terms in primary_function'
+  - 'create terms in profile_type'
+  - 'create terms in program'
+  - 'create terms in provus_category_person'
+  - 'create terms in provus_tags'
+  - 'create this_or_that block content'
+  - 'create this_or_that_item block content'
+  - 'create url aliases'
+  - 'create video block content'
+  - 'customize shortcut links'
+  - 'default content deploy export'
+  - 'default content deploy import'
+  - 'delete all revisions'
+  - 'delete any app_checklist_item block content'
+  - 'delete any app_checklist_item block content revisions'
+  - 'delete any app_checklist_other_info_item block content'
+  - 'delete any app_checklist_other_info_item block content revisions'
+  - 'delete any app_checklist_step_item block content'
+  - 'delete any app_checklist_step_item block content revisions'
+  - 'delete any application_checklist block content'
+  - 'delete any application_checklist block content revisions'
+  - 'delete any body_with_sidebar_menu block content'
+  - 'delete any body_with_sidebar_menu block content revisions'
+  - 'delete any bootstrap_site_alert content'
+  - 'delete any call_out block content'
+  - 'delete any call_out block content revisions'
+  - 'delete any department content'
+  - 'delete any document media'
+  - 'delete any file'
+  - 'delete any issue content'
+  - 'delete any majors_and_programs content'
+  - 'delete any oembed_iframe block content'
+  - 'delete any oembed_iframe block content revisions'
+  - 'delete any off_campus_programs content'
+  - 'delete any photo_gallery_item block content'
+  - 'delete any photo_gallery_item block content revisions'
+  - 'delete any place content'
+  - 'delete any policies content'
+  - 'delete any provus_accordion block content'
+  - 'delete any provus_accordion block content revisions'
+  - 'delete any provus_basic_text block content'
+  - 'delete any provus_basic_text block content revisions'
+  - 'delete any provus_blog content'
+  - 'delete any provus_button block content'
+  - 'delete any provus_button block content revisions'
+  - 'delete any provus_card block content'
+  - 'delete any provus_card block content revisions'
+  - 'delete any provus_cta block content'
+  - 'delete any provus_cta block content revisions'
+  - 'delete any provus_divider_line block content'
+  - 'delete any provus_divider_line block content revisions'
+  - 'delete any provus_event content'
+  - 'delete any provus_faq_group block content'
+  - 'delete any provus_faq_group block content revisions'
+  - 'delete any provus_faq_item block content'
+  - 'delete any provus_faq_item block content revisions'
+  - 'delete any provus_faq_page content'
+  - 'delete any provus_files_list block content'
+  - 'delete any provus_files_list block content revisions'
+  - 'delete any provus_group block content'
+  - 'delete any provus_group block content revisions'
+  - 'delete any provus_group_automatic block content'
+  - 'delete any provus_group_automatic block content revisions'
+  - 'delete any provus_heading block content'
+  - 'delete any provus_heading block content revisions'
+  - 'delete any provus_inline_anchor_menu block content'
+  - 'delete any provus_inline_anchor_menu block content revisions'
+  - 'delete any provus_landing_page content'
+  - 'delete any provus_large_banner block content'
+  - 'delete any provus_large_banner block content revisions'
+  - 'delete any provus_list block content'
+  - 'delete any provus_list block content revisions'
+  - 'delete any provus_list_item block content'
+  - 'delete any provus_list_item block content revisions'
+  - 'delete any provus_media block content'
+  - 'delete any provus_media block content revisions'
+  - 'delete any provus_multi_image block content'
+  - 'delete any provus_multi_image block content revisions'
+  - 'delete any provus_news content'
+  - 'delete any provus_page content'
+  - 'delete any provus_person content'
+  - 'delete any provus_person_list block content'
+  - 'delete any provus_person_list block content revisions'
+  - 'delete any provus_photo_gallery block content'
+  - 'delete any provus_photo_gallery block content revisions'
+  - 'delete any provus_short_banner block content'
+  - 'delete any provus_short_banner block content revisions'
+  - 'delete any provus_slideshow block content'
+  - 'delete any provus_slideshow block content revisions'
+  - 'delete any provus_slideshow_item block content'
+  - 'delete any provus_slideshow_item block content revisions'
+  - 'delete any provus_stat_group block content'
+  - 'delete any provus_stat_group block content revisions'
+  - 'delete any provus_stat_item block content'
+  - 'delete any provus_stat_item block content revisions'
+  - 'delete any provus_tab_item block content'
+  - 'delete any provus_tab_item block content revisions'
+  - 'delete any provus_tabs block content'
+  - 'delete any provus_tabs block content revisions'
+  - 'delete any provus_testimonial block content'
+  - 'delete any provus_testimonial block content revisions'
+  - 'delete any provus_timeline block content'
+  - 'delete any provus_timeline block content revisions'
+  - 'delete any provus_timeline_item block content'
+  - 'delete any provus_timeline_item block content revisions'
+  - 'delete any research_scholarship content'
+  - 'delete any schedule_events block content'
+  - 'delete any schedule_events block content revisions'
+  - 'delete any student_leadership_item block content'
+  - 'delete any student_leadership_item block content revisions'
+  - 'delete any student_organization content'
+  - 'delete any this_or_that block content'
+  - 'delete any this_or_that block content revisions'
+  - 'delete any this_or_that_item block content'
+  - 'delete any this_or_that_item block content revisions'
+  - 'delete any video block content'
+  - 'delete any video block content revisions'
+  - 'delete authmap'
+  - 'delete bootstrap_site_alert revisions'
+  - 'delete conditional fields'
+  - 'delete config_pages entity'
+  - 'delete department revisions'
+  - 'delete issue revisions'
+  - 'delete majors_and_programs revisions'
+  - 'delete off_campus_programs revisions'
+  - 'delete own bootstrap_site_alert content'
+  - 'delete own department content'
+  - 'delete own files'
+  - 'delete own issue content'
+  - 'delete own majors_and_programs content'
+  - 'delete own off_campus_programs content'
+  - 'delete own place content'
+  - 'delete own policies content'
+  - 'delete own provus_blog content'
+  - 'delete own provus_event content'
+  - 'delete own provus_faq_page content'
+  - 'delete own provus_landing_page content'
+  - 'delete own provus_news content'
+  - 'delete own provus_page content'
+  - 'delete own provus_person content'
+  - 'delete own research_scholarship content'
+  - 'delete own slate_events feeds'
+  - 'delete own student_organization content'
+  - 'delete place revisions'
+  - 'delete policies revisions'
+  - 'delete provus_blog revisions'
+  - 'delete provus_event revisions'
+  - 'delete provus_faq_page revisions'
+  - 'delete provus_landing_page revisions'
+  - 'delete provus_news revisions'
+  - 'delete provus_page revisions'
+  - 'delete provus_person revisions'
+  - 'delete research_scholarship revisions'
+  - 'delete section library templates'
+  - 'delete slate_events feeds'
+  - 'delete student_organization revisions'
+  - 'delete terms in academic_department'
+  - 'delete terms in academic_division'
+  - 'delete terms in academic_subjects'
+  - 'delete terms in audience'
+  - 'delete terms in basic_page_type'
+  - 'delete terms in degree_options'
+  - 'delete terms in delivery_mode'
+  - 'delete terms in department'
+  - 'delete terms in event_series'
+  - 'delete terms in event_type'
+  - 'delete terms in issue_source'
+  - 'delete terms in level_of_study'
+  - 'delete terms in location'
+  - 'delete terms in news_type'
+  - 'delete terms in off_campus_program_type'
+  - 'delete terms in place_type'
+  - 'delete terms in primary_function'
+  - 'delete terms in profile_type'
+  - 'delete terms in program'
+  - 'delete terms in provus_category_person'
+  - 'delete terms in provus_tags'
+  - 'edit any app_checklist_item block content'
+  - 'edit any app_checklist_other_info_item block content'
+  - 'edit any app_checklist_step_item block content'
+  - 'edit any application_checklist block content'
+  - 'edit any body_with_sidebar_menu block content'
+  - 'edit any bootstrap_site_alert content'
+  - 'edit any call_out block content'
+  - 'edit any department content'
+  - 'edit any issue content'
+  - 'edit any majors_and_programs content'
+  - 'edit any oembed_iframe block content'
+  - 'edit any off_campus_programs content'
+  - 'edit any photo_gallery_item block content'
+  - 'edit any place content'
+  - 'edit any policies content'
+  - 'edit any provus_accordion block content'
+  - 'edit any provus_basic_text block content'
+  - 'edit any provus_blog content'
+  - 'edit any provus_button block content'
+  - 'edit any provus_card block content'
+  - 'edit any provus_cta block content'
+  - 'edit any provus_divider_line block content'
+  - 'edit any provus_event content'
+  - 'edit any provus_faq_group block content'
+  - 'edit any provus_faq_item block content'
+  - 'edit any provus_faq_page content'
+  - 'edit any provus_files_list block content'
+  - 'edit any provus_group block content'
+  - 'edit any provus_group_automatic block content'
+  - 'edit any provus_heading block content'
+  - 'edit any provus_inline_anchor_menu block content'
+  - 'edit any provus_landing_page content'
+  - 'edit any provus_large_banner block content'
+  - 'edit any provus_list block content'
+  - 'edit any provus_list_item block content'
+  - 'edit any provus_media block content'
+  - 'edit any provus_multi_image block content'
+  - 'edit any provus_news content'
+  - 'edit any provus_page content'
+  - 'edit any provus_person content'
+  - 'edit any provus_person_list block content'
+  - 'edit any provus_photo_gallery block content'
+  - 'edit any provus_short_banner block content'
+  - 'edit any provus_slideshow block content'
+  - 'edit any provus_slideshow_item block content'
+  - 'edit any provus_stat_group block content'
+  - 'edit any provus_stat_item block content'
+  - 'edit any provus_tab_item block content'
+  - 'edit any provus_tabs block content'
+  - 'edit any provus_testimonial block content'
+  - 'edit any provus_timeline block content'
+  - 'edit any provus_timeline_item block content'
+  - 'edit any research_scholarship content'
+  - 'edit any schedule_events block content'
+  - 'edit any student_leadership_item block content'
+  - 'edit any student_organization content'
+  - 'edit any this_or_that block content'
+  - 'edit any this_or_that_item block content'
+  - 'edit any video block content'
+  - 'edit conditional fields'
+  - 'edit config_pages entity'
+  - 'edit contact_information config page entity'
+  - 'edit own bootstrap_site_alert content'
+  - 'edit own comments'
+  - 'edit own department content'
+  - 'edit own document media'
+  - 'edit own image media'
+  - 'edit own issue content'
+  - 'edit own local_video media'
+  - 'edit own majors_and_programs content'
+  - 'edit own off_campus_programs content'
+  - 'edit own place content'
+  - 'edit own policies content'
+  - 'edit own provus_blog content'
+  - 'edit own provus_event content'
+  - 'edit own provus_faq_page content'
+  - 'edit own provus_landing_page content'
+  - 'edit own provus_news content'
+  - 'edit own provus_page content'
+  - 'edit own provus_person content'
+  - 'edit own remote_video media'
+  - 'edit own research_scholarship content'
+  - 'edit own student_organization content'
+  - 'edit section library templates'
+  - 'edit terms in academic_department'
+  - 'edit terms in academic_division'
+  - 'edit terms in academic_subjects'
+  - 'edit terms in audience'
+  - 'edit terms in basic_page_type'
+  - 'edit terms in degree_options'
+  - 'edit terms in delivery_mode'
+  - 'edit terms in department'
+  - 'edit terms in event_series'
+  - 'edit terms in event_type'
+  - 'edit terms in issue_source'
+  - 'edit terms in level_of_study'
+  - 'edit terms in location'
+  - 'edit terms in news_type'
+  - 'edit terms in off_campus_program_type'
+  - 'edit terms in place_type'
+  - 'edit terms in primary_function'
+  - 'edit terms in profile_type'
+  - 'edit terms in program'
+  - 'edit terms in provus_category_person'
+  - 'edit terms in provus_tags'
+  - 'exclude any node title'
+  - 'exclude own node title'
+  - 'export configuration'
+  - 'import configuration'
+  - 'import own slate_events feeds'
+  - 'import slate_events feeds'
+  - 'import template from section library'
+  - 'link to any page'
+  - 'make smart dates recur'
+  - 'manage layout builder style groups'
+  - 'manage layout builder styles'
+  - 'notify of path changes'
+  - 'post comments'
+  - 'reschedule smart date recur instances'
+  - 'revert all revisions'
+  - 'revert any app_checklist_item block content revisions'
+  - 'revert any app_checklist_other_info_item block content revisions'
+  - 'revert any app_checklist_step_item block content revisions'
+  - 'revert any application_checklist block content revisions'
+  - 'revert any body_with_sidebar_menu block content revisions'
+  - 'revert any call_out block content revisions'
+  - 'revert any oembed_iframe block content revisions'
+  - 'revert any photo_gallery_item block content revisions'
+  - 'revert any provus_accordion block content revisions'
+  - 'revert any provus_basic_text block content revisions'
+  - 'revert any provus_button block content revisions'
+  - 'revert any provus_card block content revisions'
+  - 'revert any provus_cta block content revisions'
+  - 'revert any provus_divider_line block content revisions'
+  - 'revert any provus_faq_group block content revisions'
+  - 'revert any provus_faq_item block content revisions'
+  - 'revert any provus_files_list block content revisions'
+  - 'revert any provus_group block content revisions'
+  - 'revert any provus_group_automatic block content revisions'
+  - 'revert any provus_heading block content revisions'
+  - 'revert any provus_inline_anchor_menu block content revisions'
+  - 'revert any provus_large_banner block content revisions'
+  - 'revert any provus_list block content revisions'
+  - 'revert any provus_list_item block content revisions'
+  - 'revert any provus_media block content revisions'
+  - 'revert any provus_multi_image block content revisions'
+  - 'revert any provus_person_list block content revisions'
+  - 'revert any provus_photo_gallery block content revisions'
+  - 'revert any provus_short_banner block content revisions'
+  - 'revert any provus_slideshow block content revisions'
+  - 'revert any provus_slideshow_item block content revisions'
+  - 'revert any provus_stat_group block content revisions'
+  - 'revert any provus_stat_item block content revisions'
+  - 'revert any provus_tab_item block content revisions'
+  - 'revert any provus_tabs block content revisions'
+  - 'revert any provus_testimonial block content revisions'
+  - 'revert any provus_timeline block content revisions'
+  - 'revert any provus_timeline_item block content revisions'
+  - 'revert any schedule_events block content revisions'
+  - 'revert any student_leadership_item block content revisions'
+  - 'revert any this_or_that block content revisions'
+  - 'revert any this_or_that_item block content revisions'
+  - 'revert any video block content revisions'
+  - 'revert bootstrap_site_alert revisions'
+  - 'revert department revisions'
+  - 'revert issue revisions'
+  - 'revert majors_and_programs revisions'
+  - 'revert off_campus_programs revisions'
+  - 'revert place revisions'
+  - 'revert policies revisions'
+  - 'revert provus_blog revisions'
+  - 'revert provus_event revisions'
+  - 'revert provus_faq_page revisions'
+  - 'revert provus_landing_page revisions'
+  - 'revert provus_news revisions'
+  - 'revert provus_page revisions'
+  - 'revert provus_person revisions'
+  - 'revert research_scholarship revisions'
+  - 'revert student_organization revisions'
+  - 'run cron jobs'
+  - 'schedule_import own slate_events feeds'
+  - 'schedule_import slate_events feeds'
+  - 'search Google CSE'
+  - 'search content'
+  - 'select account cancellation method'
+  - 'set front page rss link on sitemap'
+  - 'show disabled menu items on sitemap'
+  - 'show toastify messages'
+  - 'show unpublished taxonomy terms on sitemap'
+  - 'skip comment approval'
+  - 'switch shortcut sets'
+  - 'synchronize configuration'
+  - 'tamper slate_events'
+  - 'unlock own slate_events feeds'
+  - 'unlock slate_events feeds'
+  - 'update media'
+  - 'update own slate_events feeds'
+  - 'update slate_events feeds'
+  - 'use advanced search'
+  - 'use basic transition create_new_draft'
+  - 'use basic transition publish'
+  - 'use basic transition send_to_draft'
+  - 'use basic transition send_to_needs_review'
+  - 'use basic transition unpublish'
+  - 'use exclude node title'
+  - 'use text format basic_html'
+  - 'use text format full_html'
+  - 'view all media revisions'
+  - 'view all revisions'
+  - 'view any app_checklist_item block content history'
+  - 'view any app_checklist_other_info_item block content history'
+  - 'view any app_checklist_step_item block content history'
+  - 'view any application_checklist block content history'
+  - 'view any body_with_sidebar_menu block content history'
+  - 'view any call_out block content history'
+  - 'view any oembed_iframe block content history'
+  - 'view any photo_gallery_item block content history'
+  - 'view any provus_accordion block content history'
+  - 'view any provus_basic_text block content history'
+  - 'view any provus_button block content history'
+  - 'view any provus_card block content history'
+  - 'view any provus_cta block content history'
+  - 'view any provus_divider_line block content history'
+  - 'view any provus_faq_group block content history'
+  - 'view any provus_faq_item block content history'
+  - 'view any provus_files_list block content history'
+  - 'view any provus_group block content history'
+  - 'view any provus_group_automatic block content history'
+  - 'view any provus_heading block content history'
+  - 'view any provus_inline_anchor_menu block content history'
+  - 'view any provus_large_banner block content history'
+  - 'view any provus_list block content history'
+  - 'view any provus_list_item block content history'
+  - 'view any provus_media block content history'
+  - 'view any provus_multi_image block content history'
+  - 'view any provus_person_list block content history'
+  - 'view any provus_photo_gallery block content history'
+  - 'view any provus_short_banner block content history'
+  - 'view any provus_slideshow block content history'
+  - 'view any provus_slideshow_item block content history'
+  - 'view any provus_stat_group block content history'
+  - 'view any provus_stat_item block content history'
+  - 'view any provus_tab_item block content history'
+  - 'view any provus_tabs block content history'
+  - 'view any provus_testimonial block content history'
+  - 'view any provus_timeline block content history'
+  - 'view any provus_timeline_item block content history'
+  - 'view any schedule_events block content history'
+  - 'view any student_leadership_item block content history'
+  - 'view any this_or_that block content history'
+  - 'view any this_or_that_item block content history'
+  - 'view any unpublished content'
+  - 'view any video block content history'
+  - 'view authmap'
+  - 'view bootstrap site alerts'
+  - 'view bootstrap_site_alert revisions'
+  - 'view conditional fields'
+  - 'view config_pages entity'
+  - 'view contact_information config page entity'
+  - 'view cron jobs'
+  - 'view department revisions'
+  - 'view issue revisions'
+  - 'view latest version'
+  - 'view majors_and_programs revisions'
+  - 'view media'
+  - 'view off_campus_programs revisions'
+  - 'view own slate_events feeds'
+  - 'view own unpublished content'
+  - 'view own unpublished media'
+  - 'view place revisions'
+  - 'view policies revisions'
+  - 'view post access counter'
+  - 'view provus_blog revisions'
+  - 'view provus_event revisions'
+  - 'view provus_faq_page revisions'
+  - 'view provus_landing_page revisions'
+  - 'view provus_news revisions'
+  - 'view provus_page revisions'
+  - 'view provus_person revisions'
+  - 'view research_scholarship revisions'
+  - 'view section library templates'
+  - 'view slate_events feeds'
+  - 'view sp metadata'
+  - 'view student_organization revisions'
+  - 'view user email addresses'
