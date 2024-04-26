@@ -1,0 +1,27 @@
+uuid: 957547c5-17ca-423d-a631-3f2fa894ac5f
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.sidebar_custom_menu
+    - field.field.block_content.sidebar_custom_menu.field_custom_menu
+id: block_content.sidebar_custom_menu.default
+targetEntityType: block_content
+bundle: sidebar_custom_menu
+mode: default
+content:
+  field_custom_menu:
+    type: options_select
+    weight: 26
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  info:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden: {  }

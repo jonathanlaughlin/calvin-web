@@ -82,11 +82,9 @@
   {% block content %}
     <a href="{{ url }}" rel="bookmark">
       <div{{ content_attributes.addClass('card') }}>
-        {% if content.field_feature_image|render %}
-          <div class="card-img-top">
-            {{ content.field_feature_image.0 }}
-          </div>
-        {% endif %}
+        <div class="card-img-top">
+          {{ content.field_feature_image.0 }}
+        </div>
         <div class="card-body">
           <time>{{ content.field_provus_publish_date }}</time>
           <h3 class="card-title">{{ label }}</h3>

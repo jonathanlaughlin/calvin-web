@@ -276,7 +276,7 @@
         font-size: rem-calc(12);
         padding: rem-calc(10) rem-calc(30) rem-calc(10) rem-calc(15);
         text-align: left;
-        border-color: $white;
+        border-color: $black;
         background: transparent;
         position: relative;
 
@@ -303,7 +303,11 @@
         }
         svg {
           margin-right: rem-calc(10);
-          color: rgba(0, 0, 0, 0.2);
+          color: $black;
+
+          * {
+            opacity: 1;
+          }
         }
       }
     }
@@ -452,10 +456,6 @@
           }
         }
       }
-
-      tr.this-week-highlight {
-        background: none;
-      }
     }
   }
 
@@ -580,24 +580,29 @@
     }
 
     &-daygrid {
-      a {
-        font-size: rem-calc(19);
-        line-height: rem-calc(11);
-        color: $black;
-        text-decoration: none;
-        font-weight: 400;
-
-        &:hover {
-          text-decoration: underline;
-        }
-      }
 
       &-day {
+        &-events {
+          padding: 0 rem-calc(10);
+        }
+
         &-frame {
           padding: rem-calc(5);
 
           @include media-breakpoint-up(md) {
             padding: rem-calc(15) rem-calc(10);
+          }
+        }
+
+        &-number {
+          font-size: rem-calc(19);
+          line-height: rem-calc(11);
+          color: $black;
+          text-decoration: none;
+          font-weight: 400;
+
+          &:hover {
+            text-decoration: underline;
           }
         }
 
@@ -607,6 +612,7 @@
         }
       }
 
+      &-more-link,
       &-show-more {
         font-family: $font-body-secondary;
         background: none;
@@ -618,9 +624,9 @@
         text-decoration: underline;
       }
 
-      &-event-harness {
-        position: relative !important;
-      }
+      // &-event-harness {
+      //   position: relative !important;
+      // }
     }
 
     // Event.

@@ -1,0 +1,113 @@
+uuid: 39b84be9-13be-4a20-b110-dc3ccdf05537
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.bootstrap_site_alert
+    - node.type.department
+    - node.type.issue
+    - node.type.off_campus_programs
+    - node.type.place
+    - node.type.policies
+    - node.type.provus_blog
+    - node.type.provus_event
+    - node.type.provus_faq_page
+    - node.type.provus_news
+    - node.type.provus_page
+    - node.type.provus_person
+    - node.type.research_scholarship
+    - node.type.student_organization
+    - workflows.workflow.basic
+  module:
+    - content_moderation
+    - contextual
+    - node
+    - system
+    - toolbar
+id: contributor
+label: Contributor
+weight: 7
+is_admin: null
+permissions:
+  - 'access content overview'
+  - 'access contextual links'
+  - 'access toolbar'
+  - 'administer nodes'
+  - 'create bootstrap_site_alert content'
+  - 'create department content'
+  - 'create issue content'
+  - 'create off_campus_programs content'
+  - 'create place content'
+  - 'create policies content'
+  - 'create provus_blog content'
+  - 'create provus_event content'
+  - 'create provus_faq_page content'
+  - 'create provus_news content'
+  - 'create provus_person content'
+  - 'create research_scholarship content'
+  - 'create student_organization content'
+  - 'edit any bootstrap_site_alert content'
+  - 'edit any department content'
+  - 'edit any issue content'
+  - 'edit any off_campus_programs content'
+  - 'edit any place content'
+  - 'edit any policies content'
+  - 'edit any provus_blog content'
+  - 'edit any provus_event content'
+  - 'edit any provus_faq_page content'
+  - 'edit any provus_news content'
+  - 'edit any provus_page content'
+  - 'edit any provus_person content'
+  - 'edit any research_scholarship content'
+  - 'edit any student_organization content'
+  - 'edit own bootstrap_site_alert content'
+  - 'edit own department content'
+  - 'edit own issue content'
+  - 'edit own off_campus_programs content'
+  - 'edit own place content'
+  - 'edit own policies content'
+  - 'edit own provus_blog content'
+  - 'edit own provus_event content'
+  - 'edit own provus_faq_page content'
+  - 'edit own provus_news content'
+  - 'edit own provus_page content'
+  - 'edit own provus_person content'
+  - 'edit own research_scholarship content'
+  - 'edit own student_organization content'
+  - 'revert bootstrap_site_alert revisions'
+  - 'revert department revisions'
+  - 'revert issue revisions'
+  - 'revert off_campus_programs revisions'
+  - 'revert place revisions'
+  - 'revert policies revisions'
+  - 'revert provus_blog revisions'
+  - 'revert provus_event revisions'
+  - 'revert provus_faq_page revisions'
+  - 'revert provus_news revisions'
+  - 'revert provus_page revisions'
+  - 'revert provus_person revisions'
+  - 'revert research_scholarship revisions'
+  - 'revert student_organization revisions'
+  - 'use basic transition create_new_draft'
+  - 'use basic transition send_to_draft'
+  - 'use basic transition send_to_needs_review'
+  - 'use basic transition unpublish'
+  - 'view all revisions'
+  - 'view any unpublished content'
+  - 'view bootstrap_site_alert revisions'
+  - 'view department revisions'
+  - 'view issue revisions'
+  - 'view latest version'
+  - 'view off_campus_programs revisions'
+  - 'view own unpublished content'
+  - 'view place revisions'
+  - 'view policies revisions'
+  - 'view provus_blog revisions'
+  - 'view provus_event revisions'
+  - 'view provus_faq_page revisions'
+  - 'view provus_news revisions'
+  - 'view provus_page revisions'
+  - 'view provus_person revisions'
+  - 'view research_scholarship revisions'
+  - 'view student_organization revisions'
+  - 'view the administration theme'

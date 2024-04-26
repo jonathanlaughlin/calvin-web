@@ -1,0 +1,11 @@
+uuid: 86f61a1e-6b15-46f3-b9d8-3c5521327567
+langcode: en
+status: true
+dependencies: {  }
+id: spark_listing
+block_id: 'views_block:provus_news-related_sparks'
+category: provus_views
+label: 'Spark Listing'
+image_path: /themes/custom/provus_calvin/images/components/card.svg
+image_alt: ''
+weight: -10

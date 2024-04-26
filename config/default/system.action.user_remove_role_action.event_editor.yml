@@ -1,0 +1,14 @@
+uuid: 53b02b55-7ce1-4e53-8c71-289fb6fc5156
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.event_editor
+  module:
+    - user
+id: user_remove_role_action.event_editor
+label: 'Remove the Event Editor role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: event_editor

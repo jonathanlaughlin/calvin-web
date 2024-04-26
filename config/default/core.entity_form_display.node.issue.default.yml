@@ -4,7 +4,6 @@ status: true
 dependencies:
   config:
     - field.field.node.issue.body
-    - field.field.node.issue.field_articles
     - field.field.node.issue.field_banner_image
     - field.field.node.issue.field_identifier
     - field.field.node.issue.field_issue_link
@@ -40,17 +39,6 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_articles:
-    type: entity_reference_autocomplete
-    weight: 15
-    region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
-    third_party_settings:
-      conditional_fields: {  }
   field_banner_image:
     type: media_library_widget
     weight: 3

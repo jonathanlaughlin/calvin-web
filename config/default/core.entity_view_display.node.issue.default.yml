@@ -4,7 +4,6 @@ status: true
 dependencies:
   config:
     - field.field.node.issue.body
-    - field.field.node.issue.field_articles
     - field.field.node.issue.field_banner_image
     - field.field.node.issue.field_identifier
     - field.field.node.issue.field_issue_link
@@ -29,14 +28,6 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 101
-    region: content
-  field_articles:
-    type: entity_reference_label
-    label: above
-    settings:
-      link: true
-    third_party_settings: {  }
-    weight: 109
     region: content
   field_banner_image:
     type: entity_reference_entity_view

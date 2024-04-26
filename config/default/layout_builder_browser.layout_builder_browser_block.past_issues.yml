@@ -1,0 +1,11 @@
+uuid: 72b49e15-29c1-47c5-895c-f8a4b7ac9853
+langcode: en
+status: true
+dependencies: {  }
+id: past_issues
+block_id: 'views_block:issue-past_issues'
+category: provus_views
+label: 'Past Issues'
+image_path: ''
+image_alt: ''
+weight: -18

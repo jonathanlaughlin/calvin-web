@@ -1,16 +1,16 @@
-uuid: ff896266-7b8e-452c-aafd-d6d36fa960b4
+uuid: 81a5d7af-016d-455b-9b67-29a6a6d81d2d
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_articles
+    - field.storage.node.field_related_issue
     - node.type.issue
     - node.type.provus_news
-id: node.issue.field_articles
-field_name: field_articles
+id: node.provus_news.field_related_issue
+field_name: field_related_issue
 entity_type: node
-bundle: issue
-label: Articles
+bundle: provus_news
+label: 'Related Issue'
 description: ''
 required: false
 translatable: false
@@ -20,7 +20,7 @@ settings:
   handler: 'default:node'
   handler_settings:
     target_bundles:
-      provus_news: provus_news
+      issue: issue
     sort:
       field: _none
       direction: ASC

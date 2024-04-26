@@ -197,7 +197,6 @@ function provus_calvin_preprocess_breadcrumb(&$variables) {
   if (!($node && $node instanceof NodeInterface)) {
     return;
   }
-
   if ($node && $variables['breadcrumb']) {
     // Events
     if ($node->bundle() == 'provus_event') {
@@ -213,12 +212,37 @@ function provus_calvin_preprocess_breadcrumb(&$variables) {
         'url' => '/majors-and-programs'
       ];
     }
+    
+    if ($node && $node->bundle() == 'provus_news') {
+      $news_type = $node->field_news_type->entity->getName();
+      array_pop($variables['breadcrumb']);
+      if ($news_type == 'Spark') {
+        $variables['breadcrumb'][] = [
+          'text' => t('Spark'),
+          'url' => '/spark'
+        ];
 
-    if (\Drupal::routeMatch()->getParameter('node_preview') && 
-      $node->bundle() == 'provus_news') {
+        $variables['breadcrumb'][] = [
+          'text' => t('Articles'),
+          'url' => '/spark/articles'
+        ];
+      } else {
+        $variables['breadcrumb'][] = [
+          'text' => t('News'),
+          'url' => '/news'
+        ];
+      }
+    }
+
+    if ($node && $node->bundle() == 'issue') {
       $variables['breadcrumb'][] = [
-        'text' => t('News'),
-        'url' => '/news'
+        'text' => t('Spark'),
+        'url' => '/spark'
+      ];
+
+      $variables['breadcrumb'][] = [
+        'text' => t('Issue'),
+        'url' => '/spark/issues'
       ];
     }
 
@@ -250,6 +274,24 @@ function provus_calvin_preprocess_block__provus_multi_image(&$variables) {
     $variables['content']['first_image'] = $variables['content']['field_landscape_image'][0];
     $variables['content']['second_image'] = $variables['content']['field_portrait_image'][0];
   }
+}
+
+/**
+ * Implements hook_preprocess_HOOK() for block templates.
+ */
+function provus_calvin_preprocess_block__sidebar_custom_menu(&$variables) {
+  $block = $variables['content']['#block_content'];
+  $menu_name = $block->get('field_custom_menu')->target_id;
+
+
+  // Load the menu.
+  $menu_tree = \Drupal::menuTree();
+  $parameters = $menu_tree->getCurrentRouteMenuTreeParameters($menu_name);
+  $parameters->expandedParents = array();
+  $tree = $menu_tree->load($menu_name, $parameters);
+
+  // Transform menu tree into renderable array.
+  $variables['content']['field_custom_menu'] = $menu_tree->build($tree);
 }
 
 /**
@@ -563,6 +605,27 @@ function provus_calvin_preprocess_node__provus_news(&$variables) {
   // Pass the URL.
   if (!empty($variables['elements']['#node']) && $variables['elements']['#node']->id()) {
     $variables['url'] = $variables['elements']['#node']->toUrl()->toString();
+  }
+
+  if ($variables['view_mode'] == 'directors_desk') {
+    $node = $variables['elements']['#node'];
+
+    if ($node->field_feature_image->entity) {
+      $feature_media_image = $node->field_feature_image->entity;
+      $variables['content']['feature_image'] = \Drupal::entityTypeManager()
+        ->getViewBuilder('media', 'multi_image_landscape_portrait_first_image')
+        ->view($feature_media_image);
+    }
+    
+    if ($node->get('field_person')->entity) {
+      $person_entity = $node->get('field_person')->entity;
+      if ($person_entity->get('field_provus_media_image')->entity) {
+        $person_media = $person_entity->get('field_provus_media_image')->entity;
+        $variables['content']['person_image'] = \Drupal::entityTypeManager()
+          ->getViewBuilder('media', 'multi_image_landscape_portrait_second_image')
+          ->view($person_media);
+      }
+    }
   }
 }
 

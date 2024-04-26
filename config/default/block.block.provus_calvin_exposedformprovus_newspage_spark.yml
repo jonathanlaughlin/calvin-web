@@ -1,0 +1,28 @@
+uuid: 1b676a0a-742d-4f06-9686-985fc78cb52c
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.provus_news
+  module:
+    - system
+    - views
+  theme:
+    - provus_calvin
+id: provus_calvin_exposedformprovus_newspage_spark
+theme: provus_calvin
+region: content
+weight: -15
+provider: null
+plugin: 'views_exposed_filter_block:provus_news-page_spark'
+settings:
+  id: 'views_exposed_filter_block:provus_news-page_spark'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/spark/articles\r\n/spark/articles?*"

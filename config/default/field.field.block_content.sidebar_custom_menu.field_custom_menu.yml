@@ -1,0 +1,23 @@
+uuid: 84db174c-6074-4cc7-81ce-44b7e513bee3
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.sidebar_custom_menu
+    - field.storage.block_content.field_custom_menu
+id: block_content.sidebar_custom_menu.field_custom_menu
+field_name: field_custom_menu
+entity_type: block_content
+bundle: sidebar_custom_menu
+label: 'Custom Menu'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:menu'
+  handler_settings:
+    target_bundles: null
+    auto_create: false
+field_type: entity_reference

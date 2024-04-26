@@ -1,0 +1,49 @@
+uuid: ba277702-7f0c-4f87-9569-d6de399966a5
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.recent_publications
+    - field.field.node.issue.body
+    - field.field.node.issue.field_banner_image
+    - field.field.node.issue.field_identifier
+    - field.field.node.issue.field_issue_link
+    - field.field.node.issue.field_issue_season
+    - field.field.node.issue.field_issue_year
+    - field.field.node.issue.field_provus_publish_date
+    - image.style.recent_publications
+    - node.type.issue
+  module:
+    - layout_builder
+    - media
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+id: node.issue.recent_publications
+targetEntityType: node
+bundle: issue
+mode: recent_publications
+content:
+  field_banner_image:
+    type: media_thumbnail
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: recent_publications
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  addtoany: true
+  body: true
+  field_identifier: true
+  field_issue_link: true
+  field_issue_season: true
+  field_issue_year: true
+  field_provus_publish_date: true
+  links: true
+  search_api_excerpt: true

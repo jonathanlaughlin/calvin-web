@@ -287,6 +287,13 @@
             color: $primary;
             width: rem-calc(23);
             height: rem-calc(23);
+            fill: $primary;
+          }
+          
+          .twitter-cta {
+            svg {
+              vertical-align: rem-calc(-2);
+            }
           }
         }
       }

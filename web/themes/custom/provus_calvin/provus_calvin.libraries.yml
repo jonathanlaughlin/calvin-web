@@ -120,10 +120,11 @@ faculty-slider:
   dependencies:
     - provus_calvin/slick
 
-full-calendar:
-  js:
-    js/full-calendar.js : { minified: true }
-
 table-of-contents:
   js:
     js/table-of-contents.js : { minified: true }
+
+acalog:
+  js:
+    js/acalog.js : { minified: true }
+    http://catalog.calvin.edu/widget-api/widget-api.min.js: {}

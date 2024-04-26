@@ -111,7 +111,7 @@
               {% endif %}
               {% if content.field_education|render %}
                 <div class="departments">
-                  <h3>{{ 'Educations'|t }}</h3>
+                  <h3>{{ 'Education'|t }}</h3>
                   <div>{{ content.field_education[0]['#text']|raw }}</div>
                 </div>
               {% endif %}
@@ -186,6 +186,36 @@
                   <div>{{ content.field_awards[0]['#text']|raw }}</div>
                 </div>
               {% endif %}
+
+              {% if content.field_provus_additional_info|render %}
+                <div>{{ content.field_provus_additional_info }}</div>
+              {% endif %}
+
+              {% if content.field_person_publications|render %}
+                <h3>{{ 'Publications'|t }}</h3>
+                <div class="views-blockprovus-news-recent-publications">
+                  <div class="row g-4">
+                    {% for item in content.field_person_publications['#items'] %}
+                      <div class="col-12 col-md-4">
+                        {{ content.field_person_publications[loop.index0] }}
+                      </div>
+                    {% endfor %}
+                  </div>
+                </div>
+              {% endif %}
+
+               {% if content.field_research_and_scholarship|render %}
+                <h3>{{ 'Research and Scholarship'|t }}</h3>
+                <div class="views-blockprovus-news-recent-publications">
+                  <div class="row g-4">
+                    {% for item in content.field_research_and_scholarship['#items'] %}
+                      <div class="col-12 col-md-4">
+                        {{ content.field_research_and_scholarship[loop.index0] }}
+                      </div>
+                    {% endfor %}
+                  </div>
+                </div>
+              {% endif %}
             </div>
           </div>
         </div>
@@ -228,7 +258,7 @@
               {% endif %}
               {% if content.field_twitter_link|render %}
               <li>
-                <a href="{{ content.field_twitter_link[0]['#url'] }}"><i class="fa-brands fa-twitter"></i></a>
+                <a class="twitter-cta" href="{{ content.field_twitter_link[0]['#url'] }}">{% include '@provus_calvin/images/twitter-x.svg' %}</a>
               </li>
               {% endif %}
             </ul>

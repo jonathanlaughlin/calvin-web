@@ -1,4 +1,5 @@
-.views-blockprovus-news-recent-publications {
+.views-blockprovus-news-recent-publications,
+.views-blockissue-past-issues {
   @include view-header;
 
   .view-footer {
@@ -97,5 +98,16 @@
         }
       }
     }
+  }
+}
+
+.block-views-blockissue-past-issues {
+  h2 {
+    text-align: center;
+    margin-bottom: rem-calc(50);
+  }
+
+  .card-body {
+    min-height: auto;
   }
 }

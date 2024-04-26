@@ -10,7 +10,7 @@ dependencies:
 id: provus_calvin_fullcalendarblock
 theme: provus_calvin
 region: content
-weight: 0
+weight: -13
 provider: null
 plugin: fullcalendar_block
 settings:
@@ -26,7 +26,15 @@ settings:
   open_dialog: 0
   dialog_width: 800
   plugins: {  }
-  advanced: ''
+  advanced: |-
+    {
+      dayMaxEventRows: true,
+      views: {
+        dayGridMonth: {
+          dayMaxEventRows: 4
+        }
+      }
+    }
   advanced_drupal: ''
 visibility:
   request_path:

@@ -120,7 +120,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "{{ field_provus_smartdate }}\r\n{{ title }}"
+            text: "{{ field_provus_smartdate }}\r\n{{ title__value|raw }}"
             make_link: false
             path: ''
             absolute: false
