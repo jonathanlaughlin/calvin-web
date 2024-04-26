@@ -68,13 +68,28 @@
               position: relative;
               width: 100%;
               cursor: pointer;
+              border: rem-calc(1) solid $black;
+              &:hover,
+              &:focus {
+                background-color: $button-primary;
+                border-color: $button-primary;
+              }
             }
 
             .form-radio {
-              display: none;
+              height: 0;
+              width: 0;
+              overflow: hidden;
+              opacity: 0;
+              &:focus + label,
+              label:hover {
+                background-color: $button-primary;
+                border-color: $button-primary;
+              }
 
               &:checked + label {
                 background-color: $button-primary;
+                border-color: $button-primary;
 
                 &::after {
                   content: '';

@@ -12324,9 +12324,9 @@ a:hover h2, a:hover .h2, a:hover h3, a:hover .h3, a:hover .node--type-majors-and
     font-family: "Fjalla One", sans-serif;
     background: white;
     color: #000000;
-    border: 0.125rem solid #000000;
+    border: 0.0625rem solid #000000;
     padding: 0.9375rem 1.875rem;
-    margin: 0;
+    margin: 0 !important;
     text-transform: uppercase;
     text-decoration: none; }
     .btn-secondary:hover, .layout-builder-active #edit-discard-changes:hover, .btn-secondary:focus, .layout-builder-active #edit-discard-changes:focus {
@@ -12348,7 +12348,7 @@ a:hover h2, a:hover .h2, a:hover h3, a:hover .h3, a:hover .node--type-majors-and
       border-color: #B02D41; }
 
 .btn:not(.glb-button), .layout-builder-active .button--primary:not(.glb-button), .layout-builder-active #edit-discard-changes:not(.glb-button), .layout-builder-active #edit-revert:not(.glb-button), .view-footer .more-link a:not(.glb-button), .horizontal-tabs ul.nav.nav-tabs li.nav-item a.nav-link:not(.glb-button), .btn.form-control, .layout-builder-active .form-control.button--primary, .layout-builder-active .form-control#edit-discard-changes, .layout-builder-active .form-control#edit-revert, .view-footer .more-link a.form-control, .horizontal-tabs ul.nav.nav-tabs li.nav-item a.form-control.nav-link {
-  padding: 1.0625rem, 0.3125rem;
+  padding: 1.0625rem 0.3125rem;
   font-size: 0.9375rem;
   line-height: 1rem;
   font-weight: 400;
@@ -15537,11 +15537,23 @@ body.js-off-canvas-dialog-open::after {
               text-align: center;
               position: relative;
               width: 100%;
-              cursor: pointer; }
+              cursor: pointer;
+              border: 0.0625rem solid #000000; }
+              .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap .form-radios .js-form-item label:hover, .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap .form-radios .js-form-item label:focus {
+                background-color: #F3CD01;
+                border-color: #F3CD01; }
             .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap .form-radios .js-form-item .form-radio {
-              display: none; }
+              height: 0;
+              width: 0;
+              overflow: hidden;
+              opacity: 0; }
+              .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap .form-radios .js-form-item .form-radio:focus + label,
+              .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap .form-radios .js-form-item .form-radio label:hover {
+                background-color: #F3CD01;
+                border-color: #F3CD01; }
               .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap .form-radios .js-form-item .form-radio:checked + label {
-                background-color: #F3CD01; }
+                background-color: #F3CD01;
+                border-color: #F3CD01; }
                 .block-views-blockmajors-and-programs-departments-programs .view-filters form .flex-wrap .form-radios .js-form-item .form-radio:checked + label::after {
                   content: '';
                   position: absolute;
@@ -19213,39 +19225,34 @@ nav.tabs ul li.nav-item.active a {
   text-align: center;
   max-width: 46.875rem; }
 
-.btn, .layout-builder-active .button--primary, .layout-builder-active #edit-discard-changes, .layout-builder-active #edit-revert, .view-footer .more-link a, .horizontal-tabs ul.nav.nav-tabs li.nav-item a.nav-link {
-  -webkit-box-shadow: none !important;
-          box-shadow: none !important;
-  border-color: transparent;
-  text-transform: uppercase; }
-  .btn-secondary, .layout-builder-active #edit-discard-changes {
-    position: relative;
-    display: inline-block;
-    margin: 0 0.625rem 0.625rem;
-    padding: 0.9375rem;
-    min-width: 10.6875rem; }
-    @media (min-width: 62rem) {
-      .btn-secondary, .layout-builder-active #edit-discard-changes {
-        min-width: 11.875rem;
-        max-width: 12.5rem; } }
-    .btn-secondary.active, .layout-builder-active .active#edit-discard-changes {
-      background-color: #F3CD01;
-      border-color: #F3CD01;
-      color: #000000; }
-      .btn-secondary.active::after, .layout-builder-active .active#edit-discard-changes::after {
-        content: '\f00c';
-        font-family: "Font Awesome 5 Free";
-        font-weight: 900;
-        top: initial;
-        color: #000000;
-        -webkit-text-stroke: 0.0625rem #F3CD01;
-        line-height: 1;
-        margin-left: 0.625rem; }
-      .btn-secondary.active:hover, .layout-builder-active .active#edit-discard-changes:hover {
-        border-color: #FFE141;
-        background-color: #FFE141; }
-        .btn-secondary.active:hover::after, .layout-builder-active .active#edit-discard-changes:hover::after {
-          -webkit-text-stroke: 0.0625rem #FFE141; }
+.btn-secondary, .layout-builder-active #edit-discard-changes {
+  position: relative;
+  display: inline-block;
+  margin: 0 0.625rem 0.625rem;
+  padding: 0.9375rem;
+  min-width: 10.6875rem; }
+  @media (min-width: 62rem) {
+    .btn-secondary, .layout-builder-active #edit-discard-changes {
+      min-width: 11.875rem;
+      max-width: 12.5rem; } }
+  .btn-secondary.active, .layout-builder-active .active#edit-discard-changes {
+    background-color: #F3CD01;
+    border-color: #F3CD01;
+    color: #000000; }
+    .btn-secondary.active::after, .layout-builder-active .active#edit-discard-changes::after {
+      content: '\f00c';
+      font-family: "Font Awesome 5 Free";
+      font-weight: 900;
+      top: initial;
+      color: #000000;
+      -webkit-text-stroke: 0.0625rem #F3CD01;
+      line-height: 1;
+      margin-left: 0.625rem; }
+    .btn-secondary.active:hover, .layout-builder-active .active#edit-discard-changes:hover {
+      border-color: #FFE141;
+      background-color: #FFE141; }
+      .btn-secondary.active:hover::after, .layout-builder-active .active#edit-discard-changes:hover::after {
+        -webkit-text-stroke: 0.0625rem #FFE141; }
 
 .tab-description {
   margin: 0 auto 2rem auto;
