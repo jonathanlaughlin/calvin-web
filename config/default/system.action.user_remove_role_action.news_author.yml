@@ -1,0 +1,14 @@
+uuid: 100058b8-04c7-4567-90ac-62221be559c3
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.news_author
+  module:
+    - user
+id: user_remove_role_action.news_author
+label: 'Remove the News Author role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: news_author

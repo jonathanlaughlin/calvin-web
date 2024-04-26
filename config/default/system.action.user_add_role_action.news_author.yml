@@ -1,0 +1,14 @@
+uuid: 4a86c21f-3607-45e2-a1b0-05af56fc20c9
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.news_author
+  module:
+    - user
+id: user_add_role_action.news_author
+label: 'Add the News Author role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: news_author

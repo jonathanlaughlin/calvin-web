@@ -1,0 +1,43 @@
+uuid: 1c766564-5034-4860-b2bb-ab58826f46e3
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.provus_event
+    - taxonomy.vocabulary.event_series
+    - taxonomy.vocabulary.event_type
+    - workflows.workflow.basic
+  module:
+    - content_moderation
+    - contextual
+    - media
+    - node
+    - system
+    - taxonomy
+    - toolbar
+    - tour
+id: event_editor
+label: 'Event Editor'
+weight: 5
+is_admin: null
+permissions:
+  - 'access content'
+  - 'access content overview'
+  - 'access contextual links'
+  - 'access toolbar'
+  - 'access tour'
+  - 'create provus_event content'
+  - 'create terms in event_series'
+  - 'create terms in event_type'
+  - 'edit any provus_event content'
+  - 'edit own provus_event content'
+  - 'use basic transition create_new_draft'
+  - 'use basic transition publish'
+  - 'use basic transition send_to_draft'
+  - 'use basic transition send_to_needs_review'
+  - 'use basic transition unpublish'
+  - 'view any unpublished content'
+  - 'view latest version'
+  - 'view media'
+  - 'view own unpublished content'
+  - 'view the administration theme'
