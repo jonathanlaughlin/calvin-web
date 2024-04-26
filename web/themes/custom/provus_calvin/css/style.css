@@ -19286,10 +19286,10 @@ main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled) {
     main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled) li:before {
       content: '';
       position: absolute;
-      top: 1.125rem;
+      top: 0.625rem;
       left: 0.1875rem;
-      width: 0.125rem;
-      height: 0.125rem;
+      width: 0.1875rem;
+      height: 0.1875rem;
       background-color: #616161; }
 
 li {
@@ -22349,7 +22349,10 @@ body.node--type-research-scholarship #navbar-main {
         .person-node .sidebar-content__group .social-media li svg {
           color: #8C2131;
           width: 1.4375rem;
-          height: 1.4375rem; }
+          height: 1.4375rem;
+          fill: #8C2131; }
+        .person-node .sidebar-content__group .social-media li .twitter-cta svg {
+          vertical-align: -0.125rem; }
     .person-node .sidebar-content__group .personal-website {
       font-family: "Fjalla One", sans-serif;
       position: relative;

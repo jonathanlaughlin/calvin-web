@@ -26,6 +26,7 @@ dependencies:
     - field.field.node.provus_person.field_professional_associations
     - field.field.node.provus_person.field_professional_experience
     - field.field.node.provus_person.field_professional_services
+    - field.field.node.provus_person.field_provus_additional_info
     - field.field.node.provus_person.field_provus_email
     - field.field.node.provus_person.field_provus_media_image
     - field.field.node.provus_person.field_research
@@ -62,7 +63,7 @@ content:
     region: content
   field_academic_title:
     type: string
-    label: above
+    label: hidden
     settings:
       link_to_entity: false
     third_party_settings: {  }
@@ -70,7 +71,7 @@ content:
     region: content
   field_awards:
     type: text_default
-    label: above
+    label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 18
@@ -84,7 +85,7 @@ content:
     region: content
   field_building:
     type: entity_reference_label
-    label: above
+    label: hidden
     settings:
       link: true
     third_party_settings: {  }
@@ -92,7 +93,7 @@ content:
     region: content
   field_degrees:
     type: basic_string
-    label: above
+    label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 16
@@ -107,7 +108,7 @@ content:
     region: content
   field_education:
     type: text_default
-    label: above
+    label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 26
@@ -138,14 +139,14 @@ content:
     region: content
   field_job_function:
     type: list_default
-    label: above
+    label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 19
     region: content
   field_name:
     type: name_default
-    label: above
+    label: hidden
     settings:
       format: default
       markup: none
@@ -167,18 +168,19 @@ content:
     region: content
   field_performances_or_exhibition:
     type: text_default
-    label: above
+    label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 20
     region: content
   field_person_publications:
-    type: entity_reference_label
-    label: above
+    type: entity_reference_entity_view
+    label: hidden
     settings:
-      link: true
+      view_mode: provus_card_news
+      link: false
     third_party_settings: {  }
-    weight: 28
+    weight: 30
     region: content
   field_personal_website:
     type: link
@@ -194,24 +196,31 @@ content:
     region: content
   field_professional_associations:
     type: text_default
-    label: above
+    label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 21
     region: content
   field_professional_experience:
     type: text_default
-    label: above
+    label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 22
     region: content
   field_professional_services:
     type: text_default
-    label: above
+    label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 23
+    region: content
+  field_provus_additional_info:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 29
     region: content
   field_provus_email:
     type: basic_string
@@ -231,22 +240,23 @@ content:
     region: content
   field_research:
     type: text_default
-    label: above
+    label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 24
     region: content
   field_research_and_scholarship:
-    type: entity_reference_label
-    label: above
+    type: entity_reference_entity_view
+    label: hidden
     settings:
-      link: true
+      view_mode: provus_card_news
+      link: false
     third_party_settings: {  }
-    weight: 29
+    weight: 31
     region: content
   field_room:
     type: string
-    label: above
+    label: hidden
     settings:
       link_to_entity: false
     third_party_settings: {  }
@@ -257,7 +267,7 @@ content:
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 138
+    weight: 28
     region: content
   field_student_organization:
     type: entity_reference_label
@@ -277,7 +287,7 @@ content:
     region: content
   field_twitter_link:
     type: link
-    label: above
+    label: hidden
     settings:
       trim_length: 80
       url_only: false
@@ -289,7 +299,7 @@ content:
     region: content
   field_type_of_profile:
     type: entity_reference_label
-    label: above
+    label: hidden
     settings:
       link: true
     third_party_settings: {  }

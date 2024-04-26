@@ -1,0 +1,9 @@
+{% extends "node--provus-news--provus-card-news.html.twig" %}
+{% block card_image %}
+  {% if content.field_banner_image.0 %}
+    {{ content.field_banner_image.0 }}
+  {% else %}
+    <div class="card-img-holder">
+    </div>
+  {% endif %}
+{% endblock %}
