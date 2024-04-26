@@ -21,9 +21,7 @@
   }
 
   &__left {
-    @include media-breakpoint-up(md) {
-      max-width: rem-calc(455);
-    }
+    width: 100%;
   }
 
   &__date {
@@ -60,7 +58,7 @@
     }
 
     svg {
-      color: $black;
+      color: $primary;
       margin-right: rem-calc(8);
       padding-top: rem-calc(3);
     }
