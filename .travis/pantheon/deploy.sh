@@ -36,7 +36,7 @@ update_site() {
   echo "========================================="
   echo "...Waiting for sync code to finish"
   echo "========================================="
-  $TERMINUS_BIN build:workflow:wait --max=240 -- $PANTHEON_SITE_ID.$1
+  $TERMINUS_BIN workflow:wait --max=240 -- $PANTHEON_SITE_ID.$1
   # if it fails - report the fail and
   check_error "$?"
 
