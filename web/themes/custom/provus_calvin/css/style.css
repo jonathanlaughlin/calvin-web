@@ -15019,7 +15019,7 @@ body.js-off-canvas-dialog-open::after {
 .node--type-provus-event .card-body .card-subtitle *,
 .node--type-provus-event .card-body time {
   font-family: "Montserrat", sans-serif;
-  color: #A1A1A1;
+  color: #757575;
   font-size: 0.875rem;
   line-height: 1.6875rem;
   text-transform: uppercase; }
@@ -15118,7 +15118,8 @@ body.js-off-canvas-dialog-open::after {
     padding-left: 0.625rem;
     margin-left: 0.625rem;
     position: relative;
-    text-decoration: underline; }
+    text-decoration: underline;
+    color: #757575; }
     .node--view-mode-card-news-first .card-subtitle__type .field__item,
     .node--view-mode-card-events-first .card-subtitle__type .field__item,
     .node--view-mode-featured-news .card-subtitle__type .field__item,
@@ -15135,7 +15136,7 @@ body.js-off-canvas-dialog-open::after {
       top: 0.375rem;
       width: 0.0625rem;
       height: 0.9375rem;
-      background: #A1A1A1;
+      background: #757575;
       position: absolute; }
 
 .node--view-mode-card-news-first .field--name-field-provus-publish-date {
@@ -17368,7 +17369,7 @@ a.list-group-item {
     pointer-events: none; }
     .block-views-blockprovus-news-news-slider .view-content .slick-arrow::before,
     .block-views-blockprovus-events-admission-events-slider .view-content .slick-arrow::before {
-      color: #000000;
+      color: white;
       font-family: 'Font Awesome\ 5 Free';
       font-weight: 900;
       -webkit-text-stroke: 0.0625rem #8C2131;
@@ -20342,7 +20343,7 @@ blockquote,
   .block-views-blockprovus-news-news-stories .views-news-story-view .story-call-out .call-out .story-type {
     font-size: 0.875rem;
     line-height: 1.6875rem;
-    color: #A1A1A1;
+    color: #757575;
     margin-bottom: 0.625rem;
     text-transform: uppercase; }
   .block-views-blockprovus-news-news-stories .views-news-story-view .story-call-out .call-out .sub-title {
