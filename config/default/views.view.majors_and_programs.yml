@@ -88,7 +88,7 @@ display:
           id: 0
           tags:
             next: Next
-            previous: Previous
+            previous: Prev
             first: ''
             last: ''
           expose:

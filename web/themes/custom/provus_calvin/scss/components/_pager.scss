@@ -1,14 +1,22 @@
 // Page styles.
-.page-link {
-  border: none;
-  color: $body-color;
-  text-decoration: none;
-  font-weight: 600;
-  font-size: rem-calc(16);
-  &:hover,
-  &:focus {
-    color: $primary-shade;
-    text-decoration: underline;
-    background: none;
+.pagination {
+  .page-link {
+    border: none;
+    color: $body-color;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: rem-calc(12);
+    @include media-breakpoint-up(sm) {
+      font-size: rem-calc(16);
+    }
+    &:hover,
+    &:focus {
+      color: $primary-shade;
+      text-decoration: underline;
+      background: none;
+    }
+  }
+  .page-item {
+    padding-left: 0 !important;
   }
 }
