@@ -42,6 +42,7 @@ dependencies:
     - block_content.type.provus_timeline
     - block_content.type.provus_timeline_item
     - block_content.type.schedule_events
+    - block_content.type.sidebar_custom_menu
     - block_content.type.student_leadership_item
     - block_content.type.this_or_that
     - block_content.type.this_or_that_item
@@ -52,7 +53,7 @@ dependencies:
     - core.entity_view_display.node.policies.full
     - core.entity_view_display.node.provus_event.full
     - core.entity_view_display.node.provus_landing_page.default
-    - core.entity_view_display.node.provus_page.default
+    - core.entity_view_display.node.provus_page.full
     - core.entity_view_display.node.research_scholarship.full
     - core.entity_view_display.node.student_organization.full
     - feeds.feed_type.slate_events
@@ -65,6 +66,7 @@ dependencies:
     - node.type.bootstrap_site_alert
     - node.type.department
     - node.type.issue
+    - node.type.live_streams
     - node.type.majors_and_programs
     - node.type.off_campus_programs
     - node.type.place
@@ -99,6 +101,7 @@ dependencies:
     - taxonomy.vocabulary.program
     - taxonomy.vocabulary.provus_category_person
     - taxonomy.vocabulary.provus_tags
+    - taxonomy.vocabulary.spark_sub_type
     - workflows.workflow.basic
   module:
     - addtoany
@@ -161,6 +164,7 @@ dependencies:
     - taxonomy
     - tb_megamenu
     - toastify
+    - toolbar
     - tour
     - ultimate_cron
     - views_ui
@@ -187,6 +191,7 @@ permissions:
   - 'access site-wide contact form'
   - 'access sitemap'
   - 'access taxonomy overview'
+  - 'access toolbar'
   - 'access tour'
   - 'access user contact forms'
   - 'access user profiles'
@@ -331,6 +336,7 @@ permissions:
   - 'create document media'
   - 'create image media'
   - 'create issue content'
+  - 'create live_streams content'
   - 'create local_video media'
   - 'create majors_and_programs content'
   - 'create media'
@@ -379,6 +385,7 @@ permissions:
   - 'create remote_video media'
   - 'create research_scholarship content'
   - 'create schedule_events block content'
+  - 'create sidebar_custom_menu block content'
   - 'create slate_events feeds'
   - 'create student_leadership_item block content'
   - 'create student_organization content'
@@ -403,6 +410,7 @@ permissions:
   - 'create terms in program'
   - 'create terms in provus_category_person'
   - 'create terms in provus_tags'
+  - 'create terms in spark_sub_type'
   - 'create this_or_that block content'
   - 'create this_or_that_item block content'
   - 'create url aliases'
@@ -428,6 +436,7 @@ permissions:
   - 'delete any document media'
   - 'delete any file'
   - 'delete any issue content'
+  - 'delete any live_streams content'
   - 'delete any majors_and_programs content'
   - 'delete any oembed_iframe block content'
   - 'delete any oembed_iframe block content revisions'
@@ -506,6 +515,8 @@ permissions:
   - 'delete any research_scholarship content'
   - 'delete any schedule_events block content'
   - 'delete any schedule_events block content revisions'
+  - 'delete any sidebar_custom_menu block content'
+  - 'delete any sidebar_custom_menu block content revisions'
   - 'delete any student_leadership_item block content'
   - 'delete any student_leadership_item block content revisions'
   - 'delete any student_organization content'
@@ -521,12 +532,14 @@ permissions:
   - 'delete config_pages entity'
   - 'delete department revisions'
   - 'delete issue revisions'
+  - 'delete live_streams revisions'
   - 'delete majors_and_programs revisions'
   - 'delete off_campus_programs revisions'
   - 'delete own bootstrap_site_alert content'
   - 'delete own department content'
   - 'delete own files'
   - 'delete own issue content'
+  - 'delete own live_streams content'
   - 'delete own majors_and_programs content'
   - 'delete own off_campus_programs content'
   - 'delete own place content'
@@ -575,6 +588,7 @@ permissions:
   - 'delete terms in program'
   - 'delete terms in provus_category_person'
   - 'delete terms in provus_tags'
+  - 'delete terms in spark_sub_type'
   - 'edit any app_checklist_item block content'
   - 'edit any app_checklist_other_info_item block content'
   - 'edit any app_checklist_step_item block content'
@@ -584,6 +598,7 @@ permissions:
   - 'edit any call_out block content'
   - 'edit any department content'
   - 'edit any issue content'
+  - 'edit any live_streams content'
   - 'edit any majors_and_programs content'
   - 'edit any oembed_iframe block content'
   - 'edit any off_campus_programs content'
@@ -629,6 +644,7 @@ permissions:
   - 'edit any provus_timeline_item block content'
   - 'edit any research_scholarship content'
   - 'edit any schedule_events block content'
+  - 'edit any sidebar_custom_menu block content'
   - 'edit any student_leadership_item block content'
   - 'edit any student_organization content'
   - 'edit any this_or_that block content'
@@ -643,6 +659,7 @@ permissions:
   - 'edit own document media'
   - 'edit own image media'
   - 'edit own issue content'
+  - 'edit own live_streams content'
   - 'edit own local_video media'
   - 'edit own majors_and_programs content'
   - 'edit own off_campus_programs content'
@@ -680,6 +697,7 @@ permissions:
   - 'edit terms in program'
   - 'edit terms in provus_category_person'
   - 'edit terms in provus_tags'
+  - 'edit terms in spark_sub_type'
   - 'exclude any node title'
   - 'exclude own node title'
   - 'export configuration'
@@ -734,6 +752,7 @@ permissions:
   - 'revert any provus_timeline block content revisions'
   - 'revert any provus_timeline_item block content revisions'
   - 'revert any schedule_events block content revisions'
+  - 'revert any sidebar_custom_menu block content revisions'
   - 'revert any student_leadership_item block content revisions'
   - 'revert any this_or_that block content revisions'
   - 'revert any this_or_that_item block content revisions'
@@ -741,6 +760,7 @@ permissions:
   - 'revert bootstrap_site_alert revisions'
   - 'revert department revisions'
   - 'revert issue revisions'
+  - 'revert live_streams revisions'
   - 'revert majors_and_programs revisions'
   - 'revert off_campus_programs revisions'
   - 'revert place revisions'
@@ -823,6 +843,7 @@ permissions:
   - 'view any provus_timeline block content history'
   - 'view any provus_timeline_item block content history'
   - 'view any schedule_events block content history'
+  - 'view any sidebar_custom_menu block content history'
   - 'view any student_leadership_item block content history'
   - 'view any this_or_that block content history'
   - 'view any this_or_that_item block content history'
@@ -838,6 +859,7 @@ permissions:
   - 'view department revisions'
   - 'view issue revisions'
   - 'view latest version'
+  - 'view live_streams revisions'
   - 'view majors_and_programs revisions'
   - 'view media'
   - 'view off_campus_programs revisions'
@@ -859,4 +881,5 @@ permissions:
   - 'view slate_events feeds'
   - 'view sp metadata'
   - 'view student_organization revisions'
+  - 'view the administration theme'
   - 'view user email addresses'
