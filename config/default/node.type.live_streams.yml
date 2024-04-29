@@ -1,0 +1,18 @@
+uuid: 2b8df9d5-6867-4ca0-a37a-f6f36a3518f8
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: 'Live Streams'
+type: live_streams
+description: 'Live streams of Event contents.'
+help: ''
+new_revision: true
+preview_mode: 1
+display_submitted: true

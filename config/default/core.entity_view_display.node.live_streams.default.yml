@@ -1,0 +1,59 @@
+uuid: dfecc2f0-71e8-43f1-a5c7-99d081736342
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.live_streams.body
+    - field.field.node.live_streams.field_event
+    - field.field.node.live_streams.field_provus_media_image
+    - field.field.node.live_streams.field_youtube_embed
+    - node.type.live_streams
+  module:
+    - text
+    - user
+id: node.live_streams.default
+targetEntityType: node
+bundle: live_streams
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_event:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_provus_media_image:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_youtube_embed:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  addtoany: true
+  search_api_excerpt: true

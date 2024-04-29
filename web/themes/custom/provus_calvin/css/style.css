@@ -20583,7 +20583,8 @@ footer.site-footer {
   background-color: #232323;
   padding: 0;
   color: #C8C8C8;
-  font-size: 0.875rem; }
+  font-size: 0.875rem;
+  margin-top: 1.875rem; }
   footer.site-footer .site-footer__top {
     max-width: 80rem;
     margin: 0 auto; }
@@ -22241,6 +22242,112 @@ body.node--type-provus-page .background-transparent .banner-img-top {
 
 .node--type-provus-landing-page .component__large-banner {
   margin-bottom: 0; }
+
+.live-stream-node {
+  padding: 0 0.9375rem 3.125rem 0.9375rem; }
+  @media (min-width: 87.5rem) {
+    .live-stream-node {
+      padding: 0 0 3.125rem 0; } }
+  .live-stream-node .main-content {
+    -webkit-box-flex: 1;
+    -webkit-flex: 1;
+        -ms-flex: 1;
+            flex: 1;
+    padding-right: 1.25rem;
+    margin-bottom: 1.25rem; }
+    @media (min-width: 62rem) {
+      .live-stream-node .main-content {
+        padding-right: 3.125rem; } }
+    .live-stream-node .main-content .content-body > div ul li {
+      line-height: 1.5rem;
+      margin-bottom: 0.9375rem; }
+    .live-stream-node .main-content .content-body p a {
+      color: #000000; }
+  .live-stream-node .sidebar-content {
+    max-width: 100%;
+    border-left: none; }
+    @media (min-width: 62rem) {
+      .live-stream-node .sidebar-content {
+        padding-left: 0;
+        max-width: 21.375rem;
+        border-left: 0.0625rem solid #DCDCDC; } }
+    @media (min-width: 62rem) {
+      .live-stream-node .sidebar-content__group {
+        padding-left: 2.1875rem; } }
+    .live-stream-node .sidebar-content__group img {
+      width: 100%;
+      aspect-ratio: 1 / 1; }
+      @media (min-width: 48rem) {
+        .live-stream-node .sidebar-content__group img {
+          width: 18.875rem; } }
+    .live-stream-node .sidebar-content__group h3, .live-stream-node .sidebar-content__group .h3, .live-stream-node .sidebar-content__group .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .live-stream-node .sidebar-content__group h2, .live-stream-node .sidebar-content__group .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .live-stream-node .sidebar-content__group .h2 {
+      font-size: 1.3125rem;
+      line-height: 1.9375rem; }
+  .live-stream-node .live-stream-header {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -webkit-flex-direction: column;
+        -ms-flex-direction: column;
+            flex-direction: column; }
+    .live-stream-node .live-stream-header h1, .live-stream-node .live-stream-header .h1 {
+      margin-bottom: 0; }
+    .live-stream-node .live-stream-header h4, .live-stream-node .live-stream-header .h4 {
+      font-family: "Montserrat", sans-serif;
+      font-size: 1.5rem;
+      line-height: 1.8125rem;
+      font-weight: 500;
+      font-style: italic;
+      color: #616161;
+      margin-top: 0; }
+    .live-stream-node .live-stream-header .type {
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -ms-flexbox;
+      display: flex;
+      -webkit-box-align: baseline;
+      -webkit-align-items: baseline;
+          -ms-flex-align: baseline;
+              align-items: baseline; }
+      .live-stream-node .live-stream-header .type label {
+        font-size: 0.8125rem;
+        line-height: 1.875rem;
+        font-weight: 500;
+        color: #000000;
+        margin-right: 0.3125rem; }
+        @media (min-width: 62rem) {
+          .live-stream-node .live-stream-header .type label {
+            font-size: 1rem;
+            line-height: 2.375rem; } }
+      .live-stream-node .live-stream-header .type div.field {
+        display: inline-block;
+        margin: 0; }
+        .live-stream-node .live-stream-header .type div.field .field__item {
+          float: left;
+          margin-right: 0.3125rem; }
+          .live-stream-node .live-stream-header .type div.field .field__item:not(:last-child)::after {
+            content: "|";
+            color: #C9C9C9;
+            margin-left: 0.3125rem; }
+          .live-stream-node .live-stream-header .type div.field .field__item a {
+            color: #8C2131;
+            font-size: 0.8125rem;
+            line-height: 1.875rem; }
+            @media (min-width: 62rem) {
+              .live-stream-node .live-stream-header .type div.field .field__item a {
+                font-size: 1rem;
+                line-height: 2.375rem; } }
+  .live-stream-node .live-stream-image img {
+    width: 100%;
+    max-width: 53.125rem;
+    margin: 0 auto 1rem auto;
+    -o-object-fit: contain;
+       object-fit: contain;
+    height: auto;
+    aspect-ratio: initial; }
 
 .section-provus-news .page-title-block {
   margin-bottom: 0; }

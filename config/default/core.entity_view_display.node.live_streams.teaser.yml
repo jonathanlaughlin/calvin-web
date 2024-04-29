@@ -1,0 +1,38 @@
+uuid: 7e8695b2-a362-45ef-94c0-4edd6d640a21
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.live_streams.body
+    - field.field.node.live_streams.field_event
+    - field.field.node.live_streams.field_provus_media_image
+    - field.field.node.live_streams.field_youtube_embed
+    - node.type.live_streams
+  module:
+    - text
+    - user
+id: node.live_streams.teaser
+targetEntityType: node
+bundle: live_streams
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  addtoany: true
+  field_event: true
+  field_provus_media_image: true
+  field_youtube_embed: true
+  search_api_excerpt: true
