@@ -282,6 +282,17 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
   if ($display_id == 'related_sparks') {
     $issue_id = null;
 
+    // Query the spark id.
+    $term_query = \Drupal::entityQuery('taxonomy_term')
+      ->accessCheck(TRUE)
+      ->condition('vid', 'news_type')
+      ->condition('name', 'spark');
+    $result = $term_query->execute();
+    if (!empty($result)) {
+      $filters['field_news_type_target_id']['value'] = [];
+      $filters['field_news_type_target_id']['value'][] = reset($result);
+    }
+
     if (!empty($node) && $node->bundle() === 'issue') {
       // Set the current issue id.
       $issue_id = $node->id();
@@ -294,7 +305,6 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
         ->range(0, 1)
         ->accessCheck(TRUE);
       $nids = $query->execute();
-
       $issue_id = !empty($nids) ? reset($nids) : null;
     }
 
