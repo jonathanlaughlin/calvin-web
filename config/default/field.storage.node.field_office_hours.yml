@@ -1,16 +1,16 @@
-uuid: dcd493e8-a519-43bd-92dd-7fb6b33c4bd7
+uuid: 3b653a8f-0db0-46c4-8092-dd32fe5ebe55
 langcode: en
 status: true
 dependencies:
   module:
     - node
+    - text
 id: node.field_office_hours
 field_name: field_office_hours
 entity_type: node
-type: string_long
-settings:
-  case_sensitive: false
-module: core
+type: text_long
+settings: {  }
+module: text
 locked: false
 cardinality: 1
 translatable: true

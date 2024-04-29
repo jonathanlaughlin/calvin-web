@@ -16680,7 +16680,8 @@ body.js-off-canvas-dialog-open::after {
     line-height: 1.75rem;
     text-decoration: underline; }
   .sidebar-presenters .card-body {
-    padding: 0; }
+    padding: 0;
+    min-height: auto; }
   .sidebar-presenters .card-subheader {
     font-family: "Montserrat", sans-serif;
     font-size: 0.875rem;
@@ -21000,7 +21001,9 @@ main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled) {
   padding-left: 0; }
   main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled) li {
     position: relative;
-    padding-left: 0.9375rem; }
+    padding-left: 0.9375rem;
+    line-height: 1.5625rem;
+    margin-bottom: 0.3125rem; }
     main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled) li:before {
       content: '';
       position: absolute;
@@ -24246,6 +24249,75 @@ body.node--type-provus-page .background-transparent .banner-img-top {
         margin-bottom: 0.9375rem; }
     .place-node .main-content .content-body p a {
       color: #000000; }
+    .place-node .main-content .content-body .geolocation__location {
+      font-family: "Montserrat", sans-serif;
+      font-weight: 400;
+      font-size: 1rem;
+      line-height: 1.5rem;
+      margin: 0 0 1.5625rem;
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -ms-flexbox;
+      display: flex;
+      -webkit-box-align: center;
+      -webkit-align-items: center;
+          -ms-flex-align: center;
+              align-items: center; }
+      .place-node .main-content .content-body .geolocation__location svg {
+        margin-right: 0.625rem;
+        color: #000000; }
+      .place-node .main-content .content-body .geolocation__location p {
+        color: #8C2131; }
+      .place-node .main-content .content-body .geolocation__location .room-number {
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-align: center;
+        -webkit-align-items: center;
+            -ms-flex-align: center;
+                align-items: center;
+        color: #8C2131; }
+        .place-node .main-content .content-body .geolocation__location .room-number .field--name-field-room-number {
+          margin-left: 0.3125rem; }
+      .place-node .main-content .content-body .geolocation__location .field--name-field-address p {
+        margin: 0;
+        text-decoration: none; }
+      .place-node .main-content .content-body .geolocation__location .field--name-field-address .address {
+        width: 100%;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-align: baseline;
+        -webkit-align-items: baseline;
+            -ms-flex-align: baseline;
+                align-items: baseline; }
+      .place-node .main-content .content-body .geolocation__location .field--name-field-address span {
+        margin-left: 0.3125rem; }
+    .place-node .main-content .content-body .geolocation__places .field--name-field-places .field__item {
+      margin: 0 0 1.5625rem;
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -ms-flexbox;
+      display: flex;
+      -webkit-box-align: center;
+      -webkit-align-items: center;
+          -ms-flex-align: center;
+              align-items: center;
+      position: relative; }
+      .place-node .main-content .content-body .geolocation__places .field--name-field-places .field__item::before {
+        content: '\f3c5';
+        font-family: "Font Awesome 5 Free";
+        font-weight: 900;
+        position: relative;
+        color: #000000;
+        margin-right: 0.625rem; }
+      .place-node .main-content .content-body .geolocation__places .field--name-field-places .field__item a {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 400;
+        font-size: 1rem;
+        line-height: 1.5rem; }
   .place-node .sidebar-content {
     max-width: 100%;
     border-left: none; }
@@ -24292,6 +24364,16 @@ body.node--type-provus-page .background-transparent .banner-img-top {
           color: #8C2131;
           width: 1.4375rem;
           height: 1.4375rem; }
+    .place-node .sidebar-content__group .field--name-field-staff .field__item {
+      margin-bottom: 0.625rem;
+      position: relative; }
+      .place-node .sidebar-content__group .field--name-field-staff .field__item::before {
+        content: '\f007';
+        font-family: "Font Awesome 5 Free";
+        font-weight: 900;
+        position: relative;
+        color: #000000;
+        margin-right: 0.625rem; }
   .place-node .place-header {
     display: -webkit-box;
     display: -webkit-flex;
@@ -24313,10 +24395,7 @@ body.node--type-provus-page .background-transparent .banner-img-top {
       color: #616161;
       margin-top: 0; }
     .place-node .place-header .type {
-      display: -webkit-box;
-      display: -webkit-flex;
-      display: -ms-flexbox;
-      display: flex;
+      display: block;
       -webkit-box-align: baseline;
       -webkit-align-items: baseline;
           -ms-flex-align: baseline;

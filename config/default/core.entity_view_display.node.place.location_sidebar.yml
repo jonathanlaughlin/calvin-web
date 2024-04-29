@@ -7,21 +7,15 @@ dependencies:
     - field.field.node.place.body
     - field.field.node.place.field_accessibility_info
     - field.field.node.place.field_address
-    - field.field.node.place.field_articles
     - field.field.node.place.field_banner_image
     - field.field.node.place.field_code
     - field.field.node.place.field_contact_email
     - field.field.node.place.field_contact_fax
     - field.field.node.place.field_contact_phone
-    - field.field.node.place.field_facebook_feed
     - field.field.node.place.field_geolocation
     - field.field.node.place.field_hours_description
     - field.field.node.place.field_identifier
-    - field.field.node.place.field_instagram_feed
-    - field.field.node.place.field_linkedin_feed
     - field.field.node.place.field_location_description
-    - field.field.node.place.field_logo
-    - field.field.node.place.field_nickname
     - field.field.node.place.field_office_hours
     - field.field.node.place.field_parking_info
     - field.field.node.place.field_places
@@ -31,11 +25,7 @@ dependencies:
     - field.field.node.place.field_short_name
     - field.field.node.place.field_staff
     - field.field.node.place.field_streaming_video
-    - field.field.node.place.field_sub_name
-    - field.field.node.place.field_twitter_feed
     - field.field.node.place.field_type
-    - field.field.node.place.field_vimeo_page
-    - field.field.node.place.field_youtube_page
     - node.type.place
   module:
     - address
@@ -66,21 +56,15 @@ hidden:
   addtoany: true
   body: true
   field_accessibility_info: true
-  field_articles: true
   field_banner_image: true
   field_code: true
   field_contact_email: true
   field_contact_fax: true
   field_contact_phone: true
-  field_facebook_feed: true
   field_geolocation: true
   field_hours_description: true
   field_identifier: true
-  field_instagram_feed: true
-  field_linkedin_feed: true
   field_location_description: true
-  field_logo: true
-  field_nickname: true
   field_office_hours: true
   field_parking_info: true
   field_places: true
@@ -90,9 +74,5 @@ hidden:
   field_short_name: true
   field_staff: true
   field_streaming_video: true
-  field_sub_name: true
-  field_twitter_feed: true
   field_type: true
-  field_vimeo_page: true
-  field_youtube_page: true
   search_api_excerpt: true
