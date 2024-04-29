@@ -147,7 +147,7 @@ process:
     source: long_description
   field_accessibility_info: accessibility_information
   field_parking_info: parking_information
-  field_office_hours:
+  field_office_hours/value:
     -
       plugin: skip_on_empty
       source: office_hours

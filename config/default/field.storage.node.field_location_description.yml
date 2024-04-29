@@ -1,16 +1,16 @@
-uuid: 52c8a863-3980-4b54-a03a-205817c77768
+uuid: e93f0705-0b9a-4335-b9f2-b58472fe7099
 langcode: en
 status: true
 dependencies:
   module:
     - node
+    - text
 id: node.field_location_description
 field_name: field_location_description
 entity_type: node
-type: string_long
-settings:
-  case_sensitive: false
-module: core
+type: text_long
+settings: {  }
+module: text
 locked: false
 cardinality: 1
 translatable: true

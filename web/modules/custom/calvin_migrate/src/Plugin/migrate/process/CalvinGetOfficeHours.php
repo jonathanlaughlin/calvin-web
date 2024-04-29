@@ -28,8 +28,19 @@ class CalvinGetOfficeHours extends ProcessPluginBase {
     if (!empty($value)) {
       $decode = json_decode($value);
       $implode = urldecode(http_build_query((array) $decode,'',', '));
-      $office_hours = str_replace('=', ' : ', $implode);
-      return !empty($office_hours) ? $office_hours : $value;
+      $office_hours_string = str_replace('=', ' : ', $implode);
+      $office_hours_array = explode(',', $office_hours_string);
+      // Convert json to HTML list.
+      $office_hours = '<ul>';
+      foreach ($office_hours_array as $hour) {
+        if (empty($hour)) {
+          continue;
+        }
+        $office_hours .= '<li>' . trim($hour) . '</li>';
+      }
+      $office_hours .= '</ul>';
+
+      return !empty($decode) ? $office_hours : $value;
     }
 
     return $value;

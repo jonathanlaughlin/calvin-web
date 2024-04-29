@@ -1,16 +1,16 @@
-uuid: 20636078-41de-4742-9cc1-f1a745901ff8
+uuid: 1d3d19a5-09a4-48d7-b1d5-601efac5f59b
 langcode: en
 status: true
 dependencies:
   module:
     - node
+    - text
 id: node.field_accessibility_info
 field_name: field_accessibility_info
 entity_type: node
-type: string_long
-settings:
-  case_sensitive: false
-module: core
+type: text_long
+settings: {  }
+module: text
 locked: false
 cardinality: 1
 translatable: true

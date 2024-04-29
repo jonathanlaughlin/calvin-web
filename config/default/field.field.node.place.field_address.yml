@@ -31,12 +31,20 @@ settings:
     organization:
       override: hidden
     addressLine1:
-      override: required
+      override: optional
+    addressLine2:
+      override: optional
+    addressLine3:
+      override: optional
     postalCode:
-      override: required
+      override: optional
+    sortingCode:
+      override: optional
+    dependentLocality:
+      override: optional
     locality:
-      override: required
+      override: optional
     administrativeArea:
-      override: required
+      override: optional
   fields: {  }
 field_type: address
