@@ -3,12 +3,23 @@ langcode: en
 status: true
 dependencies:
   config:
+    - node.type.bootstrap_site_alert
+    - node.type.department
+    - node.type.issue
+    - node.type.live_streams
+    - node.type.majors_and_programs
+    - node.type.off_campus_programs
+    - node.type.place
+    - node.type.policies
     - node.type.provus_blog
     - node.type.provus_event
     - node.type.provus_faq_page
     - node.type.provus_landing_page
     - node.type.provus_news
+    - node.type.provus_page
     - node.type.provus_person
+    - node.type.research_scholarship
+    - node.type.student_organization
   module:
     - content_moderation
 _core:
@@ -79,10 +90,21 @@ type_settings:
       weight: 1
   entity_types:
     node:
+      - bootstrap_site_alert
+      - department
+      - issue
+      - live_streams
+      - majors_and_programs
+      - off_campus_programs
+      - place
+      - policies
       - provus_blog
       - provus_event
       - provus_faq_page
       - provus_landing_page
       - provus_news
+      - provus_page
       - provus_person
+      - research_scholarship
+      - student_organization
   default_moderation_state: draft

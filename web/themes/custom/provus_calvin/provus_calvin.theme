@@ -214,7 +214,11 @@ function provus_calvin_preprocess_breadcrumb(&$variables) {
     }
     
     if ($node && $node->bundle() == 'provus_news') {
-      $news_type = $node->field_news_type->entity->getName();
+      $news_type = null;
+      if ($node->field_news_type->entity) {
+        $news_type = $node->field_news_type->entity->getName();
+      }
+
       array_pop($variables['breadcrumb']);
       if ($news_type == 'Spark') {
         $variables['breadcrumb'][] = [

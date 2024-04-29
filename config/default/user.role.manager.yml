@@ -42,6 +42,7 @@ dependencies:
     - block_content.type.provus_timeline
     - block_content.type.provus_timeline_item
     - block_content.type.schedule_events
+    - block_content.type.sidebar_custom_menu
     - block_content.type.student_leadership_item
     - block_content.type.this_or_that
     - block_content.type.this_or_that_item
@@ -52,7 +53,7 @@ dependencies:
     - core.entity_view_display.node.policies.full
     - core.entity_view_display.node.provus_event.full
     - core.entity_view_display.node.provus_landing_page.default
-    - core.entity_view_display.node.provus_page.default
+    - core.entity_view_display.node.provus_page.full
     - core.entity_view_display.node.research_scholarship.full
     - core.entity_view_display.node.student_organization.full
     - node.type.bootstrap_site_alert
@@ -107,19 +108,64 @@ permissions:
   - 'configure editable provus_page node layout overrides'
   - 'configure editable research_scholarship node layout overrides'
   - 'configure editable student_organization node layout overrides'
+  - 'create and edit custom blocks'
+  - 'create app_checklist_item block content'
+  - 'create app_checklist_other_info_item block content'
+  - 'create app_checklist_step_item block content'
+  - 'create application_checklist block content'
+  - 'create body_with_sidebar_menu block content'
   - 'create bootstrap_site_alert content'
+  - 'create call_out block content'
   - 'create department content'
   - 'create issue content'
+  - 'create oembed_iframe block content'
   - 'create off_campus_programs content'
+  - 'create photo_gallery_item block content'
   - 'create place content'
   - 'create policies content'
+  - 'create provus_accordion block content'
+  - 'create provus_basic_text block content'
   - 'create provus_blog content'
+  - 'create provus_button block content'
+  - 'create provus_card block content'
+  - 'create provus_cta block content'
+  - 'create provus_divider_line block content'
   - 'create provus_event content'
   - 'create provus_faq_page content'
+  - 'create provus_files_list block content'
+  - 'create provus_group block content'
+  - 'create provus_group_automatic block content'
+  - 'create provus_heading block content'
+  - 'create provus_inline_anchor_menu block content'
+  - 'create provus_large_banner block content'
+  - 'create provus_list block content'
+  - 'create provus_list_item block content'
+  - 'create provus_media block content'
+  - 'create provus_multi_image block content'
   - 'create provus_news content'
   - 'create provus_person content'
+  - 'create provus_person_list block content'
+  - 'create provus_photo_gallery block content'
+  - 'create provus_short_banner block content'
+  - 'create provus_slideshow block content'
+  - 'create provus_slideshow_item block content'
+  - 'create provus_stat_group block content'
+  - 'create provus_stat_item block content'
+  - 'create provus_tab_item block content'
+  - 'create provus_tabs block content'
+  - 'create provus_testimonial block content'
+  - 'create provus_timeline block content'
+  - 'create provus_timeline_item block content'
   - 'create research_scholarship content'
+  - 'create schedule_events block content'
+  - 'create sidebar_custom_menu block content'
+  - 'create student_leadership_item block content'
   - 'create student_organization content'
+  - 'create this_or_that block content'
+  - 'create this_or_that_item block content'
+  - 'create video block content'
+  - 'delete any call_out block content'
+  - 'delete any call_out block content revisions'
   - 'edit any app_checklist_item block content'
   - 'edit any app_checklist_other_info_item block content'
   - 'edit any app_checklist_step_item block content'
@@ -172,6 +218,7 @@ permissions:
   - 'edit any provus_timeline_item block content'
   - 'edit any research_scholarship content'
   - 'edit any schedule_events block content'
+  - 'edit any sidebar_custom_menu block content'
   - 'edit any student_leadership_item block content'
   - 'edit any student_organization content'
   - 'edit any this_or_that block content'
@@ -191,6 +238,7 @@ permissions:
   - 'edit own provus_person content'
   - 'edit own research_scholarship content'
   - 'edit own student_organization content'
+  - 'revert any call_out block content revisions'
   - 'revert bootstrap_site_alert revisions'
   - 'revert department revisions'
   - 'revert issue revisions'
