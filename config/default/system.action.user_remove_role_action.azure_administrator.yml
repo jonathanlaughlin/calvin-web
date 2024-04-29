@@ -1,0 +1,14 @@
+uuid: 069ddaa7-af45-4747-92ea-38057a233eb4
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.azure_administrator
+  module:
+    - user
+id: user_remove_role_action.azure_administrator
+label: 'Remove the Azure Administrator role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: azure_administrator

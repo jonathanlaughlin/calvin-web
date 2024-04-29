@@ -1,0 +1,11 @@
+uuid: 207407b2-c629-467f-8a2b-00d31e9e228d
+langcode: en
+status: true
+dependencies: {  }
+id: director_s_desk
+block_id: 'views_block:provus_news-directors_desk'
+category: provus_views
+label: "Director's Desk"
+image_path: ''
+image_alt: ''
+weight: -100

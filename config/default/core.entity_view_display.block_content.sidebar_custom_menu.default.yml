@@ -1,0 +1,21 @@
+uuid: 3dff714e-ed36-4b34-b55d-1ef6706a4e3c
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.sidebar_custom_menu
+    - field.field.block_content.sidebar_custom_menu.field_custom_menu
+id: block_content.sidebar_custom_menu.default
+targetEntityType: block_content
+bundle: sidebar_custom_menu
+mode: default
+content:
+  field_custom_menu:
+    type: entity_reference_entity_id
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  search_api_excerpt: true

@@ -5,9 +5,11 @@ dependencies:
   config:
     - core.entity_view_mode.media.multi_image_landscape_portrait_second_image
     - field.field.media.image.field_media_image
+    - image.style.provus_portrait_medium
     - media.type.image
   module:
     - layout_builder
+    - svg_image
 third_party_settings:
   layout_builder:
     enabled: false
@@ -18,10 +20,24 @@ id: media.image.multi_image_landscape_portrait_second_image
 targetEntityType: media
 bundle: image
 mode: multi_image_landscape_portrait_second_image
-content: {  }
+content:
+  field_media_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: provus_portrait_medium
+      image_loading:
+        attribute: lazy
+      svg_attributes:
+        width: null
+        height: null
+      svg_render_as_image: true
+    third_party_settings: {  }
+    weight: 0
+    region: content
 hidden:
   created: true
-  field_media_image: true
   name: true
   search_api_excerpt: true
   thumbnail: true

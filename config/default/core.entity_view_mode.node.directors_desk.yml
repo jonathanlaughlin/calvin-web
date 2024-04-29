@@ -1,0 +1,10 @@
+uuid: 788ddaaa-0690-43e4-8576-517c36eba8bf
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.directors_desk
+label: 'Directors Desk'
+targetEntityType: node
+cache: true

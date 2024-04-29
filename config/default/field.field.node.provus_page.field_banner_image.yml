@@ -1,26 +1,26 @@
-uuid: ff896266-7b8e-452c-aafd-d6d36fa960b4
+uuid: f8014805-e415-4de6-bae2-73e6d6c78783
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_articles
-    - node.type.issue
-    - node.type.provus_news
-id: node.issue.field_articles
-field_name: field_articles
+    - field.storage.node.field_banner_image
+    - media.type.image
+    - node.type.provus_page
+id: node.provus_page.field_banner_image
+field_name: field_banner_image
 entity_type: node
-bundle: issue
-label: Articles
+bundle: provus_page
+label: 'Banner image'
 description: ''
 required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
 settings:
-  handler: 'default:node'
+  handler: 'default:media'
   handler_settings:
     target_bundles:
-      provus_news: provus_news
+      image: image
     sort:
       field: _none
       direction: ASC

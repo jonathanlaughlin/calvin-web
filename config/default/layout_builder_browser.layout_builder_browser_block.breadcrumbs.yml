@@ -1,0 +1,11 @@
+uuid: 682132a7-e210-4b29-8ffc-8b30a80e9bd6
+langcode: en
+status: true
+dependencies: {  }
+id: breadcrumbs
+block_id: system_breadcrumb_block
+category: provus_simple_content
+label: Breadcrumbs
+image_path: /themes/custom/provus_bootstrap/images/components/list.svg
+image_alt: ''
+weight: -100

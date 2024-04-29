@@ -81,9 +81,36 @@ function calvin_admin_form_node_form_alter(&$form, FormStateInterface &$form_sta
       }
     }
 
+    // Query the  and story id.
+    $term_query = \Drupal::entityQuery('taxonomy_term')
+      ->accessCheck(TRUE)
+      ->condition('vid', 'news_type')
+      ->condition('name', 'spark');
+    $result = $term_query->execute();
+    $spark_id = null;
+    if (!empty($result)) {
+      $spark_id = reset($result);
+      
+      $fields = [
+        'field_spark_sub_type',
+        'field_related_issue',
+      ];
+
+      foreach($fields as $field) {
+        $form[$field]['#states'] = [
+          'visible' => [
+            '#edit-field-news-type' => [
+              'value' => $spark_id
+            ]
+          ]
+        ];
+      }
+    }
+
     // Make this field readonly.
     $form['field_migrated_author']['widget'][0]['value']['#attributes']['readonly'] = 'readonly';
   }
+
 
   // Remove default helptext for the ff fields.
   $fields = [
@@ -147,6 +174,17 @@ function calvin_admin_tokens($type, $tokens, array $data = [], array $options = 
  * Implements hook_views_pre_view().
  */
 function calvin_admin_views_pre_view($view, $display_id, &$args){
+  // Get the entity or node object of the current page if available.
+  $node = \Drupal::routeMatch()->getParameter('entity');
+  if (\Drupal::routeMatch()->getParameter('node')) {
+    $node = \Drupal::routeMatch()->getParameter('node');
+  }
+  elseif (\Drupal::routeMatch()->getParameter('node_preview')) {
+    $node = \Drupal::routeMatch()->getParameter('node_preview');
+  }
+  $filters = $view->display_handler->getOption('filters');
+  $arguments = $view->display_handler->getOption('arguments');
+
   if ($display_id == 'story') {
     $filters = $view->display_handler->getOption('filters'); // Get filters of view block
     if (!empty($filters['field_news_type_target_id'])) { // loop through filters of view block
@@ -197,17 +235,8 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
       }
       $display_handler->overrideOption('filters', $filters); // override filter options.
     }
-    // Get the entity or node object of the current page if available.
-    $node = \Drupal::routeMatch()->getParameter('entity');
-    if (\Drupal::routeMatch()->getParameter('node')) {
-      $node = \Drupal::routeMatch()->getParameter('node');
-    }
-    elseif (\Drupal::routeMatch()->getParameter('node_preview')) {
-      $node = \Drupal::routeMatch()->getParameter('node_preview');
-    }
-    
+
     if ($node && $node->bundle() != 'department') {
-      $arguments = $display_handler->getOption('arguments');
       // Remove contextual filter for non department content.
       if (isset($arguments['field_departments_target_id'])) {
         unset($arguments['field_departments_target_id']);
@@ -220,6 +249,85 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
       $more_url .= "?department=" . $node->id();
       $display_handler->overrideOption('link_url', $more_url);
     }
+  }
+
+  if ($display_id == 'directors_desk') {
+    $filters = $view->display_handler->getOption('filters'); // Get filters of view block
+    if (!empty($filters['field_news_type_target_id'])) { // loop through filters of view block
+      // Query the spark id.
+      $term_query = \Drupal::entityQuery('taxonomy_term')
+        ->accessCheck(TRUE)
+        ->condition('vid', 'news_type')
+        ->condition('name', 'spark');
+      $result = $term_query->execute();
+      if (!empty($result)) {
+        $filters['field_news_type_target_id']['value'] = [];
+        $filters['field_news_type_target_id']['value'][] = reset($result);
+      }
+
+      // Query the directors desk id.
+      $term_query = \Drupal::entityQuery('taxonomy_term')
+        ->accessCheck(TRUE)
+        ->condition('vid', 'spark_sub_type')
+        ->condition('name', "Director's Desk");
+      $result = $term_query->execute();
+      if (!empty($result)) {
+        $filters['field_spark_sub_type_target_id']['value'] = [];
+        $filters['field_spark_sub_type_target_id']['value'][] = reset($result);
+      }
+    }
+    $view->display_handler->overrideOption('filters', $filters); // override filter options.
+  }
+
+  if ($display_id == 'related_sparks') {
+    $issue_id = null;
+
+    if (!empty($node) && $node->bundle() === 'issue') {
+      // Set the current issue id.
+      $issue_id = $node->id();
+    } else {
+      // Else get the latest issue.
+      $query = \Drupal::entityQuery('node')
+        ->condition('type', 'issue')
+        ->sort('created', 'DESC')
+        ->sort('field_provus_publish_date', 'DESC')
+        ->range(0, 1)
+        ->accessCheck(TRUE);
+      $nids = $query->execute();
+
+      $issue_id = !empty($nids) ? reset($nids) : null;
+    }
+
+    // Remove contextual filter for non department content.
+    if (!empty($issue_id)) {
+      $filters['field_related_issue_target_id']['value']['value'] = $issue_id;
+    } else {
+      unset($filters['field_related_issue_target_id']);
+    }
+
+    $view->display_handler->overrideOption('filters', $filters); // override filter options.
+  }
+
+  if ($display_id == 'page_spark') {
+    // Query the spark id.
+    $term_query = \Drupal::entityQuery('taxonomy_term')
+      ->accessCheck(TRUE)
+      ->condition('vid', 'news_type')
+      ->condition('name', 'spark');
+    $result = $term_query->execute();
+    if (!empty($result)) {
+      $filters['field_news_type_target_id']['value'] = [];
+      $filters['field_news_type_target_id']['value'][] = reset($result);
+    }
+    $view->display_handler->overrideOption('filters', $filters); // override filter options.
+  }
+  
+}
+
+function calvin_admin_preprocess_views_view(&$variables) {
+  $view = $variables['view'];
+  if ($view->current_display === 'related_sparks') {
+    $variables['rows'][0]['#rows'][0]['#view_mode'] = 'card_news_first';
   }
 }
 
