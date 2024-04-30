@@ -17855,58 +17855,63 @@ body.lg-on {
          -o-transform: initial;
             transform: initial;
     background-color: none; }
-    @media (min-width: 48rem) {
-      .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap {
-        -webkit-box-pack: center;
-        -webkit-justify-content: center;
-            -ms-flex-pack: center;
-                justify-content: center; } }
-    .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .js-form-item {
-      padding: 1.25rem 0; }
+    .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap {
+      padding: 0; }
       @media (min-width: 48rem) {
-        .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .js-form-item {
-          -webkit-box-flex: 0;
-          -webkit-flex: 0 calc(50% - 70px);
-              -ms-flex: 0 calc(50% - 70px);
-                  flex: 0 calc(50% - 70px); } }
-      @media (min-width: 62rem) {
-        .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .js-form-item {
-          -webkit-box-flex: 1;
-          -webkit-flex: 1;
-              -ms-flex: 1;
-                  flex: 1; } }
-    .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .js-form-item-title {
-      width: 100%;
-      margin: 0 !important; }
-      @media (min-width: 48rem) {
-        .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .js-form-item-title {
-          width: -webkit-min-content;
-          width: -moz-min-content;
-          width: min-content;
-          border-right: 0.0625rem solid #DCDCDC;
-          padding: 2.5rem 2rem 2.5rem 0;
-          margin-right: 1.875rem !important; } }
-      .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .js-form-item-title .search-icon {
-        bottom: -0.5rem; }
-      .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .js-form-item-title input {
-        border-color: #979797;
-        width: 100%; }
+        .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap {
+          -webkit-box-pack: center;
+          -webkit-justify-content: center;
+              -ms-flex-pack: center;
+                  justify-content: center; } }
+      .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .js-form-item {
+        padding: 1.25rem 0; }
+        @media (min-width: 48rem) {
+          .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .js-form-item {
+            -webkit-box-flex: 0;
+            -webkit-flex: 0 calc(50% - 70px);
+                -ms-flex: 0 calc(50% - 70px);
+                    flex: 0 calc(50% - 70px); } }
         @media (min-width: 62rem) {
-          .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .js-form-item-title input {
-            min-width: 20.3125rem; } }
-        @media (min-width: 75rem) {
-          .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .js-form-item-title input {
-            width: 20.3125rem; } }
-    @media (min-width: 48rem) {
-      .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .form-item-event-type {
-        padding: 2.5rem 0; } }
-    .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .form-item-event-type select {
-      border-color: #979797;
-      height: 2.5rem !important;
-      color: #4a4a4a;
-      background-image: url("../images/Triangles.png");
-      -webkit-background-size: auto auto;
-              background-size: auto; }
+          .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .js-form-item {
+            -webkit-box-flex: 1;
+            -webkit-flex: 1;
+                -ms-flex: 1;
+                    flex: 1; } }
+      .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .js-form-item-title {
+        width: 100%;
+        margin: 0 !important; }
+        @media (min-width: 48rem) {
+          .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .js-form-item-title {
+            width: -webkit-min-content;
+            width: -moz-min-content;
+            width: min-content;
+            border-right: 0.0625rem solid #DCDCDC;
+            padding: 2.5rem 2rem 2.5rem 0;
+            margin-right: 1.875rem !important; } }
+        .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .js-form-item-title .search-icon {
+          right: 1.25rem !important; }
+          @media (min-width: 48rem) {
+            .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .js-form-item-title .search-icon {
+              right: 2.8125rem !important; } }
+        .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .js-form-item-title input {
+          border-color: #979797;
+          width: 100%; }
+          @media (min-width: 62rem) {
+            .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .js-form-item-title input {
+              min-width: 20.3125rem; } }
+          @media (min-width: 75rem) {
+            .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .js-form-item-title input {
+              width: 20.3125rem; } }
+      @media (min-width: 48rem) {
+        .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .form-item-event-type {
+          padding: 2.5rem 0; } }
+      .calendar-events-page .featured-top .views-exposed-form .d-flex.flex-wrap .form-item-event-type select {
+        border-color: #979797;
+        height: 2.5rem !important;
+        color: #4a4a4a;
+        background-image: url("../images/Triangles.png");
+        -webkit-background-size: auto auto;
+                background-size: auto; }
 
 .calendar-events-page .view-display-id-events_day {
   padding: 0; }
