@@ -86,6 +86,13 @@ process:
     plugin: migration_lookup
     migration: majors_programs_media_csv_import
     source: id
+  moderation_state:
+    plugin: static_map
+    source: state
+    default_value: published
+    map:
+      '0': draft
+      '1': published
 destination:
   plugin: 'entity:node'
   default_bundle: majors_and_programs
