@@ -36,7 +36,7 @@
   &__images {
     display: flex;
     position: relative;
-    align-items: end;
+    align-items: flex-end;
     
     > div {
       flex: 1;
