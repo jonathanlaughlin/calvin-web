@@ -68,6 +68,7 @@
       background-color: none;
 
       .d-flex.flex-wrap {
+        padding: 0;
         @include media-breakpoint-up(md) {
           justify-content: center;
         }
@@ -90,7 +91,10 @@
             margin-right: rem-calc(30) !important;
           }
           .search-icon {
-            bottom: rem-calc(-8);
+            right: rem-calc(20) !important;
+            @include media-breakpoint-up(md) {
+              right: rem-calc(45) !important;
+            }
           }
           input {
             border-color: $footer-hr-color;
