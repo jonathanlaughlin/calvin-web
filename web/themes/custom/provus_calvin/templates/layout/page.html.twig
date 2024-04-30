@@ -79,9 +79,26 @@
         {% include '@provus_calvin/templates/layout/header.html.twig' %}
       {% endblock %}
       {% if banner_image %}
-        <div class="component__large-banner banner-img-top">
-          {{ banner_image }}
-        </div>
+        {%
+        
+          include '@provus_calvin/templates/block/block--provus-large-banner.html.twig' with {
+            content: {
+              field_eyebrow: '',
+              field_provus_title: '',
+              field_provus_media_image: [
+                banner_image
+              ],
+              field_provus_large_banner_small: [
+                {
+                  '#markup': 'True',
+                },
+              ],
+              field_provus_body: '',
+              field_provus_links: [],
+            }
+          }
+        %}
+
       {% endif %}
     </header>
     {% if page.highlighted %}

@@ -207,6 +207,18 @@
           $(this).siblings('ul.menu').slideToggle("fast");
 
         });
+
+        $(this).find("h2").click(function (e) {
+          if (window.matchMedia("(max-width: 767px)").matches) {
+            $(this).toggleClass('expanded');
+            $(this).parent().find('ul.nav').toggleClass('expanded');
+            if ($(this).parent().find('ul.nav').hasClass('expanded')) {
+              $(this).parent().find('ul.nav').slideDown();
+            } else {
+              $(this).parent().find('ul.nav').slideUp();
+            }
+          }
+        });
       });
 
       // Majors and Programs Search.
