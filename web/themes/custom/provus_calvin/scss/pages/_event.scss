@@ -146,13 +146,13 @@
 
       svg {
         margin-right: rem-calc(10);
-        color: $black;
+        color: $primary;
       }
 
       p {
         margin: 0;
         text-decoration: none;
-        color: $primary;
+        color: $gray;
       }
     }
 
@@ -186,6 +186,12 @@
         object-fit: cover;
         margin: 0;
       }
+    }
+
+    &__summary {
+      @include p-large;
+      font-size: rem-calc(18);
+      margin-bottom: rem-calc(16);
     }
 
     &__body {
@@ -296,18 +302,12 @@
           font-weight: 400;
           line-height: rem-calc(14);
           text-decoration: none;
-          color: $black;
           padding: rem-calc(12) rem-calc(20);
           border: rem-calc(1) solid $black;
           min-width: rem-calc(155);
           display: inline-block;
           text-align: center;
           position: relative;
-
-          &:hover {
-            color: $primary;
-            text-decoration: underline;
-          }
         }
       }
     }

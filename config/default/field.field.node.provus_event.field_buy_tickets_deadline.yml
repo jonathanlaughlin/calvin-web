@@ -1,0 +1,21 @@
+uuid: 4364c019-9889-4b75-b61c-dfdad22a1cbf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_buy_tickets_deadline
+    - node.type.provus_event
+  module:
+    - datetime
+id: node.provus_event.field_buy_tickets_deadline
+field_name: field_buy_tickets_deadline
+entity_type: node
+bundle: provus_event
+label: 'Buy tickets deadline'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

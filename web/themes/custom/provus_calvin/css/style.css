@@ -22115,11 +22115,11 @@ body.node--type-provus-page .background-transparent .banner-img-top {
             align-items: center; }
     .view-provus-events.view-display-id-event_content .event__off-campus svg {
       margin-right: 0.625rem;
-      color: #000000; }
+      color: #8C2131; }
     .view-provus-events.view-display-id-event_content .event__off-campus p {
       margin: 0;
       text-decoration: none;
-      color: #8C2131; }
+      color: #616161; }
   .view-provus-events.view-display-id-event_content .event__deadline {
     font-family: "Montserrat", sans-serif;
     font-weight: 400;
@@ -22150,6 +22150,13 @@ body.node--type-provus-page .background-transparent .banner-img-top {
       -o-object-fit: cover;
          object-fit: cover;
       margin: 0; }
+  .view-provus-events.view-display-id-event_content .event__summary {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-size: 1.125rem;
+    margin-bottom: 1rem; }
   .view-provus-events.view-display-id-event_content .event__body {
     margin: 0 0 1.875rem; }
     .view-provus-events.view-display-id-event_content .event__body * {
@@ -22236,16 +22243,12 @@ body.node--type-provus-page .background-transparent .banner-img-top {
       font-weight: 400;
       line-height: 0.875rem;
       text-decoration: none;
-      color: #000000;
       padding: 0.75rem 1.25rem;
       border: 0.0625rem solid #000000;
       min-width: 9.6875rem;
       display: inline-block;
       text-align: center;
       position: relative; }
-      .calendar-links .event__add-calendar__links a:hover {
-        color: #8C2131;
-        text-decoration: underline; }
 
 .node--type-issue .node-body .field--type-text-with-summary,
 .node--type-policies .node-body .field--type-text-with-summary {
