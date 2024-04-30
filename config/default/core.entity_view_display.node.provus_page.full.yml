@@ -5,11 +5,22 @@ dependencies:
   config:
     - core.entity_view_mode.node.full
     - field.field.node.provus_page.body
+    - field.field.node.provus_page.field_approved_by
     - field.field.node.provus_page.field_banner_image
+    - field.field.node.provus_page.field_basic_page_type
+    - field.field.node.provus_page.field_departments
+    - field.field.node.provus_page.field_editors
+    - field.field.node.provus_page.field_location
+    - field.field.node.provus_page.field_provus_media_files
+    - field.field.node.provus_page.field_questions_contact
     - field.field.node.provus_page.layout_builder__layout
     - node.type.provus_page
+    - system.menu.basic-page-menu
   module:
+    - bootstrap_layout_builder
+    - calvin_blocks
     - layout_builder
+    - menu_block
     - user
 third_party_settings:
   layout_builder:
@@ -61,7 +72,7 @@ third_party_settings:
           container_wrapper_bg_color_class: ''
           container_wrapper_bg_media: null
           container: container
-          section_classes: ''
+          section_classes: 'flex-column-reverse flex-md-row'
           section_attributes: null
           regions_classes:
             blb_region_col_1: ''
@@ -239,6 +250,11 @@ targetEntityType: node
 bundle: provus_page
 mode: full
 content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: blb_region_col_1
   field_banner_image:
     type: entity_reference_entity_view
     label: above
@@ -256,5 +272,12 @@ content:
 hidden:
   addtoany: true
   body: true
+  field_approved_by: true
+  field_basic_page_type: true
+  field_departments: true
+  field_editors: true
+  field_location: true
+  field_provus_media_files: true
+  field_questions_contact: true
   layout_builder__layout: true
   search_api_excerpt: true
