@@ -24,7 +24,6 @@
       > [class*="col"] {
         @include media-breakpoint-up(md) {
           width: 50%;
-          max-width: rem-calc(300);
           margin: 0 auto;
         }
 
@@ -104,7 +103,7 @@
 .block-views-blockissue-past-issues {
   h2 {
     text-align: center;
-    margin-bottom: rem-calc(50);
+    margin-bottom: rem-calc(70);
   }
 
   .card-body {
