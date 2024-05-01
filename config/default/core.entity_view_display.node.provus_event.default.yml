@@ -9,6 +9,7 @@ dependencies:
     - field.field.node.provus_event.field_alternate_title
     - field.field.node.provus_event.field_banner_image
     - field.field.node.provus_event.field_buy_tickets
+    - field.field.node.provus_event.field_buy_tickets_deadline
     - field.field.node.provus_event.field_departments
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_featured
@@ -99,6 +100,15 @@ content:
       target: ''
     third_party_settings: {  }
     weight: 8
+    region: content
+  field_buy_tickets_deadline:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 138
     region: content
   field_departments:
     type: entity_reference_label
