@@ -1986,11 +1986,11 @@ display:
                 token_items: ''
             centre:
               fit_bounds:
-                enable: false
+                enable: true
                 weight: -101
                 settings:
                   reset_zoom: false
-                  min_zoom: null
+                  min_zoom: 17
                 map_center_id: fit_bounds
               client_location:
                 enable: false
