@@ -58,7 +58,7 @@
             }
 
             label {
-              padding: rem-calc(18 20);
+              padding: rem-calc(18 40);
               font-family: $font-heading;
               font-size: rem-calc(15);
               line-height: rem-calc(14);
@@ -100,6 +100,7 @@
                   background-repeat: no-repeat;
                   background-size: contain;
                   margin-left: rem-calc(8);
+                  right: rem-calc(15);
 
                   @include media-breakpoint-up(md) {
                     margin-left: rem-calc(15);
