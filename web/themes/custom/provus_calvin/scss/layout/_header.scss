@@ -252,7 +252,7 @@ body[class*="layout"] {
         box-shadow: 0 rem-calc(3) rem-calc(8) 0 rgba(0, 0, 0, 0.3);
         width: auto !important;
         top: 100%;
-        padding: rem-calc(20) rem-calc(40) 0 rem-calc(40);
+        padding: rem-calc(32) rem-calc(32) 0 rem-calc(32);
         left: rem-calc(20);
         transform: initial;
         border: none;
@@ -269,6 +269,7 @@ body[class*="layout"] {
           @include media-breakpoint-up(xl) {
             display: flex;
             align-items: flex-start;
+            padding-bottom: rem-calc(32);
           }
 
           &:not(.has-block) {
@@ -304,20 +305,21 @@ body[class*="layout"] {
             position: relative;
             padding: rem-calc(20) rem-calc(15);
             display: none;
+            min-width: rem-calc(364);
 
             @include media-breakpoint-up(lg) {
               display: block;
-              padding: rem-calc(45) rem-calc(30);
+              padding: rem-calc(32);
               border-bottom: 0;
-              margin-right: rem-calc(-41);
-              margin-top: rem-calc(-21) !important;
+              margin-right: rem-calc(-32);
+              margin-top: rem-calc(-33) !important;
             }
           }
 
           > .tbm-column {
             position: relative;
             grid-column-start: auto;
-            min-width: rem-calc(180);
+            min-width: rem-calc(200);
 
             &.header {
               width: 100%;
@@ -361,7 +363,7 @@ body[class*="layout"] {
           flex-direction: column;
 
           .tbm-item.level-2 {
-            padding-right: rem-calc(20);
+            padding-right: rem-calc(32);
             width: 100%;
 
             > .tbm-link-container {
@@ -370,19 +372,23 @@ body[class*="layout"] {
               * {
                 @include media-breakpoint-up(lg) {
                   font-family: $font-body-secondary;
-                  color: $black;
+                  color: $gray-light;
                   font-weight: 600;
-                  font-size: rem-calc(15);
-                  line-height: rem-calc(25);
+                  font-size: rem-calc(16);
+                  line-height: rem-calc(24);
                   text-transform: initial;
                   padding: 0;
-                  margin-bottom: rem-calc(20);
                   text-decoration: none;
                 }
               }
 
               .tbm-group-title {
-                border-bottom: rem-calc(1) solid $footer-hr-color;
+                border-bottom: rem-calc(1) solid #D7D7D7;
+
+                @include media-breakpoint-up(lg) {
+                  margin-bottom: rem-calc(12);
+                  padding-bottom: rem-calc(12);
+                }
               }
             }
           }
@@ -397,14 +403,12 @@ body[class*="layout"] {
               a {
                 @include media-breakpoint-up(lg) {
                   font-family: $font-body-secondary;
-                  color: $gray;
-                  font-weight: 500;
-                  font-size: rem-calc(14);
-                  line-height: rem-calc(20);
+                  color: #0D0D0D;
+                  font-weight: 400;
+                  font-size: rem-calc(16);
+                  line-height: rem-calc(19);
                   text-transform: initial;
-                  padding: 0;
-                  margin-bottom: rem-calc(15);
-
+                  padding: rem-calc(8) 0;
                   &:hover {
                     color: $primary;
                   }
@@ -478,6 +482,7 @@ body[class*="layout"] {
         width: rem-calc(86);
         position: relative;
         border: rem-calc(1) solid $primary-darker;
+        border-top: 0;
         margin-left: rem-calc(-1);
         background-color: transparent !important;
 
@@ -516,22 +521,30 @@ body[class*="layout"] {
 
           &-body {
             padding: 0;
+
+            .field__item {
+              margin: 0;
+              display: block;
+            }
           }
 
           &-img-top {
-            margin-bottom: rem-calc(20);
+            margin-bottom: rem-calc(16);
             border-radius: 0;
 
             img {
-              aspect-ratio: 3/2;
+              width: 100%;
+              height: rem-calc(180);
               object-fit: cover;
             }
           }
 
           &-title {
             color: $white;
-            font-size: rem-calc(18);
-            margin-bottom: rem-calc(20);
+            font-size: rem-calc(14);
+            margin-bottom: rem-calc(16);
+            line-height: rem-calc(21);
+            font-weight: 600;
 
             * {
               color: $white;
@@ -549,13 +562,16 @@ body[class*="layout"] {
           .btn {
             font-family: $font-heading;
             padding: rem-calc(17) rem-calc(5);
-            font-size: rem-calc(20);
+            font-size: rem-calc(15);
             line-height: rem-calc(16);
             letter-spacing: rem-calc(0.5);
-            font-weight: 600;
+            font-weight: 400;
             text-decoration: none;
             border-radius: 0;
             color: $black;
+            text-align: center;
+            text-transform: uppercase;
+            width: 100%;
 
             @include media-breakpoint-up(xl) {
               min-width: rem-calc(230);
