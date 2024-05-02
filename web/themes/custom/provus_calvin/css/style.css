@@ -19874,7 +19874,8 @@ body.lg-on {
   .block-views-blockprovus-news-related-sparks .view-footer {
     text-align: center; }
 
-#views-bootstrap-provus-news-page-spark .card-wrapper {
+#views-bootstrap-provus-news-page-spark .card-wrapper,
+#views-bootstrap-provus-news-related-sparks .card-wrapper {
   height: 100%; }
 
 .request-more-info-form {
