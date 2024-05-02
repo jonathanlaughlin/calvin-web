@@ -1,7 +1,7 @@
 (($) => {
   $(function() {
     $('body:not(.path-admin) .acalog').acalogWidgetize({
-      gateway: 'http://catalog.calvin.edu'
+      gateway: 'https://catalog.calvin.edu'
     });
     // ACALOG observer.
     new MutationObserver((mutations, observer) => {

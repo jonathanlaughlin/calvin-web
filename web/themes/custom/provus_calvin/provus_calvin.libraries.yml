@@ -124,7 +124,17 @@ table-of-contents:
   js:
     js/table-of-contents.js : { minified: true }
 
+acalog-widget:
+  js:
+    https://catalog.calvin.edu/widget-api/widget-api.min.js: {}
+  dependencies:
+    - core/jquery
+
 acalog:
+  css:
+    theme:
+      https://catalog.calvin.edu/widget-api/widget-api.min.css: {}
   js:
     js/acalog.js : { minified: true }
-    http://catalog.calvin.edu/widget-api/widget-api.min.js: {}
+  dependencies:
+    - provus_calvin/acalog-widget
