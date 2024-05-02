@@ -74,6 +74,10 @@
       font-family: $font-body;
       margin-bottom: rem-calc(9);
     }
+
+    &__date {
+      text-transform: uppercase;
+    }
   }
 
   &__image {

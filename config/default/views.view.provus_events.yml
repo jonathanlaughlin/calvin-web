@@ -20,6 +20,8 @@ dependencies:
     - filter.format.plain_text
     - node.type.provus_event
     - taxonomy.vocabulary.event_type
+  content:
+    - 'taxonomy_term:event_type:38fee397-b77e-413b-8d2d-b8ba227ef2a3'
   module:
     - address
     - datetime
@@ -2301,7 +2303,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "{% if field_geolocation %}\r\n<div class=\"event__off-campus\"><i class=\"fas fa-map-marker-alt\"></i><p>{{ field_on_campus_location__value }}</p></div>\r\n{% endif %}"
+            text: "{% if field_geolocation %}\r\n<h4>Location</h4>\r\n<div class=\"event__off-campus\"><i class=\"fas fa-map-marker-alt\"></i><p>{{ field_on_campus_location__value }}</p></div>\r\n{% endif %}"
             make_link: false
             path: ''
             absolute: false
@@ -3004,7 +3006,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<div class=\"event__location\">\r\n  <div class=\"row\">\r\n    <div class=\"event__location__address col-xs-12 col-md-4\">\r\n      <h4>Location</h4>\r\n      {{ field_on_campus_location_1 }}\r\n      {{ field_address }}\r\n    </div>\r\n    <div class=\"event__location__map col-xs-12 col-md-8\">\r\n      {{ field_geolocation }}\r\n    </div>\r\n  </div>\r\n</div>"
+            text: "<div class=\"event__location\">\r\n  <div class=\"row\">\r\n    <div class=\"event__location__address col-xs-12 col-md-4\">\r\n      {{ field_on_campus_location_1 }}\r\n      {{ field_address }}\r\n    </div>\r\n    <div class=\"event__location__map col-xs-12 col-md-8\">\r\n      {{ field_geolocation }}\r\n    </div>\r\n  </div>\r\n</div>"
             make_link: false
             path: ''
             absolute: false

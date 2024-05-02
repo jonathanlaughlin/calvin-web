@@ -646,8 +646,10 @@
           line-height: rem-calc(12);
           color: $gray;
 
+
           &::first-line {
             font-weight: 600;
+            text-transform: uppercase;
           }
         }
       }
