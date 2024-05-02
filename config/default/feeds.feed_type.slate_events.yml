@@ -6,12 +6,14 @@ dependencies:
     - field.field.node.provus_event.body
     - field.field.node.provus_event.field_alternate_title
     - field.field.node.provus_event.field_event_type
+    - field.field.node.provus_event.field_geolocation
     - field.field.node.provus_event.field_provus_smartdate
     - field.field.node.provus_event.field_register
     - node.type.provus_event
   module:
     - feeds_ex
     - feeds_tamper
+    - geolocation
     - node
     - smart_date
 third_party_settings:
@@ -36,10 +38,16 @@ third_party_settings:
         source: type
         weight: 0
         label: 'Set value or default value'
-      0d2e8e11-6497-4f02-8f73-7a666882f2cf:
-        uuid: 0d2e8e11-6497-4f02-8f73-7a666882f2cf
+      409c8f93-8880-4a43-b59e-f15464060d0c:
+        uuid: 409c8f93-8880-4a43-b59e-f15464060d0c
         plugin: strtotime
-        source: sort_date
+        source: start
+        weight: 0
+        label: 'String to Unix Timestamp'
+      7f5a2846-efbc-4cfd-88fc-11acdf292984:
+        uuid: 7f5a2846-efbc-4cfd-88fc-11acdf292984
+        plugin: strtotime
+        source: end
         weight: 0
         label: 'String to Unix Timestamp'
 label: 'Slate events'
@@ -117,6 +125,26 @@ custom_sources:
     label: sort-date
     machine_name: sort_date
     type: json
+  start:
+    value: start
+    label: start
+    machine_name: start
+    type: json
+  end:
+    value: end
+    label: end
+    machine_name: end
+    type: json
+  latitude:
+    value: latitude
+    label: latitude
+    machine_name: latitude
+    type: json
+  longitude:
+    value: longitude
+    label: longitude
+    machine_name: longitude
+    type: json
 mappings:
   -
     target: title
@@ -131,8 +159,8 @@ mappings:
       value: description
       summary: ''
     settings:
-      language: null
-      format: plain_text
+      language: ''
+      format: basic_html
   -
     target: field_register
     map:
@@ -143,8 +171,8 @@ mappings:
   -
     target: field_provus_smartdate
     map:
-      value: sort_date
-      end_value: ''
+      value: start
+      end_value: end
       rrule: ''
       duration: ''
       timezone: ''
@@ -173,3 +201,10 @@ mappings:
     settings:
       language: null
     unique: {  }
+  -
+    target: field_geolocation
+    map:
+      lat: latitude
+      lng: longitude
+    settings:
+      language: null

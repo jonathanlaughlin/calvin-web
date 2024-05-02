@@ -17275,6 +17275,8 @@ body.js-off-canvas-dialog-open::after {
       line-height: 1.5rem;
       font-family: "Montserrat", sans-serif;
       margin-bottom: 0.5625rem; }
+    .event-calendar__date-location__date {
+      text-transform: uppercase; }
   .event-calendar__image {
     padding: 0 0 0.9375rem 0; }
     @media (min-width: 48rem) {
@@ -19825,7 +19827,8 @@ body.lg-on {
       line-height: 0.75rem;
       color: #616161; }
       #block-provus-calvin-fullcalendarblock .fc-daygrid-event .fc-event-main .fc-event-title::first-line {
-        font-weight: 600; }
+        font-weight: 600;
+        text-transform: uppercase; }
 
 #block-provus-calvin-helpfullinks {
   padding: 0;
@@ -23672,7 +23675,8 @@ body.node--type-provus-page .background-transparent #navbar-main {
         margin-right: 0.625rem;
         color: #8C2131; }
       .view-provus-events.view-display-id-event_content .event__date-time__item .datetime {
-        text-align: center; }
+        text-align: center;
+        text-transform: uppercase; }
   .view-provus-events.view-display-id-event_content .event__off-campus {
     font-family: "Montserrat", sans-serif;
     font-weight: 400;

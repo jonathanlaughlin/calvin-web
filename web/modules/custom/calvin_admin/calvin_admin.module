@@ -291,6 +291,22 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
     $view->display_handler->overrideOption('filters', $filters); // override filter options.
   }
 
+  if ($view->id() === 'provus_advanced_calendar' && $display_id == 'block_3') {
+    if (!empty($node) && $node->bundle() === 'provus_event') {
+      if (isset($arguments['field_provus_smartdate_value_year_month'])) {
+        $start_date = $node->field_provus_smartdate->value;
+        $year_month = date('Ym', $start_date);
+
+        // Override the contextual link.
+        $arguments['field_provus_smartdate_value_year_month']['default_argument_options']['argument'] = $year_month;
+        $view->display_handler->handlers['argument']['field_provus_smartdate_value_year_month']
+          ->options['default_argument_type'] = 'fixed';
+        $view->display_handler->handlers['argument']['field_provus_smartdate_value_year_month']
+          ->options['default_argument_options']['argument'] = $year_month;
+      }
+    }
+  }
+
 }
 
 function calvin_admin_preprocess_views_view(&$variables) {
