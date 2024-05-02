@@ -13602,16 +13602,19 @@ body.js-off-canvas-dialog-open::after {
       line-height: 2.375rem;
       margin: 1rem 0;
       width: auto;
-      color: #8C2131; }
+      color: #8C2131;
+      margin: 0 !important; }
       .acalog-program > a__link {
         color: inherit; }
         .acalog-program > a__link:hover {
           color: inherit; }
+    .acalog-program.acalog-program-open > a {
+      padding: 0.3125rem 0.625rem;
+      border-color: #DCDCDC; }
     .acalog-program.acalog-program-open .acalog-program-container {
       display: block;
       padding: 1rem;
-      border: 0.0625rem solid #E6E6E6;
-      margin: 0.9375rem 0; }
+      border: 0.0625rem solid #DCDCDC; }
       .acalog-program.acalog-program-open .acalog-program-container h2, .acalog-program.acalog-program-open .acalog-program-container .h2 {
         color: #000000;
         font-family: "Fjalla One", sans-serif;
@@ -13648,15 +13651,17 @@ body.js-off-canvas-dialog-open::after {
     .acalog-program-core-course-open .acalog-program-core-course-container {
       display: block;
       padding: 1rem;
-      margin: 0.9375rem 0;
-      border: 0.0625rem solid #444; }
+      border: 0.0625rem solid #DCDCDC; }
+    .acalog-program-core-course-open .acalog-program-core-course-link {
+      padding: 0.3125rem 0.625rem;
+      border-color: #DCDCDC !important; }
     .acalog-program-core-course-body hr {
       margin: 1.25rem 0; }
   .acalog-permalink {
     display: inline-block; }
     .acalog-permalink-tooltip .acalog-permalink-container {
       padding: 1rem;
-      border: 0.0625rem solid #444;
+      border: 0.0625rem solid #DCDCDC;
       margin: 0.9375rem 0; }
       .acalog-permalink-tooltip .acalog-permalink-container .acalog-course-title {
         color: #000000;
@@ -13673,9 +13678,15 @@ body.js-off-canvas-dialog-open::after {
           .acalog-permalink-tooltip .acalog-permalink-container .acalog-course-title__link:hover {
             color: inherit; }
     .acalog-permalink-tooltip.acalog-permalink-open .acalog-permalink-container {
-      display: block; }
+      display: block;
+      border-color: #DCDCDC !important; }
+    .acalog-permalink-tooltip.acalog-permalink-open .acalog-close {
+      bottom: -2rem; }
     .acalog-permalink-tooltip:not(.acalog-permalink-open) .acalog-permalink-container {
       display: none; }
+  .acalog-close {
+    margin-top: 1rem !important;
+    border-color: #DCDCDC !important; }
 
 .accordion-item {
   border: none;
