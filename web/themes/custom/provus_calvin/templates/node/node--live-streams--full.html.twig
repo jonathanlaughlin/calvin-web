@@ -89,9 +89,15 @@
         <div class="main-content">
           <div class="node__content clearfix">
             <div class="content-body">
-              {% if content.field_youtube_embed|render %}
+              {# Live stream #}
+              {% if content.field_youtube_embed|render and streaming %}
                 <div class="video">
                   {{ content.field_youtube_embed }}
+                </div>
+              {% endif %}
+              {% if content.body|render %}
+                <div class="description">
+                  <div>{{ content.body[0]['#text']|raw }}</div>
                 </div>
               {% endif %}
             </div>
@@ -114,14 +120,6 @@
                 </div>
               {% endif %}
             </div>
-          </div>
-          <hr>
-          <div class="sidebar-content__group">
-            {% if content.body|render %}
-              <div class="description">
-                <div>{{ content.body[0]['#text']|raw }}</div>
-              </div>
-            {% endif %}
           </div>
           <hr>
         </div>
