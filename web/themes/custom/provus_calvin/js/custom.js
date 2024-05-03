@@ -108,6 +108,7 @@
 
       $("#search-bar-toggle").click(function() {
         $(".search-bar-popup").show();
+        $('.search-form form input.form-control').focus();
       });
 
       $("#search-bar-close").click(function() {
