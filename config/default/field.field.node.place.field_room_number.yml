@@ -9,7 +9,7 @@ id: node.place.field_room_number
 field_name: field_room_number
 entity_type: node
 bundle: place
-label: 'Room number'
+label: 'Building and Room number'
 description: ''
 required: false
 translatable: false
