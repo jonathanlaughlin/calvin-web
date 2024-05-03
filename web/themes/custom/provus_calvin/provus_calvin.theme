@@ -143,6 +143,21 @@ function provus_calvin_preprocess_block(&$variables) {
         'links' => $variables['content']['#data']['links'],
         'eyebrow' => $variables['content']['#data']['eyebrow'],
       ];
+
+      // Banner override value for department content.
+      if ($node->bundle() === 'department') {
+        if ($node->hasField('field_academic_division') && $node->get('field_academic_division')->entity) {
+          $override_eyebrow = $node->get('field_academic_division')->entity->getName();
+          $variables['content']['#data']['eyebrow'] = $override_eyebrow;
+        }
+        if (!$node->get('field_banner_title')->isEmpty()) {
+          $variables['content']['#data']['title'] = $node->get('field_banner_title')->value;
+        }
+
+        if (!$node->get('field_banner_subtitle')->isEmpty()) {
+          $variables['content']['#data']['subtitle'] = $node->get('field_banner_subtitle')->value;
+        }
+      }
     }
     $variables['#cache']['contexts'][] = 'url.path';
     $variables['#cache']['contexts'][] = 'url.query_args';

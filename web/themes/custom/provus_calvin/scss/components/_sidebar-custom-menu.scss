@@ -22,7 +22,7 @@
       position: absolute;
       height: rem-calc(18);
       width: rem-calc(18);
-      background-image: url('../images/minus-solid.svg');
+      background-image: url('../images/plus-solid.svg');
       background-repeat: no-repeat;
       right: rem-calc(25);
       top: 50%;
@@ -35,7 +35,7 @@
 
     &.expanded {
       &::after {
-        background-image: url('../images/plus-solid.svg');
+        background-image: url('../images/minus-solid.svg');
       }
     }
   }

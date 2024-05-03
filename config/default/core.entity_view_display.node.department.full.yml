@@ -45,7 +45,7 @@ third_party_settings:
         layout_id: 'bootstrap_layout_builder:blb_col_2'
         layout_settings:
           label: ''
-          container_wrapper_classes: body-with-sidebar
+          container_wrapper_classes: 'body-with-sidebar .node-sidebar'
           container_wrapper_attributes: null
           container_wrapper:
             bootstrap_styles:
@@ -55,9 +55,9 @@ third_party_settings:
                 class: null
               background_media:
                 image:
-                  media_id: null
+                  media_id: ''
                 video:
-                  media_id: null
+                  media_id: ''
                 background_options:
                   background_position: center
                   background_repeat: no-repeat
@@ -86,11 +86,11 @@ third_party_settings:
           container_wrapper_bg_color_class: ''
           container_wrapper_bg_media: null
           container: container
-          section_classes: ''
+          section_classes: 'flex-column-reverse flex-md-row'
           section_attributes: null
           regions_classes:
             blb_region_col_1: ''
-            blb_region_col_2: ''
+            blb_region_col_2: node-sidebar
           regions_attributes:
             blb_region_col_1: null
             blb_region_col_2: null
@@ -126,7 +126,7 @@ third_party_settings:
                 label: hidden
                 settings: {  }
                 third_party_settings: {  }
-            weight: 0
+            weight: 1
             additional: {  }
           -
             uuid: f857bdc3-f339-430e-815f-d16b3390a18c
@@ -168,6 +168,38 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 0
             additional: {  }
+          -
+            uuid: 4f8087b6-b84b-4c74-818d-7d2c3c007bbf
+            region: blb_region_col_1
+            configuration:
+              id: 'extra_field_block:node:department:content_moderation_control'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+            weight: 2
+            additional: {  }
+          -
+            uuid: bb8e7f98-886b-413d-bbaf-01c534170c5e
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:department:body'
+              label: Body
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: text_summary_only
+                label: hidden
+                settings:
+                  trim_summary: 0
+                  trim_length: '600'
+                third_party_settings: {  }
+            weight: 0
+            additional:
+              layout_builder_styles_style:
+                summary: summary
         third_party_settings: {  }
       -
         layout_id: 'bootstrap_layout_builder:blb_col_1'
@@ -296,17 +328,17 @@ third_party_settings:
             weight: 0
             additional: {  }
           -
-            uuid: f5678fe0-b36d-45a4-b194-ef51c67f17d8
+            uuid: 980ac942-05b4-4ec9-a3d6-e6dcef3c2893
             region: blb_region_col_1
             configuration:
-              id: 'views_block:provus_events-admission_events_slider'
-              label: ''
+              id: 'views_block:provus_events-block_events_list'
+              label: 'Related Events'
               label_display: visible
               provider: views
               context_mapping: {  }
-              views_label: ''
+              views_label: 'Related Events'
               items_per_page: none
-            weight: 1
+            weight: 2
             additional:
               layout_builder_styles_style:
                 summary: 0
@@ -330,6 +362,11 @@ content:
     third_party_settings: {  }
     weight: 101
     region: content
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: blb_region_col_1
   field_academic_division:
     type: entity_reference_label
     label: above
