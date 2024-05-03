@@ -18,5 +18,11 @@
   }
   .page-item {
     padding-left: 0 !important;
+
+    &.active {
+      .page-link {
+        color: $white;
+      }
+    }
   }
 }

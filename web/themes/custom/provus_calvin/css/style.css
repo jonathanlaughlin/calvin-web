@@ -17692,6 +17692,8 @@ a.list-group-item {
 
 .pagination .page-item {
   padding-left: 0 !important; }
+  .pagination .page-item.active .page-link {
+    color: white; }
 
 .lg-backdrop,
 .lg-outer {
