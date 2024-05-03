@@ -23,7 +23,7 @@ settings:
   header_start: ''
   header_center: 'prev title next'
   header_end: ''
-  open_dialog: 0
+  open_dialog: 2
   dialog_width: 800
   plugins: {  }
   advanced: |-
