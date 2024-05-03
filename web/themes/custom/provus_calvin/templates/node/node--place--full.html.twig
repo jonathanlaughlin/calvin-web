@@ -112,21 +112,36 @@
                   <h3>{{ 'Location'|t }}</h3>
                   {# Place location #}
                   {% if content.field_address|render or content.field_room_number|render %}
+                  {% set address = content.field_address.0 %}
                   <div class="geolocation__location">
-                    <i class="fas fa-map-marker-alt"></i>
+                    {# Room number #}
                     {% if content.field_room_number|render %}
-                    <div class="room-number">{{ "Room Number: "|t }} {{ content.field_room_number }} ,</div>
+                    {{ content.field_room_number.0['#context'].value }}<br/>
                     {% endif %}
-                    {% if content.field_address|render %}
-                    {{ content.field_address }}
+                    {# Address 1 #}
+                    {% if address.address_line1['#value'] is not empty %}
+                    {{ address.address_line1['#value'] }}<br/>
                     {% endif %}
-                  </div>
-                  {% endif %}
-                  {# Related Places #}
-                  {% if content.field_places|render %}
-                  <h4>{{ 'Related Places'|t }}</h4>
-                  <div class="geolocation__places">
-                    {{ content.field_places }}
+                    {# Address 2 #}
+                    {% if address.address_line2['#value'] is not empty %}
+                    {{ address.address_line2['#value'] }}<br/>
+                    {% endif %}
+                    {# Address 3 #}
+                    {% if address.address_line3['#value'] is not empty %}
+                    {{ address.address_line3['#value'] }}<br/>
+                    {% endif %}
+                    {# Locality #}
+                    {% if address.locality['#value'] is not empty %}
+                    {{ address.locality['#value'] }},
+                    {% endif %}
+                    {# Administrative Area #}
+                    {% if address.administrative_area['#value'] is not empty %}
+                    {{ address.administrative_area['#value']  }}
+                    {% endif %}
+                    {# Postal Code #}
+                    {% if address.postal_code['#value'] is not empty %}
+                    {{ address.postal_code['#value'] }}
+                    {% endif %}
                   </div>
                   {% endif %}
                   {% if content.field_location_description|render %}
@@ -136,6 +151,13 @@
                   {% endif %}
                   {# Map #}
                   {{ content.field_geolocation }}
+                  {# Related Places #}
+                  {% if content.field_places|render %}
+                  <h4>{{ 'Related Places'|t }}</h4>
+                  <div class="geolocation__places">
+                    {{ content.field_places }}
+                  </div>
+                  {% endif %}
                 </div>
               {% endif %}
               {% if content.field_accessibility_info|render %}

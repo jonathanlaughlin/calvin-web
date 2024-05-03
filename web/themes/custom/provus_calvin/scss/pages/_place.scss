@@ -27,34 +27,21 @@
         }
       }
 
-      p {
-        a {
-          color: $black;
-        }
-      }
-
       .geolocation {
         &__location {
           @include p-large;
           margin: 0 0 rem-calc(25);
-          display: flex;
-          align-items: center;
-          svg {
-            margin-right: rem-calc(10);
-            color: $black;
-          }
-          p {
-            color: $primary;
-          }
+          display: block;
+          color: $gray;
           .room-number {
-            display: flex;
-            align-items: center;
-            color: $primary;
+            display: inline-block;
+            margin-right: rem-calc(5);
             .field--name-field-room-number {
               margin-left: rem-calc(5);
             }
           }
           .field--name-field-address {
+            display: inline-block;
             p {
               margin: 0;
               text-decoration: none;
@@ -89,6 +76,12 @@
               }
             }
           }
+        }
+      }
+
+      .short-description {
+        * {
+          font-size: rem-calc(20);
         }
       }
     }
@@ -157,19 +150,8 @@
         }
       }
 
-      .field--name-field-staff {
-        .field__item {
-          margin-bottom: rem-calc(10);
-          position: relative;
-          &::before {
-            content: '\f007';
-            font-family: "Font Awesome 5 Free";
-            font-weight: 900;
-            position: relative;
-            color: $black;
-            margin-right: rem-calc(10);
-          }
-        }
+      .contact-person {
+        margin-top: rem-calc(32);
       }
     }
   }
