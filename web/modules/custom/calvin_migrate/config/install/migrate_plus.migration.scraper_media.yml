@@ -1,0 +1,79 @@
+uuid: 66f346a5-675a-4ddd-af26-cb1c27b3e4e0
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: r_zhRaw3rxNmL1V0Blph039x4NLKrxwl7iE62AuXjfA
+id: scraper_media
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: {  }
+migration_group: scraper
+label: 'Scraper media migration'
+source:
+  plugin: url
+  data_fetcher_plugin: file
+  data_parser_plugin: json
+  item_selector: file
+  urls:
+    - 'public://import/data/department/file/file.json'
+    - 'public://import/data/basic/file/file.json'
+    - 'public://import/data/location/file/file.json'
+  fields:
+    -
+      name: id
+      label: ID
+      selector: fid/0/value
+    -
+      name: filename
+      label: Filename
+      selector: filename/0/value
+    -
+      name: url
+      label: Url
+      selector: url/0/value
+    -
+      name: alt
+      label: Alt
+      selector: alt/0/value
+  ids:
+    id:
+      type: string
+  constants:
+    destination: 'public://migrated/'
+process:
+  bundle:
+    -
+      plugin: migration_lookup
+      migration:
+        - scraper_files
+      no_stub: true
+      source: id
+    -
+      plugin: pmsi_getfiletype
+  name:
+    plugin: if_condition
+    source: alt
+    condition: empty
+    do_get: filename
+    else_get: alt
+  field_media_image/target_id:
+    plugin: migration_lookup
+    migration:
+      - scraper_files
+    no_stub: true
+    source: id
+  field_media_image/alt: alt
+  field_media_document/target_id:
+    plugin: migration_lookup
+    migration:
+      - scraper_files
+    no_stub: true
+    source: id
+  uid:
+    plugin: default_value
+    default_value: 1
+destination:
+  plugin: 'entity:media'
+migration_dependencies: {  }
