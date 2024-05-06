@@ -13646,6 +13646,8 @@ body.js-off-canvas-dialog-open::after {
       display: none; }
     .acalog-program-name {
       display: none; }
+    .acalog-program-core-courses > li[style="list-style: none;"]::before {
+      display: none; }
     .acalog-program-core-course-container {
       display: none; }
     .acalog-program-core-course-open .acalog-program-core-course-container {
@@ -13686,7 +13688,9 @@ body.js-off-canvas-dialog-open::after {
       display: none; }
   .acalog-close {
     margin-top: 1rem !important;
-    border-color: #DCDCDC !important; }
+    border-color: #DCDCDC !important;
+    position: relative;
+    z-index: 2; }
 
 .accordion-item {
   border: none;
