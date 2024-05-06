@@ -9,9 +9,11 @@ dependencies:
     - field.field.node.bootstrap_site_alert.field_bs_alert_no_admin
     - field.field.node.bootstrap_site_alert.field_bs_alert_only_paths
     - field.field.node.bootstrap_site_alert.field_bs_alert_severity
+    - field.field.node.bootstrap_site_alert.field_content_manager
     - field.field.node.bootstrap_site_alert.field_provus_media_image
     - field.field.node.bootstrap_site_alert.field_site_alert
     - node.type.bootstrap_site_alert
+    - workflows.workflow.basic
   module:
     - content_moderation
     - media_library
@@ -71,6 +73,16 @@ content:
     weight: 2
     region: content
     settings: {  }
+    third_party_settings: {  }
+  field_content_manager:
+    type: entity_reference_autocomplete
+    weight: 51
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   field_provus_media_image:
     type: media_library_widget

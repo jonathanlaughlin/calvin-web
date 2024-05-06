@@ -6,6 +6,7 @@ dependencies:
     - core.entity_view_mode.node.recent_publications
     - field.field.node.issue.body
     - field.field.node.issue.field_banner_image
+    - field.field.node.issue.field_content_manager
     - field.field.node.issue.field_identifier
     - field.field.node.issue.field_issue_link
     - field.field.node.issue.field_issue_season
@@ -26,6 +27,11 @@ targetEntityType: node
 bundle: issue
 mode: recent_publications
 content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
   field_banner_image:
     type: media_thumbnail
     label: hidden
@@ -40,6 +46,7 @@ content:
 hidden:
   addtoany: true
   body: true
+  field_content_manager: true
   field_identifier: true
   field_issue_link: true
   field_issue_season: true

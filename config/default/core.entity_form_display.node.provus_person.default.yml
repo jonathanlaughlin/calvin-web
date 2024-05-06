@@ -8,6 +8,7 @@ dependencies:
     - field.field.node.provus_person.field_awards
     - field.field.node.provus_person.field_biography
     - field.field.node.provus_person.field_building
+    - field.field.node.provus_person.field_content_manager
     - field.field.node.provus_person.field_degrees
     - field.field.node.provus_person.field_departments
     - field.field.node.provus_person.field_education
@@ -25,6 +26,7 @@ dependencies:
     - field.field.node.provus_person.field_professional_associations
     - field.field.node.provus_person.field_professional_experience
     - field.field.node.provus_person.field_professional_services
+    - field.field.node.provus_person.field_provus_additional_info
     - field.field.node.provus_person.field_provus_email
     - field.field.node.provus_person.field_provus_media_image
     - field.field.node.provus_person.field_research
@@ -36,6 +38,7 @@ dependencies:
     - field.field.node.provus_person.field_twitter_link
     - field.field.node.provus_person.field_type_of_profile
     - node.type.provus_person
+    - workflows.workflow.basic
   module:
     - content_moderation
     - field_group
@@ -111,6 +114,16 @@ content:
   field_building:
     type: entity_reference_autocomplete
     weight: 38
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_content_manager:
+    type: entity_reference_autocomplete
+    weight: 51
     region: content
     settings:
       match_operator: CONTAINS
@@ -416,3 +429,4 @@ content:
     third_party_settings: {  }
 hidden:
   field_identifier: true
+  field_provus_additional_info: true

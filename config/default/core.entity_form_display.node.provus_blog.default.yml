@@ -4,13 +4,16 @@ status: true
 dependencies:
   config:
     - field.field.node.provus_blog.body
+    - field.field.node.provus_blog.field_content_manager
     - field.field.node.provus_blog.field_metatag
     - field.field.node.provus_blog.field_provus_media_files
     - field.field.node.provus_blog.field_provus_media_image
     - field.field.node.provus_blog.field_provus_publish_date
     - field.field.node.provus_blog.field_provus_tags
     - node.type.provus_blog
+    - workflows.workflow.basic
   module:
+    - content_moderation
     - datetime
     - media_library
     - metatag
@@ -38,6 +41,16 @@ content:
     weight: 7
     region: content
     settings: {  }
+    third_party_settings: {  }
+  field_content_manager:
+    type: entity_reference_autocomplete
+    weight: 51
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   field_metatag:
     type: metatag_firehose
@@ -76,6 +89,12 @@ content:
       match_limit: 10
       size: 60
       placeholder: ''
+    third_party_settings: {  }
+  moderation_state:
+    type: moderation_state_default
+    weight: 100
+    region: content
+    settings: {  }
     third_party_settings: {  }
   path:
     type: path
@@ -126,5 +145,10 @@ content:
       match_limit: 10
       size: 60
       placeholder: ''
+    third_party_settings: {  }
+  url_redirects:
+    weight: 50
+    region: content
+    settings: {  }
     third_party_settings: {  }
 hidden: {  }

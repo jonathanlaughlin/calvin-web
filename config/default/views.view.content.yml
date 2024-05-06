@@ -10,6 +10,7 @@ dependencies:
     - node
     - taxonomy
     - user
+    - verf
 _core:
   default_config_hash: 3ELwBpDb9lzqW5-daqjZYsC5lNcwbDS_i_-LKba12Lw
 id: content
@@ -475,6 +476,71 @@ display:
           expose:
             operator_limit_selection: false
             operator_list: {  }
+        field_content_manager_target_id_verf:
+          id: field_content_manager_target_id_verf
+          table: node__field_content_manager
+          field: field_content_manager_target_id_verf
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: verf
+          operator: in
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_content_manager_target_id_verf_op
+            label: 'Content Manager'
+            description: ''
+            use_operator: false
+            operator: field_content_manager_target_id_verf_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: field_content_manager_target_id_verf
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              event_editor: '0'
+              news_author: '0'
+              contributor: '0'
+              manager: '0'
+              azure_administrator: '0'
+            reduce: 0
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          verf_target_bundles:
+            provus_person: provus_person
+            bootstrap_site_alert: '0'
+            department: '0'
+            issue: '0'
+            live_streams: '0'
+            majors_and_programs: '0'
+            off_campus_programs: '0'
+            place: '0'
+            policies: '0'
+            provus_blog: '0'
+            provus_event: '0'
+            provus_faq_page: '0'
+            provus_landing_page: '0'
+            provus_news: '0'
+            provus_page: '0'
+            research_scholarship: '0'
+            student_organization: '0'
+          show_unpublished: 0
       filter_groups:
         operator: AND
         groups:
@@ -570,7 +636,9 @@ display:
         - user
         - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:views.view.content'
+        - node_list
   news_admin_page:
     id: news_admin_page
     display_title: News
@@ -1108,4 +1176,6 @@ display:
         - user
         - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:views.view.content'
+        - node_list

@@ -5,6 +5,7 @@ dependencies:
   config:
     - field.field.node.majors_and_programs.field_banner_image
     - field.field.node.majors_and_programs.field_catalog_code_api
+    - field.field.node.majors_and_programs.field_content_manager
     - field.field.node.majors_and_programs.field_cost_per_credit
     - field.field.node.majors_and_programs.field_credit_hours
     - field.field.node.majors_and_programs.field_degree_options
@@ -23,6 +24,7 @@ dependencies:
     - field.field.node.majors_and_programs.field_school
     - field.field.node.majors_and_programs.layout_builder__layout
     - node.type.majors_and_programs
+    - workflows.workflow.basic
   module:
     - content_moderation
     - media_library
@@ -52,6 +54,16 @@ content:
     weight: 5
     region: content
     settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_content_manager:
+    type: entity_reference_autocomplete
+    weight: 51
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
       size: 60
       placeholder: ''
     third_party_settings: {  }

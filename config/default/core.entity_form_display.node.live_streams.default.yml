@@ -4,10 +4,12 @@ status: true
 dependencies:
   config:
     - field.field.node.live_streams.body
+    - field.field.node.live_streams.field_content_manager
     - field.field.node.live_streams.field_event
     - field.field.node.live_streams.field_provus_media_image
     - field.field.node.live_streams.field_youtube_embed
     - node.type.live_streams
+    - workflows.workflow.basic
   module:
     - content_moderation
     - media_library
@@ -33,6 +35,16 @@ content:
     weight: 10
     region: content
     settings: {  }
+    third_party_settings: {  }
+  field_content_manager:
+    type: entity_reference_autocomplete
+    weight: 51
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   field_event:
     type: entity_reference_autocomplete

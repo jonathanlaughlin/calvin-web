@@ -5,6 +5,7 @@ dependencies:
   config:
     - core.entity_view_mode.node.story_call_out
     - field.field.node.provus_news.body
+    - field.field.node.provus_news.field_content_manager
     - field.field.node.provus_news.field_feature_image
     - field.field.node.provus_news.field_feature_image_caption
     - field.field.node.provus_news.field_featured
@@ -104,6 +105,7 @@ content:
     region: content
 hidden:
   addtoany: true
+  field_content_manager: true
   field_feature_image_caption: true
   field_featured: true
   field_identifier: true

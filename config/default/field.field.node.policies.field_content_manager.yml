@@ -1,0 +1,29 @@
+uuid: e1198d68-7a8a-41ca-88e1-3473f7093430
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_content_manager
+    - node.type.policies
+    - node.type.provus_person
+id: node.policies.field_content_manager
+field_name: field_content_manager
+entity_type: node
+bundle: policies
+label: 'Content Manager'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      provus_person: provus_person
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

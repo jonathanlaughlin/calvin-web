@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.node.provus_news.body
+    - field.field.node.provus_news.field_content_manager
     - field.field.node.provus_news.field_feature_image
     - field.field.node.provus_news.field_feature_image_caption
     - field.field.node.provus_news.field_featured
@@ -50,6 +51,14 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: -20
+    region: content
+  field_content_manager:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 7
     region: content
   field_feature_image:
     type: entity_reference_entity_view

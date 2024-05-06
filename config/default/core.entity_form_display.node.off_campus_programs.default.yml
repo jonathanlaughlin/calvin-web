@@ -8,6 +8,7 @@ dependencies:
     - field.field.node.off_campus_programs.field_application_link
     - field.field.node.off_campus_programs.field_banner_image
     - field.field.node.off_campus_programs.field_class_level
+    - field.field.node.off_campus_programs.field_content_manager
     - field.field.node.off_campus_programs.field_cost
     - field.field.node.off_campus_programs.field_cost_description
     - field.field.node.off_campus_programs.field_cost_estimate_or_exact
@@ -26,6 +27,7 @@ dependencies:
     - field.field.node.off_campus_programs.field_safety_and_security_concer
     - field.field.node.off_campus_programs.layout_builder__layout
     - node.type.off_campus_programs
+    - workflows.workflow.basic
   module:
     - ala
     - content_moderation
@@ -114,6 +116,16 @@ content:
     weight: 14
     region: content
     settings: {  }
+    third_party_settings: {  }
+  field_content_manager:
+    type: entity_reference_autocomplete
+    weight: 51
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   field_cost:
     type: string_textfield

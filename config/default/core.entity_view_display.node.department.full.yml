@@ -10,6 +10,7 @@ dependencies:
     - field.field.node.department.field_banner_subtitle
     - field.field.node.department.field_banner_title
     - field.field.node.department.field_code
+    - field.field.node.department.field_content_manager
     - field.field.node.department.field_department_email
     - field.field.node.department.field_department_fax
     - field.field.node.department.field_department_phone
@@ -480,6 +481,7 @@ content:
     region: content
 hidden:
   addtoany: true
+  field_content_manager: true
   field_facebook_page: true
   field_faculty_view_description: true
   field_identifier: true

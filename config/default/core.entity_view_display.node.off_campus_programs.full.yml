@@ -9,6 +9,7 @@ dependencies:
     - field.field.node.off_campus_programs.field_application_link
     - field.field.node.off_campus_programs.field_banner_image
     - field.field.node.off_campus_programs.field_class_level
+    - field.field.node.off_campus_programs.field_content_manager
     - field.field.node.off_campus_programs.field_cost
     - field.field.node.off_campus_programs.field_cost_description
     - field.field.node.off_campus_programs.field_cost_estimate_or_exact
@@ -130,6 +131,16 @@ third_party_settings:
             additional:
               layout_builder_styles_style:
                 summary_only: 0
+          -
+            uuid: 89409947-e85d-48b2-98e2-5e2c15d45ccd
+            region: blb_region_col_1
+            configuration:
+              id: 'extra_field_block:node:off_campus_programs:content_moderation_control'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+            weight: 2
+            additional: {  }
         third_party_settings: {  }
       -
         layout_id: 'bootstrap_layout_builder:blb_col_2'
@@ -610,6 +621,11 @@ content:
     third_party_settings: {  }
     weight: 101
     region: content
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: blb_region_col_1
   field_application_deadline:
     type: datetime_default
     label: above
@@ -773,5 +789,6 @@ content:
     region: content
 hidden:
   addtoany: true
+  field_content_manager: true
   layout_builder__layout: true
   search_api_excerpt: true
