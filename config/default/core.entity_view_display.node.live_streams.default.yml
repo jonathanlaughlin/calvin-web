@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.node.live_streams.body
+    - field.field.node.live_streams.field_content_manager
     - field.field.node.live_streams.field_event
     - field.field.node.live_streams.field_provus_media_image
     - field.field.node.live_streams.field_youtube_embed
@@ -22,6 +23,19 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 101
+    region: content
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
+  field_content_manager:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 7
     region: content
   field_event:
     type: entity_reference_label

@@ -6,6 +6,7 @@ dependencies:
     - core.entity_view_mode.node.faculty
     - field.field.node.student_organization.body
     - field.field.node.student_organization.field_banner_image
+    - field.field.node.student_organization.field_content_manager
     - field.field.node.student_organization.field_facebook_link
     - field.field.node.student_organization.field_faculty_staff
     - field.field.node.student_organization.field_identifier
@@ -24,6 +25,11 @@ targetEntityType: node
 bundle: student_organization
 mode: faculty
 content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
   field_provus_email:
     type: basic_string
     label: hidden
@@ -40,6 +46,7 @@ hidden:
   addtoany: true
   body: true
   field_banner_image: true
+  field_content_manager: true
   field_facebook_link: true
   field_faculty_staff: true
   field_identifier: true

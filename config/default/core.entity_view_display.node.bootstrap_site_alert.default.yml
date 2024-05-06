@@ -9,6 +9,7 @@ dependencies:
     - field.field.node.bootstrap_site_alert.field_bs_alert_no_admin
     - field.field.node.bootstrap_site_alert.field_bs_alert_only_paths
     - field.field.node.bootstrap_site_alert.field_bs_alert_severity
+    - field.field.node.bootstrap_site_alert.field_content_manager
     - field.field.node.bootstrap_site_alert.field_provus_media_image
     - field.field.node.bootstrap_site_alert.field_site_alert
     - node.type.bootstrap_site_alert
@@ -22,6 +23,19 @@ targetEntityType: node
 bundle: bootstrap_site_alert
 mode: default
 content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
+  field_content_manager:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 7
+    region: content
   field_provus_media_image:
     type: entity_reference_entity_view
     label: hidden

@@ -10,6 +10,7 @@ dependencies:
     - field.field.node.provus_event.field_banner_image
     - field.field.node.provus_event.field_buy_tickets
     - field.field.node.provus_event.field_buy_tickets_deadline
+    - field.field.node.provus_event.field_content_manager
     - field.field.node.provus_event.field_departments
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_featured
@@ -109,6 +110,14 @@ content:
       format_type: medium
     third_party_settings: {  }
     weight: 138
+    region: content
+  field_content_manager:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 7
     region: content
   field_departments:
     type: entity_reference_label

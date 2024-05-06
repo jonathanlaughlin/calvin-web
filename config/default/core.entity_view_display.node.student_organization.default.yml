@@ -5,6 +5,7 @@ dependencies:
   config:
     - field.field.node.student_organization.body
     - field.field.node.student_organization.field_banner_image
+    - field.field.node.student_organization.field_content_manager
     - field.field.node.student_organization.field_facebook_link
     - field.field.node.student_organization.field_faculty_staff
     - field.field.node.student_organization.field_identifier
@@ -32,6 +33,11 @@ content:
     third_party_settings: {  }
     weight: 2
     region: content
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
   field_banner_image:
     type: entity_reference_entity_view
     label: above
@@ -40,6 +46,14 @@ content:
       link: false
     third_party_settings: {  }
     weight: 0
+    region: content
+  field_content_manager:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 7
     region: content
   field_facebook_link:
     type: link

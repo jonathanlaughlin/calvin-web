@@ -6,6 +6,7 @@ dependencies:
     - field.field.node.research_scholarship.body
     - field.field.node.research_scholarship.field_articles
     - field.field.node.research_scholarship.field_banner_image
+    - field.field.node.research_scholarship.field_content_manager
     - field.field.node.research_scholarship.field_departments
     - field.field.node.research_scholarship.field_funded_by
     - field.field.node.research_scholarship.field_identifier
@@ -31,6 +32,11 @@ content:
     third_party_settings: {  }
     weight: 3
     region: content
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
   field_articles:
     type: entity_reference_label
     label: above
@@ -47,6 +53,14 @@ content:
       link: false
     third_party_settings: {  }
     weight: 1
+    region: content
+  field_content_manager:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 7
     region: content
   field_departments:
     type: entity_reference_label

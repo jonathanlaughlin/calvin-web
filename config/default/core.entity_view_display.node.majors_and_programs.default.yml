@@ -5,6 +5,7 @@ dependencies:
   config:
     - field.field.node.majors_and_programs.field_banner_image
     - field.field.node.majors_and_programs.field_catalog_code_api
+    - field.field.node.majors_and_programs.field_content_manager
     - field.field.node.majors_and_programs.field_cost_per_credit
     - field.field.node.majors_and_programs.field_credit_hours
     - field.field.node.majors_and_programs.field_degree_options
@@ -32,6 +33,11 @@ targetEntityType: node
 bundle: majors_and_programs
 mode: default
 content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
   field_banner_image:
     type: entity_reference_entity_view
     label: above
@@ -48,6 +54,14 @@ content:
       link_to_entity: false
     third_party_settings: {  }
     weight: 106
+    region: content
+  field_content_manager:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 7
     region: content
   field_cost_per_credit:
     type: string

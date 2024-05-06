@@ -1,0 +1,29 @@
+uuid: 6b4f13f3-3d16-49c8-b68f-33802d42c5b7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_content_manager
+    - node.type.provus_news
+    - node.type.provus_person
+id: node.provus_news.field_content_manager
+field_name: field_content_manager
+entity_type: node
+bundle: provus_news
+label: 'Content Manager'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      provus_person: provus_person
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

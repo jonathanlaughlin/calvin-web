@@ -11,6 +11,7 @@ dependencies:
     - field.field.node.provus_event.field_banner_image
     - field.field.node.provus_event.field_buy_tickets
     - field.field.node.provus_event.field_buy_tickets_deadline
+    - field.field.node.provus_event.field_content_manager
     - field.field.node.provus_event.field_departments
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_featured
@@ -123,6 +124,7 @@ hidden:
   field_address: true
   field_alternate_title: true
   field_buy_tickets_deadline: true
+  field_content_manager: true
   field_departments: true
   field_event_type: true
   field_featured: true

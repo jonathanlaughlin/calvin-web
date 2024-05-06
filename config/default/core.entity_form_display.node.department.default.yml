@@ -9,6 +9,7 @@ dependencies:
     - field.field.node.department.field_banner_subtitle
     - field.field.node.department.field_banner_title
     - field.field.node.department.field_code
+    - field.field.node.department.field_content_manager
     - field.field.node.department.field_department_email
     - field.field.node.department.field_department_fax
     - field.field.node.department.field_department_phone
@@ -23,6 +24,7 @@ dependencies:
     - field.field.node.department.field_twitter_page
     - field.field.node.department.layout_builder__layout
     - node.type.department
+    - workflows.workflow.basic
   module:
     - content_moderation
     - field_group
@@ -108,6 +110,16 @@ content:
     weight: 1
     region: content
     settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_content_manager:
+    type: entity_reference_autocomplete
+    weight: 51
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
       size: 60
       placeholder: ''
     third_party_settings: {  }

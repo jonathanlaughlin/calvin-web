@@ -9,6 +9,7 @@ dependencies:
     - field.field.node.policies.field_audience
     - field.field.node.policies.field_banner_image
     - field.field.node.policies.field_contact_description
+    - field.field.node.policies.field_content_manager
     - field.field.node.policies.field_date_issues
     - field.field.node.policies.field_departments
     - field.field.node.policies.field_last_updated
@@ -337,6 +338,16 @@ third_party_settings:
             additional:
               layout_builder_styles_style:
                 summary: 0
+          -
+            uuid: 998ebcf6-be05-4892-8393-543d1b516804
+            region: blb_region_col_1
+            configuration:
+              id: 'extra_field_block:node:policies:content_moderation_control'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+            weight: 10
+            additional: {  }
         third_party_settings: {  }
   layout_builder_restrictions:
     allowed_block_categories: {  }
@@ -361,6 +372,11 @@ content:
     third_party_settings: {  }
     weight: 101
     region: content
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: blb_region_col_1
   field_approved_by:
     type: text_default
     label: above
@@ -434,5 +450,6 @@ content:
     region: content
 hidden:
   addtoany: true
+  field_content_manager: true
   layout_builder__layout: true
   search_api_excerpt: true

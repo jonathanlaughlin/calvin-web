@@ -5,6 +5,7 @@ dependencies:
   config:
     - field.field.node.issue.body
     - field.field.node.issue.field_banner_image
+    - field.field.node.issue.field_content_manager
     - field.field.node.issue.field_identifier
     - field.field.node.issue.field_issue_link
     - field.field.node.issue.field_issue_season
@@ -29,6 +30,11 @@ content:
     third_party_settings: {  }
     weight: 101
     region: content
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
   field_banner_image:
     type: entity_reference_entity_view
     label: above
@@ -37,6 +43,14 @@ content:
       link: false
     third_party_settings: {  }
     weight: 12
+    region: content
+  field_content_manager:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 7
     region: content
   field_identifier:
     type: string

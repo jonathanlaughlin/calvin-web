@@ -6,6 +6,7 @@ dependencies:
     - core.entity_view_mode.node.full
     - field.field.node.student_organization.body
     - field.field.node.student_organization.field_banner_image
+    - field.field.node.student_organization.field_content_manager
     - field.field.node.student_organization.field_facebook_link
     - field.field.node.student_organization.field_faculty_staff
     - field.field.node.student_organization.field_identifier
@@ -256,6 +257,16 @@ third_party_settings:
             additional:
               layout_builder_styles_style:
                 summary: 0
+          -
+            uuid: dcf05081-9617-4981-9bc2-29430567c051
+            region: blb_region_col_1
+            configuration:
+              id: 'extra_field_block:node:student_organization:content_moderation_control'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+            weight: 10
+            additional: {  }
         third_party_settings: {  }
       -
         layout_id: layout_onecol
@@ -282,6 +293,11 @@ content:
     third_party_settings: {  }
     weight: 2
     region: content
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: blb_region_col_1
   field_banner_image:
     type: entity_reference_entity_view
     label: above
@@ -358,6 +374,7 @@ content:
     region: content
 hidden:
   addtoany: true
+  field_content_manager: true
   field_faculty_staff: true
   field_identifier: true
   field_provus_email: true

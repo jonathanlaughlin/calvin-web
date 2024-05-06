@@ -9,6 +9,7 @@ dependencies:
     - field.field.node.off_campus_programs.field_application_link
     - field.field.node.off_campus_programs.field_banner_image
     - field.field.node.off_campus_programs.field_class_level
+    - field.field.node.off_campus_programs.field_content_manager
     - field.field.node.off_campus_programs.field_cost
     - field.field.node.off_campus_programs.field_cost_description
     - field.field.node.off_campus_programs.field_cost_estimate_or_exact
@@ -42,6 +43,11 @@ targetEntityType: node
 bundle: off_campus_programs
 mode: node_header
 content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
   field_application_link:
     type: ala
     label: hidden
@@ -82,6 +88,7 @@ hidden:
   body: true
   field_application_deadline: true
   field_class_level: true
+  field_content_manager: true
   field_cost: true
   field_cost_description: true
   field_cost_estimate_or_exact: true

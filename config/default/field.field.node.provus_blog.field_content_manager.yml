@@ -1,0 +1,29 @@
+uuid: bc06fed3-e6e8-40d7-95e3-9142668106dc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_content_manager
+    - node.type.provus_blog
+    - node.type.provus_person
+id: node.provus_blog.field_content_manager
+field_name: field_content_manager
+entity_type: node
+bundle: provus_blog
+label: 'Content Manager'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      provus_person: provus_person
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference
