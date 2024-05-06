@@ -10,7 +10,7 @@ id: node.department.field_academic_division
 field_name: field_academic_division
 entity_type: node
 bundle: department
-label: 'Academic Division'
+label: School
 description: ''
 required: false
 translatable: false

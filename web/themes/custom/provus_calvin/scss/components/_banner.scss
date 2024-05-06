@@ -195,7 +195,8 @@
     }
 
     .large-banner-body {
-      p {
+      p,
+      &.large-banner-body {
         color: $white;
         font-size: rem-calc(16);
         line-height: rem-calc(22);
