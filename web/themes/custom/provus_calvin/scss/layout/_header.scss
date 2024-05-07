@@ -251,11 +251,12 @@ body[class*="layout"] {
       &-submenu {
         box-shadow: 0 rem-calc(3) rem-calc(8) 0 rgba(0, 0, 0, 0.3);
         width: auto !important;
-        top: 100%;
+        top: calc(100% + 15px);
         padding: rem-calc(32) rem-calc(32) 0 rem-calc(32);
         left: rem-calc(20);
         transform: initial;
         border: none;
+        z-index: 101;
 
         @include media-breakpoint-up(lg) {
           visibility: hidden;
@@ -266,7 +267,7 @@ body[class*="layout"] {
           margin-top: 0 !important;
           column-gap: initial;
 
-          @include media-breakpoint-up(xl) {
+          @include media-breakpoint-up(lg) {
             display: flex;
             align-items: flex-start;
             padding-bottom: rem-calc(32);
@@ -312,13 +313,14 @@ body[class*="layout"] {
               padding: rem-calc(32);
               border-bottom: 0;
               margin-right: rem-calc(-32);
-              margin-top: rem-calc(-33) !important;
+              margin-top: rem-calc(-32) !important;
             }
           }
 
           > .tbm-column {
             position: relative;
             grid-column-start: auto;
+            min-height: initial;
             min-width: rem-calc(200);
 
             &.header {
@@ -507,6 +509,10 @@ body[class*="layout"] {
 
       &-block {
         .block {
+          padding: rem-calc(10);
+          @include media-breakpoint-up(lg) {
+            padding: 0;
+          }
           @include media-breakpoint-up(xl) {
             min-width: rem-calc(300);
           }
@@ -519,8 +525,13 @@ body[class*="layout"] {
           background: transparent;
           box-shadow: none;
 
+          &-wrapper {
+            margin: 0;
+          }
+
           &-body {
             padding: 0;
+            min-height: initial;
 
             .field__item {
               margin: 0;
@@ -572,6 +583,7 @@ body[class*="layout"] {
             text-align: center;
             text-transform: uppercase;
             width: 100%;
+            margin-bottom: 0;
 
             @include media-breakpoint-up(xl) {
               min-width: rem-calc(230);
@@ -591,14 +603,6 @@ body[class*="layout"] {
 
           @include media-breakpoint-up(lg) {
             color: $black;
-          }
-        }
-
-        .block {
-          padding: rem-calc(10);
-
-          @include media-breakpoint-up(lg) {
-            padding: 0;
           }
         }
 
@@ -709,11 +713,11 @@ body[class*="layout"] {
             padding-right: 0 !important;
 
             &.open {
-              .tbm-group.active .tbm-subnav,
+              .tbm-item-child.show .tbm-subnav,
               > .tbm-submenu {
                 position: fixed;
                 right: 0;
-                left: initial;
+                left: initial !important;
                 top: 0;
                 z-index: 103;
                 background: $primary;
