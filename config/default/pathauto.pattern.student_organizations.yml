@@ -1,0 +1,22 @@
+uuid: 1d5122d1-7caf-426c-a70e-e2d9f2fd7963
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: student_organizations
+label: 'Student Organizations'
+type: 'canonical_entities:node'
+pattern: 'student-organizations/[node:title]'
+selection_criteria:
+  cc5c0ffa-f790-4138-8df3-460e2d2acf95:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: cc5c0ffa-f790-4138-8df3-460e2d2acf95
+    context_mapping:
+      node: node
+    bundles:
+      student_organization: student_organization
+selection_logic: and
+weight: -5
+relationships: {  }

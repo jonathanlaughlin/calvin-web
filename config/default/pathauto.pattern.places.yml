@@ -1,0 +1,22 @@
+uuid: 90d20fc6-76ba-4b96-b9e0-55a58b6d6533
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: places
+label: places
+type: 'canonical_entities:node'
+pattern: 'places/[node:title]'
+selection_criteria:
+  c51e57bd-afa9-477a-9adf-ee9c974612ff:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: c51e57bd-afa9-477a-9adf-ee9c974612ff
+    context_mapping:
+      node: node
+    bundles:
+      place: place
+selection_logic: and
+weight: -5
+relationships: {  }
