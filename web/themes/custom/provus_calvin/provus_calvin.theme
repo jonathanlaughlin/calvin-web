@@ -399,10 +399,7 @@ function provus_calvin_preprocess_block__page_title_block(&$variables) {
   // Alter the page title.
   switch ($node->bundle()) {
     case 'provus_person':
-      $type_of_profile = $node->field_type_of_profile->entity;
-      if (!empty($type_of_profile)) {
-        $variables['content']['#title'] = $type_of_profile->getName();
-      }
+      $variables['content']['#title'] = "Faculty and Staff Directory";
       break;
     case 'provus_news':
       $variables['content']['#title'] = t('Calvin News');

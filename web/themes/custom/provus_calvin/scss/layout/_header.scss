@@ -991,7 +991,8 @@ body[class*="layout"] {
 body.node--type-provus-page,
 body.node--type-policies,
 body.node--type-research-scholarship,
-body.node--type-issue {
+body.node--type-issue,
+body.node--type-provus-person {
   #navbar-main {
     position: relative;
     background: linear-gradient(0deg, #892131, #28090e);
