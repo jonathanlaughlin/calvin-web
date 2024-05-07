@@ -661,8 +661,15 @@ function provus_calvin_preprocess_node__live_streams(&$variables) {
     ->load($event_nid);
   // Event start time.
   $start_time = $event_node->field_provus_smartdate->value ?? '';
-  if (date('U') > $start_time) {
+  if (date('U') < $start_time) {
     $variables['streaming'] = FALSE;
+    $variables['pre_live_start_date_time'] = \Drupal::service('date.formatter')->format(($start_time - 1200), 'custom', 'H:i A');
+    $variables['live_start_date_time'] = \Drupal::service('date.formatter')->format($start_time, 'custom', 'H:i A');
+  }
+  elseif (date('U') > $start_time) {
+    $variables['streaming'] = FALSE;
+    $variables['pre_live_start_date_time'] = '';
+    $variables['live_start_date_time'] = '';
   }
   // Compare start time with time now, -20 minutes.
   elseif (date('U') >= ($start_time - 1200)) {
