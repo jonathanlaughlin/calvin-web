@@ -4,11 +4,11 @@ status: true
 dependencies:
   config:
     - field.field.node.provus_event.body
-    - field.field.node.provus_event.field_alternate_title
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_geolocation
     - field.field.node.provus_event.field_provus_smartdate
     - field.field.node.provus_event.field_register
+    - field.field.node.provus_event.field_slate_events
     - node.type.provus_event
   module:
     - feeds_ex
@@ -50,6 +50,14 @@ third_party_settings:
         source: end
         weight: 0
         label: 'String to Unix Timestamp'
+      d37ba1df-9f4e-4f94-a585-8bdb1f80b106:
+        default_value: '1'
+        only_if_empty: false
+        uuid: d37ba1df-9f4e-4f94-a585-8bdb1f80b106
+        plugin: default_value
+        source: is_slate_events
+        weight: 0
+        label: 'Set value or default value'
 label: 'Slate events'
 id: slate_events
 description: ''
@@ -145,6 +153,11 @@ custom_sources:
     label: longitude
     machine_name: longitude
     type: json
+  is_slate_events:
+    value: is_slate_events
+    label: is_slate_events
+    machine_name: is_slate_events
+    type: blank
 mappings:
   -
     target: title
@@ -195,16 +208,15 @@ mappings:
       autocreate: 0
       autocreate_bundle: event_type
   -
-    target: field_alternate_title
-    map:
-      value: category
-    settings:
-      language: null
-    unique: {  }
-  -
     target: field_geolocation
     map:
       lat: latitude
       lng: longitude
+    settings:
+      language: null
+  -
+    target: field_slate_events
+    map:
+      value: is_slate_events
     settings:
       language: null

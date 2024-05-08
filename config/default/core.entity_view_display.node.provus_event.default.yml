@@ -28,6 +28,7 @@ dependencies:
     - field.field.node.provus_event.field_register
     - field.field.node.provus_event.field_register_deadline
     - field.field.node.provus_event.field_series
+    - field.field.node.provus_event.field_slate_events
     - field.field.node.provus_event.field_student_organization
     - field.field.node.provus_event.field_underwriters
     - field.field.node.provus_event.field_video_expires
@@ -274,6 +275,16 @@ content:
       link: true
     third_party_settings: {  }
     weight: 106
+    region: content
+  field_slate_events:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 139
     region: content
   field_student_organization:
     type: entity_reference_label
