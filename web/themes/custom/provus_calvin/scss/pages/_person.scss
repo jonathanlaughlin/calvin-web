@@ -40,15 +40,6 @@
       h1 {
         margin-bottom: 0;
       }
-      h4 {
-        font-family: $font-heading-secondary;
-        font-size: rem-calc(24);
-        line-height: rem-calc(29);
-        font-weight: 500;
-        font-style: italic;
-        color: $gray;
-        margin-top: 0;
-      }
 
       .departments {
         margin-top: rem-calc(30);
@@ -251,7 +242,7 @@
         }
       }
 
-      h3 {
+      h2 {
         font-size: rem-calc(21);
         line-height: rem-calc(31);
       }
