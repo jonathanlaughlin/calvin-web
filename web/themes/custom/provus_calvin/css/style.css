@@ -17610,6 +17610,9 @@ a.list-group-item {
     width: 83.33333%;
     max-width: 83.33333%; } }
 
+.node--unpublished {
+  padding: 0; }
+
 .page-title-block {
   position: relative;
   width: 100vw;
