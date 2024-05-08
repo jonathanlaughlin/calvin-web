@@ -147,8 +147,9 @@
       });
 
       // Menu remove overlay on document click.
-      $(document).click(function() {
-        if ($('.tbm-item--has-dropdown.open').length >= 1) {
+      $(document).click(function(event) {
+        if ($('.tbm-item--has-dropdown.open').length >= 1 &&
+          $(event.target).parents('.navbar-collapse').length < 1) {
           $('.tbm-item--has-dropdown.open').removeClass('open');
         }
       });
