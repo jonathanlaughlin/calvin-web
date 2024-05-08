@@ -260,19 +260,6 @@
         $(this).parents('form').submit();
       });
 
-      // Event content.
-      $(".event__date-time__item").find('.datetime').each(function () {
-        const originalText = $(this).text();
-        // Check if the time contains both time and AM/PM value
-        if (/^\d+:\d+[ap]m$/i.test(originalText)) {
-          const [time, ampm] = originalText.split(/(?=[ap]m)/i);
-
-          // Add space between time and AM/PM value
-          const modifiedText = `${time.trim()} ${ampm.trim()}`;
-          $(this).text(modifiedText);
-        }
-      });
-
       // Search focus.
       setTimeout(function () {
         $('.path-search input[type="search"]').focus();
