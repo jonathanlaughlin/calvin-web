@@ -223,7 +223,7 @@ content:
     type: smartdate_recurring
     label: hidden
     settings:
-      timezone_override: ''
+      timezone_override: UTC
       format_type: medium
       format: default
       force_chronological: false
