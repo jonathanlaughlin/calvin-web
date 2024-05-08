@@ -72,6 +72,9 @@ process:
     plugin: migration_lookup
     migration: student_org_media
     source: id
+  path/auto:
+    plugin: default_value
+    default_value: true
 destination:
   plugin: 'entity:node'
   default_bundle: student_organization

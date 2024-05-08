@@ -1,0 +1,22 @@
+uuid: c62ad138-51a4-4f72-bf7e-0e97370320a3
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: departments
+label: Departments
+type: 'canonical_entities:node'
+pattern: 'academics/[node:title]'
+selection_criteria:
+  a0ac9929-d2f6-425c-97ce-d2b3be975bd1:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: a0ac9929-d2f6-425c-97ce-d2b3be975bd1
+    context_mapping:
+      node: node
+    bundles:
+      department: department
+selection_logic: and
+weight: -5
+relationships: {  }
