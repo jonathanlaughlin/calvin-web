@@ -676,6 +676,18 @@ function provus_calvin_preprocess_node__live_streams(&$variables) {
 }
 
 /**
+ * Implements hook_preprocess_node__majors_and_programs().
+ */
+function provus_calvin_preprocess_node__majors_and_programs(&$variables) {
+  $node = $variables['elements']['#node'];
+
+  // Override the url if external url is set.
+  if ($node->hasField('field_external_url') && !$node->get('field_external_url')->isEmpty()) {
+    $variables['url'] = $node->get('field_external_url')->uri;
+  }
+}
+
+/**
  * Gets the URL of the media image with optional image style.
  *
  * @param \Drupal\Core\Field\FieldItemListInterface $field

@@ -14,6 +14,7 @@ dependencies:
     - field.field.node.majors_and_programs.field_department
     - field.field.node.majors_and_programs.field_distinctives
     - field.field.node.majors_and_programs.field_duration
+    - field.field.node.majors_and_programs.field_external_url
     - field.field.node.majors_and_programs.field_faculty
     - field.field.node.majors_and_programs.field_friendly_title
     - field.field.node.majors_and_programs.field_identifier
@@ -361,6 +362,7 @@ hidden:
   addtoany: true
   field_banner_image: true
   field_content_manager: true
+  field_external_url: true
   field_program_requirements: true
   layout_builder__layout: true
   search_api_excerpt: true
