@@ -17610,6 +17610,9 @@ a.list-group-item {
     width: 83.33333%;
     max-width: 83.33333%; } }
 
+.node--unpublished {
+  padding: 0; }
+
 .page-title-block {
   position: relative;
   width: 100vw;
@@ -17686,10 +17689,7 @@ a.list-group-item {
   color: #000000;
   text-decoration: none;
   font-weight: 600;
-  font-size: 0.75rem; }
-  @media (min-width: 36rem) {
-    .pagination .page-link {
-      font-size: 1rem; } }
+  font-size: 1rem; }
   .pagination .page-link:hover, .pagination .page-link:focus {
     color: #8C2131;
     text-decoration: underline;
