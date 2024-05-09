@@ -1,0 +1,21 @@
+uuid: 377bb3db-4943-4596-8277-355a4664c0fd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_slate_events
+    - node.type.provus_event
+id: node.provus_event.field_slate_events
+field_name: field_slate_events
+entity_type: node
+bundle: provus_event
+label: 'Slate events'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

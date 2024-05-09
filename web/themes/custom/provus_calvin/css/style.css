@@ -23636,7 +23636,8 @@ body.node--type-provus-page .background-transparent #navbar-main {
         -webkit-box-flex: 0;
         -webkit-flex: 0 0 100%;
             -ms-flex: 0 0 100%;
-                flex: 0 0 100%; }
+                flex: 0 0 100%;
+        text-transform: uppercase; }
         @media (min-width: 48rem) {
           .view-provus-events.view-display-id-event_content .event__date-time > div:last-child {
             -webkit-box-ordinal-group: 2;
