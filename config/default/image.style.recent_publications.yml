@@ -1,17 +1,15 @@
 uuid: e85ffbc9-6685-4a76-a459-7e3510d31bdf
 langcode: en
 status: true
-dependencies:
-  module:
-    - focal_point
+dependencies: {  }
 name: recent_publications
 label: 'Recent Publications'
 effects:
-  265c16f5-5a16-4105-95aa-9ea57b2f4a11:
-    uuid: 265c16f5-5a16-4105-95aa-9ea57b2f4a11
-    id: focal_point_scale_and_crop
-    weight: 1
+  8294c046-8988-4493-a7a3-ec2c005afb04:
+    uuid: 8294c046-8988-4493-a7a3-ec2c005afb04
+    id: image_scale
+    weight: 2
     data:
       width: 301
       height: 411
-      crop_type: focal_point
+      upscale: false

@@ -7,6 +7,7 @@ dependencies:
     - core.entity_view_mode.node.directors_desk
     - core.entity_view_mode.node.featured_news
     - core.entity_view_mode.node.provus_card_news
+    - core.entity_view_mode.node.recent_publications
     - core.entity_view_mode.node.story_call_out
     - field.storage.node.body
     - field.storage.node.field_feature_image
@@ -2796,7 +2797,7 @@ display:
         type: 'entity:node'
         options:
           relationship: none
-          view_mode: provus_card_news
+          view_mode: recent_publications
       defaults:
         title: false
         css_class: false
