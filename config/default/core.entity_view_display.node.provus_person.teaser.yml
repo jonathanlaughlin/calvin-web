@@ -9,7 +9,7 @@ dependencies:
     - field.field.node.provus_person.field_awards
     - field.field.node.provus_person.field_biography
     - field.field.node.provus_person.field_building
-    - field.field.node.provus_person.field_degrees
+    - field.field.node.provus_person.field_content_manager
     - field.field.node.provus_person.field_departments
     - field.field.node.provus_person.field_education
     - field.field.node.provus_person.field_facebook_link
@@ -64,7 +64,7 @@ hidden:
   field_awards: true
   field_biography: true
   field_building: true
-  field_degrees: true
+  field_content_manager: true
   field_departments: true
   field_education: true
   field_facebook_link: true

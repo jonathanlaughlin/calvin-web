@@ -5,6 +5,7 @@ dependencies:
   config:
     - core.entity_view_mode.node.teaser
     - field.field.node.provus_blog.body
+    - field.field.node.provus_blog.field_content_manager
     - field.field.node.provus_blog.field_metatag
     - field.field.node.provus_blog.field_provus_media_files
     - field.field.node.provus_blog.field_provus_media_image
@@ -29,6 +30,11 @@ content:
     third_party_settings: {  }
     weight: 101
     region: content
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
   links:
     settings: {  }
     third_party_settings: {  }
@@ -36,6 +42,7 @@ content:
     region: content
 hidden:
   addtoany: true
+  field_content_manager: true
   field_metatag: true
   field_provus_media_files: true
   field_provus_media_image: true

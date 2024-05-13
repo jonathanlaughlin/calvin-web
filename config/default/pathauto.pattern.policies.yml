@@ -1,0 +1,22 @@
+uuid: 87df218a-2465-42a6-b098-77af4f467efa
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: policies
+label: Policies
+type: 'canonical_entities:node'
+pattern: 'policies/[node:title]'
+selection_criteria:
+  1dec9641-ee96-4b01-86de-5b761edb2729:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: 1dec9641-ee96-4b01-86de-5b761edb2729
+    context_mapping:
+      node: node
+    bundles:
+      policies: policies
+selection_logic: and
+weight: -5
+relationships: {  }

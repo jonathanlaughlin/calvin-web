@@ -8,6 +8,7 @@ dependencies:
     - field.field.node.provus_page.field_approved_by
     - field.field.node.provus_page.field_banner_image
     - field.field.node.provus_page.field_basic_page_type
+    - field.field.node.provus_page.field_content_manager
     - field.field.node.provus_page.field_departments
     - field.field.node.provus_page.field_editors
     - field.field.node.provus_page.field_location
@@ -274,6 +275,7 @@ hidden:
   body: true
   field_approved_by: true
   field_basic_page_type: true
+  field_content_manager: true
   field_departments: true
   field_editors: true
   field_location: true

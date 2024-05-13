@@ -71,6 +71,15 @@ function calvin_admin_form_node_form_alter(&$form, FormStateInterface &$form_sta
     $form['field_migrated_author']['widget'][0]['value']['#attributes']['readonly'] = 'readonly';
   }
 
+  if (in_array($form_id, ['node_provus_event_form', 'node_provus_event_edit_form'])) {
+    $form['field_content_manager']['widget'][0]['target_id']['#states'] = [
+      'required' => [
+        '#edit-field-slate-events-value' => [
+          'checked' => TRUE
+        ]
+      ]
+    ];
+  }
 
   // Remove default helptext for the ff fields.
   $fields = [

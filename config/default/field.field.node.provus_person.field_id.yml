@@ -11,7 +11,7 @@ entity_type: node
 bundle: provus_person
 label: ID
 description: ''
-required: false
+required: true
 translatable: false
 default_value: {  }
 default_value_callback: ''

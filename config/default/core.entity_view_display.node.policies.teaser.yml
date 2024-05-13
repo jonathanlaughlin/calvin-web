@@ -9,6 +9,7 @@ dependencies:
     - field.field.node.policies.field_audience
     - field.field.node.policies.field_banner_image
     - field.field.node.policies.field_contact_description
+    - field.field.node.policies.field_content_manager
     - field.field.node.policies.field_date_issues
     - field.field.node.policies.field_departments
     - field.field.node.policies.field_last_updated
@@ -31,6 +32,11 @@ content:
     third_party_settings: {  }
     weight: 101
     region: content
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
   links:
     settings: {  }
     third_party_settings: {  }
@@ -42,6 +48,7 @@ hidden:
   field_audience: true
   field_banner_image: true
   field_contact_description: true
+  field_content_manager: true
   field_date_issues: true
   field_departments: true
   field_last_updated: true

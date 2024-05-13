@@ -10,6 +10,7 @@ dependencies:
     - field.field.node.provus_event.field_banner_image
     - field.field.node.provus_event.field_buy_tickets
     - field.field.node.provus_event.field_buy_tickets_deadline
+    - field.field.node.provus_event.field_content_manager
     - field.field.node.provus_event.field_departments
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_featured
@@ -27,6 +28,7 @@ dependencies:
     - field.field.node.provus_event.field_register
     - field.field.node.provus_event.field_register_deadline
     - field.field.node.provus_event.field_series
+    - field.field.node.provus_event.field_slate_events
     - field.field.node.provus_event.field_student_organization
     - field.field.node.provus_event.field_underwriters
     - field.field.node.provus_event.field_video_expires
@@ -109,6 +111,14 @@ content:
       format_type: medium
     third_party_settings: {  }
     weight: 138
+    region: content
+  field_content_manager:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 7
     region: content
   field_departments:
     type: entity_reference_label
@@ -214,7 +224,7 @@ content:
     type: smartdate_recurring
     label: hidden
     settings:
-      timezone_override: ''
+      timezone_override: UTC
       format_type: medium
       format: default
       force_chronological: false
@@ -265,6 +275,16 @@ content:
       link: true
     third_party_settings: {  }
     weight: 106
+    region: content
+  field_slate_events:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 139
     region: content
   field_student_organization:
     type: entity_reference_label

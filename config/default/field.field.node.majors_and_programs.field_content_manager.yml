@@ -1,0 +1,29 @@
+uuid: 8e288aa7-4e2f-4f69-89c8-12d305d91bc0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_content_manager
+    - node.type.majors_and_programs
+    - node.type.provus_person
+id: node.majors_and_programs.field_content_manager
+field_name: field_content_manager
+entity_type: node
+bundle: majors_and_programs
+label: 'Content Manager'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      provus_person: provus_person
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

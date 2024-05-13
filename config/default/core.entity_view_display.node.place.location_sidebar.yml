@@ -12,6 +12,7 @@ dependencies:
     - field.field.node.place.field_contact_email
     - field.field.node.place.field_contact_fax
     - field.field.node.place.field_contact_phone
+    - field.field.node.place.field_content_manager
     - field.field.node.place.field_geolocation
     - field.field.node.place.field_hours_description
     - field.field.node.place.field_identifier
@@ -40,6 +41,11 @@ targetEntityType: node
 bundle: place
 mode: location_sidebar
 content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
   field_address:
     type: address_default
     label: hidden
@@ -61,6 +67,7 @@ hidden:
   field_contact_email: true
   field_contact_fax: true
   field_contact_phone: true
+  field_content_manager: true
   field_geolocation: true
   field_hours_description: true
   field_identifier: true

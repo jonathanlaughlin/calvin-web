@@ -90,7 +90,7 @@
           <div class="person-header">
             {% if content.field_name %}
               <h1>{{ content.field_name.0 }}</h1>
-              <h4>{{ content.field_academic_title.0 }}</h4>
+              <div>{{ content.field_academic_title.0 }}</div>
             {% endif %}
 
             {% if content.field_departments|render %}
@@ -105,19 +105,19 @@
             <div class="content-body">
               {% if content.field_biography|render %}
                 <div class="biography">
-                  <h3>{{ 'Biography'|t }}</h3>
+                  <h2>{{ 'Biography'|t }}</h2>
                   {{ content.field_biography[0]['#text']|raw }}
                 </div>
               {% endif %}
               {% if content.field_education|render %}
                 <div class="departments">
-                  <h3>{{ 'Education'|t }}</h3>
+                  <h2>{{ 'Education'|t }}</h2>
                   <div>{{ content.field_education[0]['#text']|raw }}</div>
                 </div>
               {% endif %}
               {% if content.publications %}
                 <div class="publications">
-                  <h3>{{ 'Publications'|t }}</h3>
+                  <h2>{{ 'Publications'|t }}</h2>
                   {% for item in content.publications %}
                     {{ item }}
                   {% endfor %}
@@ -125,7 +125,7 @@
               {% endif %}
               {% if content.events %}
                 <div class="events">
-                  <h3>{{ 'Events & Appearances'|t }}</h3>
+                  <h2>{{ 'Events & Appearances'|t }}</h2>
                   {% for item in content.events %}
                     {{ item }}
                   {% endfor %}
@@ -134,55 +134,55 @@
 
               {% if content.field_degrees|render %}
                 <div class="degrees">
-                  <h3>{{ 'Degrees'|t }}</h3>
+                  <h2>{{ 'Degrees'|t }}</h2>
                   <div>{{ content.field_degrees|raw }}</div>
                 </div>
               {% endif %}
               {% if content.field_professional_experience|render %}
                 <div class="professional-exp">
-                  <h3>{{ 'Professional Experience'|t }}</h3>
+                  <h2>{{ 'Professional Experience'|t }}</h2>
                   <div>{{ content.field_professional_experience[0]['#text']|raw }}</div>
                 </div>
               {% endif %}
 
               {% if content.field_academic_interests|render %}
                 <div class="academic-interests">
-                  <h3>{{ 'Academic Interests'|t }}</h3>
+                  <h2>{{ 'Academic Interests'|t }}</h2>
                   <div>{{ content.field_academic_interests[0]['#text']|raw }}</div>
                 </div>
               {% endif %}
 
               {% if content.field_research|render %}
                 <div class="Research">
-                  <h3>{{ 'Research'|t }}</h3>
+                  <h2>{{ 'Research'|t }}</h2>
                   <div>{{ content.field_research[0]['#text']|raw }}</div>
                 </div>
               {% endif %}
 
               {% if content.field_performances_or_exhibition|render %}
                 <div class="Research">
-                  <h3>{{ 'Performances or exhibitions'|t }}</h3>
+                  <h2>{{ 'Performances or exhibitions'|t }}</h2>
                   <div>{{ content.field_performances_or_exhibition[0]['#text']|raw }}</div>
                 </div>
               {% endif %}
 
               {% if content.field_professional_services|render %}
                 <div class="Research">
-                  <h3>{{ 'Professional Services'|t }}</h3>
+                  <h2>{{ 'Professional Services'|t }}</h2>
                   <div>{{ content.field_professional_services[0]['#text']|raw }}</div>
                 </div>
               {% endif %}
 
               {% if content.field_professional_associations|render %}
                 <div class="Research">
-                  <h3>{{ 'Professional Associations'|t }}</h3>
+                  <h2>{{ 'Professional Associations'|t }}</h2>
                   <div>{{ content.field_professional_associations[0]['#text']|raw }}</div>
                 </div>
               {% endif %}
 
               {% if content.field_awards|render %}
                 <div class="Research">
-                  <h3>{{ 'Awards'|t }}</h3>
+                  <h2>{{ 'Awards'|t }}</h2>
                   <div>{{ content.field_awards[0]['#text']|raw }}</div>
                 </div>
               {% endif %}
@@ -192,7 +192,7 @@
               {% endif %}
 
               {% if content.field_person_publications|render %}
-                <h3>{{ 'Publications'|t }}</h3>
+                <h2>{{ 'Publications'|t }}</h2>
                 <div class="views-blockprovus-news-recent-publications">
                   <div class="row g-4">
                     {% for item in content.field_person_publications['#items'] %}
@@ -205,7 +205,7 @@
               {% endif %}
 
                {% if content.field_research_and_scholarship|render %}
-                <h3>{{ 'Research and Scholarship'|t }}</h3>
+                <h2>{{ 'Research and Scholarship'|t }}</h2>
                 <div class="views-blockprovus-news-recent-publications">
                   <div class="row g-4">
                     {% for item in content.field_research_and_scholarship['#items'] %}
@@ -225,7 +225,7 @@
             <div class="person-image">
               {{ content.field_provus_media_image }}
             </div>
-            <h3>{{ 'Contact Me'|t }}</h3>
+            <h2>{{ 'Contact Me'|t }}</h2>
             {% if content.field_telephone|render %}
             <div class="phone with-icon">
               <span class="fas fa-phone"></span><a href="tel:{{ content.field_telephone.0 }}" >{{ content.field_telephone.0 }}</a>
@@ -244,7 +244,7 @@
           </div>
           <hr>
           <div class="sidebar-content__group">
-            <h3>{{ 'Where to Find Me'|t }}</h3>
+            <h2>{{ 'Where to Find Me'|t }}</h2>
             <ul class="social-media">
               {% if content.field_instagram_link|render %}
               <li>

@@ -8,6 +8,7 @@ dependencies:
     - field.field.node.off_campus_programs.field_application_link
     - field.field.node.off_campus_programs.field_banner_image
     - field.field.node.off_campus_programs.field_class_level
+    - field.field.node.off_campus_programs.field_content_manager
     - field.field.node.off_campus_programs.field_cost
     - field.field.node.off_campus_programs.field_cost_description
     - field.field.node.off_campus_programs.field_cost_estimate_or_exact
@@ -43,6 +44,11 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 101
+    region: content
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
     region: content
   field_application_deadline:
     type: datetime_default
@@ -80,6 +86,14 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 105
+    region: content
+  field_content_manager:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 7
     region: content
   field_cost:
     type: string

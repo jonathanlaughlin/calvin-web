@@ -96,6 +96,11 @@
 
   &-toggler {
     margin-left: rem-calc(15);
+    border: none;
+
+    &:focus {
+      background: transparent;
+    }
 
     &:not(.collapsed) {
       padding-left: 0;

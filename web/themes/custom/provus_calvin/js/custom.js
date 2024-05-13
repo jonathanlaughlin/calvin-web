@@ -146,6 +146,14 @@
         $(this).parents('.tbm-row').addClass('has-block');
       });
 
+      // Menu remove overlay on document click.
+      $(document).click(function(event) {
+        if ($('.tbm-item--has-dropdown.open').length >= 1 &&
+          $(event.target).parents('.navbar-collapse').length < 1) {
+          $('.tbm-item--has-dropdown.open').removeClass('open');
+        }
+      });
+
       // Megamenu observer.
       new MutationObserver((mutations, observer) => {
         $(mutations).each((key, mutation) => {

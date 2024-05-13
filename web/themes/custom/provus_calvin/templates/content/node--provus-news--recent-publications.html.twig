@@ -94,6 +94,12 @@
             {{ 'By'|trans }} {{ content.field_person }}
           </div>
         {% endif %}
+        {% set author = elements['#node'].getOwner.name.value %}
+        {% if author %}
+          <div class="card-subheader">
+            {{ 'By'|trans }} {{ author }}
+          </div>
+        {% endif %}
       </div>
     </div>
   {% endblock %}

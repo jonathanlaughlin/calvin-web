@@ -8,7 +8,7 @@ dependencies:
     - field.field.node.provus_person.field_awards
     - field.field.node.provus_person.field_biography
     - field.field.node.provus_person.field_building
-    - field.field.node.provus_person.field_degrees
+    - field.field.node.provus_person.field_content_manager
     - field.field.node.provus_person.field_departments
     - field.field.node.provus_person.field_education
     - field.field.node.provus_person.field_facebook_link
@@ -93,12 +93,13 @@ content:
     third_party_settings: {  }
     weight: 153
     region: content
-  field_degrees:
-    type: basic_string
-    label: hidden
-    settings: {  }
+  field_content_manager:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
     third_party_settings: {  }
-    weight: 119
+    weight: 7
     region: content
   field_departments:
     type: entity_reference_label

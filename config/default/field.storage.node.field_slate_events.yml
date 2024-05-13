@@ -1,15 +1,14 @@
-uuid: 18ecb01b-d147-484e-b167-a4ee3d39fc05
+uuid: ac97c8d8-a7e1-47e9-a58b-02a7325df12f
 langcode: en
 status: true
 dependencies:
   module:
     - node
-id: node.field_degrees
-field_name: field_degrees
+id: node.field_slate_events
+field_name: field_slate_events
 entity_type: node
-type: string_long
-settings:
-  case_sensitive: false
+type: boolean
+settings: {  }
 module: core
 locked: false
 cardinality: 1

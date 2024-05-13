@@ -10,6 +10,7 @@ dependencies:
     - field.field.node.department.field_banner_subtitle
     - field.field.node.department.field_banner_title
     - field.field.node.department.field_code
+    - field.field.node.department.field_content_manager
     - field.field.node.department.field_department_email
     - field.field.node.department.field_department_fax
     - field.field.node.department.field_department_phone
@@ -40,6 +41,11 @@ content:
     third_party_settings: {  }
     weight: 101
     region: content
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
   links:
     settings: {  }
     third_party_settings: {  }
@@ -52,6 +58,7 @@ hidden:
   field_banner_subtitle: true
   field_banner_title: true
   field_code: true
+  field_content_manager: true
   field_department_email: true
   field_department_fax: true
   field_department_phone: true

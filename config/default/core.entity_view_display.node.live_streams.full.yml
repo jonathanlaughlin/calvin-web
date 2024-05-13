@@ -5,6 +5,7 @@ dependencies:
   config:
     - core.entity_view_mode.node.full
     - field.field.node.live_streams.body
+    - field.field.node.live_streams.field_content_manager
     - field.field.node.live_streams.field_event
     - field.field.node.live_streams.field_provus_media_image
     - field.field.node.live_streams.field_youtube_embed
@@ -28,6 +29,11 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 101
+    region: content
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
     region: content
   field_event:
     type: entity_reference_label
@@ -62,4 +68,5 @@ content:
     region: content
 hidden:
   addtoany: true
+  field_content_manager: true
   search_api_excerpt: true

@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.node.provus_landing_page.body
+    - field.field.node.provus_landing_page.field_content_manager
     - field.field.node.provus_landing_page.field_departments
     - field.field.node.provus_landing_page.field_majors_and_programs
     - field.field.node.provus_landing_page.field_metatag
@@ -152,6 +153,22 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 2
             additional: {  }
+          -
+            uuid: 5c117ecf-5378-4fca-bd99-744c5a10456b
+            region: content
+            configuration:
+              id: 'field_block:node:provus_landing_page:field_content_manager'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_label
+                label: above
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 3
+            additional: {  }
         third_party_settings: {  }
   layout_builder_restrictions:
     allowed_block_categories: {  }
@@ -258,6 +275,14 @@ content:
     third_party_settings: {  }
     weight: -20
     region: blb_region_col_1
+  field_content_manager:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 7
+    region: content
   field_departments:
     type: entity_reference_label
     label: above

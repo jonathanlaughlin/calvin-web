@@ -11,6 +11,7 @@ dependencies:
     - field.field.node.provus_event.field_banner_image
     - field.field.node.provus_event.field_buy_tickets
     - field.field.node.provus_event.field_buy_tickets_deadline
+    - field.field.node.provus_event.field_content_manager
     - field.field.node.provus_event.field_departments
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_featured
@@ -28,6 +29,7 @@ dependencies:
     - field.field.node.provus_event.field_register
     - field.field.node.provus_event.field_register_deadline
     - field.field.node.provus_event.field_series
+    - field.field.node.provus_event.field_slate_events
     - field.field.node.provus_event.field_student_organization
     - field.field.node.provus_event.field_underwriters
     - field.field.node.provus_event.field_video_expires
@@ -109,6 +111,7 @@ hidden:
   field_alternate_title: true
   field_buy_tickets: true
   field_buy_tickets_deadline: true
+  field_content_manager: true
   field_departments: true
   field_event_type: true
   field_featured: true
@@ -125,6 +128,7 @@ hidden:
   field_register: true
   field_register_deadline: true
   field_series: true
+  field_slate_events: true
   field_student_organization: true
   field_underwriters: true
   field_video_expires: true

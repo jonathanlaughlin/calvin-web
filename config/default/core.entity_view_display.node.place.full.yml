@@ -12,6 +12,7 @@ dependencies:
     - field.field.node.place.field_contact_email
     - field.field.node.place.field_contact_fax
     - field.field.node.place.field_contact_phone
+    - field.field.node.place.field_content_manager
     - field.field.node.place.field_geolocation
     - field.field.node.place.field_hours_description
     - field.field.node.place.field_identifier
@@ -533,5 +534,6 @@ content:
     region: content
 hidden:
   addtoany: true
+  field_content_manager: true
   layout_builder__layout: true
   search_api_excerpt: true

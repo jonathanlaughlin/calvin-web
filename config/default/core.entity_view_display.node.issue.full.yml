@@ -6,6 +6,7 @@ dependencies:
     - core.entity_view_mode.node.full
     - field.field.node.issue.body
     - field.field.node.issue.field_banner_image
+    - field.field.node.issue.field_content_manager
     - field.field.node.issue.field_identifier
     - field.field.node.issue.field_issue_link
     - field.field.node.issue.field_issue_season
@@ -218,6 +219,16 @@ third_party_settings:
             additional:
               layout_builder_styles_style:
                 summary: 0
+          -
+            uuid: c6ba8f45-1c10-4612-a9ce-9d86d28eb885
+            region: blb_region_col_1
+            configuration:
+              id: 'extra_field_block:node:issue:content_moderation_control'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+            weight: 2
+            additional: {  }
         third_party_settings: {  }
       -
         layout_id: 'bootstrap_layout_builder:blb_col_1'
@@ -366,6 +377,11 @@ targetEntityType: node
 bundle: issue
 mode: full
 content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: blb_region_col_1
   field_banner_image:
     type: entity_reference_entity_view
     label: above
@@ -383,6 +399,7 @@ content:
 hidden:
   addtoany: true
   body: true
+  field_content_manager: true
   field_identifier: true
   field_issue_link: true
   field_issue_season: true
