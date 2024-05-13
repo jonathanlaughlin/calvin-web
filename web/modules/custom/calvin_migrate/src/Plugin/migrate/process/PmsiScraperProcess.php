@@ -105,9 +105,6 @@ class PmsiScraperProcess extends ProcessPluginBase {
     elseif ($destination_property == 'langcode') {
       return $item->langcode;
     }
-    elseif ($destination_property == 'field_provus_department') {
-      return $item->department;
-    }
     else {
       return '';
     }
