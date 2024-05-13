@@ -17,9 +17,7 @@ source:
   data_parser_plugin: json
   item_selector: file
   urls:
-    - 'public://import/data/department/file/file.json'
     - 'public://import/data/basic/file/file.json'
-    - 'public://import/data/location/file/file.json'
   fields:
     -
       name: id
