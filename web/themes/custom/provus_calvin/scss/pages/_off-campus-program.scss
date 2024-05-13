@@ -1,0 +1,18 @@
+.node--type-off-campus-programs {
+  .views-blockoff-campus-program-basic-information {
+    margin-top: rem-calc(40);
+    .row {
+      margin-top: rem-calc(30);
+      .col {
+        &:last-child {
+          .stat-group-icon{
+            margin-top: rem-calc(-10);
+          }
+          .stat-group-title h4 {
+            margin-top: rem-calc(8);
+          }
+        }
+      }
+    }
+  }
+}

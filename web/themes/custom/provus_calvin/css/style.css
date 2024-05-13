@@ -20287,7 +20287,6 @@ body.lg-on {
   border: var(--Padding-padding-0, 0.0625rem) solid #EDEDED;
   -webkit-box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.1);
           box-shadow: 0px 3px 8px 0px rgba(0, 0, 0, 0.1);
-  margin-top: 1rem;
   margin-bottom: 1.875rem; }
   .menu-blockbasic-page-menu h2, .menu-blockbasic-page-menu .h2,
   .block-sidebar-custom-menu h2,
@@ -21251,6 +21250,9 @@ blockquote,
 .highlighted {
   font-size: 1.3125rem;
   line-height: 1.9375rem; }
+  .highlighted * {
+    font-size: 1.3125rem;
+    line-height: 1.9375rem; }
 
 .this-or-that {
   display: -webkit-box;
@@ -24064,6 +24066,15 @@ body.node--type-provus-page .background-transparent #navbar-main {
     .section-provus-news .related-sparks__footer a {
       width: 12.5rem;
       margin: 0 auto; }
+
+.node--type-off-campus-programs .views-blockoff-campus-program-basic-information {
+  margin-top: 2.5rem; }
+  .node--type-off-campus-programs .views-blockoff-campus-program-basic-information .row {
+    margin-top: 1.875rem; }
+    .node--type-off-campus-programs .views-blockoff-campus-program-basic-information .row .col:last-child .stat-group-icon {
+      margin-top: -0.625rem; }
+    .node--type-off-campus-programs .views-blockoff-campus-program-basic-information .row .col:last-child .stat-group-title h4, .node--type-off-campus-programs .views-blockoff-campus-program-basic-information .row .col:last-child .stat-group-title .h4 {
+      margin-top: 0.5rem; }
 
 .node--type-provus-person #block-provus-calvin-page-title {
   margin-bottom: 0; }

@@ -192,6 +192,41 @@ function provus_calvin_preprocess_block(&$variables) {
       $variables['content']['#title'] = $node->getTitle();
     }
   }
+
+  if ($variables['derivative_plugin_id'] === 'off_campus_program-basic_information') {
+    $node = \Drupal::routeMatch()->getParameter('node');
+    if (!empty($node) && $node->bundle() == 'off_campus_programs') {
+      $variables['label'] = $variables['elements']['#configuration']['views_label'];
+      $variables['content']['items'] = [];
+      if (!$node->get('field_off_campus_location')->isEmpty()) {
+        $variables['content']['items'][] = [
+          'svg' => 'area-of-need-icon.svg',
+          'title' => 'Location',
+          'description' => trim(strip_tags($node->get('field_off_campus_location')->value))
+        ];
+      }
+
+      if ($node->get('field_program_type')->entity) {
+        $variables['content']['items'][] = [
+          'svg' => 'arts-icon.svg',
+          'title' => 'Program Type',
+          'description' => $node->get('field_program_type')->entity->getName()
+        ];
+      }
+
+      if (!$node->get('field_cost')->isEmpty()) {
+        $description = $node->get('field_cost')->value;
+        $is_exact = $node->get('field_cost_estimate_or_exact')->value;
+        $description .= $is_exact ? ' (Exact)' : ' (Estimate)';
+
+        $variables['content']['items'][] = [
+          'svg' => 'calvin-athletics-icon.svg',
+          'title' => 'Cost',
+          'description' => $description
+        ];
+      }
+    }
+  }
 }
 
 
