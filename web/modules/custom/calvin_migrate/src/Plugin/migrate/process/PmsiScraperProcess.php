@@ -33,7 +33,7 @@ class PmsiScraperProcess extends ProcessPluginBase {
     if ($destination_property == 'type') {
       switch ($item->type) {
         case 'page':
-          $type = 'provus_basic_page';
+          $type = 'provus_page';
           break;
         case 'news':
           $type = 'provus_news';
@@ -54,7 +54,7 @@ class PmsiScraperProcess extends ProcessPluginBase {
           $type = 'provus_faq_page';
           break;
         default:
-          $type = 'provus_basic_page';
+          $type = 'provus_page';
           break;
       }
       return $type;
