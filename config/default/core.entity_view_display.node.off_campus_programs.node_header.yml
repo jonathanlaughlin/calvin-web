@@ -10,20 +10,27 @@ dependencies:
     - field.field.node.off_campus_programs.field_banner_image
     - field.field.node.off_campus_programs.field_class_level
     - field.field.node.off_campus_programs.field_content_manager
+    - field.field.node.off_campus_programs.field_core_fulfillment
     - field.field.node.off_campus_programs.field_cost
     - field.field.node.off_campus_programs.field_cost_description
     - field.field.node.off_campus_programs.field_cost_estimate_or_exact
     - field.field.node.off_campus_programs.field_cultural_acclimation_diffi
     - field.field.node.off_campus_programs.field_cultural_interaction
     - field.field.node.off_campus_programs.field_gpa
+    - field.field.node.off_campus_programs.field_health_and_safety_consider
     - field.field.node.off_campus_programs.field_health_considerations
     - field.field.node.off_campus_programs.field_language_importance
     - field.field.node.off_campus_programs.field_lodging
     - field.field.node.off_campus_programs.field_mental_health_consideratio
+    - field.field.node.off_campus_programs.field_min_gpa_requirement
+    - field.field.node.off_campus_programs.field_off_campus_accommodations
+    - field.field.node.off_campus_programs.field_off_campus_courses
     - field.field.node.off_campus_programs.field_off_campus_dates
     - field.field.node.off_campus_programs.field_off_campus_location
+    - field.field.node.off_campus_programs.field_off_campus_region
     - field.field.node.off_campus_programs.field_physical_expectations
     - field.field.node.off_campus_programs.field_profile_cost
+    - field.field.node.off_campus_programs.field_program_directors
     - field.field.node.off_campus_programs.field_program_type
     - field.field.node.off_campus_programs.field_safety_and_security_concer
     - field.field.node.off_campus_programs.layout_builder__layout
@@ -89,20 +96,27 @@ hidden:
   field_application_deadline: true
   field_class_level: true
   field_content_manager: true
+  field_core_fulfillment: true
   field_cost: true
   field_cost_description: true
   field_cost_estimate_or_exact: true
   field_cultural_acclimation_diffi: true
   field_cultural_interaction: true
   field_gpa: true
+  field_health_and_safety_consider: true
   field_health_considerations: true
   field_language_importance: true
   field_lodging: true
   field_mental_health_consideratio: true
+  field_min_gpa_requirement: true
+  field_off_campus_accommodations: true
+  field_off_campus_courses: true
   field_off_campus_dates: true
   field_off_campus_location: true
+  field_off_campus_region: true
   field_physical_expectations: true
   field_profile_cost: true
+  field_program_directors: true
   field_safety_and_security_concer: true
   layout_builder__layout: true
   links: true

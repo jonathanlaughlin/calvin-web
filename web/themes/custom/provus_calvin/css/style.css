@@ -24067,6 +24067,9 @@ body.node--type-provus-page .background-transparent #navbar-main {
       width: 12.5rem;
       margin: 0 auto; }
 
+.node--type-off-campus-programs .large-banner {
+  margin-bottom: 0; }
+
 .node--type-off-campus-programs .views-blockoff-campus-program-basic-information {
   margin-top: 2.5rem; }
   .node--type-off-campus-programs .views-blockoff-campus-program-basic-information .row {
@@ -24075,6 +24078,54 @@ body.node--type-provus-page .background-transparent #navbar-main {
       margin-top: -0.625rem; }
     .node--type-off-campus-programs .views-blockoff-campus-program-basic-information .row .col:last-child .stat-group-title h4, .node--type-off-campus-programs .views-blockoff-campus-program-basic-information .row .col:last-child .stat-group-title .h4 {
       margin-top: 0.5rem; }
+
+.node--type-off-campus-programs .field-blocknodeoff-campus-programsfield-program-directors h2, .node--type-off-campus-programs .field-blocknodeoff-campus-programsfield-program-directors .h2 {
+  font-size: 1.125rem;
+  line-height: 1.9375rem; }
+
+.node--type-off-campus-programs .field-blocknodeoff-campus-programsfield-program-directors .card-img-top {
+  background: none; }
+  .node--type-off-campus-programs .field-blocknodeoff-campus-programsfield-program-directors .card-img-top * {
+    margin: 0; }
+  .node--type-off-campus-programs .field-blocknodeoff-campus-programsfield-program-directors .card-img-top img {
+    width: 4.875rem;
+    aspect-ratio: 1/1; }
+
+.node--type-off-campus-programs .field-blocknodeoff-campus-programsfield-program-directors .card-body {
+  padding-top: 0;
+  padding-left: 0;
+  margin-top: 0.625rem;
+  min-height: auto; }
+  .node--type-off-campus-programs .field-blocknodeoff-campus-programsfield-program-directors .card-body .card-title * {
+    font-size: 1rem;
+    line-height: 1.75rem; }
+  .node--type-off-campus-programs .field-blocknodeoff-campus-programsfield-program-directors .card-body .card-subheader * {
+    font-size: 0.875rem;
+    line-height: 1.5rem;
+    font-weight: 500;
+    font-style: italic;
+    color: #616161; }
+  .node--type-off-campus-programs .field-blocknodeoff-campus-programsfield-program-directors .card-body .card-contact {
+    margin-top: 0.625rem;
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    gap: 0.625rem; }
+    .node--type-off-campus-programs .field-blocknodeoff-campus-programsfield-program-directors .card-body .card-contact svg {
+      color: #000000;
+      margin-right: 0.3125rem; }
+    .node--type-off-campus-programs .field-blocknodeoff-campus-programsfield-program-directors .card-body .card-contact .separator {
+      color: #DCDCDC; }
+    .node--type-off-campus-programs .field-blocknodeoff-campus-programsfield-program-directors .card-body .card-contact__telephone {
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -ms-flexbox;
+      display: flex;
+      -webkit-box-align: center;
+      -webkit-align-items: center;
+          -ms-flex-align: center;
+              align-items: center; }
 
 .node--type-provus-person #block-provus-calvin-page-title {
   margin-bottom: 0; }

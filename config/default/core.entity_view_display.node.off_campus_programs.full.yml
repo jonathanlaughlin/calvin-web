@@ -10,20 +10,27 @@ dependencies:
     - field.field.node.off_campus_programs.field_banner_image
     - field.field.node.off_campus_programs.field_class_level
     - field.field.node.off_campus_programs.field_content_manager
+    - field.field.node.off_campus_programs.field_core_fulfillment
     - field.field.node.off_campus_programs.field_cost
     - field.field.node.off_campus_programs.field_cost_description
     - field.field.node.off_campus_programs.field_cost_estimate_or_exact
     - field.field.node.off_campus_programs.field_cultural_acclimation_diffi
     - field.field.node.off_campus_programs.field_cultural_interaction
     - field.field.node.off_campus_programs.field_gpa
+    - field.field.node.off_campus_programs.field_health_and_safety_consider
     - field.field.node.off_campus_programs.field_health_considerations
     - field.field.node.off_campus_programs.field_language_importance
     - field.field.node.off_campus_programs.field_lodging
     - field.field.node.off_campus_programs.field_mental_health_consideratio
+    - field.field.node.off_campus_programs.field_min_gpa_requirement
+    - field.field.node.off_campus_programs.field_off_campus_accommodations
+    - field.field.node.off_campus_programs.field_off_campus_courses
     - field.field.node.off_campus_programs.field_off_campus_dates
     - field.field.node.off_campus_programs.field_off_campus_location
+    - field.field.node.off_campus_programs.field_off_campus_region
     - field.field.node.off_campus_programs.field_physical_expectations
     - field.field.node.off_campus_programs.field_profile_cost
+    - field.field.node.off_campus_programs.field_program_directors
     - field.field.node.off_campus_programs.field_program_type
     - field.field.node.off_campus_programs.field_safety_and_security_concer
     - field.field.node.off_campus_programs.layout_builder__layout
@@ -306,6 +313,27 @@ third_party_settings:
             additional:
               layout_builder_styles_style:
                 summary: 0
+          -
+            uuid: 9aafbd24-5631-4d7d-acf1-6c92ebc7e761
+            region: blb_region_col_2
+            configuration:
+              id: 'field_block:node:off_campus_programs:field_program_directors'
+              label: 'Program Directors'
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_entity_view
+                label: hidden
+                settings:
+                  view_mode: program_directors
+                third_party_settings: {  }
+            weight: 2
+            additional:
+              layout_builder_styles_style:
+                summary: 0
         third_party_settings: {  }
   layout_builder_restrictions:
     allowed_block_categories: {  }
@@ -499,5 +527,12 @@ content:
 hidden:
   addtoany: true
   field_content_manager: true
+  field_core_fulfillment: true
+  field_health_and_safety_consider: true
+  field_min_gpa_requirement: true
+  field_off_campus_accommodations: true
+  field_off_campus_courses: true
+  field_off_campus_region: true
+  field_program_directors: true
   layout_builder__layout: true
   search_api_excerpt: true

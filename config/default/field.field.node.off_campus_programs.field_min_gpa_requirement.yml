@@ -1,0 +1,19 @@
+uuid: 0a61d66f-a1d7-422d-a302-e09c8726bc85
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_min_gpa_requirement
+    - node.type.off_campus_programs
+id: node.off_campus_programs.field_min_gpa_requirement
+field_name: field_min_gpa_requirement
+entity_type: node
+bundle: off_campus_programs
+label: 'Minimum GPA requirement'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,10 @@
+uuid: 89397553-5f83-4962-b098-4ae0b4b5ef63
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.program_directors
+label: 'Program Directors'
+targetEntityType: node
+cache: true
