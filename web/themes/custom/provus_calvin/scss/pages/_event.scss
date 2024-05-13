@@ -92,6 +92,7 @@
         &:last-child {
           order: 2;
           flex: 0 0 100%;
+          text-transform: uppercase;
           @include media-breakpoint-up(md) {
             order: 1;
             flex: 1;

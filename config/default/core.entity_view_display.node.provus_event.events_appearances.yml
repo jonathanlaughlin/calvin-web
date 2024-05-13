@@ -29,6 +29,7 @@ dependencies:
     - field.field.node.provus_event.field_register
     - field.field.node.provus_event.field_register_deadline
     - field.field.node.provus_event.field_series
+    - field.field.node.provus_event.field_slate_events
     - field.field.node.provus_event.field_student_organization
     - field.field.node.provus_event.field_underwriters
     - field.field.node.provus_event.field_video_expires
@@ -140,6 +141,7 @@ hidden:
   field_register: true
   field_register_deadline: true
   field_series: true
+  field_slate_events: true
   field_student_organization: true
   field_underwriters: true
   field_video_expires: true

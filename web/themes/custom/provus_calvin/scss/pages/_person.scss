@@ -100,6 +100,12 @@
         }
       }
 
+      p {
+        a {
+          color: $primary !important;
+        }
+      }
+
       .publications {
         .item {
           display: flex;
