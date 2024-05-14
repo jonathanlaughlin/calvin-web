@@ -230,6 +230,19 @@
         });
       });
 
+      // Program Accordion.
+      $('.field--name-field-program-details-accordion .field--name-field-provus-title').each(function () {
+        $(this).click(function() {
+          $(this).toggleClass('expanded');
+
+          if ($(this).hasClass('expanded')) {
+            $(this).siblings('.field--name-field-provus-body').slideDown('fast');
+          } else {
+            $(this).siblings('.field--name-field-provus-body').slideUp('fast');
+          }
+        });
+      });
+
       // Majors and Programs Search.
       $('#views-exposed-form-majors-and-programs-majors-and-programs .js-form-item-title').wrap("<div class='majors-programs__search'></div>");
       const resetButton = document.createElement('button');

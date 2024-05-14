@@ -16,6 +16,7 @@ dependencies:
     - field.field.node.off_campus_programs.field_cost_estimate_or_exact
     - field.field.node.off_campus_programs.field_cultural_acclimation_diffi
     - field.field.node.off_campus_programs.field_cultural_interaction
+    - field.field.node.off_campus_programs.field_feature_image
     - field.field.node.off_campus_programs.field_gpa
     - field.field.node.off_campus_programs.field_health_and_safety_consider
     - field.field.node.off_campus_programs.field_health_considerations
@@ -30,6 +31,9 @@ dependencies:
     - field.field.node.off_campus_programs.field_off_campus_region
     - field.field.node.off_campus_programs.field_physical_expectations
     - field.field.node.off_campus_programs.field_profile_cost
+    - field.field.node.off_campus_programs.field_program_details_accordion
+    - field.field.node.off_campus_programs.field_program_details_descriptio
+    - field.field.node.off_campus_programs.field_program_details_header
     - field.field.node.off_campus_programs.field_program_directors
     - field.field.node.off_campus_programs.field_program_type
     - field.field.node.off_campus_programs.field_safety_and_security_concer
@@ -335,6 +339,206 @@ third_party_settings:
               layout_builder_styles_style:
                 summary: 0
         third_party_settings: {  }
+      -
+        layout_id: 'bootstrap_layout_builder:blb_col_1'
+        layout_settings:
+          label: ''
+          container_wrapper_classes: ''
+          container_wrapper_attributes: null
+          container_wrapper:
+            bootstrap_styles:
+              background:
+                background_type: null
+              background_color:
+                class: null
+              background_media:
+                image:
+                  media_id: null
+                video:
+                  media_id: null
+                background_options:
+                  background_position: center
+                  background_repeat: no-repeat
+                  background_attachment: not_fixed
+                  background_size: cover
+              padding:
+                class: _none
+              padding_left:
+                class: _none
+              padding_top:
+                class: _none
+              padding_right:
+                class: _none
+              padding_bottom:
+                class: _none
+              margin:
+                class: _none
+              margin_left:
+                class: _none
+              margin_top:
+                class: _none
+              margin_right:
+                class: _none
+              margin_bottom:
+                class: _none
+          container_wrapper_bg_color_class: ''
+          container_wrapper_bg_media: null
+          container: container
+          section_classes: ''
+          section_attributes: null
+          regions_classes:
+            blb_region_col_1: ''
+          regions_attributes:
+            blb_region_col_1: null
+          breakpoints: {  }
+          layout_regions_classes: {  }
+          remove_gutters: '0'
+          context_mapping: {  }
+        components:
+          -
+            uuid: f0f8fa28-fdc8-41a6-a6e7-a59453af6c09
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:off_campus_programs:field_feature_image'
+              label: 'Feature image'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: media_thumbnail
+                label: hidden
+                settings:
+                  image_link: ''
+                  image_style: ''
+                  image_loading:
+                    attribute: lazy
+                third_party_settings: {  }
+            weight: 0
+            additional:
+              layout_builder_styles_style:
+                summary: 0
+        third_party_settings: {  }
+      -
+        layout_id: 'bootstrap_layout_builder:blb_col_1'
+        layout_settings:
+          label: ''
+          container_wrapper_classes: ''
+          container_wrapper_attributes: null
+          container_wrapper:
+            bootstrap_styles:
+              background:
+                background_type: video
+              background_color:
+                class: null
+              background_media:
+                image:
+                  media_id: ''
+                video:
+                  media_id: ''
+                background_options:
+                  background_position: center
+                  background_repeat: no-repeat
+                  background_attachment: not_fixed
+                  background_size: cover
+              padding:
+                class: _none
+              padding_left:
+                class: _none
+              padding_top:
+                class: _none
+              padding_right:
+                class: _none
+              padding_bottom:
+                class: _none
+              margin:
+                class: _none
+              margin_left:
+                class: _none
+              margin_top:
+                class: _none
+              margin_right:
+                class: _none
+              margin_bottom:
+                class: _none
+          container_wrapper_bg_color_class: ''
+          container_wrapper_bg_media: null
+          container: container
+          section_classes: ''
+          section_attributes: null
+          regions_classes:
+            blb_region_col_1: ''
+          regions_attributes:
+            blb_region_col_1: null
+          breakpoints: {  }
+          layout_regions_classes: {  }
+          remove_gutters: '0'
+          context_mapping: {  }
+        components:
+          -
+            uuid: c52adecc-d34a-4d98-8f75-6de2738249cf
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:off_campus_programs:field_program_details_header'
+              label: Header
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: string
+                label: hidden
+                settings:
+                  link_to_entity: false
+                third_party_settings: {  }
+            weight: 0
+            additional:
+              layout_builder_styles_style:
+                summary: 0
+          -
+            uuid: a778ce56-d3a7-4279-9d4f-5fbf9448f748
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:off_campus_programs:field_program_details_descriptio'
+              label: Description
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: basic_string
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 1
+            additional:
+              layout_builder_styles_style:
+                summary: 0
+          -
+            uuid: 5780b51f-bbbf-4a12-9014-40df382fd74e
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:off_campus_programs:field_program_details_accordion'
+              label: Accordion
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_entity_view
+                label: hidden
+                settings:
+                  view_mode: default
+                third_party_settings: {  }
+            weight: 2
+            additional:
+              layout_builder_styles_style:
+                summary: 0
+        third_party_settings: {  }
   layout_builder_restrictions:
     allowed_block_categories: {  }
     entity_view_mode_restriction:
@@ -528,11 +732,15 @@ hidden:
   addtoany: true
   field_content_manager: true
   field_core_fulfillment: true
+  field_feature_image: true
   field_health_and_safety_consider: true
   field_min_gpa_requirement: true
   field_off_campus_accommodations: true
   field_off_campus_courses: true
   field_off_campus_region: true
+  field_program_details_accordion: true
+  field_program_details_descriptio: true
+  field_program_details_header: true
   field_program_directors: true
   layout_builder__layout: true
   search_api_excerpt: true

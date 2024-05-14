@@ -15,6 +15,7 @@ dependencies:
     - field.field.node.off_campus_programs.field_cost_estimate_or_exact
     - field.field.node.off_campus_programs.field_cultural_acclimation_diffi
     - field.field.node.off_campus_programs.field_cultural_interaction
+    - field.field.node.off_campus_programs.field_feature_image
     - field.field.node.off_campus_programs.field_gpa
     - field.field.node.off_campus_programs.field_health_and_safety_consider
     - field.field.node.off_campus_programs.field_health_considerations
@@ -29,6 +30,9 @@ dependencies:
     - field.field.node.off_campus_programs.field_off_campus_region
     - field.field.node.off_campus_programs.field_physical_expectations
     - field.field.node.off_campus_programs.field_profile_cost
+    - field.field.node.off_campus_programs.field_program_details_accordion
+    - field.field.node.off_campus_programs.field_program_details_descriptio
+    - field.field.node.off_campus_programs.field_program_details_header
     - field.field.node.off_campus_programs.field_program_directors
     - field.field.node.off_campus_programs.field_program_type
     - field.field.node.off_campus_programs.field_safety_and_security_concer
@@ -148,6 +152,15 @@ content:
     third_party_settings: {  }
     weight: 115
     region: content
+  field_feature_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 12
+    region: content
   field_gpa:
     type: string
     label: above
@@ -248,6 +261,29 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 120
+    region: content
+  field_program_details_accordion:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 132
+    region: content
+  field_program_details_descriptio:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 131
+    region: content
+  field_program_details_header:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 130
     region: content
   field_program_directors:
     type: entity_reference_label

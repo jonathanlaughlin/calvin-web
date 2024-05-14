@@ -3,6 +3,10 @@
     margin-bottom: 0;
   }
 
+  .flex-column-reverse {
+    padding-bottom: rem-calc(60);
+  }
+
   .views-blockoff-campus-program-basic-information {
     margin-top: rem-calc(40);
     .row {
@@ -79,6 +83,94 @@
           display: flex;
           align-items: center;
         }
+      }
+    }
+  }
+
+  .field--name-field-feature-image {
+    margin-bottom: rem-calc(60);
+  }
+
+  .field--name-field-program-details-header {
+    font-family: $font-heading;
+    font-size: rem-calc(36);
+    line-height: rem-calc(46);
+    color: $black;
+    text-align: center;
+    margin-top: rem-calc(60);
+  }
+
+  .field--name-field-program-details-descriptio {
+    font-size: rem-calc(16);
+    line-height: rem-calc(24);
+    text-align: center;
+    color: $gray;
+    max-width: rem-calc(787);
+    margin:0 auto;
+  }
+
+  .field--name-field-program-details-accordion {
+    margin-top: rem-calc(40);
+    margin-bottom: rem-calc(40);
+    > .field__items {
+      > .field__item {
+        border-bottom: solid 1px $accordion-separator;
+
+        .field--name-field-provus-title {
+          padding: rem-calc(19 23);
+          font-size: rem-calc(19);
+          line-height: rem-calc(28);
+          font-weight: 600;
+          color: $black;
+          position: relative;
+          
+
+          &:hover {
+            cursor: pointer;
+
+            &::before {
+              content: '';
+              transition: 1s;
+              position: absolute;
+              left: 0;
+              top: 0;
+              bottom: 0;
+              border: solid 5px $primary;
+            }
+          }
+
+          &::after {
+            content: '';
+            height: rem-calc(17);
+            width: rem-calc(17);
+            background-image: url('../images/add-accordion.svg');
+            background-size: rem-calc(17 17);
+            background-repeat: no-repeat;
+            right: 0;
+            position: absolute;
+            display: inline-block;
+            top: 50%;
+            right: rem-calc(23);
+            transform: translateY(-50%);
+          }
+
+          &.expanded {
+            &::after {
+              background-image: url('../images/minus-accordion.svg');
+            }
+          }
+        }
+
+        
+
+        .field--name-field-provus-body {
+          padding: rem-calc(19 23);
+          display: none;
+        }
+      }
+
+      &:first-child {
+        border-top: solid rem-calc(1) $accordion-separator;
       }
     }
   }

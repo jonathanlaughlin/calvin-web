@@ -15,6 +15,7 @@ dependencies:
     - field.field.node.off_campus_programs.field_cost_estimate_or_exact
     - field.field.node.off_campus_programs.field_cultural_acclimation_diffi
     - field.field.node.off_campus_programs.field_cultural_interaction
+    - field.field.node.off_campus_programs.field_feature_image
     - field.field.node.off_campus_programs.field_gpa
     - field.field.node.off_campus_programs.field_health_and_safety_consider
     - field.field.node.off_campus_programs.field_health_considerations
@@ -29,6 +30,9 @@ dependencies:
     - field.field.node.off_campus_programs.field_off_campus_region
     - field.field.node.off_campus_programs.field_physical_expectations
     - field.field.node.off_campus_programs.field_profile_cost
+    - field.field.node.off_campus_programs.field_program_details_accordion
+    - field.field.node.off_campus_programs.field_program_details_descriptio
+    - field.field.node.off_campus_programs.field_program_details_header
     - field.field.node.off_campus_programs.field_program_directors
     - field.field.node.off_campus_programs.field_program_type
     - field.field.node.off_campus_programs.field_safety_and_security_concer
@@ -40,6 +44,7 @@ dependencies:
     - content_moderation
     - datetime
     - field_group
+    - inline_entity_form
     - media_library
     - path
     - text
@@ -69,6 +74,22 @@ third_party_settings:
         description: ''
         required_fields: true
         effect: none
+    group_program_details:
+      children:
+        - field_program_details_header
+        - field_program_details_descriptio
+        - field_program_details_accordion
+      label: 'Program Details'
+      region: content
+      parent_name: ''
+      weight: 31
+      format_type: fieldset
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        description: ''
+        required_fields: true
 id: node.off_campus_programs.default
 targetEntityType: node
 bundle: off_campus_programs
@@ -126,7 +147,7 @@ content:
     third_party_settings: {  }
   field_content_manager:
     type: entity_reference_autocomplete
-    weight: 51
+    weight: 32
     region: content
     settings:
       match_operator: CONTAINS
@@ -136,7 +157,7 @@ content:
     third_party_settings: {  }
   field_core_fulfillment:
     type: string_textarea
-    weight: 55
+    weight: 27
     region: content
     settings:
       rows: 5
@@ -177,6 +198,13 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
+  field_feature_image:
+    type: media_library_widget
+    weight: 22
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
   field_gpa:
     type: string_textfield
     weight: 15
@@ -187,7 +215,7 @@ content:
     third_party_settings: {  }
   field_health_and_safety_consider:
     type: string_textarea
-    weight: 57
+    weight: 29
     region: content
     settings:
       rows: 5
@@ -219,7 +247,7 @@ content:
     third_party_settings: {  }
   field_min_gpa_requirement:
     type: string_textfield
-    weight: 53
+    weight: 25
     region: content
     settings:
       size: 60
@@ -227,7 +255,7 @@ content:
     third_party_settings: {  }
   field_off_campus_accommodations:
     type: string_textarea
-    weight: 56
+    weight: 28
     region: content
     settings:
       rows: 5
@@ -235,7 +263,7 @@ content:
     third_party_settings: {  }
   field_off_campus_courses:
     type: string_textarea
-    weight: 54
+    weight: 26
     region: content
     settings:
       rows: 5
@@ -259,7 +287,7 @@ content:
     third_party_settings: {  }
   field_off_campus_region:
     type: options_select
-    weight: 52
+    weight: 24
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -275,9 +303,43 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
+  field_program_details_accordion:
+    type: inline_entity_form_complex
+    weight: 35
+    region: content
+    settings:
+      form_mode: default
+      override_labels: false
+      label_singular: ''
+      label_plural: ''
+      allow_new: true
+      allow_existing: false
+      match_operator: CONTAINS
+      allow_duplicate: false
+      collapsible: false
+      collapsed: false
+      revision: false
+      removed_reference: optional
+    third_party_settings: {  }
+  field_program_details_descriptio:
+    type: string_textarea
+    weight: 34
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_program_details_header:
+    type: string_textfield
+    weight: 33
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
   field_program_directors:
     type: entity_reference_autocomplete
-    weight: 58
+    weight: 30
     region: content
     settings:
       match_operator: CONTAINS
@@ -354,7 +416,7 @@ content:
       placeholder: ''
     third_party_settings: {  }
   url_redirects:
-    weight: 22
+    weight: 23
     region: content
     settings: {  }
     third_party_settings: {  }
