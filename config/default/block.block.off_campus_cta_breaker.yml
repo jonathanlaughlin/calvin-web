@@ -1,0 +1,28 @@
+uuid: 3722b70d-904f-49b6-8352-7caf0a44fac9
+langcode: en
+status: true
+dependencies:
+  module:
+    - calvin_blocks
+    - node
+  theme:
+    - provus_calvin
+id: off_campus_cta_breaker
+theme: provus_calvin
+region: featured_bottom_third
+weight: 0
+provider: null
+plugin: calvin_cta_breaker
+settings:
+  id: calvin_cta_breaker
+  label: 'Start your application today!'
+  label_display: visible
+  provider: calvin_blocks
+visibility:
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'
+    bundles:
+      off_campus_programs: off_campus_programs

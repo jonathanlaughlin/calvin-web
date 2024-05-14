@@ -78,15 +78,11 @@
   ]
 %}
 {% set background_image_style = 'provus_large_banner' %}
-{% set banner_small = content.field_provus_large_banner_small[0]['#markup'] %}
-{% if banner_small == 'True' %}
-  {% set background_image_style = 'provus_short_banner' %}
-  {%
-    set classes = classes|merge([
-      'component__large-banner--small'
-    ])
-  %}
-{% endif %}
+{%
+  set classes = classes|merge([
+    'component__large-banner--small'
+  ])
+%}
 
 <div{{ attributes.addClass(classes) }}>
   {% if content.field_banner_image|render %}
@@ -102,7 +98,7 @@
           <h1 class="large-banner-title">{{ label }}</h1>
         {% endif %}
         {% if content.field_application_link|render %}
-          {{ content.field_application_link }}
+          <a class="btn-primary btn-apply" href="{{ content.field_application_link[0]['#url'] }}">{{ content.field_application_link[0]['#title'] }}</a>
         {% endif %}
       </div>
     </div>
