@@ -7,6 +7,7 @@
 
 use Drupal\Core\Form\FormStateInterface;
 use Drupal\node\NodeInterface;
+use Drupal\Core\Url;
 
 /**
  * Implements hook_form_system_theme_settings_alter() for settings form.
@@ -720,7 +721,8 @@ function provus_calvin_preprocess_node__majors_and_programs(&$variables) {
 
   // Override the url if external url is set.
   if ($node->hasField('field_external_url') && !$node->get('field_external_url')->isEmpty()) {
-    $variables['url'] = $node->get('field_external_url')->uri;
+    $uri = $node->get('field_external_url')->uri;
+    $variables['url'] = Url::fromUri($uri);
   }
 }
 
