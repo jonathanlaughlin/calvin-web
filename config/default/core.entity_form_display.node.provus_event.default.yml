@@ -25,6 +25,7 @@ dependencies:
     - field.field.node.provus_event.field_presenters
     - field.field.node.provus_event.field_price
     - field.field.node.provus_event.field_provus_smartdate
+    - field.field.node.provus_event.field_provus_speaker
     - field.field.node.provus_event.field_register
     - field.field.node.provus_event.field_register_deadline
     - field.field.node.provus_event.field_series
@@ -60,6 +61,7 @@ third_party_settings:
         - field_live_streaming
         - field_underwriters
         - field_partnership_with
+        - field_provus_speaker
       label: 'January Series'
       region: content
       parent_name: ''
@@ -148,7 +150,7 @@ content:
     third_party_settings: {  }
   field_content_manager:
     type: entity_reference_autocomplete
-    weight: 29
+    weight: 30
     region: content
     settings:
       match_operator: CONTAINS
@@ -515,7 +517,7 @@ content:
           postal-code: false
   field_live_streaming:
     type: link_default
-    weight: 35
+    weight: 34
     region: content
     settings:
       placeholder_url: ''
@@ -524,7 +526,7 @@ content:
       conditional_fields: {  }
   field_live_video_embed:
     type: link_default
-    weight: 34
+    weight: 33
     region: content
     settings:
       placeholder_url: ''
@@ -549,7 +551,7 @@ content:
     third_party_settings: {  }
   field_partnership_with:
     type: text_textarea
-    weight: 37
+    weight: 36
     region: content
     settings:
       rows: 5
@@ -627,6 +629,16 @@ content:
           WEEKLY: WEEKLY
           MONTHLY: MONTHLY
           YEARLY: YEARLY
+  field_provus_speaker:
+    type: entity_reference_autocomplete
+    weight: 37
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
   field_register:
     type: link_default
     weight: 17
@@ -656,7 +668,7 @@ content:
     third_party_settings: {  }
   field_student_organization:
     type: entity_reference_autocomplete
-    weight: 27
+    weight: 28
     region: content
     settings:
       match_operator: CONTAINS
@@ -666,7 +678,7 @@ content:
     third_party_settings: {  }
   field_underwriters:
     type: text_textarea
-    weight: 36
+    weight: 35
     region: content
     settings:
       rows: 5
@@ -773,7 +785,7 @@ content:
       placeholder: ''
     third_party_settings: {  }
   url_redirects:
-    weight: 28
+    weight: 29
     region: content
     settings: {  }
     third_party_settings: {  }

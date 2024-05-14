@@ -553,6 +553,7 @@ function provus_calvin_preprocess_node__provus_event(&$variables) {
     $markup = '<div class="person-node event-speaker-header">';
     $markup .= '<div class="main-content">';
     $markup .= '<h2>' . t('Speaker') . '</h2>';
+    $markup .= '<hr>';
     $markup .= "</div>";
     $markup .= "</div>";
 
