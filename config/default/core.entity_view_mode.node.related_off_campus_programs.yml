@@ -1,0 +1,10 @@
+uuid: 04197e73-189f-4033-9d9b-0ea82d21a839
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.related_off_campus_programs
+label: 'Related Off Campus Programs'
+targetEntityType: node
+cache: true

@@ -1,0 +1,17 @@
+uuid: a9d0df05-4aec-4f08-be71-60c76083a3a9
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: related_off_campus_program
+label: 'Related Off Campus Program'
+effects:
+  ec0b1510-2600-4440-8293-b4e24dad268b:
+    uuid: ec0b1510-2600-4440-8293-b4e24dad268b
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 249
+      height: 194
+      crop_type: focal_point

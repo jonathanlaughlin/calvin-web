@@ -1,0 +1,19 @@
+uuid: ef95f33b-60e1-4b07-97a1-91fe8134e6c0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_health_and_safety_consider
+    - node.type.off_campus_programs
+id: node.off_campus_programs.field_health_and_safety_consider
+field_name: field_health_and_safety_consider
+entity_type: node
+bundle: off_campus_programs
+label: 'Health and safety considerations'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

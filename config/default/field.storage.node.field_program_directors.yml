@@ -1,0 +1,19 @@
+uuid: 768b6e0b-3f37-4cb9-8a9b-6535a01ace6a
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_program_directors
+field_name: field_program_directors
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

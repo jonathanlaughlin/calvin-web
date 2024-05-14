@@ -1,0 +1,139 @@
+uuid: 9fabfc46-fac2-4a51-97d1-c7971385ba7a
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.program_directors
+    - field.field.node.provus_person.field_academic_interests
+    - field.field.node.provus_person.field_academic_title
+    - field.field.node.provus_person.field_awards
+    - field.field.node.provus_person.field_biography
+    - field.field.node.provus_person.field_building
+    - field.field.node.provus_person.field_content_manager
+    - field.field.node.provus_person.field_departments
+    - field.field.node.provus_person.field_education
+    - field.field.node.provus_person.field_facebook_link
+    - field.field.node.provus_person.field_id
+    - field.field.node.provus_person.field_identifier
+    - field.field.node.provus_person.field_instagram_link
+    - field.field.node.provus_person.field_job_function
+    - field.field.node.provus_person.field_metatag
+    - field.field.node.provus_person.field_name
+    - field.field.node.provus_person.field_pedagogy
+    - field.field.node.provus_person.field_performances_or_exhibition
+    - field.field.node.provus_person.field_person_publications
+    - field.field.node.provus_person.field_personal_website
+    - field.field.node.provus_person.field_professional_associations
+    - field.field.node.provus_person.field_professional_experience
+    - field.field.node.provus_person.field_professional_services
+    - field.field.node.provus_person.field_provus_additional_info
+    - field.field.node.provus_person.field_provus_email
+    - field.field.node.provus_person.field_provus_media_image
+    - field.field.node.provus_person.field_research
+    - field.field.node.provus_person.field_research_and_scholarship
+    - field.field.node.provus_person.field_room
+    - field.field.node.provus_person.field_short_description
+    - field.field.node.provus_person.field_student_organization
+    - field.field.node.provus_person.field_telephone
+    - field.field.node.provus_person.field_twitter_link
+    - field.field.node.provus_person.field_type_of_profile
+    - image.style.card_person
+    - node.type.provus_person
+  module:
+    - layout_builder
+    - media
+    - name
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+_core:
+  default_config_hash: U7yHWfJLDBftstqjSX252-luiD3Wn1SLTFUkuVjLHV8
+id: node.provus_person.program_directors
+targetEntityType: node
+bundle: provus_person
+mode: program_directors
+content:
+  field_academic_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_name:
+    type: name_default
+    label: hidden
+    settings:
+      format: default
+      markup: none
+      list_format: ''
+      link_target: ''
+      preferred_field_reference: ''
+      preferred_field_reference_separator: ', '
+      alternative_field_reference: ''
+      alternative_field_reference_separator: ', '
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_provus_email:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_provus_media_image:
+    type: media_thumbnail
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: card_person
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_telephone:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden:
+  addtoany: true
+  content_moderation_control: true
+  field_academic_interests: true
+  field_awards: true
+  field_biography: true
+  field_building: true
+  field_content_manager: true
+  field_departments: true
+  field_education: true
+  field_facebook_link: true
+  field_id: true
+  field_identifier: true
+  field_instagram_link: true
+  field_job_function: true
+  field_metatag: true
+  field_pedagogy: true
+  field_performances_or_exhibition: true
+  field_person_publications: true
+  field_personal_website: true
+  field_professional_associations: true
+  field_professional_experience: true
+  field_professional_services: true
+  field_provus_additional_info: true
+  field_research: true
+  field_research_and_scholarship: true
+  field_room: true
+  field_short_description: true
+  field_student_organization: true
+  field_twitter_link: true
+  field_type_of_profile: true
+  links: true
+  search_api_excerpt: true
