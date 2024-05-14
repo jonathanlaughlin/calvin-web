@@ -250,6 +250,13 @@
         $(this).parents('form').submit();
       });
 
+      // Exposed Form Search submit via keyboard.
+      $('.views-exposed-form .js-form-item-title').keyup(function (e) {
+        if (e.keyCode == 13) {
+          $(this).parents('form').submit();
+        }
+       });
+
       // Search popup.
       $('.search-bar-popup .search-bar-popup__icon').click(function (e) {
         $(this).parents('form').submit();
