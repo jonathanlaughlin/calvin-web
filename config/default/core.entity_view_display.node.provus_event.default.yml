@@ -25,6 +25,7 @@ dependencies:
     - field.field.node.provus_event.field_presenters
     - field.field.node.provus_event.field_price
     - field.field.node.provus_event.field_provus_smartdate
+    - field.field.node.provus_event.field_provus_speaker
     - field.field.node.provus_event.field_register
     - field.field.node.provus_event.field_register_deadline
     - field.field.node.provus_event.field_series
@@ -246,6 +247,14 @@ content:
       current_upcoming: true
     third_party_settings: {  }
     weight: 2
+    region: content
+  field_provus_speaker:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 140
     region: content
   field_register:
     type: link

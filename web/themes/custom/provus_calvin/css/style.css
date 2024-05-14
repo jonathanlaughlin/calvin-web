@@ -22082,6 +22082,9 @@ body.node--type-provus-page .background-transparent #navbar-main {
   .node--type-provus-event .layout .block-views {
     margin: 0; }
 
+.node--type-provus-event .person-node.event-speaker-header {
+  padding-bottom: 1.875rem; }
+
 .view-provus-events.view-display-id-event_presenters {
   padding: 0 0 1.25rem;
   border-bottom: 0.0625rem solid #DCDCDC;

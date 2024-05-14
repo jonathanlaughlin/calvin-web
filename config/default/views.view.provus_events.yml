@@ -3075,7 +3075,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<div class=\"event__location\">\r\n  <div class=\"row\">\r\n    <div class=\"event__location__address col-xs-12 col-md-4\">\r\n      {{ field_on_campus_location_1 }}\r\n      {{ field_address }}\r\n    </div>\r\n    <div class=\"event__location__map col-xs-12 col-md-8\">\r\n      {{ field_geolocation }}\r\n    </div>\r\n  </div>\r\n</div>"
+            text: "{% if field_on_campus_location_1 or field_geolocation %}\r\n<div class=\"event__location\">\r\n  <div class=\"row\">\r\n    <div class=\"event__location__address col-xs-12 col-md-4\">\r\n      {{ field_on_campus_location_1 }}\r\n      {{ field_address }}\r\n    </div>\r\n    <div class=\"event__location__map col-xs-12 col-md-8\">\r\n      {{ field_geolocation }}\r\n    </div>\r\n  </div>\r\n</div>\r\n{% endif %}"
             make_link: false
             path: ''
             absolute: false

@@ -1,0 +1,29 @@
+uuid: 7c589a8c-0b35-4992-b52b-28e82ef08289
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_provus_speaker
+    - node.type.provus_event
+    - node.type.provus_person
+id: node.provus_event.field_provus_speaker
+field_name: field_provus_speaker
+entity_type: node
+bundle: provus_event
+label: Speaker
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      provus_person: provus_person
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

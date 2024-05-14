@@ -76,7 +76,7 @@
 <article{{ attributes.addClass(classes) }}>
   <header>
     {{ title_prefix }}
-    {% if label and not page %}
+    {% if label and not page and parent_node_bundle != 'provus_event' %}
       <h2{{ title_attributes.addClass('node__title') }}>
         <a href="{{ url }}" rel="bookmark">{{ label }}</a>
       </h2>
@@ -89,7 +89,11 @@
         <div class="main-content">
           <div class="person-header">
             {% if content.field_name %}
-              <h1>{{ content.field_name.0 }}</h1>
+              {% if parent_node_bundle == 'provus_event' %}
+                <h2>{{ content.field_name.0 }}</h2>
+              {% else %}
+                <h1>{{ content.field_name.0 }}</h1>
+              {% endif %}
               <div>{{ content.field_academic_title.0 }}</div>
             {% endif %}
 
