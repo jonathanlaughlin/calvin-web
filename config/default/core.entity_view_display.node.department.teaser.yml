@@ -14,14 +14,11 @@ dependencies:
     - field.field.node.department.field_department_email
     - field.field.node.department.field_department_fax
     - field.field.node.department.field_department_phone
-    - field.field.node.department.field_events
     - field.field.node.department.field_facebook_page
     - field.field.node.department.field_faculty_view_description
     - field.field.node.department.field_identifier
     - field.field.node.department.field_instagram_link
-    - field.field.node.department.field_majors_and_programs
     - field.field.node.department.field_questions_contact
-    - field.field.node.department.field_related_news
     - field.field.node.department.field_twitter_page
     - field.field.node.department.layout_builder__layout
     - node.type.department
@@ -62,14 +59,11 @@ hidden:
   field_department_email: true
   field_department_fax: true
   field_department_phone: true
-  field_events: true
   field_facebook_page: true
   field_faculty_view_description: true
   field_identifier: true
   field_instagram_link: true
-  field_majors_and_programs: true
   field_questions_contact: true
-  field_related_news: true
   field_twitter_page: true
   layout_builder__layout: true
   search_api_excerpt: true
