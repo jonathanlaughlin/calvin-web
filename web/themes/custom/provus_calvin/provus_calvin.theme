@@ -542,6 +542,29 @@ function provus_calvin_preprocess_page(&$variables) {
     }
 }
 
+function provus_calvin_preprocess_node__provus_event(&$variables) {
+  // Append speaker if January Series.
+  $view_builder = \Drupal::entityTypeManager()->getViewBuilder('node');
+  $storage = \Drupal::entityTypeManager()->getStorage('node');
+  $event = $variables['node'];
+  if (!$event->get('field_provus_speaker')->isEmpty()) {
+    $person_id = $event->field_provus_speaker->target_id;
+    $person = $storage->load($person_id);
+    $markup = '<div class="person-node event-speaker-header">';
+    $markup .= '<div class="main-content">';
+    $markup .= '<h2>' . t('Speaker') . '</h2>';
+    $markup .= '<hr>';
+    $markup .= "</div>";
+    $markup .= "</div>";
+
+    $header = [
+      '#type' => 'markup',
+      '#markup' => $markup,
+    ];
+    $variables['content']['field_provus_speaker_header'] = $header;
+    $variables['content']['field_provus_speaker'] = $view_builder->view($person, 'full');
+  }
+}
 /**
  * Implements hook_preprocess_node__provus_peson().
  */
@@ -605,6 +628,21 @@ function provus_calvin_preprocess_node__provus_person(&$variables) {
         ->view($node, 'events_appearances');
     }
   }
+
+  // Check if page is loaded on somewhere else.
+  $node = \Drupal::routeMatch()->getParameter('entity');
+  if (\Drupal::routeMatch()->getParameter('node')) {
+    $node = \Drupal::routeMatch()->getParameter('node');
+  }
+  elseif (\Drupal::routeMatch()->getParameter('node_preview')) {
+    $node = \Drupal::routeMatch()->getParameter('node_preview');
+  }
+
+  $variables['parent_node_bundle'] = FALSE;
+  if ($node && $node instanceof NodeInterface) {
+    $variables['parent_node_bundle'] = $node->bundle();
+  }
+  
 
   $variables['#cache']['tags'] = [
     'node_type:provus_news',

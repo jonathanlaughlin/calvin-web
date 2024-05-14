@@ -28,6 +28,9 @@
       margin: 0;
     }
   }
+  .person-node.event-speaker-header {
+    padding-bottom: rem-calc(30);
+  }
 }
 
 .view-provus-events.view-display-id-event_presenters {
@@ -181,12 +184,26 @@
 
     &__image {
       margin-bottom: rem-calc(30);
-
+      position: relative;
       img {
         height: rem-calc(450);
         width: 100%;
         object-fit: cover;
         margin: 0;
+      }
+      .january-series-image-overlay {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        img {
+          max-width: 100%;
+          height: auto;
+          flex-shrink: 0;
+          @include media-breakpoint-up(sm) {
+            max-width: rem-calc(665);
+            height: rem-calc(375);
+          }
+        }
       }
     }
 
@@ -240,6 +257,14 @@
             margin: auto 0 auto auto;
           }
         }
+      }
+    }
+
+    &__january-series-logo {
+      padding-right: rem-calc(20);
+      img {
+        max-width: rem-calc(100);
+        height: rem-calc(35);
       }
     }
   }

@@ -88,11 +88,21 @@
     <div class="event-calendar__right">
       <div class="event-calendar__image">
         {{ content.field_banner_image }}
+        {% if content.field_event_type.0 and content.field_event_type.0['#title'] == 'January Series' %}
+          <div class="event-calendar-january-series-overlay">
+            <a href="{{ content.field_banner_image.0['#url'] }}" tabindex="-1">
+              {% include '@provus_calvin/images/january-series-bg-overlay.svg' %}
+            </a>
+          </div>
+        {% endif %}
       </div>
     </div>
     {% endif %}
     <div class="event-calendar__left">
       <div class="event-calendar__date">{{ content.field_provus_smartdate.0.start.date.value['#markup']|date('M d, Y') }}</div>
+      {% if content.field_event_type.0 and content.field_event_type.0['#title'] == 'January Series' %}
+        <div class="event-calendar__january-series">{% include '@provus_calvin/images/january-series-logo.svg' %}</div>
+      {% endif %}
       <h4 class="event-calendar__title"><a href="{{ url }}">{{ label }}</a></h4>
       <div class="event-calendar__date-location">
         <div class="event-calendar__date-location__date">

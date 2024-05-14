@@ -26,6 +26,7 @@ dependencies:
     - field.field.node.provus_event.field_presenters
     - field.field.node.provus_event.field_price
     - field.field.node.provus_event.field_provus_smartdate
+    - field.field.node.provus_event.field_provus_speaker
     - field.field.node.provus_event.field_register
     - field.field.node.provus_event.field_register_deadline
     - field.field.node.provus_event.field_series
@@ -125,6 +126,7 @@ hidden:
   field_partnership_with: true
   field_presenters: true
   field_price: true
+  field_provus_speaker: true
   field_register: true
   field_register_deadline: true
   field_series: true

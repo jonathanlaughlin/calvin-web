@@ -11,6 +11,7 @@ dependencies:
     - field.storage.node.field_banner_image
     - field.storage.node.field_buy_tickets
     - field.storage.node.field_buy_tickets_deadline
+    - field.storage.node.field_event_type
     - field.storage.node.field_geolocation
     - field.storage.node.field_on_campus_location
     - field.storage.node.field_price
@@ -20,8 +21,6 @@ dependencies:
     - filter.format.plain_text
     - node.type.provus_event
     - taxonomy.vocabulary.event_type
-  content:
-    - 'taxonomy_term:event_type:38fee397-b77e-413b-8d2d-b8ba227ef2a3'
   module:
     - address
     - datetime
@@ -1658,6 +1657,69 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
+        field_event_type:
+          id: field_event_type
+          table: node__field_event_type
+          field: field_event_type
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: ''
+          exclude: true
+          alter:
+            alter_text: false
+            text: ''
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: ''
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: false
+          element_wrapper_type: ''
+          element_wrapper_class: ''
+          element_default_classes: true
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: true
+          click_sort_column: target_id
+          type: entity_reference_label
+          settings:
+            link: false
+          group_column: target_id
+          group_columns: {  }
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
         field_provus_smartdate:
           id: field_provus_smartdate
           table: node__field_provus_smartdate
@@ -1893,7 +1955,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<div class=\"event__date-time\">\r\n{{ field_provus_smartdate }}\r\n{{ field_provus_smartdate_1 }}\r\n{{ field_price }}\r\n</div>"
+            text: "<div class=\"event__date-time\">\r\n{% if field_event_type == \"January Series\" %}\r\n    <div class=\"item-list event__january-series-logo\">\r\n      <img src=\"/themes/custom/provus_calvin/images/january-series-logo.svg\"/>\r\n   </div>\r\n{% endif %}\r\n{{ field_provus_smartdate }}\r\n{{ field_provus_smartdate_1 }}\r\n{{ field_price }}\r\n</div>"
             make_link: false
             path: ''
             absolute: false
@@ -2629,7 +2691,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: '<div class="event__image">{{ field_banner_image }}</div>'
+            text: "<div class=\"event__image\">\r\n  {{ field_banner_image }}\r\n  {% if field_event_type == \"January Series\" %}\r\n    <div class=\"january-series-image-overlay\">\r\n      <img src=\"/themes/custom/provus_calvin/images/january-series-bg-overlay.svg\"/>\r\n    </div>\r\n  {% endif %}\r\n</div>\r\n"
             make_link: false
             path: ''
             absolute: false
@@ -3013,7 +3075,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<div class=\"event__location\">\r\n  <div class=\"row\">\r\n    <div class=\"event__location__address col-xs-12 col-md-4\">\r\n      {{ field_on_campus_location_1 }}\r\n      {{ field_address }}\r\n    </div>\r\n    <div class=\"event__location__map col-xs-12 col-md-8\">\r\n      {{ field_geolocation }}\r\n    </div>\r\n  </div>\r\n</div>"
+            text: "{% if field_on_campus_location_1 or field_geolocation %}\r\n<div class=\"event__location\">\r\n  <div class=\"row\">\r\n    <div class=\"event__location__address col-xs-12 col-md-4\">\r\n      {{ field_on_campus_location_1 }}\r\n      {{ field_address }}\r\n    </div>\r\n    <div class=\"event__location__map col-xs-12 col-md-8\">\r\n      {{ field_geolocation }}\r\n    </div>\r\n  </div>\r\n</div>\r\n{% endif %}"
             make_link: false
             path: ''
             absolute: false
@@ -3111,6 +3173,7 @@ display:
         - 'config:field.storage.node.field_banner_image'
         - 'config:field.storage.node.field_buy_tickets'
         - 'config:field.storage.node.field_buy_tickets_deadline'
+        - 'config:field.storage.node.field_event_type'
         - 'config:field.storage.node.field_geolocation'
         - 'config:field.storage.node.field_on_campus_location'
         - 'config:field.storage.node.field_price'
