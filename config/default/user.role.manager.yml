@@ -56,9 +56,12 @@ dependencies:
     - core.entity_view_display.node.provus_page.full
     - core.entity_view_display.node.research_scholarship.full
     - core.entity_view_display.node.student_organization.full
+    - filter.format.basic_html
+    - filter.format.full_html
     - node.type.bootstrap_site_alert
     - node.type.department
     - node.type.issue
+    - node.type.live_streams
     - node.type.off_campus_programs
     - node.type.place
     - node.type.policies
@@ -75,6 +78,7 @@ dependencies:
     - block_content
     - content_moderation
     - contextual
+    - filter
     - layout_builder
     - node
     - system
@@ -118,6 +122,7 @@ permissions:
   - 'create call_out block content'
   - 'create department content'
   - 'create issue content'
+  - 'create live_streams content'
   - 'create oembed_iframe block content'
   - 'create off_campus_programs content'
   - 'create photo_gallery_item block content'
@@ -175,6 +180,7 @@ permissions:
   - 'edit any call_out block content'
   - 'edit any department content'
   - 'edit any issue content'
+  - 'edit any live_streams content'
   - 'edit any oembed_iframe block content'
   - 'edit any off_campus_programs content'
   - 'edit any photo_gallery_item block content'
@@ -227,6 +233,7 @@ permissions:
   - 'edit own bootstrap_site_alert content'
   - 'edit own department content'
   - 'edit own issue content'
+  - 'edit own live_streams content'
   - 'edit own off_campus_programs content'
   - 'edit own place content'
   - 'edit own policies content'
@@ -242,6 +249,7 @@ permissions:
   - 'revert bootstrap_site_alert revisions'
   - 'revert department revisions'
   - 'revert issue revisions'
+  - 'revert live_streams revisions'
   - 'revert off_campus_programs revisions'
   - 'revert place revisions'
   - 'revert policies revisions'
@@ -258,6 +266,8 @@ permissions:
   - 'use basic transition send_to_draft'
   - 'use basic transition send_to_needs_review'
   - 'use basic transition unpublish'
+  - 'use text format basic_html'
+  - 'use text format full_html'
   - 'view all revisions'
   - 'view any app_checklist_item block content history'
   - 'view any app_checklist_other_info_item block content history'
@@ -307,6 +317,7 @@ permissions:
   - 'view department revisions'
   - 'view issue revisions'
   - 'view latest version'
+  - 'view live_streams revisions'
   - 'view off_campus_programs revisions'
   - 'view own unpublished content'
   - 'view place revisions'

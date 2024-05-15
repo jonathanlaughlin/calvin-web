@@ -3,6 +3,8 @@ langcode: en
 status: true
 dependencies:
   config:
+    - filter.format.basic_html
+    - filter.format.full_html
     - node.type.provus_event
     - taxonomy.vocabulary.event_series
     - taxonomy.vocabulary.event_type
@@ -10,6 +12,7 @@ dependencies:
   module:
     - content_moderation
     - contextual
+    - filter
     - media
     - node
     - system
@@ -29,13 +32,14 @@ permissions:
   - 'create provus_event content'
   - 'create terms in event_series'
   - 'create terms in event_type'
-  - 'edit any provus_event content'
   - 'edit own provus_event content'
   - 'use basic transition create_new_draft'
   - 'use basic transition publish'
   - 'use basic transition send_to_draft'
   - 'use basic transition send_to_needs_review'
   - 'use basic transition unpublish'
+  - 'use text format basic_html'
+  - 'use text format full_html'
   - 'view any unpublished content'
   - 'view latest version'
   - 'view media'
