@@ -200,11 +200,14 @@ class CalvinEmsEventConnector {
         ]);
 
       // Create new node if not existing.
+      $node_process = '';
       if (empty($node)) {
         $node = Node::create(['type' => 'provus_event']);
+        $node_process = 'Created';
       }
       else {
         $node = reset($node);
+        $node_process = 'Updated';
       }
 
       // Event Type.
@@ -235,6 +238,9 @@ class CalvinEmsEventConnector {
       $node->set('moderation_state', 'published');
       $node->setPublished();
       $node->save();
+
+      // Log entry.
+      $this->logger->info($node_process . ' Event: ' . $event['eventName']);
     }
   }
 
