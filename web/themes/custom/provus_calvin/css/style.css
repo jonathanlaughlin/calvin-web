@@ -13587,10 +13587,17 @@ body.js-off-canvas-dialog-open::after {
   -webkit-box-shadow: 0 0 0 2px var(--color-white), 0 0 0 5px var(--color-focus);
           box-shadow: 0 0 0 2px var(--color-white), 0 0 0 5px var(--color-focus); }
 
-.acalog {
+.calvin-acalog-integration {
   margin: 1.875rem 0; }
-  .acalog > li::before {
-    display: none; }
+
+.acalog {
+  margin: 0; }
+  .acalog:first-of-type > li > a {
+    border-top: 0.0625rem solid #DCDCDC; }
+  .acalog > li {
+    margin: 0 !important; }
+    .acalog > li::before {
+      display: none; }
   .acalog-program {
     padding-left: 0 !important; }
     .acalog-program > a {
@@ -13598,19 +13605,38 @@ body.js-off-canvas-dialog-open::after {
       font-family: "Fjalla One", sans-serif;
       font-weight: 400;
       font-style: normal;
-      font-size: 1.75rem;
-      line-height: 2.375rem;
+      font-size: 1.3125rem;
+      line-height: 1.938rem;
       margin: 1rem 0;
       width: auto;
       color: #8C2131;
-      margin: 0 !important; }
+      margin: 0 !important;
+      display: block !important;
+      border-radius: 0;
+      border-bottom: 0.0625rem solid #DCDCDC;
+      padding: 0.9375rem 2.8125rem 0.9375rem 1.25rem;
+      position: relative; }
       .acalog-program > a__link {
         color: inherit; }
         .acalog-program > a__link:hover {
           color: inherit; }
+      .acalog-program > a::after {
+        content: ' Courses'; }
+      .acalog-program > a::before {
+        font-family: "Font Awesome 5 Free";
+        font-weight: 900;
+        position: absolute;
+        right: 1.25rem;
+        top: 50%;
+        -webkit-transform: translateY(-50%);
+             -o-transform: translateY(-50%);
+                transform: translateY(-50%); }
     .acalog-program.acalog-program-open > a {
-      padding: 0.3125rem 0.625rem;
-      border-color: #DCDCDC; }
+      padding: 0.9375rem 2.8125rem 0.3125rem 1.25rem;
+      border-color: #DCDCDC;
+      border-top: 0; }
+      .acalog-program.acalog-program-open > a::before {
+        content: '\f068'; }
     .acalog-program.acalog-program-open .acalog-program-container {
       display: block;
       padding: 1rem;
@@ -13642,6 +13668,8 @@ body.js-off-canvas-dialog-open::after {
           color: inherit; }
           .acalog-program.acalog-program-open .acalog-program-container h3__link:hover {
             color: inherit; }
+    .acalog-program:not(.acalog-program-open) > a::before {
+      content: '\2b'; }
     .acalog-program:not(.acalog-program-open) .acalog-program-container {
       display: none; }
     .acalog-program-name {
