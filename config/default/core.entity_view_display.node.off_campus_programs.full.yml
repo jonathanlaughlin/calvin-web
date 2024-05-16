@@ -332,7 +332,7 @@ third_party_settings:
                 type: entity_reference_entity_view
                 label: hidden
                 settings:
-                  view_mode: program_directors
+                  view_mode: sidebar_presenters
                 third_party_settings: {  }
             weight: 2
             additional:

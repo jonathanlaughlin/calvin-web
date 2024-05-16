@@ -45,6 +45,22 @@
       line-height: rem-calc(31);
     }
 
+    .content {
+      .field__items {
+        > .field__item {
+          margin-left: rem-calc(-12);
+          padding-left: rem-calc(12);
+          margin-bottom: rem-calc(50);
+          border-bottom: solid rem-calc(1) $hr-color;
+
+          @include media-breakpoint-up(lg) {
+            margin-left: rem-calc(-40);
+            padding-left: rem-calc(40);
+          }
+        }
+      }
+    } 
+
     .card-img-top {
       background: none;
 
@@ -53,7 +69,7 @@
       }
 
       img {
-        width: rem-calc(78);
+        width: 100%;
         aspect-ratio: 1/1;
       }
     }
@@ -84,7 +100,6 @@
       .card-contact {
         margin-top: rem-calc(10);
         display: flex;
-        gap: rem-calc(10);
         svg {
           color: $black;
           margin-right: rem-calc(5);
@@ -97,6 +112,10 @@
         &__telephone {
           display: flex;
           align-items: center;
+        }
+
+        &__email {
+          margin-top: rem-calc(5);
         }
       }
     }

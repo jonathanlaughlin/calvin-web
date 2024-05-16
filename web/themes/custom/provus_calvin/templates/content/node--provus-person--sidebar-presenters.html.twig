@@ -88,8 +88,8 @@
         </div>
       {% endif %}
       <div class="card-body">
-        {% if label is not empty %}
-          <a href="{{ url }}"><h3 class="card-title">{{ label }}</h3></a>
+        {% if content.field_name is not empty %}
+          <a href="{{ url }}"><h3 class="card-title">{{ content.field_name }}</h3></a>
         {% endif %}
         {% if content.field_academic_title|render %}
           <div class="card-subheader">
