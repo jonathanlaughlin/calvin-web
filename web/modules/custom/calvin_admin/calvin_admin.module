@@ -110,6 +110,12 @@ function calvin_admin_token_info() {
   $node['field_faculty_view_description'] = [
     'name' => t("Faculty view description"),
   ];
+  $node['field_event_start_date'] = [
+    'name' => t("Event Start Date"),
+  ];
+  $node['news_custom_pattern'] = [
+    'name' => t("News Custom Pattern"),
+  ];
   return [
     'types' => ['custom' => $type],
     'tokens' => ['custom' => $node],
@@ -130,6 +136,34 @@ function calvin_admin_tokens($type, $tokens, array $data = [], array $options = 
           if (!empty($node) && $node->hasField('field_faculty_view_description')) {
             $replacements[$original] = $node->field_faculty_view_description->value;
           }
+          break;
+        case 'field_event_start_date':
+          $node = \Drupal::routeMatch()->getParameter('node');
+          if (!empty($node) && $node->hasField('field_provus_smartdate')) {
+            $replacements[$original] = date('mdY', $node->field_provus_smartdate->value);
+          }
+          break;
+        case 'news_custom_pattern':
+          $node = \Drupal::routeMatch()->getParameter('node');
+          $pattern = "news-stories";
+          if (!empty($node) && $node->bundle() == 'provus_news' && $node->field_news_type->entity) {
+            $news_type = strtolower($node->field_news_type->entity->getName());
+
+            switch ($news_type) {
+              case 'publication':
+                $pattern = "publications";
+                break;
+              case 'spark':
+                $pattern = "spark";
+                break;
+              case 'news and stories':
+                $pattern = "stories";
+                break;
+              default:
+                $pattern = "news";
+            }
+          }
+          $replacements[$original] = $pattern;
           break;
       }
     }
@@ -361,7 +395,7 @@ function calvin_admin_node_presave(EntityInterface $entity) {
     // Generate path only if alias is empty.
     $node->set('path', [
       [
-        'alias' => '/january-series/events/' . $title_slug, 
+        'alias' => '/january-series/speakers/' . $title_slug, 
         'langcode' => $langcode,
         'pathauto' => FALSE,
       ]

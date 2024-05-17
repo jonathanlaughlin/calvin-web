@@ -11,9 +11,7 @@ dependencies:
     - node.type.off_campus_programs
     - node.type.place
     - node.type.policies
-    - node.type.provus_blog
     - node.type.provus_event
-    - node.type.provus_faq_page
     - node.type.provus_landing_page
     - node.type.provus_news
     - node.type.provus_page
@@ -98,9 +96,7 @@ type_settings:
       - off_campus_programs
       - place
       - policies
-      - provus_blog
       - provus_event
-      - provus_faq_page
       - provus_landing_page
       - provus_news
       - provus_page
