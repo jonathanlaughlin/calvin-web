@@ -6,6 +6,8 @@
  */
 use Drupal\Core\Entity\EntityInterface;
 use Drupal\Core\Form\FormStateInterface;
+use Drupal\taxonomy\Entity\Term;
+use Drupal\taxonomy\Entity\Vocabulary;
 
 /**
  * Implements hook_form_FORM_ID_alter().
@@ -346,10 +348,10 @@ function calvin_admin_node_presave(EntityInterface $entity) {
   if ($entity->hasLinkTemplate('canonical') &&
     \Drupal::moduleHandler()->moduleExists('pathauto') && 
     $entity->bundle() == 'provus_event' &&
-    $entity->hasField('field_event_type') &&
-    !$entity->get('field_event_type')->isEmpty()) {
+    $entity->hasField('field_series') &&
+    !$entity->get('field_series')->isEmpty()) {
     // Early bail if not January series;
-    $etype_id = $entity->field_event_type->target_id;
+    $etype_id = $entity->field_series->target_id;
     $term = \Drupal::entityTypeManager()->getStorage('taxonomy_term')->load($etype_id);
     if ($term->name->value != 'January Series') {
       return;
