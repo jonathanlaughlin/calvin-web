@@ -1,7 +1,17 @@
-.acalog {
+.calvin-acalog-integration {
   margin: rem-calc(30) 0;
-
+}
+.acalog {
+  margin: 0;
+  &:first-of-type {
+    > li {
+      > a {
+        border-top: rem-calc(1) solid $hr-color;
+      }
+    }
+  }
   > li {
+    margin: 0 !important;
     &::before {
       display: none;
     }
@@ -10,15 +20,36 @@
   &-program {
     padding-left: 0 !important;
     > a {
-      @include heading-medium;
+      @include heading-small;
       color: $primary;
       margin: 0 !important;
+      display: block !important;
+      border-radius: 0;
+      border-bottom: rem-calc(1) solid $hr-color;
+      padding: rem-calc(15) rem-calc(45) rem-calc(15) rem-calc(20);
+      position: relative;
+      &::after {
+        content: ' Courses';
+      }
+      &::before {
+        font-family: "Font Awesome 5 Free";
+        font-weight: 900;
+        position: absolute;
+        right: rem-calc(20);
+        top: 50%;
+        transform: translateY(-50%);
+      }
     }
+
     // Opened program.
     &.acalog-program-open {
       > a {
-        padding: rem-calc(5) rem-calc(10);
+        padding: rem-calc(15) rem-calc(45) rem-calc(5) rem-calc(20);
         border-color: $hr-color;
+        border-top: 0;
+        &::before {
+          content: '\f068';
+        }
       }
       .acalog-program-container {
         display: block;
@@ -34,6 +65,11 @@
     }
     // Closed program.
     &:not(.acalog-program-open) {
+      > a {
+        &::before {
+          content: '\2b';
+        }
+      }
       .acalog-program-container {
         display: none;
       }
