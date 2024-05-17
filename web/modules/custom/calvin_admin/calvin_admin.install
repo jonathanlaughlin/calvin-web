@@ -42,3 +42,21 @@ function calvin_admin_update_10001() {
     }
   } 
 }
+
+
+/**
+ * CUDV01-234: Remove blog and faq page.
+ */
+function calvin_admin_update_10002() {
+  $query = \Drupal::entityQuery('node')
+      ->condition('type', ['provus_blog', 'provus_faq_page'], 'in')
+      ->accessCheck(TRUE);
+  $nids = $query->execute();
+
+  if (!empty($nids)) {
+    $nodes = \Drupal::entityTypeManager()->getStorage('node')->loadMultiple($nids);
+    foreach($nodes as $node) {
+      $node->delete();
+    }
+  }
+}
