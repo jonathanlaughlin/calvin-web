@@ -237,6 +237,7 @@ class CalvinEmsEventConnector {
       $node->set('field_on_campus_location', $location);
       $node->set('moderation_state', 'published');
       $node->setPublished();
+      $node->setChangedTime(date('U'));
       $node->save();
 
       // Log entry.
