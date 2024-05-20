@@ -29,14 +29,6 @@ process:
   body/format:
     plugin: default_value
     default_value: full_html
-  field_provus_department:
-    -
-      plugin: pmsi_scraper_process
-      source: source_file_pathname
-    -
-      plugin: migration_lookup
-      migration:
-        - scraper_content_department
   uid:
     plugin: default_value
     default_value: 1

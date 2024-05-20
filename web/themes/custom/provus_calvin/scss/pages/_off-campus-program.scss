@@ -1,0 +1,335 @@
+.node--type-off-campus-programs {
+  .large-banner {
+    margin-bottom: 0;
+
+    .component__large-banner-content {
+      max-width: none;
+    }
+
+    &-title {
+      width: 100%;
+    }
+
+    a.btn-apply {
+      display: inline-block;
+      margin-top: rem-calc(15);
+      pading-top: rem-calc(12);
+      pading-bottom: rem-calc(12);
+    }
+  }
+
+  .flex-column-reverse {
+    padding-bottom: rem-calc(60);
+  }
+
+  .views-blockoff-campus-program-basic-information {
+    margin-top: rem-calc(40);
+    .row {
+      margin-top: rem-calc(30);
+      .col {
+        &:last-child {
+          .stat-group-icon{
+            margin-top: rem-calc(-10);
+          }
+          .stat-group-title h4 {
+            margin-top: rem-calc(8);
+          }
+        }
+      }
+    }
+  }
+
+  .field-blocknodeoff-campus-programsfield-program-directors {
+    h2 {
+      font-size: rem-calc(18);
+      line-height: rem-calc(31);
+    }
+
+    .content {
+      .field__items {
+        > .field__item {
+          margin-left: rem-calc(-12);
+          padding-left: rem-calc(12);
+          margin-bottom: rem-calc(50);
+          border-bottom: solid rem-calc(1) $hr-color;
+
+          @include media-breakpoint-up(lg) {
+            margin-left: rem-calc(-40);
+            padding-left: rem-calc(40);
+          }
+        }
+      }
+    } 
+
+    .card-img-top {
+      background: none;
+
+      * {
+        margin: 0;
+      }
+
+      img {
+        width: 100%;
+        aspect-ratio: 1/1;
+      }
+    }
+
+    .card-body {
+      padding-top: 0;
+      padding-left: 0;
+      margin-top: rem-calc(10);
+      min-height: auto;
+
+      .card-title{
+        * {
+          font-size: rem-calc(16);
+          line-height: rem-calc(28);
+        }
+      }
+
+      .card-subheader{
+        * {
+          font-size: rem-calc(14);
+          line-height: rem-calc(24);
+          font-weight: 500;
+          font-style: italic;
+          color: $gray;
+        }
+      }
+
+      .card-contact {
+        margin-top: rem-calc(10);
+        display: flex;
+        svg {
+          color: $black;
+          margin-right: rem-calc(5);
+        }
+
+        .separator {
+          color: $hr-color;
+        }
+
+        &__telephone {
+          display: flex;
+          align-items: center;
+        }
+
+        &__email {
+          margin-top: rem-calc(5);
+        }
+      }
+    }
+  }
+
+  .field--name-field-feature-image {
+    margin-bottom: rem-calc(60);
+  }
+
+  .program-details {
+    max-width: rem-calc(938);
+    margin: 0 auto;
+    margin-top: rem-calc(60);
+    margin-bottom: rem-calc(40);
+
+    .field--name-field-program-details-header {
+      font-family: $font-heading;
+      font-size: rem-calc(36);
+      line-height: rem-calc(46);
+      color: $black;
+      text-align: center;
+    }
+
+    .field--name-field-program-details-descriptio {
+      font-size: rem-calc(16);
+      line-height: rem-calc(24);
+      text-align: center;
+      color: $gray;
+      max-width: rem-calc(787);
+      margin:0 auto;
+    }
+
+    .field--name-field-program-details-accordion {
+      margin-top: rem-calc(40);
+      > .field__items {
+        > .field__item {
+          border-bottom: solid 1px $accordion-separator;
+
+          .field--name-field-provus-title {
+            padding: rem-calc(19 23);
+            font-size: rem-calc(19);
+            line-height: rem-calc(28);
+            font-weight: 600;
+            color: $black;
+            position: relative;
+            
+
+            &:hover {
+              cursor: pointer;
+
+              &::before {
+                content: '';
+                transition: 1s;
+                position: absolute;
+                left: 0;
+                top: 0;
+                bottom: 0;
+                border: solid 5px $primary;
+              }
+            }
+
+            &::after {
+              content: '';
+              height: rem-calc(17);
+              width: rem-calc(17);
+              background-image: url('../images/add-accordion.svg');
+              background-size: rem-calc(17 17);
+              background-repeat: no-repeat;
+              right: 0;
+              position: absolute;
+              display: inline-block;
+              top: 50%;
+              right: rem-calc(23);
+              transform: translateY(-50%);
+            }
+
+            &.expanded {
+              &::after {
+                background-image: url('../images/minus-accordion.svg');
+              }
+            }
+          }
+
+          .field--name-field-provus-body {
+            padding: rem-calc(19 23);
+            display: none;
+          }
+        }
+
+        &:first-child {
+          border-top: solid rem-calc(1) $accordion-separator;
+        }
+      }
+    } 
+  }
+
+  .views-blockoff-campus-program-related-off-campus-programs {
+    h2 {
+      text-align: center;
+      font-size: rem-calc(36);
+      line-height: rem-calc(46);
+    }
+
+    .content {
+      margin-top: rem-calc(20);
+
+      .view-content {
+        overflow-x: auto;
+        display: block;
+        table {
+          min-width: rem-calc(600);
+          th {
+            font-size: rem-calc(12);
+            line-height: rem-calc(21);
+            color: $black;
+            font-weight: 400;
+            text-transform: uppercase;
+          }
+
+          td {
+            color: $gray;
+          }
+
+          td.views-field-field-banner-image {
+            padding: rem-calc(23 0);
+            img {
+              width: 100%;
+              max-width: rem-calc(219);
+            }
+          }
+
+          td.views-field-title,
+          td.views-field-field-off-campus-dates,
+          td.views-field-field-gpa {
+            max-width: rem-calc(500);
+            padding: rem-calc(25 10);
+            font-size: rem-calc(14);
+            line-height: rem-calc(21);
+            color: $gray;
+
+            a {
+              color: $black;
+              font-family: $font-heading-secondary;
+              font-size: rem-calc(19);
+              font-weight: 600;
+              text-decoration: underline;
+              display: block;
+              margin-bottom: rem-calc(10);
+            }
+          }
+
+          tbody {
+            tr {
+              &:last-child {
+                border: transparent;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  #block-off-campus-cta-breaker {
+    margin-bottom: rem-calc(-30);
+    padding: rem-calc(90);
+    text-align: center;
+    background-color: $primary;
+    position: relative;
+    z-index: 11;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      right: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.9;
+      z-index: 10;
+
+      @include media-breakpoint-up(lg) {
+        background: rgba(0, 0, 0, 0.2);
+        width: 100%;
+        height: 100%;
+        clip-path: polygon(0% 0%, 25% 0%, 50% 100%, 0% 100%);
+        transform: rotate(180deg);
+      }
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: rem-calc(20);
+      align-items: center;
+      position: relative;
+      z-index: 12;
+      flex-direction: column;
+
+      @include media-breakpoint-up(md) {
+        gap: rem-calc(40);
+        flex-direction: row;
+      }
+      h2 {
+        color: $white;
+      }
+
+      a {
+        height: fit-content;
+        width: rem-calc(190);
+        padding: rem-calc(12 0);
+      }
+    }
+  }
+}

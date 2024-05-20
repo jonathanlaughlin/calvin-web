@@ -3,6 +3,8 @@ langcode: en
 status: true
 dependencies:
   config:
+    - filter.format.basic_html
+    - filter.format.full_html
     - node.type.provus_news
     - taxonomy.vocabulary.news_type
     - taxonomy.vocabulary.provus_tags
@@ -10,6 +12,7 @@ dependencies:
   module:
     - content_moderation
     - contextual
+    - filter
     - node
     - system
     - taxonomy
@@ -34,6 +37,8 @@ permissions:
   - 'use basic transition send_to_draft'
   - 'use basic transition send_to_needs_review'
   - 'use basic transition unpublish'
+  - 'use text format basic_html'
+  - 'use text format full_html'
   - 'view any unpublished content'
   - 'view latest version'
   - 'view own unpublished content'

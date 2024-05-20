@@ -10,28 +10,39 @@ dependencies:
     - field.field.node.off_campus_programs.field_banner_image
     - field.field.node.off_campus_programs.field_class_level
     - field.field.node.off_campus_programs.field_content_manager
+    - field.field.node.off_campus_programs.field_core_fulfillment
     - field.field.node.off_campus_programs.field_cost
     - field.field.node.off_campus_programs.field_cost_description
     - field.field.node.off_campus_programs.field_cost_estimate_or_exact
     - field.field.node.off_campus_programs.field_cultural_acclimation_diffi
     - field.field.node.off_campus_programs.field_cultural_interaction
+    - field.field.node.off_campus_programs.field_feature_image
     - field.field.node.off_campus_programs.field_gpa
+    - field.field.node.off_campus_programs.field_health_and_safety_consider
     - field.field.node.off_campus_programs.field_health_considerations
     - field.field.node.off_campus_programs.field_language_importance
     - field.field.node.off_campus_programs.field_lodging
     - field.field.node.off_campus_programs.field_mental_health_consideratio
+    - field.field.node.off_campus_programs.field_min_gpa_requirement
+    - field.field.node.off_campus_programs.field_off_campus_accommodations
+    - field.field.node.off_campus_programs.field_off_campus_courses
     - field.field.node.off_campus_programs.field_off_campus_dates
     - field.field.node.off_campus_programs.field_off_campus_location
+    - field.field.node.off_campus_programs.field_off_campus_region
     - field.field.node.off_campus_programs.field_physical_expectations
     - field.field.node.off_campus_programs.field_profile_cost
+    - field.field.node.off_campus_programs.field_program_details_accordion
+    - field.field.node.off_campus_programs.field_program_details_descriptio
+    - field.field.node.off_campus_programs.field_program_details_header
+    - field.field.node.off_campus_programs.field_program_directors
     - field.field.node.off_campus_programs.field_program_type
     - field.field.node.off_campus_programs.field_safety_and_security_concer
     - field.field.node.off_campus_programs.layout_builder__layout
     - node.type.off_campus_programs
     - system.menu.off-campus-menu
+    - views.view.off_campus_program
   module:
     - bootstrap_layout_builder
-    - calvin_blocks
     - ctools
     - datetime
     - layout_builder
@@ -42,6 +53,7 @@ dependencies:
     - system
     - text
     - user
+    - views
 third_party_settings:
   layout_builder:
     enabled: true
@@ -132,7 +144,7 @@ third_party_settings:
               layout_builder_styles_style:
                 summary_only: 0
           -
-            uuid: 89409947-e85d-48b2-98e2-5e2c15d45ccd
+            uuid: 43ddeb80-aeec-48bc-b087-ddfeaefe7f39
             region: blb_region_col_1
             configuration:
               id: 'extra_field_block:node:off_campus_programs:content_moderation_control'
@@ -156,9 +168,9 @@ third_party_settings:
                 class: null
               background_media:
                 image:
-                  media_id: ''
+                  media_id: null
                 video:
-                  media_id: ''
+                  media_id: null
                 background_options:
                   background_position: center
                   background_repeat: no-repeat
@@ -187,10 +199,10 @@ third_party_settings:
           container_wrapper_bg_color_class: ''
           container_wrapper_bg_media: null
           container: container
-          section_classes: ''
+          section_classes: 'flex-column-reverse flex-md-row'
           section_attributes: null
           regions_classes:
-            blb_region_col_1: ''
+            blb_region_col_1: node-body
             blb_region_col_2: node-sidebar
           regions_attributes:
             blb_region_col_1: null
@@ -211,189 +223,6 @@ third_party_settings:
           remove_gutters: '0'
           context_mapping: {  }
         components:
-          -
-            uuid: b00e9308-8320-446e-806a-df51dbfa9131
-            region: blb_region_col_2
-            configuration:
-              id: 'field_block:node:off_campus_programs:field_off_campus_location'
-              label: Location
-              label_display: visible
-              provider: layout_builder
-              context_mapping:
-                entity: layout_builder.entity
-                view_mode: view_mode
-              formatter:
-                type: text_default
-                label: hidden
-                settings: {  }
-                third_party_settings: {  }
-            weight: 8
-            additional:
-              layout_builder_styles_style:
-                summary_only: 0
-          -
-            uuid: ab4b15f5-b753-427c-8005-c8835bf40b97
-            region: blb_region_col_2
-            configuration:
-              id: 'field_block:node:off_campus_programs:field_class_level'
-              label: 'Other info'
-              label_display: visible
-              provider: layout_builder
-              context_mapping:
-                entity: layout_builder.entity
-                view_mode: view_mode
-              formatter:
-                type: list_default
-                label: above
-                settings: {  }
-                third_party_settings: {  }
-            weight: 9
-            additional:
-              layout_builder_styles_style:
-                summary_only: 0
-          -
-            uuid: 80145c19-33e2-45e0-8277-e3daa18368d4
-            region: blb_region_col_2
-            configuration:
-              id: 'field_block:node:off_campus_programs:field_cost_estimate_or_exact'
-              label: 'Other info'
-              label_display: '0'
-              provider: layout_builder
-              context_mapping:
-                entity: layout_builder.entity
-                view_mode: view_mode
-              formatter:
-                type: boolean
-                label: above
-                settings:
-                  format: default
-                  format_custom_false: ''
-                  format_custom_true: ''
-                third_party_settings: {  }
-            weight: 12
-            additional:
-              layout_builder_styles_style:
-                summary_only: 0
-          -
-            uuid: c429e850-38a9-4a6a-a73c-4e6217fa3ac1
-            region: blb_region_col_2
-            configuration:
-              id: 'field_block:node:off_campus_programs:field_physical_expectations'
-              label_display: '0'
-              context_mapping:
-                entity: layout_builder.entity
-              formatter:
-                type: list_default
-                label: above
-                settings: {  }
-                third_party_settings: {  }
-            weight: 13
-            additional: {  }
-          -
-            uuid: ace0ddbf-f84a-4b21-93df-31edaafae9da
-            region: blb_region_col_2
-            configuration:
-              id: 'field_block:node:off_campus_programs:field_language_importance'
-              label_display: '0'
-              context_mapping:
-                entity: layout_builder.entity
-              formatter:
-                type: list_default
-                label: above
-                settings: {  }
-                third_party_settings: {  }
-            weight: 14
-            additional: {  }
-          -
-            uuid: 3ed2e7d2-0f1c-46b5-b18c-d386bfc3dd55
-            region: blb_region_col_2
-            configuration:
-              id: 'field_block:node:off_campus_programs:field_cultural_acclimation_diffi'
-              label_display: '0'
-              context_mapping:
-                entity: layout_builder.entity
-              formatter:
-                type: list_default
-                label: above
-                settings: {  }
-                third_party_settings: {  }
-            weight: 15
-            additional: {  }
-          -
-            uuid: f6f46a8e-e2ae-49e5-801d-7c3dfec35622
-            region: blb_region_col_2
-            configuration:
-              id: 'field_block:node:off_campus_programs:field_cultural_interaction'
-              label_display: '0'
-              context_mapping:
-                entity: layout_builder.entity
-              formatter:
-                type: list_default
-                label: above
-                settings: {  }
-                third_party_settings: {  }
-            weight: 16
-            additional: {  }
-          -
-            uuid: d8aa5dc5-897c-4009-9adc-67899dd47fb1
-            region: blb_region_col_2
-            configuration:
-              id: 'field_block:node:off_campus_programs:field_safety_and_security_concer'
-              label_display: '0'
-              context_mapping:
-                entity: layout_builder.entity
-              formatter:
-                type: list_default
-                label: above
-                settings: {  }
-                third_party_settings: {  }
-            weight: 17
-            additional: {  }
-          -
-            uuid: 38ea10ed-8d00-4002-9d0a-69cd4503e453
-            region: blb_region_col_2
-            configuration:
-              id: 'field_block:node:off_campus_programs:field_health_considerations'
-              label_display: '0'
-              context_mapping:
-                entity: layout_builder.entity
-              formatter:
-                type: list_default
-                label: above
-                settings: {  }
-                third_party_settings: {  }
-            weight: 18
-            additional: {  }
-          -
-            uuid: 7b8e8f9e-7c40-4bdd-bce3-9169d53985e1
-            region: blb_region_col_2
-            configuration:
-              id: 'field_block:node:off_campus_programs:field_mental_health_consideratio'
-              label_display: '0'
-              context_mapping:
-                entity: layout_builder.entity
-              formatter:
-                type: list_default
-                label: above
-                settings: {  }
-                third_party_settings: {  }
-            weight: 19
-            additional: {  }
-          -
-            uuid: d9f747b6-eca9-4748-922c-b00c248d2155
-            region: blb_region_col_2
-            configuration:
-              id: 'field_block:node:off_campus_programs:field_lodging'
-              label_display: '0'
-              context_mapping:
-                entity: layout_builder.entity
-              formatter:
-                type: list_default
-                label: above
-                settings: {  }
-                third_party_settings: {  }
-            weight: 20
-            additional: {  }
           -
             uuid: 9221bc94-b166-4043-bd69-0bc0eff54a8f
             region: blb_region_col_2
@@ -416,21 +245,6 @@ third_party_settings:
             additional:
               layout_builder_styles_style:
                 summary_only: 0
-          -
-            uuid: 25adc753-b868-43b6-b48a-93a0279b410c
-            region: blb_region_col_2
-            configuration:
-              id: 'field_block:node:off_campus_programs:field_profile_cost'
-              label_display: '0'
-              context_mapping:
-                entity: layout_builder.entity
-              formatter:
-                type: list_default
-                label: above
-                settings: {  }
-                third_party_settings: {  }
-            weight: 6
-            additional: {  }
           -
             uuid: 3aca7adc-06b3-4ea0-a46b-ba5da32d3b34
             region: blb_region_col_1
@@ -489,25 +303,227 @@ third_party_settings:
               layout_builder_styles_style:
                 summary: summary
           -
-            uuid: c0b1eb29-5d83-4242-a830-ba4774a4a393
+            uuid: 7486a0cb-738f-4213-af30-7a178b57df36
             region: blb_region_col_1
             configuration:
-              id: calvin_divider_blocks
-              label: 'Calvin Divider Block'
+              id: 'views_block:off_campus_program-basic_information'
+              label: 'Basic Information'
               label_display: '0'
-              provider: calvin_blocks
+              provider: views
               context_mapping: {  }
+              views_label: 'Basic Information'
+              items_per_page: none
+            weight: 6
+            additional:
+              layout_builder_styles_style:
+                summary: 0
+          -
+            uuid: 9aafbd24-5631-4d7d-acf1-6c92ebc7e761
+            region: blb_region_col_2
+            configuration:
+              id: 'field_block:node:off_campus_programs:field_program_directors'
+              label: 'Program Directors'
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_entity_view
+                label: hidden
+                settings:
+                  view_mode: sidebar_presenters
+                third_party_settings: {  }
             weight: 2
             additional:
               layout_builder_styles_style:
-                summary_only: 0
+                summary: 0
+        third_party_settings: {  }
+      -
+        layout_id: 'bootstrap_layout_builder:blb_col_1'
+        layout_settings:
+          label: ''
+          container_wrapper_classes: ''
+          container_wrapper_attributes: null
+          container_wrapper:
+            bootstrap_styles:
+              background:
+                background_type: null
+              background_color:
+                class: null
+              background_media:
+                image:
+                  media_id: null
+                video:
+                  media_id: null
+                background_options:
+                  background_position: center
+                  background_repeat: no-repeat
+                  background_attachment: not_fixed
+                  background_size: cover
+              padding:
+                class: _none
+              padding_left:
+                class: _none
+              padding_top:
+                class: _none
+              padding_right:
+                class: _none
+              padding_bottom:
+                class: _none
+              margin:
+                class: _none
+              margin_left:
+                class: _none
+              margin_top:
+                class: _none
+              margin_right:
+                class: _none
+              margin_bottom:
+                class: _none
+          container_wrapper_bg_color_class: ''
+          container_wrapper_bg_media: null
+          container: container
+          section_classes: ''
+          section_attributes: null
+          regions_classes:
+            blb_region_col_1: ''
+          regions_attributes:
+            blb_region_col_1: null
+          breakpoints: {  }
+          layout_regions_classes: {  }
+          remove_gutters: '0'
+          context_mapping: {  }
+        components:
           -
-            uuid: f0736d39-9904-4a35-b853-5786cabeaac3
-            region: blb_region_col_2
+            uuid: f0f8fa28-fdc8-41a6-a6e7-a59453af6c09
+            region: blb_region_col_1
             configuration:
-              id: 'field_block:node:off_campus_programs:field_off_campus_dates'
-              label: Dates
-              label_display: visible
+              id: 'field_block:node:off_campus_programs:field_feature_image'
+              label: 'Feature image'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: media_thumbnail
+                label: hidden
+                settings:
+                  image_link: ''
+                  image_style: ''
+                  image_loading:
+                    attribute: lazy
+                third_party_settings: {  }
+            weight: 0
+            additional:
+              layout_builder_styles_style:
+                summary: 0
+        third_party_settings: {  }
+      -
+        layout_id: 'bootstrap_layout_builder:blb_col_1'
+        layout_settings:
+          label: 'Program Details'
+          container_wrapper_classes: ''
+          container_wrapper_attributes: null
+          container_wrapper:
+            bootstrap_styles:
+              background:
+                background_type: video
+              background_color:
+                class: null
+              background_media:
+                image:
+                  media_id: ''
+                video:
+                  media_id: ''
+                background_options:
+                  background_position: center
+                  background_repeat: no-repeat
+                  background_attachment: not_fixed
+                  background_size: cover
+              padding:
+                class: _none
+              padding_left:
+                class: _none
+              padding_top:
+                class: _none
+              padding_right:
+                class: _none
+              padding_bottom:
+                class: _none
+              margin:
+                class: _none
+              margin_left:
+                class: _none
+              margin_top:
+                class: _none
+              margin_right:
+                class: _none
+              margin_bottom:
+                class: _none
+          container_wrapper_bg_color_class: ''
+          container_wrapper_bg_media: null
+          container: container
+          section_classes: ''
+          section_attributes: null
+          regions_classes:
+            blb_region_col_1: program-details
+          regions_attributes:
+            blb_region_col_1: null
+          breakpoints: {  }
+          layout_regions_classes: {  }
+          remove_gutters: '0'
+          context_mapping: {  }
+        components:
+          -
+            uuid: 5780b51f-bbbf-4a12-9014-40df382fd74e
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:off_campus_programs:field_program_details_accordion'
+              label: Accordion
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_entity_view
+                label: hidden
+                settings:
+                  view_mode: default
+                third_party_settings: {  }
+            weight: 2
+            additional:
+              layout_builder_styles_style:
+                summary: 0
+          -
+            uuid: a778ce56-d3a7-4279-9d4f-5fbf9448f748
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:off_campus_programs:field_program_details_descriptio'
+              label: Description
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: basic_string
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 1
+            additional:
+              layout_builder_styles_style:
+                summary: 0
+          -
+            uuid: c52adecc-d34a-4d98-8f75-6de2738249cf
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:off_campus_programs:field_program_details_header'
+              label: Header
+              label_display: '0'
               provider: layout_builder
               context_mapping:
                 entity: layout_builder.entity
@@ -518,85 +534,82 @@ third_party_settings:
                 settings:
                   link_to_entity: false
                 third_party_settings: {  }
-            weight: 2
+            weight: 0
             additional:
               layout_builder_styles_style:
-                summary_only: 0
+                summary: 0
+        third_party_settings: {  }
+      -
+        layout_id: 'bootstrap_layout_builder:blb_col_1'
+        layout_settings:
+          label: ''
+          container_wrapper_classes: ''
+          container_wrapper_attributes: null
+          container_wrapper:
+            bootstrap_styles:
+              background:
+                background_type: video
+              background_color:
+                class: null
+              background_media:
+                image:
+                  media_id: ''
+                video:
+                  media_id: ''
+                background_options:
+                  background_position: center
+                  background_repeat: no-repeat
+                  background_attachment: not_fixed
+                  background_size: cover
+              padding:
+                class: _none
+              padding_left:
+                class: _none
+              padding_top:
+                class: _none
+              padding_right:
+                class: _none
+              padding_bottom:
+                class: _none
+              margin:
+                class: _none
+              margin_left:
+                class: _none
+              margin_top:
+                class: _none
+              margin_right:
+                class: _none
+              margin_bottom:
+                class: _none
+          container_wrapper_bg_color_class: ''
+          container_wrapper_bg_media: null
+          container: container
+          section_classes: ''
+          section_attributes: null
+          regions_classes:
+            blb_region_col_1: related-programs
+          regions_attributes:
+            blb_region_col_1: null
+          breakpoints: {  }
+          layout_regions_classes: {  }
+          remove_gutters: '0'
+          context_mapping: {  }
+        components:
           -
-            uuid: 55d1ae0a-0f6c-4492-a5cb-7649d6396bcb
-            region: blb_region_col_2
+            uuid: 24f384d8-323d-4869-9fb0-5029205196cf
+            region: blb_region_col_1
             configuration:
-              id: 'field_block:node:off_campus_programs:field_application_deadline'
-              label: 'Application deadline'
-              label_display: '0'
-              provider: layout_builder
-              context_mapping:
-                entity: layout_builder.entity
-                view_mode: view_mode
-              formatter:
-                type: datetime_default
-                label: above
-                settings:
-                  timezone_override: ''
-                  format_type: provus_event_date
-                third_party_settings: {  }
-            weight: 3
-            additional:
-              layout_builder_styles_style:
-                summary_only: 0
-          -
-            uuid: 3029072e-51ea-4c02-b5f7-2cb47054c09e
-            region: blb_region_col_2
-            configuration:
-              id: 'field_block:node:off_campus_programs:field_program_type'
-              label_display: '0'
-              context_mapping:
-                entity: layout_builder.entity
-              formatter:
-                type: entity_reference_label
-                label: above
-                settings:
-                  link: true
-                third_party_settings: {  }
-            weight: 7
-            additional: {  }
-          -
-            uuid: 6c0f8f4a-44ef-4c72-a163-a312b032763f
-            region: blb_region_col_2
-            configuration:
-              id: 'field_block:node:off_campus_programs:field_cost'
-              label: Cost
+              id: 'views_block:off_campus_program-related_off_campus_programs'
+              label: 'You May Also Like'
               label_display: visible
-              provider: layout_builder
-              context_mapping:
-                entity: layout_builder.entity
-                view_mode: view_mode
-              formatter:
-                type: string
-                label: hidden
-                settings:
-                  link_to_entity: false
-                third_party_settings: {  }
-            weight: 5
+              provider: views
+              context_mapping: {  }
+              views_label: 'You May Also Like'
+              items_per_page: none
+            weight: 0
             additional:
               layout_builder_styles_style:
-                summary_only: 0
-          -
-            uuid: fe1c42ab-47f7-4a18-b4a7-09fcbbdc5836
-            region: blb_region_col_2
-            configuration:
-              id: 'field_block:node:off_campus_programs:field_gpa'
-              label_display: '0'
-              context_mapping:
-                entity: layout_builder.entity
-              formatter:
-                type: string
-                label: above
-                settings:
-                  link_to_entity: false
-                third_party_settings: {  }
-            weight: 11
-            additional: {  }
+                summary: 0
         third_party_settings: {  }
   layout_builder_restrictions:
     allowed_block_categories: {  }
@@ -790,5 +803,17 @@ content:
 hidden:
   addtoany: true
   field_content_manager: true
+  field_core_fulfillment: true
+  field_feature_image: true
+  field_health_and_safety_consider: true
+  field_min_gpa_requirement: true
+  field_off_campus_accommodations: true
+  field_off_campus_courses: true
+  field_off_campus_region: true
+  field_program_details_accordion: true
+  field_program_details_descriptio: true
+  field_program_details_header: true
+  field_program_directors: true
+  field_related_programs: true
   layout_builder__layout: true
   search_api_excerpt: true

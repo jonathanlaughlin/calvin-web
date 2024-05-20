@@ -29,13 +29,19 @@ class CalvinAcalog extends BlockBase {
     // Set catalog code value.
     $code = '';
     if ($node->hasField('field_catalog_code_api') && !$node->get('field_catalog_code_api')->isEmpty()) {
-      $code = $node->get('field_catalog_code_api')->value;
+      $codes = [];
+      foreach ($node->get('field_catalog_code_api') as $api_code) {
+        if (empty($api_code->value)) {
+          continue;
+        }
+        $codes[] = $api_code->value;
+      }
     }
     // Return data.
     return [
       '#theme' => 'calvin_acalog_integration',
       '#data' => [
-        'code' => $code,
+        'codes' => $codes,
       ],
       '#contextual_links' => [
         'block' => [

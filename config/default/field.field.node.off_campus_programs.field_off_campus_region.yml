@@ -1,0 +1,21 @@
+uuid: 2e133f2e-dc04-4573-abab-3b7d4cf9f160
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_off_campus_region
+    - node.type.off_campus_programs
+  module:
+    - options
+id: node.off_campus_programs.field_off_campus_region
+field_name: field_off_campus_region
+entity_type: node
+bundle: off_campus_programs
+label: Region
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

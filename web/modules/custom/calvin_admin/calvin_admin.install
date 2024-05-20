@@ -42,3 +42,57 @@ function calvin_admin_update_10001() {
     }
   } 
 }
+
+/**
+ * CUDV01-231: Remove and Create January Series term.
+ */
+function calvin_admin_update_10002() {
+  $term_name = 'January Series';
+  // Delete first all January Series.
+  $vocabulary_ids = [
+    'event_type',
+    'event_series',
+  ];
+  foreach ($vocabulary_ids as $vocab_id) {
+    if ($vocab = Vocabulary::load($vocab_id)) {
+      $existing_terms = \Drupal::entityTypeManager()->getStorage('taxonomy_term')->loadByProperties([
+        'name' => $term_name,
+        'vid' => $vocab->id(),
+      ]);
+      if (!empty($existing_terms)) {
+        foreach ($existing_terms as $term) {
+          $term->delete();
+        }
+      }
+    }
+    // Finally create a new one.
+    if ($vocab_id == 'event_series') {
+      $term = Term::create([
+        'name' => $term_name,
+        'vid' => $vocab->id(),
+        'description' => [
+          'value' => 'Event Series for January Series.',
+          'format' => 'plain_text',
+        ],
+      ]);
+      $term->save();
+    }
+  }
+}
+
+/**
+ * CUDV01-234: Remove blog and faq page.
+ */
+function calvin_admin_update_10003() {
+  $query = \Drupal::entityQuery('node')
+      ->condition('type', ['provus_blog', 'provus_faq_page'], 'in')
+      ->accessCheck(TRUE);
+  $nids = $query->execute();
+
+  if (!empty($nids)) {
+    $nodes = \Drupal::entityTypeManager()->getStorage('node')->loadMultiple($nids);
+    foreach($nodes as $node) {
+      $node->delete();
+    }
+  }
+}

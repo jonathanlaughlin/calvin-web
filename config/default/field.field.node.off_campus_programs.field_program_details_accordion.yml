@@ -1,0 +1,29 @@
+uuid: 54a9b040-82fd-41bc-920b-f7206e603f99
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_accordion
+    - field.storage.node.field_program_details_accordion
+    - node.type.off_campus_programs
+id: node.off_campus_programs.field_program_details_accordion
+field_name: field_program_details_accordion
+entity_type: node
+bundle: off_campus_programs
+label: Accordion
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      provus_accordion: provus_accordion
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

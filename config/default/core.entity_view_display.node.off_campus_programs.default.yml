@@ -9,20 +9,31 @@ dependencies:
     - field.field.node.off_campus_programs.field_banner_image
     - field.field.node.off_campus_programs.field_class_level
     - field.field.node.off_campus_programs.field_content_manager
+    - field.field.node.off_campus_programs.field_core_fulfillment
     - field.field.node.off_campus_programs.field_cost
     - field.field.node.off_campus_programs.field_cost_description
     - field.field.node.off_campus_programs.field_cost_estimate_or_exact
     - field.field.node.off_campus_programs.field_cultural_acclimation_diffi
     - field.field.node.off_campus_programs.field_cultural_interaction
+    - field.field.node.off_campus_programs.field_feature_image
     - field.field.node.off_campus_programs.field_gpa
+    - field.field.node.off_campus_programs.field_health_and_safety_consider
     - field.field.node.off_campus_programs.field_health_considerations
     - field.field.node.off_campus_programs.field_language_importance
     - field.field.node.off_campus_programs.field_lodging
     - field.field.node.off_campus_programs.field_mental_health_consideratio
+    - field.field.node.off_campus_programs.field_min_gpa_requirement
+    - field.field.node.off_campus_programs.field_off_campus_accommodations
+    - field.field.node.off_campus_programs.field_off_campus_courses
     - field.field.node.off_campus_programs.field_off_campus_dates
     - field.field.node.off_campus_programs.field_off_campus_location
+    - field.field.node.off_campus_programs.field_off_campus_region
     - field.field.node.off_campus_programs.field_physical_expectations
     - field.field.node.off_campus_programs.field_profile_cost
+    - field.field.node.off_campus_programs.field_program_details_accordion
+    - field.field.node.off_campus_programs.field_program_details_descriptio
+    - field.field.node.off_campus_programs.field_program_details_header
+    - field.field.node.off_campus_programs.field_program_directors
     - field.field.node.off_campus_programs.field_program_type
     - field.field.node.off_campus_programs.field_safety_and_security_concer
     - field.field.node.off_campus_programs.layout_builder__layout
@@ -95,6 +106,13 @@ content:
     third_party_settings: {  }
     weight: 7
     region: content
+  field_core_fulfillment:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 126
+    region: content
   field_cost:
     type: string
     label: above
@@ -134,6 +152,15 @@ content:
     third_party_settings: {  }
     weight: 115
     region: content
+  field_feature_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 12
+    region: content
   field_gpa:
     type: string
     label: above
@@ -141,6 +168,13 @@ content:
       link_to_entity: false
     third_party_settings: {  }
     weight: 106
+    region: content
+  field_health_and_safety_consider:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 128
     region: content
   field_health_considerations:
     type: list_default
@@ -170,6 +204,28 @@ content:
     third_party_settings: {  }
     weight: 118
     region: content
+  field_min_gpa_requirement:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 124
+    region: content
+  field_off_campus_accommodations:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 127
+    region: content
+  field_off_campus_courses:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 125
+    region: content
   field_off_campus_dates:
     type: string
     label: above
@@ -185,6 +241,13 @@ content:
     third_party_settings: {  }
     weight: 103
     region: content
+  field_off_campus_region:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 123
+    region: content
   field_physical_expectations:
     type: list_default
     label: above
@@ -198,6 +261,37 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 120
+    region: content
+  field_program_details_accordion:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 132
+    region: content
+  field_program_details_descriptio:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 131
+    region: content
+  field_program_details_header:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 130
+    region: content
+  field_program_directors:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 129
     region: content
   field_program_type:
     type: entity_reference_label

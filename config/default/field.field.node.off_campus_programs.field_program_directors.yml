@@ -1,16 +1,16 @@
-uuid: 6dbb2a1a-2e4b-4036-a7bd-13168e36dd8a
+uuid: 01f082a6-2d36-48fe-acab-333cc83d8313
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_majors_and_programs
-    - node.type.department
-    - node.type.majors_and_programs
-id: node.department.field_majors_and_programs
-field_name: field_majors_and_programs
+    - field.storage.node.field_program_directors
+    - node.type.off_campus_programs
+    - node.type.provus_person
+id: node.off_campus_programs.field_program_directors
+field_name: field_program_directors
 entity_type: node
-bundle: department
-label: Programs
+bundle: off_campus_programs
+label: Directors
 description: ''
 required: false
 translatable: false
@@ -20,7 +20,7 @@ settings:
   handler: 'default:node'
   handler_settings:
     target_bundles:
-      majors_and_programs: majors_and_programs
+      provus_person: provus_person
     sort:
       field: _none
       direction: ASC

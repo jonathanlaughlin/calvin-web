@@ -1,26 +1,26 @@
-uuid: 5232ac20-5fe5-40f1-862e-6614951721e6
+uuid: 9530ea65-7eca-48dc-9c79-f13a527fcf12
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_related_news
-    - node.type.department
-    - node.type.provus_news
-id: node.department.field_related_news
-field_name: field_related_news
+    - field.storage.node.field_feature_image
+    - media.type.image
+    - node.type.off_campus_programs
+id: node.off_campus_programs.field_feature_image
+field_name: field_feature_image
 entity_type: node
-bundle: department
-label: 'News articles'
+bundle: off_campus_programs
+label: 'Feature image'
 description: ''
 required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
 settings:
-  handler: 'default:node'
+  handler: 'default:media'
   handler_settings:
     target_bundles:
-      provus_news: provus_news
+      image: image
     sort:
       field: _none
       direction: ASC
