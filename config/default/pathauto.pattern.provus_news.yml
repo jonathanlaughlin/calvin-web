@@ -9,12 +9,12 @@ _core:
 id: provus_news
 label: News
 type: 'canonical_entities:node'
-pattern: 'news/[node:title]'
+pattern: '[custom:news_custom_pattern]/[node:title]'
 selection_criteria:
-  bbd5b38d-dc30-4c4c-8892-5aff1edf0b5a:
+  c9247a74-7747-4596-88fe-1e53b194b4ce:
     id: 'entity_bundle:node'
     negate: false
-    uuid: bbd5b38d-dc30-4c4c-8892-5aff1edf0b5a
+    uuid: c9247a74-7747-4596-88fe-1e53b194b4ce
     context_mapping:
       node: node
     bundles:

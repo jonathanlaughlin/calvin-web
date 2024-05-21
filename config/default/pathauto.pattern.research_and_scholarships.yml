@@ -7,12 +7,12 @@ dependencies:
 id: research_and_scholarships
 label: 'Research and Scholarships'
 type: 'canonical_entities:node'
-pattern: 'research-scholarships/[node:title]'
+pattern: 'research-scholarship/[node:title]'
 selection_criteria:
-  fef5ce87-9cf1-4a45-b086-32e9e23e98a5:
+  5149d1a8-9eaa-49f4-a629-ebcd5888f7b5:
     id: 'entity_bundle:node'
     negate: false
-    uuid: fef5ce87-9cf1-4a45-b086-32e9e23e98a5
+    uuid: 5149d1a8-9eaa-49f4-a629-ebcd5888f7b5
     context_mapping:
       node: node
     bundles:

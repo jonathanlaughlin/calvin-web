@@ -1,0 +1,22 @@
+uuid: 2c6b8a1b-6a21-4b85-8b6e-166babccf9b3
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: 'off'
+label: 'Off Campus Program'
+type: 'canonical_entities:node'
+pattern: 'off-campus-programs/[node:title]'
+selection_criteria:
+  6e56e229-846b-44c1-acde-cc1755f35455:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: 6e56e229-846b-44c1-acde-cc1755f35455
+    context_mapping:
+      node: node
+    bundles:
+      off_campus_programs: off_campus_programs
+selection_logic: and
+weight: -5
+relationships: {  }

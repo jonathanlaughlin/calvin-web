@@ -71,9 +71,7 @@ dependencies:
     - node.type.off_campus_programs
     - node.type.place
     - node.type.policies
-    - node.type.provus_blog
     - node.type.provus_event
-    - node.type.provus_faq_page
     - node.type.provus_landing_page
     - node.type.provus_news
     - node.type.provus_page
@@ -347,7 +345,6 @@ permissions:
   - 'create policies content'
   - 'create provus_accordion block content'
   - 'create provus_basic_text block content'
-  - 'create provus_blog content'
   - 'create provus_button block content'
   - 'create provus_card block content'
   - 'create provus_cta block content'
@@ -355,7 +352,6 @@ permissions:
   - 'create provus_event content'
   - 'create provus_faq_group block content'
   - 'create provus_faq_item block content'
-  - 'create provus_faq_page content'
   - 'create provus_files_list block content'
   - 'create provus_group block content'
   - 'create provus_group_automatic block content'
@@ -449,7 +445,6 @@ permissions:
   - 'delete any provus_accordion block content revisions'
   - 'delete any provus_basic_text block content'
   - 'delete any provus_basic_text block content revisions'
-  - 'delete any provus_blog content'
   - 'delete any provus_button block content'
   - 'delete any provus_button block content revisions'
   - 'delete any provus_card block content'
@@ -463,7 +458,6 @@ permissions:
   - 'delete any provus_faq_group block content revisions'
   - 'delete any provus_faq_item block content'
   - 'delete any provus_faq_item block content revisions'
-  - 'delete any provus_faq_page content'
   - 'delete any provus_files_list block content'
   - 'delete any provus_files_list block content revisions'
   - 'delete any provus_group block content'
@@ -544,9 +538,7 @@ permissions:
   - 'delete own off_campus_programs content'
   - 'delete own place content'
   - 'delete own policies content'
-  - 'delete own provus_blog content'
   - 'delete own provus_event content'
-  - 'delete own provus_faq_page content'
   - 'delete own provus_landing_page content'
   - 'delete own provus_news content'
   - 'delete own provus_page content'
@@ -556,9 +548,7 @@ permissions:
   - 'delete own student_organization content'
   - 'delete place revisions'
   - 'delete policies revisions'
-  - 'delete provus_blog revisions'
   - 'delete provus_event revisions'
-  - 'delete provus_faq_page revisions'
   - 'delete provus_landing_page revisions'
   - 'delete provus_news revisions'
   - 'delete provus_page revisions'
@@ -607,7 +597,6 @@ permissions:
   - 'edit any policies content'
   - 'edit any provus_accordion block content'
   - 'edit any provus_basic_text block content'
-  - 'edit any provus_blog content'
   - 'edit any provus_button block content'
   - 'edit any provus_card block content'
   - 'edit any provus_cta block content'
@@ -615,7 +604,6 @@ permissions:
   - 'edit any provus_event content'
   - 'edit any provus_faq_group block content'
   - 'edit any provus_faq_item block content'
-  - 'edit any provus_faq_page content'
   - 'edit any provus_files_list block content'
   - 'edit any provus_group block content'
   - 'edit any provus_group_automatic block content'
@@ -665,9 +653,7 @@ permissions:
   - 'edit own off_campus_programs content'
   - 'edit own place content'
   - 'edit own policies content'
-  - 'edit own provus_blog content'
   - 'edit own provus_event content'
-  - 'edit own provus_faq_page content'
   - 'edit own provus_landing_page content'
   - 'edit own provus_news content'
   - 'edit own provus_page content'
@@ -765,9 +751,7 @@ permissions:
   - 'revert off_campus_programs revisions'
   - 'revert place revisions'
   - 'revert policies revisions'
-  - 'revert provus_blog revisions'
   - 'revert provus_event revisions'
-  - 'revert provus_faq_page revisions'
   - 'revert provus_landing_page revisions'
   - 'revert provus_news revisions'
   - 'revert provus_page revisions'
@@ -869,9 +853,7 @@ permissions:
   - 'view place revisions'
   - 'view policies revisions'
   - 'view post access counter'
-  - 'view provus_blog revisions'
   - 'view provus_event revisions'
-  - 'view provus_faq_page revisions'
   - 'view provus_landing_page revisions'
   - 'view provus_news revisions'
   - 'view provus_page revisions'
