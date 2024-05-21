@@ -550,16 +550,9 @@ body[class*="layout"] {
             }
           }
 
+          .field--name-field-provus-title,
           &-title {
-            color: $white;
-            font-size: rem-calc(14);
-            margin-bottom: rem-calc(16);
-            line-height: rem-calc(21);
-            font-weight: 600;
-
-            * {
-              color: $white;
-            }
+            display: none !important;
           }
 
           &-text {
