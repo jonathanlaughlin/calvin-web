@@ -60,18 +60,16 @@
         }
       }
       &-fulldate {
-        font-size: rem-calc(14);
+        font-size: rem-calc(16);
         line-height: rem-calc(23);
         color: $text-secondary;
-        &::before {
+
+        svg {
           color: $secondary-shade;
-          font-family: "Font Awesome 5 Free";
-          font-weight: 900;
-          font-size: rem-calc(20);
-          content: "\f017";
-          background: none;
-          margin-right: rem-calc(8);
-          font-size: rem-calc(14);
+        }
+
+        .location {
+          margin-top: rem-calc(10);
         }
       }
       &-text {

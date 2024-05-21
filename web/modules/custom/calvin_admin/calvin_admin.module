@@ -118,6 +118,9 @@ function calvin_admin_token_info() {
   $node['news_custom_pattern'] = [
     'name' => t("News Custom Pattern"),
   ];
+  $node['current_page_node_id'] = [
+    'name' => t("Current Page Node ID"),
+  ];
   return [
     'types' => ['custom' => $type],
     'tokens' => ['custom' => $node],
@@ -166,6 +169,12 @@ function calvin_admin_tokens($type, $tokens, array $data = [], array $options = 
             }
           }
           $replacements[$original] = $pattern;
+          break;
+        case 'current_page_node_id':
+          $node = \Drupal::routeMatch()->getParameter('node');
+          if (!empty($node)) {
+            $replacements[$original] = $node->id();
+          }
           break;
       }
     }
