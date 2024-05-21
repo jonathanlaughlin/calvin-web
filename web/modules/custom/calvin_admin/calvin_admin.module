@@ -263,6 +263,17 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
       $filters['field_news_type_target_id']['value'][] = reset($result);
     }
 
+    // Query exclude directors club.
+    $term_query = \Drupal::entityQuery('taxonomy_term')
+      ->accessCheck(TRUE)
+      ->condition('vid', 'spark_sub_type')
+      ->condition('name', "Director's Desk");
+    $result = $term_query->execute();
+    if (!empty($result)) {
+      $filters['field_spark_sub_type_target_id']['value'] = [];
+      $filters['field_spark_sub_type_target_id']['value'][] = reset($result);
+    }
+
     if (!empty($node) && $node->bundle() === 'issue') {
       // Set the current issue id.
       $issue_id = $node->id();
@@ -284,6 +295,21 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
       unset($filters['field_related_issue_target_id']);
     }
 
+    $view->display_handler->overrideOption('filters', $filters); // override filter options.
+  }
+
+  if ($display_id == 'provus_news_latest_news_sidebar') {
+    // Query the spark id.
+    $term_query = \Drupal::entityQuery('taxonomy_term')
+      ->accessCheck(TRUE)
+      ->condition('vid', 'news_type')
+      ->condition('name', 'spark');
+    $result = $term_query->execute();
+
+    if (!empty($result)) {
+      $filters['field_news_type_target_id']['value'] = [];
+      $filters['field_news_type_target_id']['value'][] = reset($result);
+    }
     $view->display_handler->overrideOption('filters', $filters); // override filter options.
   }
 
@@ -322,7 +348,30 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
 function calvin_admin_preprocess_views_view(&$variables) {
   $view = $variables['view'];
   if ($view->current_display === 'related_sparks') {
-    $variables['rows'][0]['#rows'][0]['#view_mode'] = 'card_news_first';
+    $i = 0;
+    $has_featured = false;
+    foreach($variables['rows'][0]['#rows'] as $row) {
+      $node = $row['#node'];
+      if ($node->get('field_spark_sub_type')->entity) {
+        $sub_type = $node->get('field_spark_sub_type')->entity->getName();
+        if ($sub_type == 'Cover Story') {
+
+          // Make this node featured and move at the start of array.
+          $item = $variables['rows'][0]['#rows'][$i];
+          unset($variables['rows'][0]['#rows'][$i]);
+          array_unshift($variables['rows'][0]['#rows'], $item);
+          $variables['rows'][0]['#rows'][$i]['#view_mode'] = 'card_news_first';
+          $has_featured = true;
+          break;
+        }
+      }
+      $i++;
+    }
+
+    // If there's no cover story, make first featured.
+    if (!$has_featured && count( $variables['rows'][0]['#rows']) > 0) {
+      $variables['rows'][0]['#rows'][0]['#view_mode'] = 'card_news_first';
+    }
   }
 }
 
