@@ -17395,7 +17395,7 @@ body.js-off-canvas-dialog-open::after {
         text-decoration: underline;
         color: #8C2131; }
   .mini-date-right .mini-date-fulldate {
-    font-size: 0.875rem;
+    font-size: 1rem;
     line-height: 1.4375rem;
     color: #616161; }
     .mini-date-right .mini-date-fulldate::before {
@@ -17406,7 +17406,16 @@ body.js-off-canvas-dialog-open::after {
       content: "\f017";
       background: none;
       margin-right: 0.5rem;
-      font-size: 0.875rem; }
+      font-size: 1rem; }
+    .mini-date-right .mini-date-fulldate::after {
+      color: #C2002F;
+      font-family: "Font Awesome 5 Free";
+      font-weight: 900;
+      font-size: 1.25rem;
+      content: "\f3c5";
+      background: none;
+      margin-left: 0.5rem;
+      font-size: 1rem; }
   .mini-date-right .mini-date-text {
     margin-top: 0.5rem; }
 
@@ -22927,14 +22936,8 @@ body[class*="layout"] .header {
           height: 11.25rem;
           -o-object-fit: cover;
              object-fit: cover; }
-      body[class*="layout"] .header .tbm-block .card-title {
-        color: white;
-        font-size: 0.875rem;
-        margin-bottom: 1rem;
-        line-height: 1.3125rem;
-        font-weight: 600; }
-        body[class*="layout"] .header .tbm-block .card-title * {
-          color: white; }
+      body[class*="layout"] .header .tbm-block .card .field--name-field-provus-title, body[class*="layout"] .header .tbm-block .card-title {
+        display: none !important; }
       body[class*="layout"] .header .tbm-block .card-text {
         color: white; }
         body[class*="layout"] .header .tbm-block .card-text * {

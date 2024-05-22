@@ -1,0 +1,22 @@
+uuid: 2fc07393-f94d-41e5-92cd-eaf9c0237c83
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: issue
+label: Issue
+type: 'canonical_entities:node'
+pattern: 'spark/issues/[node:title]'
+selection_criteria:
+  7507b63a-84d8-425b-b5dd-2e810f0538c7:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: 7507b63a-84d8-425b-b5dd-2e810f0538c7
+    context_mapping:
+      node: node
+    bundles:
+      issue: issue
+selection_logic: and
+weight: -5
+relationships: {  }

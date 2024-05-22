@@ -196,6 +196,7 @@ class CalvinEmsEventConnector {
         ->getStorage('node')
         ->loadByProperties([
           'title' => $event['eventName'],
+          'field_identifier' => $event['id'],
           'type' => 'provus_event',
         ]);
 
@@ -231,6 +232,7 @@ class CalvinEmsEventConnector {
 
       // Construct fields.
       $node->set('title', $event['eventName']);
+      $node->set('field_identifier', $event['id']);
       $node->set('field_event_type', $tid);
       $node->field_provus_smartdate->value = strtotime($event['eventStartTime']);
       $node->field_provus_smartdate->end_value = strtotime($event['eventEndTime']);

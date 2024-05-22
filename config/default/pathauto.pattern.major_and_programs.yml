@@ -7,12 +7,12 @@ dependencies:
 id: major_and_programs
 label: 'Major and programs'
 type: 'canonical_entities:node'
-pattern: 'academics/[node:field_department:0:entity:title]/[node:title]'
+pattern: 'majors-programs/[node:title]'
 selection_criteria:
-  6850d9d6-42c9-4d72-aaa7-26ad98c80d37:
+  a3e11539-146e-43c1-89fb-ac5751f98b58:
     id: 'entity_bundle:node'
     negate: false
-    uuid: 6850d9d6-42c9-4d72-aaa7-26ad98c80d37
+    uuid: a3e11539-146e-43c1-89fb-ac5751f98b58
     context_mapping:
       node: node
     bundles:

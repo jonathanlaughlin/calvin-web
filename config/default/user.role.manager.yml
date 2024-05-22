@@ -65,9 +65,7 @@ dependencies:
     - node.type.off_campus_programs
     - node.type.place
     - node.type.policies
-    - node.type.provus_blog
     - node.type.provus_event
-    - node.type.provus_faq_page
     - node.type.provus_news
     - node.type.provus_page
     - node.type.provus_person
@@ -130,13 +128,11 @@ permissions:
   - 'create policies content'
   - 'create provus_accordion block content'
   - 'create provus_basic_text block content'
-  - 'create provus_blog content'
   - 'create provus_button block content'
   - 'create provus_card block content'
   - 'create provus_cta block content'
   - 'create provus_divider_line block content'
   - 'create provus_event content'
-  - 'create provus_faq_page content'
   - 'create provus_files_list block content'
   - 'create provus_group block content'
   - 'create provus_group_automatic block content'
@@ -188,7 +184,6 @@ permissions:
   - 'edit any policies content'
   - 'edit any provus_accordion block content'
   - 'edit any provus_basic_text block content'
-  - 'edit any provus_blog content'
   - 'edit any provus_button block content'
   - 'edit any provus_card block content'
   - 'edit any provus_cta block content'
@@ -196,7 +191,6 @@ permissions:
   - 'edit any provus_event content'
   - 'edit any provus_faq_group block content'
   - 'edit any provus_faq_item block content'
-  - 'edit any provus_faq_page content'
   - 'edit any provus_files_list block content'
   - 'edit any provus_group block content'
   - 'edit any provus_group_automatic block content'
@@ -237,9 +231,7 @@ permissions:
   - 'edit own off_campus_programs content'
   - 'edit own place content'
   - 'edit own policies content'
-  - 'edit own provus_blog content'
   - 'edit own provus_event content'
-  - 'edit own provus_faq_page content'
   - 'edit own provus_news content'
   - 'edit own provus_page content'
   - 'edit own provus_person content'
@@ -253,9 +245,7 @@ permissions:
   - 'revert off_campus_programs revisions'
   - 'revert place revisions'
   - 'revert policies revisions'
-  - 'revert provus_blog revisions'
   - 'revert provus_event revisions'
-  - 'revert provus_faq_page revisions'
   - 'revert provus_news revisions'
   - 'revert provus_page revisions'
   - 'revert provus_person revisions'
@@ -322,9 +312,7 @@ permissions:
   - 'view own unpublished content'
   - 'view place revisions'
   - 'view policies revisions'
-  - 'view provus_blog revisions'
   - 'view provus_event revisions'
-  - 'view provus_faq_page revisions'
   - 'view provus_news revisions'
   - 'view provus_page revisions'
   - 'view provus_person revisions'

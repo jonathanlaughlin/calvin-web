@@ -21,6 +21,9 @@ dependencies:
     - filter.format.plain_text
     - node.type.provus_event
     - taxonomy.vocabulary.event_type
+  content:
+    - 'taxonomy_term:news_type:49b18687-4c8d-47a4-aeef-8f8bf133f90c'
+    - 'taxonomy_term:event_type:38fee397-b77e-413b-8d2d-b8ba227ef2a3'
   module:
     - address
     - datetime
@@ -615,7 +618,7 @@ display:
           empty_zero: false
           hide_alter_empty: true
           date_format: custom
-          custom_date_format: 'g:ia'
+          custom_date_format: 'g:i A'
           timezone: ''
         field_provus_smartdate_value:
           id: field_provus_smartdate_value
@@ -732,8 +735,8 @@ display:
           label: ''
           exclude: true
           alter:
-            alter_text: false
-            text: ''
+            alter_text: true
+            text: '<i class="fa-solid fa-clock"></i> {{ field_provus_smartdate_value_2 }}'
             make_link: false
             path: ''
             absolute: false
@@ -771,8 +774,148 @@ display:
           empty_zero: false
           hide_alter_empty: true
           date_format: custom
-          custom_date_format: 'g:ia'
+          custom_date_format: 'g:i A'
           timezone: ''
+        field_provus_smartdate:
+          id: field_provus_smartdate
+          table: node__field_provus_smartdate
+          field: field_provus_smartdate
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: 'Date Day'
+          exclude: true
+          alter:
+            alter_text: true
+            text: '<i class="fa-solid fa-calendar-days"></i>{{ field_provus_smartdate }}'
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: ''
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: true
+          element_wrapper_type: ''
+          element_wrapper_class: ''
+          element_default_classes: true
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: true
+          click_sort_column: value
+          type: smartdate_default
+          settings:
+            timezone_override: ''
+            format: date_only
+            force_chronological: false
+            add_classes: false
+            time_wrapper: true
+            localize: false
+            parts:
+              start: start
+              end: end
+              duration: '0'
+            duration:
+              separator: ' | '
+              unit: ''
+              decimals: 2
+              suffix: h
+          group_column: value
+          group_columns: {  }
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
+        field_on_campus_location:
+          id: field_on_campus_location
+          table: node__field_on_campus_location
+          field: field_on_campus_location
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: ''
+          exclude: true
+          alter:
+            alter_text: true
+            text: '<i class="fa-solid fa-location-dot"></i> {{ field_on_campus_location__value  }}'
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: ''
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: false
+          element_wrapper_type: ''
+          element_wrapper_class: ''
+          element_default_classes: true
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: true
+          click_sort_column: value
+          type: string
+          settings:
+            link_to_entity: false
+          group_column: value
+          group_columns: {  }
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
         nothing:
           id: nothing
           table: views
@@ -785,7 +928,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<article>\r\n  <div class=\"mini-date\">\r\n    <div class=\"mini-date-left\">\r\n      <div class=\"mini-date-top\">\r\n        {{ field_provus_smartdate_value }}\r\n      </div>\r\n      <div class=\"mini-date-bottom\">\r\n        {{ field_provus_smartdate_value_1 }}\r\n      </div>\r\n    </div>\r\n    <div class=\"mini-date-right\">\r\n      <div class=\"mini-date-title\">\r\n        <h3>\r\n         {{ title }} \r\n        </h3>\r\n      </div>\r\n      <div class=\"mini-date-fulldate\">\r\n        {{ field_provus_smartdate_value_2 }} - {{ field_provus_smartdate_end_value }}    \r\n      </div>\r\n    </div>\r\n  </div>\r\n</article>"
+            text: "<article>\r\n  <div class=\"mini-date\">\r\n    <div class=\"mini-date-left\">\r\n      <div class=\"mini-date-top\">\r\n        {{ field_provus_smartdate_value }}\r\n      </div>\r\n      <div class=\"mini-date-bottom\">\r\n        {{ field_provus_smartdate_value_1 }}\r\n      </div>\r\n    </div>\r\n    <div class=\"mini-date-right\">\r\n      <div class=\"mini-date-title\">\r\n        <h3>\r\n         {{ title }} \r\n        </h3>\r\n      </div>\r\n      <div class=\"mini-date-fulldate\">\r\n       <div class=\"day-time\">{{ field_provus_smartdate }} | {{ field_provus_smartdate_value_2 }} - {{ field_provus_smartdate_end_value }} </div>\r\n       <div class=\"location\">{{ field_on_campus_location  }}</div>\r\n      </div>\r\n    </div>\r\n  </div>\r\n</article>"
             make_link: false
             path: ''
             absolute: false
@@ -980,6 +1123,7 @@ display:
         sorts: false
         filters: false
         filter_groups: false
+        footer: false
       relationships: {  }
       display_description: ''
       use_more: false
@@ -987,6 +1131,18 @@ display:
       use_more_text: 'See all events'
       link_display: custom_url
       link_url: /events
+      footer:
+        area_text_custom:
+          id: area_text_custom
+          table: views
+          field: area_text_custom
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text_custom
+          empty: false
+          content: "<div class=\"more-link\">\r\n   <a href=\"/events/day?department=[custom:current_page_node_id]\">View all [current-page:title] events</a>\r\n</div>"
+          tokenize: true
       display_extenders: {  }
       block_hide_empty: true
     cache_metadata:
@@ -1000,6 +1156,8 @@ display:
         - user.permissions
       tags:
         - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_on_campus_location'
+        - 'config:field.storage.node.field_provus_smartdate'
   block_events_upcoming:
     id: block_events_upcoming
     display_title: 'Upcoming Events List'
@@ -2816,7 +2974,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "{% if field_register_deadline_1 > 'now'|date('U') %}\r\n<a href=\"{{ field_register__uri }}\" class=\"btn btn-primary\">Register Now</a>\r\n{% endif %}"
+            text: "{% if field_register__uri is not empty and (field_register_deadline_1 is empty or field_register_deadline_1 > 'now'|date('U')) %}\r\n<a href=\"{{ field_register__uri }}\" class=\"btn btn-primary\">Register Now</a>\r\n{% endif %}"
             make_link: false
             path: ''
             absolute: false
@@ -2883,7 +3041,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "{% if field_buy_tickets_deadline_1 > 'now'|date('U') %}\r\n<a href=\"{{ field_buy_tickets__uri }}\" class=\"btn btn-primary\">Buy Tickets</a>\r\n{% endif %}"
+            text: "{% if field_buy_tickets__uri is not empty and (field_buy_tickets_deadline_1 is empty or field_buy_tickets_deadline_1 > 'now'|date('U')) %}\r\n  <a href=\"{{ field_buy_tickets__uri }}\" class=\"btn btn-primary\">Buy Tickets</a>\r\n{% endif %}"
             make_link: false
             path: ''
             absolute: false
