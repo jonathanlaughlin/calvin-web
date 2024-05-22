@@ -440,25 +440,42 @@ function calvin_admin_node_presave(EntityInterface $entity) {
   if ($entity->hasLinkTemplate('canonical') &&
     \Drupal::moduleHandler()->moduleExists('pathauto') && 
     $entity->bundle() == 'provus_event' &&
-    $entity->hasField('field_series') &&
-    !$entity->get('field_series')->isEmpty()) {
-    // Early bail if not January series;
-    $etype_id = $entity->field_series->target_id;
-    $term = \Drupal::entityTypeManager()->getStorage('taxonomy_term')->load($etype_id);
-    if ($term->name->value != 'January Series') {
+    $entity->hasField('field_series')) {
+    $langcode = $entity->language()->getId();
+    $node = $entity->getTranslation($langcode);
+    // Bail if there is no value on field series.
+    if ($entity->get('field_series')->isEmpty()) {
+      $node->set('path', [
+        [
+          'alias' => '', 
+          'langcode' => $langcode,
+          'pathauto' => TRUE,
+        ]
+      ]);
       return;
     }
 
-    $langcode = $entity->language()->getId();
-    $node = $entity->getTranslation($langcode);
-    $title_slug = strtolower(str_replace(' ', '-', $node->getTitle()));
-    // Generate path only if alias is empty.
-    $node->set('path', [
-      [
-        'alias' => '/january-series/speakers/' . $title_slug, 
-        'langcode' => $langcode,
-        'pathauto' => FALSE,
-      ]
-    ]);
+    $etype_id = $entity->field_series->target_id;
+    $term = \Drupal::entityTypeManager()->getStorage('taxonomy_term')->load($etype_id);
+    if ($term->name->value == 'January Series') {
+      $title_slug = strtolower(str_replace(' ', '-', $node->getTitle()));
+      // Generate path only if alias is empty.
+      $node->set('path', [
+        [
+          'alias' => '/january-series/speakers/' . $title_slug, 
+          'langcode' => $langcode,
+          'pathauto' => FALSE,
+        ]
+      ]);
+    }
+    else {
+      $node->set('path', [
+        [
+          'alias' => '', 
+          'langcode' => $langcode,
+          'pathauto' => TRUE,
+        ]
+      ]);
+    }
   }
 }
