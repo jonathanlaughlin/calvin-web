@@ -201,7 +201,7 @@ function provus_calvin_preprocess_block(&$variables) {
       $variables['content']['items'] = [];
       if (!$node->get('field_off_campus_location')->isEmpty()) {
         $variables['content']['items'][] = [
-          'svg' => 'area-of-need-icon.svg',
+          'svg' => 'location.svg',
           'title' => 'Location',
           'description' => trim(strip_tags($node->get('field_off_campus_location')->value))
         ];
@@ -221,7 +221,7 @@ function provus_calvin_preprocess_block(&$variables) {
         $description .= $is_exact ? ' (Exact)' : ' (Estimate)';
 
         $variables['content']['items'][] = [
-          'svg' => 'calvin-athletics-icon.svg',
+          'svg' => 'dollars.svg',
           'title' => 'Cost',
           'description' => $description
         ];

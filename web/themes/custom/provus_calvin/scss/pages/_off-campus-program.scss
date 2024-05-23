@@ -27,12 +27,11 @@
     .row {
       margin-top: rem-calc(30);
       .col {
-        &:last-child {
-          .stat-group-icon{
-            margin-top: rem-calc(-10);
-          }
-          .stat-group-title h4 {
-            margin-top: rem-calc(8);
+        .stat-group-icon {
+          svg {
+            width: rem-calc(50);
+            height: rem-calc(50);
+            fill: $primary;
           }
         }
       }
