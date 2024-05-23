@@ -371,8 +371,12 @@ body[class*="layout"] {
             > .tbm-link-container {
               height: auto;
 
-              * {
+              .tbm-group-title {
+                border-bottom: rem-calc(1) solid #D7D7D7;
+
                 @include media-breakpoint-up(lg) {
+                  margin-bottom: rem-calc(12);
+                  padding-bottom: rem-calc(12);
                   font-family: $font-body-secondary;
                   color: $gray-light;
                   font-weight: 600;
@@ -384,12 +388,28 @@ body[class*="layout"] {
                 }
               }
 
-              .tbm-group-title {
-                border-bottom: rem-calc(1) solid #D7D7D7;
-
+              .tbm-link:not(.tbm-group-title) {
                 @include media-breakpoint-up(lg) {
-                  margin-bottom: rem-calc(12);
-                  padding-bottom: rem-calc(12);
+                  font-family: $font-body-secondary;
+                  color: #0D0D0D;
+                  font-weight: 400;
+                  font-size: rem-calc(16);
+                  line-height: rem-calc(19);
+                  text-transform: initial;
+                  padding: rem-calc(8) 0;
+                  &:hover {
+                    color: $primary;
+                  }
+                }
+              }
+              span.tbm-link {
+                @include media-breakpoint-down(lg) {
+                  &:hover {
+                    color: $white !important;
+                  }
+                }
+                &:hover {
+                  text-decoration: none;
                 }
               }
             }
@@ -402,6 +422,7 @@ body[class*="layout"] {
 
           .tbm-item.level-3 {
             > .tbm-link-container {
+              span.tbm-link,
               a {
                 @include media-breakpoint-up(lg) {
                   font-family: $font-body-secondary;
@@ -414,6 +435,16 @@ body[class*="layout"] {
                   &:hover {
                     color: $primary;
                   }
+                }
+              }
+              span.tbm-link {
+                @include media-breakpoint-down(lg) {
+                  &:hover {
+                    color: $white !important;
+                  }
+                }
+                &:hover {
+                  text-decoration: none;
                 }
               }
             }
