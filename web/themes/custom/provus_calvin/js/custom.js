@@ -317,6 +317,11 @@
           }
         }
       });
+
+      // Accessibility fixes.
+      $('.pagination.js-pager__items').each(function() {
+        $(this).find('li').removeAttr('role');
+      });
     }
   }
 

@@ -484,6 +484,27 @@ function provus_calvin_preprocess_views_view(&$variables) {
 }
 
 /**
+ * Implements hook_theme_preprocess_image().
+ */
+function provus_calvin_preprocess_image(&$vars) {
+  if (!isset($vars['attributes']['alt']) || $vars['attributes']['alt'] == '') {
+    $link = explode("/", $vars['uri']);
+    $filename = urldecode($link[count($link) - 1]);
+    // Find the position of the last dot in the filename
+    $dotPosition = strrpos($filename, '.');
+
+    // If there's a dot in the filename, remove the extension
+    if ($dotPosition !== false) {
+        $alt = substr($filename, 0, $dotPosition);
+    } else {
+        // If there's no dot, the filename remains unchanged
+        $alt = $filename;
+    }
+    $vars['attributes']['alt'] = $vars['title'] ?? $alt;
+  }
+}
+
+/**
  * Implements hook_preprocess_HOOK() for block templates.
  */
 function provus_calvin_preprocess_block__schedule_events(&$variables) {
