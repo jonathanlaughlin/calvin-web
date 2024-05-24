@@ -322,6 +322,26 @@
       $('.pagination.js-pager__items').each(function() {
         $(this).find('li').removeAttr('role');
       });
+
+      const observer = new MutationObserver(function(mutationsList) {
+        for (const mutation of mutationsList) {
+          if (mutation.type === 'childList') {
+            mutation.addedNodes.forEach(function(node) {
+                if ($(node).hasClass('fc-daygrid-more-link')) {
+                  $(node).removeAttr('aria-controls');
+                  $(node).removeAttr('aria-expanded');
+                }
+                if ($(node).hasClass('slick-slide')) {
+                  $(node).find('button.visually-hidden').attr('tabindex', -1);
+                }
+            });
+          }
+        }
+      });
+
+      // Configuration of the observer:
+      const config = { childList: true, subtree: true };
+      observer.observe(document.body, config);
     }
   }
 

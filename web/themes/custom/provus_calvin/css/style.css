@@ -15741,7 +15741,7 @@ body.js-off-canvas-dialog-open::after {
   .event-calendar__date, .event-calendar__january-series {
     padding: 0.25rem 1.25rem;
     display: inline-block;
-    background-color: #71B1C8;
+    background-color: #3b8081;
     font-size: 0.75rem;
     line-height: 1.6875rem;
     font-family: "Montserrat", sans-serif;
@@ -18220,6 +18220,7 @@ body.lg-on {
       border: 0;
       color: #A3A3A3; }
     .view-id-provus_advanced_calendar.view-display-id-block_3 .view-content .month-view tbody tr td {
+      color: #000000;
       border: none !important; }
       .view-id-provus_advanced_calendar.view-display-id-block_3 .view-content .month-view tbody tr td .month {
         border: 0.0625rem solid transparent; }
@@ -18245,7 +18246,7 @@ body.lg-on {
       .view-id-provus_advanced_calendar.view-display-id-block_3 .view-content .month-view tbody tr td.today .month {
         border: 0.0625rem solid #8C2131; }
       .view-id-provus_advanced_calendar.view-display-id-block_3 .view-content .month-view tbody tr td.future-month .month, .view-id-provus_advanced_calendar.view-display-id-block_3 .view-content .month-view tbody tr td.past-month .month {
-        opacity: 0.3; }
+        color: #757575; }
   .view-id-provus_advanced_calendar.view-display-id-block_3 .view-footer {
     position: absolute;
     bottom: -5rem;
@@ -18263,7 +18264,7 @@ body.lg-on {
       border: 0;
       padding-bottom: 0.3125rem; }
       #block-provus-calvin-fullcalendarblock .fc-scrollgrid thead th a {
-        color: #A3A3A3;
+        color: #757575;
         font-size: 1rem;
         line-height: 1.75rem;
         text-transform: uppercase;

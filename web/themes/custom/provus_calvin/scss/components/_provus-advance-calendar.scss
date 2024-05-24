@@ -418,6 +418,7 @@
       tbody {
         tr {
           td {
+            color: $black;
             border: none !important;
             .month {
               border: rem-calc(1) solid transparent;
@@ -454,7 +455,7 @@
             &.future-month,
             &.past-month {
               .month {
-                opacity: 0.3;
+                color: $gray-time;
               }
             }
           }
@@ -492,7 +493,7 @@
           border: 0;
           padding-bottom: rem-calc(5);
           a {
-            color: #A3A3A3;
+            color: $gray-time;
             font-size: rem-calc(16);
             line-height: rem-calc(28);
             text-transform: uppercase;
