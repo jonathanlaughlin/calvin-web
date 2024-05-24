@@ -38,6 +38,7 @@ $background-grey-v2: #F6F6F6;
 $background-black: #121212;
 $background-black-lighter: #232323;
 $background-lightblue: #EFF6FF;
+$background-greenish-blue:#3b8081;
 $background-lightteal: #E7F6F9;
 $background-gradient: linear-gradient(45deg, #2BAEC6, #094FC2);
 
@@ -63,6 +64,8 @@ $text-hint: #747474;
 $body-color: $black;
 $text-grey: #919191;
 $text-light-grey: #4A4A4A;
+$text-contrast-for-white: #767676;
+
 // Accent.
 $accent-light: $secondary-accent;
 $accent-dark: $secondary-contrast;

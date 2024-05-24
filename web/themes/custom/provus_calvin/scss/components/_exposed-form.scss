@@ -28,7 +28,7 @@
       font-size: rem-calc(14);
       font-weight: 400;
       line-height: rem-calc(17);
-      color: $text-grey;
+      color: $text-contrast-for-white;
       border-radius: 0;
     }
     input[type="text"] {
@@ -43,7 +43,14 @@
     }
     .js-form-item label,
     .form-actions {
-      display: none;
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      padding: 0;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      border: 0;
     }
     .js-form-item-title {
       position: relative;

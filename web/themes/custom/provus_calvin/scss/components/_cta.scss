@@ -16,13 +16,6 @@
 
     &.Primary {
       background-color: $primary-shade;
-
-      .cta-title,
-      .cta-sub-title,
-      .cta-body {
-        color: $white;
-      }
-
       .cta-links {
         a {
           border-color: $white;
@@ -35,9 +28,18 @@
 
       .cta-links {
         a {
-          color: $body-color;
-          border-color: $body-color;
+          color: $white;
+          border-color: $white;
         }
+      }
+    }
+
+    .cta-title,
+    .cta-sub-title,
+    .cta-body {
+      color: $white;
+      p {
+        color: $white;
       }
     }
 
@@ -97,6 +99,7 @@
         padding: rem-calc(12 24);
         text-decoration: none;
         transition: all 0.3s linear;
+        color: $white;
 
         &:hover {
           background-color: rgba(0, 0, 0, 0.3);
