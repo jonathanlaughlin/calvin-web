@@ -15928,6 +15928,11 @@ body.js-off-canvas-dialog-open::after {
     background-color: white;
     padding-left: 0.8125rem; }
 
+.calendar-calendar tr.this-week-highlight {
+  background: #e5e5e5; }
+  .calendar-calendar tr.this-week-highlight .month.mini-day-off {
+    color: #555555 !important; }
+
 .mini-date {
   display: -webkit-box;
   display: -webkit-flex;

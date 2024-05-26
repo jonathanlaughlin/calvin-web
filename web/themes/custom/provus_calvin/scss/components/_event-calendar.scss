@@ -116,3 +116,10 @@
     padding-left: rem-calc(13);
   }
 }
+
+.calendar-calendar tr.this-week-highlight {
+  background: $gray-month-highlight;
+  .month.mini-day-off {
+    color: $text-contrast-for-month-highlight !important;
+  }
+}
