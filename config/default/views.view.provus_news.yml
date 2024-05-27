@@ -2719,7 +2719,7 @@ display:
           plugin_id: text
           empty: false
           content:
-            value: '<a href="/spark/articles" target="_blank" class="btn btn-primary">See All News</a>'
+            value: '<a href="/spark/articles" class="btn btn-primary">See all Spark articles</a>'
             format: full_html
           tokenize: false
       display_extenders: {  }

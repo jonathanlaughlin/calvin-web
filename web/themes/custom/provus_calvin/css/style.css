@@ -17301,7 +17301,8 @@ body.js-off-canvas-dialog-open::after {
     -webkit-box-align: end;
     -webkit-align-items: flex-end;
         -ms-flex-align: end;
-            align-items: flex-end; }
+            align-items: flex-end;
+    overflow: hidden; }
     .directos-desk__images > div {
       -webkit-box-flex: 1;
       -webkit-flex: 1;
