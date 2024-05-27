@@ -1,15 +1,16 @@
-uuid: 18d37e89-e1d4-4b43-91d2-4cacdd38504e
+uuid: 7b9f4d05-c452-4e26-b7d7-dbb7e46fd1f1
 langcode: en
 status: true
 dependencies:
   module:
     - node
-id: node.field_core_fulfillment
-field_name: field_core_fulfillment
+    - taxonomy
+id: node.field_program_region
+field_name: field_program_region
 entity_type: node
-type: string_long
+type: entity_reference
 settings:
-  case_sensitive: false
+  target_type: taxonomy_term
 module: core
 locked: false
 cardinality: 1

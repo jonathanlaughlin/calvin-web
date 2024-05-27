@@ -24326,10 +24326,13 @@ body.node--type-provus-page .background-transparent #navbar-main {
   margin-top: 2.5rem; }
   .node--type-off-campus-programs .views-blockoff-campus-program-basic-information .row {
     margin-top: 1.875rem; }
-    .node--type-off-campus-programs .views-blockoff-campus-program-basic-information .row .col .stat-group-icon svg {
-      width: 3.125rem;
-      height: 3.125rem;
-      fill: #8C2131; }
+    .node--type-off-campus-programs .views-blockoff-campus-program-basic-information .row .col {
+      max-width: 33%;
+      overflow: hidden; }
+      .node--type-off-campus-programs .views-blockoff-campus-program-basic-information .row .col .stat-group-icon svg {
+        width: 3.125rem;
+        height: 3.125rem;
+        fill: #8C2131; }
 
 .node--type-off-campus-programs .field-blocknodeoff-campus-programsfield-program-directors h2, .node--type-off-campus-programs .field-blocknodeoff-campus-programsfield-program-directors .h2 {
   font-size: 1.125rem;
