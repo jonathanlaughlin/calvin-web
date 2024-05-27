@@ -208,7 +208,7 @@ third_party_settings:
                 settings:
                   link: true
                 third_party_settings: {  }
-            weight: 0
+            weight: 1
             additional: {  }
           -
             uuid: 8ee458ac-2b6b-473c-b495-16d5f0c3663c
@@ -229,6 +229,27 @@ third_party_settings:
                 third_party_settings: {  }
             weight: -1
             additional: {  }
+          -
+            uuid: e47bcf68-9aeb-4658-8303-dbe1b0a0b37b
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:provus_news:field_migrated_author'
+              label: 'Migrated Author field'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: string
+                label: hidden
+                settings:
+                  link_to_entity: false
+                third_party_settings: {  }
+            weight: 0
+            additional:
+              layout_builder_styles_style:
+                summary: 0
         third_party_settings: {  }
       -
         layout_id: 'bootstrap_layout_builder:blb_col_1'
@@ -298,13 +319,18 @@ third_party_settings:
                 entity: layout_builder.entity
                 view_mode: view_mode
               formatter:
-                type: entity_reference_entity_view
+                type: media_thumbnail
                 label: hidden
                 settings:
-                  view_mode: featured_news
+                  image_link: ''
+                  image_style: news_article
+                  image_loading:
+                    attribute: lazy
                 third_party_settings: {  }
             weight: 0
-            additional: {  }
+            additional:
+              layout_builder_styles_style:
+                summary: 0
           -
             uuid: 7969da91-8b4f-4dbd-8d08-355d38c1b504
             region: blb_region_col_1

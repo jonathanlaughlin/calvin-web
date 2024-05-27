@@ -96,3 +96,11 @@ a > .layout-builder__link-wrapped {
     line-height: normal;
   }
 }
+
+.path-node:not(.node--type-majors-and-programs):not(.node--type-department) {
+  article {
+    @include media-breakpoint-down(md) {
+      padding: 0 rem-calc(18);
+    }
+  }
+}
