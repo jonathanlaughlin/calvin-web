@@ -12098,6 +12098,10 @@ a > .layout-builder__link-wrapped {
     margin: 0;
     line-height: normal; }
 
+@media (max-width: 47.99875rem) {
+  .path-node:not(.node--type-majors-and-programs):not(.node--type-department) article {
+    padding: 0 1.125rem; } }
+
 /*
  * Generic header styles:
  * All arguments are optional. If not defined, the defaults below will be used
@@ -17614,11 +17618,13 @@ a.list-group-item {
   float: none;
   margin: 0; }
 
-.node-body {
-  border-right: 1px solid #DCDCDC; }
-  @media (min-width: 62rem) {
-    .node-body {
-      padding-right: 2.5rem; } }
+@media (min-width: 48rem) {
+  .node-body {
+    border-right: 1px solid #DCDCDC; } }
+
+@media (min-width: 62rem) {
+  .node-body {
+    padding-right: 2.5rem; } }
 
 .node-sidebar .btn, .node-sidebar .layout-builder-active .button--primary, .layout-builder-active .node-sidebar .button--primary, .node-sidebar .layout-builder-active #edit-discard-changes, .layout-builder-active .node-sidebar #edit-discard-changes, .node-sidebar .layout-builder-active #edit-revert, .layout-builder-active .node-sidebar #edit-revert, .node-sidebar .view-footer .more-link a, .view-footer .more-link .node-sidebar a, .node-sidebar .horizontal-tabs ul.nav.nav-tabs li.nav-item a.nav-link, .horizontal-tabs ul.nav.nav-tabs li.nav-item .node-sidebar a.nav-link {
   display: block;
@@ -17704,7 +17710,7 @@ a.list-group-item {
   .page-title-block > .container {
     margin: 0 auto;
     z-index: 3;
-    padding: 0 0.9375rem; }
+    padding: 0 1.875rem; }
     @media (min-width: 87.5rem) {
       .page-title-block > .container {
         padding: 0; } }
@@ -19461,7 +19467,24 @@ body.lg-on {
   @media (min-width: 48rem) {
     .social-links {
       padding-left: 0; } }
+  .social-links h3, .social-links .h3, .social-links .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .social-links h2, .social-links .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .social-links .h2 {
+    color: #000000;
+    font-family: "Fjalla One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.3125rem;
+    line-height: 1.938rem;
+    margin: 1rem 0;
+    width: auto; }
+    .social-links h3__link {
+      color: inherit; }
+      .social-links h3__link:hover {
+        color: inherit; }
   .social-links a {
+    display: -webkit-inline-box;
+    display: -webkit-inline-flex;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
     color: #000000;
     margin: 0 0.625rem; }
   .social-links svg {
@@ -22582,19 +22605,21 @@ body.node--type-provus-page .background-transparent #navbar-main {
           .section-provus-news .news-header .col-12 .block:not(:first-child) {
             padding-left: 1.875rem;
             border-left: 1px solid #DCDCDC; } }
-      .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-person {
+      .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-migrated-author, .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-person {
         display: -webkit-box;
         display: -webkit-flex;
         display: -ms-flexbox;
         display: flex; }
         @media (min-width: 48rem) {
-          .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-person {
+          .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-migrated-author, .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-person {
             display: inherit; } }
-        .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-person::before {
+        .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-migrated-author::before, .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-person::before {
           content: 'By:';
           margin-right: 0.3125rem; }
-        .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-person .field__item {
+        .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-migrated-author .field__item, .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-person .field__item {
           margin-bottom: 0; }
+        .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-migrated-author ~ .block-field-blocknodeprovus-newsfield-migrated-author, .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-person ~ .block-field-blocknodeprovus-newsfield-migrated-author {
+          display: none; }
       .section-provus-news .news-header .col-12 .block.block-field-blocknodeprovus-newsfield-provus-tags {
         display: -webkit-box;
         display: -webkit-flex;
@@ -22625,7 +22650,10 @@ body.node--type-provus-page .background-transparent #navbar-main {
   .section-provus-news .news-featured-image .field--name-field-feature-image {
     margin-bottom: 0; }
   .section-provus-news .news-featured-image img {
-    width: 100%; }
+    width: 100%;
+    aspect-ratio: 16 / 8;
+    -o-object-fit: cover;
+       object-fit: cover; }
   .section-provus-news .news-featured-image .field--name-field-feature-image-caption p {
     font-size: 0.8125rem;
     line-height: 1.5rem; }
@@ -22652,6 +22680,17 @@ body.node--type-provus-page .background-transparent #navbar-main {
     .section-provus-news .related-sparks__footer a {
       width: 12.5rem;
       margin: 0 auto; }
+
+.section-provus-news .news-type--publication .news-featured-image {
+  margin-bottom: 1rem; }
+  @media (min-width: 48rem) {
+    .section-provus-news .news-type--publication .news-featured-image .layout > div {
+      padding: 0; } }
+  .section-provus-news .news-type--publication .news-featured-image img {
+    margin-bottom: 0;
+    -o-object-fit: contain;
+       object-fit: contain;
+    aspect-ratio: initial; }
 
 .node--type-off-campus-programs .large-banner {
   margin-bottom: 0; }

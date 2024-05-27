@@ -5,7 +5,11 @@
   @include media-breakpoint-up(md) {
     padding-left: 0;
   }
+  h3 {
+    @include heading-small;
+  }
   a {
+    display: inline-flex;
     color: $black;
     margin: 0 rem-calc(10);
   }

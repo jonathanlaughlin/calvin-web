@@ -281,7 +281,18 @@ function provus_calvin_preprocess_breadcrumb(&$variables) {
           'text' => t('Articles'),
           'url' => '/spark/articles'
         ];
-      } else {
+      }
+      elseif ($news_type == 'Publication') {
+        $variables['breadcrumb'][] = [
+          'text' => t('Home'),
+          'url' => '/'
+        ];
+        $variables['breadcrumb'][] = [
+          'text' => t('Publications'),
+          'url' => '/publications'
+        ];
+      }
+      else {
         $variables['breadcrumb'][] = [
           'text' => t('News'),
           'url' => '/news'
@@ -438,7 +449,14 @@ function provus_calvin_preprocess_block__page_title_block(&$variables) {
       $variables['content']['#title'] = "Faculty and Staff Directory";
       break;
     case 'provus_news':
-      $variables['content']['#title'] = t('Calvin News');
+      $publication = !empty($node->field_news_type->entity->getName()) ? strtolower($node->field_news_type->entity->getName()) : '';
+      // Check if news is Publication.
+      if ($publication == 'publication') {
+        $variables['content']['#title'] = t('Publications');
+      }
+      else {
+        $variables['content']['#title'] = t('Calvin News');
+      }
       break;
   }
   $variables['type'] = $node->bundle();
@@ -698,7 +716,6 @@ function provus_calvin_preprocess_node__provus_person(&$variables) {
   if ($node && $node instanceof NodeInterface) {
     $variables['parent_node_bundle'] = $node->bundle();
   }
-  
 
   $variables['#cache']['tags'] = [
     'node_type:provus_news',
@@ -710,6 +727,8 @@ function provus_calvin_preprocess_node__provus_person(&$variables) {
  * Implements hook_preprocess_node__provus_peson().
  */
 function provus_calvin_preprocess_node__provus_news(&$variables) {
+  // Set news type.
+  $variables['news_type'] = !empty($variables['elements']['#node']->field_news_type->entity) ? str_replace(' ', '-', strtolower($variables['elements']['#node']->field_news_type->entity->getName())) : '';
   if ($variables['view_mode'] == 'provus_card_news' && !empty($variables['content']['field_provus_tags'][0])) {
     $variables['news_tags'] = $variables['content']['field_provus_tags'][0];
   }

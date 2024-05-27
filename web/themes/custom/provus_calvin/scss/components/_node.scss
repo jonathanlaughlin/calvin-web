@@ -17,7 +17,9 @@
 }
 
 .node-body {
-  border-right: 1px solid $hr-color;
+  @include media-breakpoint-up(md) {
+    border-right: 1px solid $hr-color;
+  }
   @include media-breakpoint-up(lg) {
     padding-right: rem-calc(40);
   }

@@ -293,6 +293,17 @@
         }
       });
 
+      // Publications.
+      if ($('.news-type--publication').length > 0) {
+        $('.request-more-info-form').hide();
+      }
+      if ($(window).width() >= 768) {
+        $('.news-type--publication .news-featured-image').insertBefore('.news-body .node-sidebar > div:first-child');
+      }
+      else {
+        $('.news-type--publication .news-featured-image').insertAfter('.news-type--publication > div:first-child');
+      }
+
       $(window).resize(function(){
         if ($(this).width() > 991) {
           $('.header__primary-menu').insertAfter($('.region-header'));
@@ -315,6 +326,14 @@
             $('#navbar-main > .container').addClass('burger-menu--expanded');
             $('#navbar-top').addClass('burger-menu--expanded');
           }
+        }
+
+        // Publications.
+        if ($(this).width() >= 768) {
+          $('.news-type--publication .news-featured-image').insertBefore('.news-body .node-sidebar > div:first-child');
+        }
+        else {
+          $('.news-type--publication .news-featured-image').insertAfter('.news-type--publication > div:first-child');
         }
       });
 
