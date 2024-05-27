@@ -255,6 +255,15 @@
         return false;
       })
 
+      $(resetButton).attr('id', 'academic-calendar__reset');
+      $('#views-exposed-form-provus-events-academic-calendar .js-form-item-title').wrap("<div class='academic-calendar__search'></div>");
+      $('.academic-calendar__search').append(resetButton);
+
+      $('#academic-calendar__reset').click(function () {
+        window.location.href = window.location.origin + window.location.pathname;
+        return false;
+      })
+
       // Exposed Form Search submit.
       const searchIcon = document.createElement('div');
       $(searchIcon).addClass('search-icon');
