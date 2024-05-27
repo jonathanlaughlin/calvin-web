@@ -11,10 +11,12 @@ dependencies:
     - field.field.node.provus_event.field_buy_tickets
     - field.field.node.provus_event.field_buy_tickets_deadline
     - field.field.node.provus_event.field_content_manager
+    - field.field.node.provus_event.field_course_type
     - field.field.node.provus_event.field_departments
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_featured
     - field.field.node.provus_event.field_geolocation
+    - field.field.node.provus_event.field_hide_from_calendar
     - field.field.node.provus_event.field_identifier
     - field.field.node.provus_event.field_live_streaming
     - field.field.node.provus_event.field_live_video_embed
@@ -28,6 +30,7 @@ dependencies:
     - field.field.node.provus_event.field_provus_speaker
     - field.field.node.provus_event.field_register
     - field.field.node.provus_event.field_register_deadline
+    - field.field.node.provus_event.field_school_year
     - field.field.node.provus_event.field_series
     - field.field.node.provus_event.field_slate_events
     - field.field.node.provus_event.field_student_organization
@@ -156,6 +159,12 @@ content:
       match_limit: 10
       size: 60
       placeholder: ''
+    third_party_settings: {  }
+  field_course_type:
+    type: options_select
+    weight: 39
+    region: content
+    settings: {  }
     third_party_settings: {  }
   field_departments:
     type: entity_reference_autocomplete
@@ -514,6 +523,13 @@ content:
           locality: false
           administrative-area: false
           postal-code: false
+  field_hide_from_calendar:
+    type: boolean_checkbox
+    weight: 41
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
   field_live_streaming:
     type: link_default
     weight: 34
@@ -641,6 +657,12 @@ content:
   field_register_deadline:
     type: datetime_default
     weight: 18
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_school_year:
+    type: options_select
+    weight: 40
     region: content
     settings: {  }
     third_party_settings: {  }

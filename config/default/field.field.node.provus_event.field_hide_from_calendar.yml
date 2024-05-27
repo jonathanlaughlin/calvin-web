@@ -1,0 +1,23 @@
+uuid: 093018bb-eb92-4342-ba80-16601673e24b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hide_from_calendar
+    - node.type.provus_event
+id: node.provus_event.field_hide_from_calendar
+field_name: field_hide_from_calendar
+entity_type: node
+bundle: provus_event
+label: 'Hide from calendar'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

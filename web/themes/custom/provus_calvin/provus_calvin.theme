@@ -457,6 +457,60 @@ function provus_calvin_theme_suggestions_views_view_alter(array &$suggestions, a
 }
 
 /**
+ * Implements hook_theme_suggestions_HOOK_alter() for form.
+ *
+ * Adds theme suggestions for forms based on form ID.
+ */
+function provus_calvin_theme_suggestions_form_alter(array &$suggestions, array $variables) {
+
+  // Check if the form ID is set.
+  if (isset($variables['element']['#id']) == 'views-exposed-form-provus-events-academic-calendar') {
+    $suggestions[] = 'form__' . 'academic_calendar';
+  }
+}
+
+/**
+ * Implements hook_preprocess_HOOK() for form.
+ *
+ * This hook allows you to preprocess variables before they are passed to the template.
+ */
+function provus_calvin_preprocess_form(&$variables) {
+
+  if ($variables['element']['#id'] == 'views-exposed-form-provus-events-academic-calendar') {
+    $school_year_id = $_GET['field_school_year_target_id'] ?? '';
+    $course_type_id = $_GET['field_course_type_target_id'] ?? '';
+
+    if (!empty($school_year_id)) {
+      $term = \Drupal::entityTypeManager()
+        ->getStorage('taxonomy_term')
+        ->loadByProperties([
+          'tid' => $school_year_id,
+          'vid' => 'event_school_year',
+        ]);
+      if ($term) {
+        $term = reset($term);
+        $variables['caption'] = $term->getName() . ' Academic Year';
+      }
+    } else {
+      $variables['caption'] = '2024-2025 Academic Year';
+    }
+
+    if (!empty($course_type_id)) {
+      $term = \Drupal::entityTypeManager()
+        ->getStorage('taxonomy_term')
+        ->loadByProperties([
+          'tid' => $course_type_id,
+          'vid' => 'event_course_type',
+        ]);
+      if ($term) {
+        $term = reset($term);
+        $variables['caption'] .=  ' | ' . $term->getName() . ' Courses';
+      }
+    }
+  }
+}
+
+/**
  * Implements hook_theme_preprocess_view() for views_view.
  */
 function provus_calvin_preprocess_views_view(&$variables) {

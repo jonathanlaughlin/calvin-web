@@ -1,0 +1,8 @@
+uuid: 5daedc9f-fab5-46ac-901e-35aae29d19b7
+langcode: en
+status: true
+dependencies: {  }
+name: 'School year'
+vid: event_school_year
+description: ''
+weight: 0
