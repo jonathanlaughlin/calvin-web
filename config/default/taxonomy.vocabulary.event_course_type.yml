@@ -1,0 +1,8 @@
+uuid: 0f049a16-362f-4ced-9476-b6d1aed0a08a
+langcode: en
+status: true
+dependencies: {  }
+name: 'Course Type'
+vid: event_course_type
+description: ''
+weight: 0

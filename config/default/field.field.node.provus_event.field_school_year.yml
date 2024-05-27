@@ -1,0 +1,33 @@
+uuid: 5ea53da8-fb83-4ef8-a6bb-5dec3b288157
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_school_year
+    - node.type.provus_event
+    - taxonomy.vocabulary.event_school_year
+  content:
+    - 'taxonomy_term:event_school_year:094ba424-aa9c-499f-9eea-d3b8dbb2b5b7'
+id: node.provus_event.field_school_year
+field_name: field_school_year
+entity_type: node
+bundle: provus_event
+label: 'School year'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    target_uuid: 094ba424-aa9c-499f-9eea-d3b8dbb2b5b7
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      event_school_year: event_school_year
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

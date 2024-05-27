@@ -1,0 +1,29 @@
+uuid: 0862b0c5-9d61-4888-81da-6a4eea7decd1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_course_type
+    - node.type.provus_event
+    - taxonomy.vocabulary.event_course_type
+id: node.provus_event.field_course_type
+field_name: field_course_type
+entity_type: node
+bundle: provus_event
+label: 'Course Type'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      event_course_type: event_course_type
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

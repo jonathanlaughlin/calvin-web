@@ -1,0 +1,129 @@
+.path-academic-calendar {
+  .views-exposed-form {
+    .d-flex {
+      padding: rem-calc(40 0 25 0) !important;
+      row-gap: rem-calc(30);
+      max-width: rem-calc(1220) !important;
+      .js-form-item-field-school-year-target-id {
+        width: 40%;
+      }
+      .js-form-item-field-course-type-target-id {
+        width: 60%;
+      }
+
+      .academic-calendar__search {
+        display: flex;
+        width: 100%;
+        .js-form-item-title {
+          width: 100%;
+          padding: 0;
+
+          .search-icon {
+            right: rem-calc(20) !important;
+          }
+        }
+
+        #academic-calendar__reset {
+          margin-left: rem-calc(25) !important;
+          padding: rem-calc(12) rem-calc(20);
+          height: fit-content;
+
+          @include media-breakpoint-down(md) {
+            min-width: initial;
+          }
+
+          @include media-breakpoint-up(lg) {
+            margin: 0 auto 0 rem-calc(30);
+          }
+        }
+      }
+    }
+  }
+
+  .academic-calendar__caption {
+    margin-bottom: rem-calc(30);
+    p {
+      font-size: rem-calc(20);
+      font-weight: 700;
+      color: $black;
+    }
+  }
+
+  #edit-field-school-year-target-id {
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    @include media-breakpoint-up(md) {
+      display: block;
+    }
+    ul {
+
+      li {
+        padding: 0;
+        &:first-child {
+          display: none;
+        }
+
+        &:last-child {
+          padding-left: rem-calc(30);
+        }
+
+        a {
+          border-color: $gray;
+          color: $black;
+          min-width: rem-calc(130);
+        }
+      }
+    }
+  }
+
+  #edit-field-course-type-target-id {
+    color: #4a4a4a;
+    background-image: url('../images/Triangles.png');
+    background-size: auto;
+  }
+
+  .view-content {
+    table {
+      caption-side: top;
+
+      caption {
+        background-color: $primary;
+        color: $white;
+        padding: rem-calc(10 15);
+        font-weight: 700;
+        font-size: rem-calc(20);
+      }
+
+      th, td {
+        padding: rem-calc(10 15);
+        &:nth-child(1) {
+          width: 70%;
+        }
+        &:nth-child(2),
+        &:nth-child(3) {
+          display: none;
+        }
+        &:nth-child(4) {
+          width: 30%;
+        }
+
+        a {
+          color: $black;
+        }
+      }
+
+      thead {
+        th {
+          background-color: $background-lighter;
+          font-size: rem-calc(18);
+        }
+      }
+      
+      td {
+        font-weight: 600;
+        padding: rem-calc(15);
+      }
+    }
+  }
+}

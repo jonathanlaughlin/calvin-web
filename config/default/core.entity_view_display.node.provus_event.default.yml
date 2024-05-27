@@ -11,10 +11,12 @@ dependencies:
     - field.field.node.provus_event.field_buy_tickets
     - field.field.node.provus_event.field_buy_tickets_deadline
     - field.field.node.provus_event.field_content_manager
+    - field.field.node.provus_event.field_course_type
     - field.field.node.provus_event.field_departments
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_featured
     - field.field.node.provus_event.field_geolocation
+    - field.field.node.provus_event.field_hide_from_calendar
     - field.field.node.provus_event.field_identifier
     - field.field.node.provus_event.field_live_streaming
     - field.field.node.provus_event.field_live_video_embed
@@ -28,6 +30,7 @@ dependencies:
     - field.field.node.provus_event.field_provus_speaker
     - field.field.node.provus_event.field_register
     - field.field.node.provus_event.field_register_deadline
+    - field.field.node.provus_event.field_school_year
     - field.field.node.provus_event.field_series
     - field.field.node.provus_event.field_slate_events
     - field.field.node.provus_event.field_student_organization
@@ -121,6 +124,14 @@ content:
     third_party_settings: {  }
     weight: 7
     region: content
+  field_course_type:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 142
+    region: content
   field_departments:
     type: entity_reference_label
     label: above
@@ -143,6 +154,16 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 105
+    region: content
+  field_hide_from_calendar:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 144
     region: content
   field_identifier:
     type: string
@@ -276,6 +297,14 @@ content:
       format_type: medium
     third_party_settings: {  }
     weight: 10
+    region: content
+  field_school_year:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 143
     region: content
   field_series:
     type: entity_reference_label
