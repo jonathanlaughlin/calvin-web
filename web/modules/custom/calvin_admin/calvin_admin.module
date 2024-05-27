@@ -387,6 +387,20 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
   }
 
   if ($display_id == 'academic_calendar') {
+    
+    // Query the event_school_year id.
+    $term_query = \Drupal::entityQuery('taxonomy_term')
+      ->accessCheck(TRUE)
+      ->condition('vid', 'event_type')
+      ->condition('name', 'Academic calendar');
+    $result = $term_query->execute();
+    if (!empty($result)) {
+      $filters['field_event_type_target_id']['value'] = [];
+      $filters['field_event_type_target_id']['value'][] = reset($result);
+
+      $view->display_handler->overrideOption('filters', $filters); // override filter options.
+    }
+
     // Query the event_school_year id.
     $term_query = \Drupal::entityQuery('taxonomy_term')
       ->accessCheck(TRUE)
