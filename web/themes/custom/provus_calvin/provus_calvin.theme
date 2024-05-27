@@ -209,7 +209,7 @@ function provus_calvin_preprocess_block(&$variables) {
 
       if ($node->get('field_program_type')->entity) {
         $variables['content']['items'][] = [
-          'svg' => 'arts-icon.svg',
+          'svg' => 'program-type.svg',
           'title' => 'Program Type',
           'description' => $node->get('field_program_type')->entity->getName()
         ];
@@ -221,7 +221,7 @@ function provus_calvin_preprocess_block(&$variables) {
         $description .= $is_exact ? ' (Exact)' : ' (Estimate)';
 
         $variables['content']['items'][] = [
-          'svg' => 'dollars.svg',
+          'svg' => 'cost.svg',
           'title' => 'Cost',
           'description' => $description
         ];
@@ -497,7 +497,7 @@ function provus_calvin_preprocess_form(&$variables) {
   if ($variables['element']['#id'] == 'views-exposed-form-provus-events-academic-calendar') {
     $school_year_id = $_GET['field_school_year_target_id'] ?? '';
     $course_type_id = $_GET['field_course_type_target_id'] ?? '';
-
+ 
     if (!empty($school_year_id)) {
       $term = \Drupal::entityTypeManager()
         ->getStorage('taxonomy_term')

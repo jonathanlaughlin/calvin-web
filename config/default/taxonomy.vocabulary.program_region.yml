@@ -1,0 +1,8 @@
+uuid: 90c003ef-35dd-41ed-9e12-8805b4ee7974
+langcode: en
+status: true
+dependencies: {  }
+name: Region
+vid: program_region
+description: 'off Campus Program Region'
+weight: 0

@@ -27,6 +27,8 @@
     .row {
       margin-top: rem-calc(30);
       .col {
+        max-width: 33%;
+        overflow: hidden;
         .stat-group-icon {
           svg {
             width: rem-calc(50);
