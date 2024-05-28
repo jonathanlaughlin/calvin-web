@@ -214,8 +214,9 @@
     }
 
     &__body {
-      margin: 0 0 rem-calc(30);
-
+      margin: rem-calc(40) 0;
+      padding: 0 0 rem-calc(40);
+      border-bottom: rem-calc(1) solid $gray-lightest2;
       * {
         @include p-large;
         color: $gray;
@@ -231,10 +232,6 @@
     }
 
     &__location {
-      margin: rem-calc(40) 0 0;
-      padding: rem-calc(40) 0 0;
-      border-top: rem-calc(1) solid $gray-lightest2;
-
       &__address {
         @include p-large;
 

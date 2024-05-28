@@ -190,6 +190,13 @@ process:
   field_live_video_embed/uri: live_video_embed
   field_live_streaming/uri: live_streaming
   field_underwriters: underwriters
+  moderation_state:
+    plugin: static_map
+    source: state
+    default_value: published
+    map:
+      '0': draft
+      '1': published
 destination:
   plugin: 'entity:node'
   default_bundle: provus_event

@@ -66,7 +66,6 @@
  * @see template_preprocess_node()
  */
 #}
-
 {%
   set classes = [
   'node',
@@ -79,9 +78,12 @@
 ]
 %}
 {% set ongoing = '' %}
-{% if (content.field_provus_smartdate.0.start.date.value['#markup'] == 'now'|date('M d Y')) or (content.field_provus_smartdate.0.end.date.value['#markup'] == 'now'|date('M d Y')) %}
+{% set ongoing_end_date = (content.field_provus_smartdate.0.end.date is not empty) ? content.field_provus_smartdate.0.end.date.value['#markup']|date('U') : content.field_provus_smartdate.0.start.date.value['#markup']|date('U') %}
+{% if ('now'|date('U') >= content.field_provus_smartdate.0.start.date.value['#markup']|date('U')) and ('now'|date('U') <= ongoing_end_date) %}
   {% set ongoing = 'Ongoing: ' %}
 {% endif %}
+{% set start_date = (content.field_provus_smartdate.0.start.date is not empty) ? content.field_provus_smartdate.0.start.date.value['#markup']|date('M d, Y g:iA') : '' %}
+{% set end_date = (content.field_provus_smartdate.0.end.date is not empty) ? content.field_provus_smartdate.0.end.date.value['#markup']|date('M d, Y g:iA') : content.field_provus_smartdate.0.end.time.value['#markup']|upper %}
 <div{{ attributes.addClass(classes) }}>
   {% block content %}
     {% if content.field_banner_image|render %}
@@ -107,7 +109,7 @@
       <div class="event-calendar__date-location">
         <div class="event-calendar__date-location__date">
           <i class="fa-solid fa-clock"></i>
-          {{ ongoing ~ content.field_provus_smartdate.0.start.time.value['#markup'] ~ content.field_provus_smartdate.0.separator['#markup'] ~ content.field_provus_smartdate.0.end.time.value['#markup'] }}
+          {{ ongoing ~ start_date ~ content.field_provus_smartdate.0.separator['#markup'] ~ end_date }}
         </div>
         {% if content.field_on_campus_location|render %}
           <div class="event-calendar__date-location__location">

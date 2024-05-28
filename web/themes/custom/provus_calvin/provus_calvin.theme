@@ -253,7 +253,7 @@ function provus_calvin_preprocess_breadcrumb(&$variables) {
     if ($node->bundle() == 'provus_event') {
       $variables['breadcrumb'][] = [
         'text' => 'Calendar',
-        'url' => '/events'
+        'url' => '/events/day'
       ];
     }
     // Marjors & Programs.
@@ -497,7 +497,7 @@ function provus_calvin_preprocess_form(&$variables) {
   if ($variables['element']['#id'] == 'views-exposed-form-provus-events-academic-calendar') {
     $school_year_id = $_GET['field_school_year_target_id'] ?? '';
     $course_type_id = $_GET['field_course_type_target_id'] ?? '';
- 
+
     if (!empty($school_year_id)) {
       $term = \Drupal::entityTypeManager()
         ->getStorage('taxonomy_term')
