@@ -209,7 +209,7 @@ function provus_calvin_preprocess_block(&$variables) {
 
       if ($node->get('field_program_type')->entity) {
         $variables['content']['items'][] = [
-          'svg' => 'arts-icon.svg',
+          'svg' => 'program-type.svg',
           'title' => 'Program Type',
           'description' => $node->get('field_program_type')->entity->getName()
         ];
@@ -221,7 +221,7 @@ function provus_calvin_preprocess_block(&$variables) {
         $description .= $is_exact ? ' (Exact)' : ' (Estimate)';
 
         $variables['content']['items'][] = [
-          'svg' => 'dollars.svg',
+          'svg' => 'cost.svg',
           'title' => 'Cost',
           'description' => $description
         ];
@@ -253,7 +253,7 @@ function provus_calvin_preprocess_breadcrumb(&$variables) {
     if ($node->bundle() == 'provus_event') {
       $variables['breadcrumb'][] = [
         'text' => 'Calendar',
-        'url' => '/events'
+        'url' => '/events/day'
       ];
     }
     // Marjors & Programs.

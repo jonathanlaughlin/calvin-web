@@ -37,6 +37,7 @@
     display: flex;
     position: relative;
     align-items: flex-end;
+    overflow: hidden;
     
     > div {
       flex: 1;

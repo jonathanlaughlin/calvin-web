@@ -15,6 +15,7 @@ dependencies:
     - field.storage.node.field_event_type
     - field.storage.node.field_geolocation
     - field.storage.node.field_on_campus_location
+    - field.storage.node.field_places
     - field.storage.node.field_price
     - field.storage.node.field_provus_smartdate
     - field.storage.node.field_register
@@ -25,9 +26,6 @@ dependencies:
     - taxonomy.vocabulary.event_course_type
     - taxonomy.vocabulary.event_school_year
     - taxonomy.vocabulary.event_type
-  content:
-    - 'taxonomy_term:event_type:88437377-b71b-418e-bd59-1aab69ed3ca3'
-    - 'taxonomy_term:news_type:49b18687-4c8d-47a4-aeef-8f8bf133f90c'
   module:
     - address
     - better_exposed_filters
@@ -2839,6 +2837,68 @@ display:
           hide_empty: false
           empty_zero: false
           hide_alter_empty: false
+        field_places:
+          id: field_places
+          table: node__field_places
+          field: field_places
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: ''
+          exclude: true
+          alter:
+            alter_text: false
+            text: ''
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: ''
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: false
+          element_wrapper_type: ''
+          element_wrapper_class: ''
+          element_default_classes: false
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: true
+          click_sort_column: target_id
+          type: entity_reference_entity_id
+          settings: {  }
+          group_column: target_id
+          group_columns: {  }
+          group_rows: true
+          delta_limit: 1
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
         field_geolocation:
           id: field_geolocation
           table: node__field_geolocation
@@ -3219,7 +3279,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "{% if field_geolocation %}\r\n<h4>Location</h4>\r\n<div class=\"event__off-campus\"><i class=\"fas fa-map-marker-alt\"></i><p>{{ field_on_campus_location__value }}</p></div>\r\n{% endif %}"
+            text: "{% if field_geolocation %}\r\n<h4>Address</h4>\r\n<div class=\"event__off-campus\"><i class=\"fas fa-map-marker-alt\"></i><p>\r\n  {% if field_places %}\r\n    <a href=\"/node/{{ field_places }}\">{{ field_on_campus_location__value }}</a>\r\n  {% else %}\r\n    {{ field_on_campus_location__value }}\r\n  {% endif %}\r\n</p></div>\r\n{% endif %}"
             make_link: false
             path: ''
             absolute: false
@@ -3601,7 +3661,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "{% if body__summary %}\r\n<div class=\"event__summary\">{{ body__summary }}</div>\r\n{% endif %}\r\n<div class=\"event__body\">{{ body }}</div>"
+            text: "{% if body__summary %}\r\n<div class=\"event__summary\">{{ body__summary|raw }}</div>\r\n{% endif %}\r\n<div class=\"event__body\">{{ body__value|raw }}</div>"
             make_link: false
             path: ''
             absolute: false
@@ -3633,7 +3693,7 @@ display:
           element_label_colon: false
           element_wrapper_type: ''
           element_wrapper_class: ''
-          element_default_classes: true
+          element_default_classes: false
           empty: ''
           hide_empty: false
           empty_zero: false
@@ -3922,7 +3982,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "{% if field_on_campus_location_1 or field_geolocation %}\r\n<div class=\"event__location\">\r\n  <div class=\"row\">\r\n    <div class=\"event__location__address col-xs-12 col-md-4\">\r\n      {{ field_on_campus_location_1 }}\r\n      {{ field_address }}\r\n    </div>\r\n    <div class=\"event__location__map col-xs-12 col-md-8\">\r\n      {{ field_geolocation }}\r\n    </div>\r\n  </div>\r\n</div>\r\n{% endif %}"
+            text: "{% if field_on_campus_location_1 or field_geolocation %}\r\n<div class=\"event__location\">\r\n  <div class=\"row\">\r\n    <div class=\"event__location__address col-xs-12 col-md-4\">\r\n      {% if field_places %}\r\n      <a href=\"/node/{{ field_places }}\">{{ field_on_campus_location_1 }}</a>\r\n      {% else %}\r\n        {{ field_on_campus_location_1 }}\r\n      {% endif %}\r\n      {{ field_address }}\r\n    </div>\r\n    <div class=\"event__location__map col-xs-12 col-md-8\">\r\n      {{ field_geolocation }}\r\n    </div>\r\n  </div>\r\n</div>\r\n{% endif %}"
             make_link: false
             path: ''
             absolute: false
@@ -3999,9 +4059,11 @@ display:
           not: false
       defaults:
         title: false
+        relationships: false
         fields: false
         sorts: false
         arguments: false
+      relationships: {  }
       display_description: ''
       display_extenders: {  }
       block_description: 'Event Content'
@@ -4023,6 +4085,7 @@ display:
         - 'config:field.storage.node.field_event_type'
         - 'config:field.storage.node.field_geolocation'
         - 'config:field.storage.node.field_on_campus_location'
+        - 'config:field.storage.node.field_places'
         - 'config:field.storage.node.field_price'
         - 'config:field.storage.node.field_provus_smartdate'
         - 'config:field.storage.node.field_register'
