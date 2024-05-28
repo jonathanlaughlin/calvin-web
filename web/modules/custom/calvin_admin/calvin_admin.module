@@ -387,8 +387,7 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
   }
 
   if ($display_id == 'academic_calendar') {
-
-    // Query the event_school_year id.
+    // Query the event type acadamic calendar id.
     $term_query = \Drupal::entityQuery('taxonomy_term')
       ->accessCheck(TRUE)
       ->condition('vid', 'event_type')
@@ -411,6 +410,16 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
       $filters['field_school_year_target_id']['value'] = [];
       $filters['field_school_year_target_id']['value'][] = reset($result);
 
+      $view->display_handler->overrideOption('filters', $filters); // override filter options.
+    }
+  }
+
+  if ($display_id == 'related_off_campus_programs') {
+    $region = $node->get('field_program_region')->target_id;
+
+    if (!empty($region)) {
+      $filters['field_program_region_target_id']['value'] = [];
+      $filters['field_program_region_target_id']['value'][] = $region;
       $view->display_handler->overrideOption('filters', $filters); // override filter options.
     }
   }

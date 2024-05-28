@@ -145,39 +145,6 @@ process:
       plugin: calvin_cost_estimate_exact
       source: cost_estimate_or_exact
   field_cost_description: cost_description
-  field_physical_expectations:
-    -
-      plugin: calvin_str_to_lower
-      source: profile_physical_expectations
-  field_language_importance:
-    -
-      plugin: calvin_str_to_lower
-      source: profile_language_importance
-  field_cultural_acclimation_diffi:
-    -
-      plugin: calvin_str_to_lower
-      source: profile_cultural_acclimation_difficulty
-  field_cultural_interaction:
-    -
-      plugin: calvin_str_to_lower
-      source: profile_cultural_interaction
-  field_safety_and_security_concer:
-    -
-      plugin: calvin_str_to_lower
-      source: profile_safety_and_security_concerns
-  field_health_considerations:
-    -
-      plugin: calvin_str_to_lower
-      source: profile_health_considerations
-  field_mental_health_consideratio:
-    -
-      plugin: calvin_str_to_lower
-      source: profile_mental_health_considerations
-  field_lodging:
-    -
-      plugin: calvin_replace_spaces_to_dash
-      source: profile_Lodging
-  field_profile_cost: profile_cost
 destination:
   plugin: 'entity:node'
   default_bundle: off_campus_programs
