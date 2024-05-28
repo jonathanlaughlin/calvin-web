@@ -25,6 +25,7 @@ dependencies:
     - field.field.node.provus_event.field_metatags
     - field.field.node.provus_event.field_on_campus_location
     - field.field.node.provus_event.field_partnership_with
+    - field.field.node.provus_event.field_places
     - field.field.node.provus_event.field_presenters
     - field.field.node.provus_event.field_price
     - field.field.node.provus_event.field_provus_smartdate
@@ -126,6 +127,7 @@ hidden:
   field_metatags: true
   field_on_campus_location: true
   field_partnership_with: true
+  field_places: true
   field_presenters: true
   field_price: true
   field_provus_speaker: true

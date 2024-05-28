@@ -24,6 +24,7 @@ dependencies:
     - field.field.node.provus_event.field_metatags
     - field.field.node.provus_event.field_on_campus_location
     - field.field.node.provus_event.field_partnership_with
+    - field.field.node.provus_event.field_places
     - field.field.node.provus_event.field_presenters
     - field.field.node.provus_event.field_price
     - field.field.node.provus_event.field_provus_smartdate
@@ -225,6 +226,14 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 113
+    region: content
+  field_places:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 127
     region: content
   field_presenters:
     type: entity_reference_label

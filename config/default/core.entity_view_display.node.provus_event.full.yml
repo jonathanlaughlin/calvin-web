@@ -25,6 +25,7 @@ dependencies:
     - field.field.node.provus_event.field_metatags
     - field.field.node.provus_event.field_on_campus_location
     - field.field.node.provus_event.field_partnership_with
+    - field.field.node.provus_event.field_places
     - field.field.node.provus_event.field_presenters
     - field.field.node.provus_event.field_price
     - field.field.node.provus_event.field_provus_smartdate
@@ -130,6 +131,22 @@ third_party_settings:
             additional:
               layout_builder_styles_style:
                 summary: 0
+          -
+            uuid: d04c21be-993b-45b8-9f98-55ad647c7761
+            region: content
+            configuration:
+              id: 'field_block:node:provus_event:field_places'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_label
+                label: hidden
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
         third_party_settings: {  }
 _core:
   default_config_hash: Qc793-GfeU6YUI3_c5jCXXqfcWsMvoopvV3OLQ9MHtY
@@ -269,6 +286,14 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 113
+    region: content
+  field_places:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 15
     region: content
   field_presenters:
     type: entity_reference_label

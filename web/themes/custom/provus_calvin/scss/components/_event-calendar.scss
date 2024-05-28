@@ -75,10 +75,6 @@
       font-family: $font-body;
       margin-bottom: rem-calc(9);
     }
-
-    &__date {
-      text-transform: uppercase;
-    }
   }
 
   &__image {
@@ -114,7 +110,7 @@
       }
     }
   }
-  
+
   &__january-series {
     background-color: $white;
     padding-left: rem-calc(13);

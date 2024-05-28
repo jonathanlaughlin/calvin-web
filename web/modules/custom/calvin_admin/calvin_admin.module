@@ -387,7 +387,7 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
   }
 
   if ($display_id == 'academic_calendar') {
-    
+
     // Query the event_school_year id.
     $term_query = \Drupal::entityQuery('taxonomy_term')
       ->accessCheck(TRUE)
@@ -466,7 +466,7 @@ function calvin_admin_form_alter(&$form, FormStateInterface &$form_state, $form_
 function calvin_admin_node_presave(EntityInterface $entity) {
   // Check if the entity type supports aliases and Pathauto is enabled.
   if ($entity->hasLinkTemplate('canonical') &&
-    \Drupal::moduleHandler()->moduleExists('pathauto') && 
+    \Drupal::moduleHandler()->moduleExists('pathauto') &&
     $entity->bundle() == 'provus_event' &&
     $entity->hasField('field_series')) {
     $langcode = $entity->language()->getId();
@@ -475,7 +475,7 @@ function calvin_admin_node_presave(EntityInterface $entity) {
     if ($entity->get('field_series')->isEmpty()) {
       $node->set('path', [
         [
-          'alias' => '', 
+          'alias' => '',
           'langcode' => $langcode,
           'pathauto' => TRUE,
         ]
@@ -485,12 +485,13 @@ function calvin_admin_node_presave(EntityInterface $entity) {
 
     $etype_id = $entity->field_series->target_id;
     $term = \Drupal::entityTypeManager()->getStorage('taxonomy_term')->load($etype_id);
-    if ($term->name->value == 'January Series') {
+    $term_name = !empty($term->name->value) ? $term->name->value : '';
+    if ($term_name == 'January Series') {
       $title_slug = strtolower(str_replace(' ', '-', $node->getTitle()));
       // Generate path only if alias is empty.
       $node->set('path', [
         [
-          'alias' => '/january-series/speakers/' . $title_slug, 
+          'alias' => '/january-series/speakers/' . $title_slug,
           'langcode' => $langcode,
           'pathauto' => FALSE,
         ]
@@ -499,7 +500,7 @@ function calvin_admin_node_presave(EntityInterface $entity) {
     else {
       $node->set('path', [
         [
-          'alias' => '', 
+          'alias' => '',
           'langcode' => $langcode,
           'pathauto' => TRUE,
         ]
