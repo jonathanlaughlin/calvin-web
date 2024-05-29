@@ -1,0 +1,4 @@
+/* Admin css override. */
+.ck.ck-balloon-panel {
+  z-index: 10000 !important;
+}
