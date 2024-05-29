@@ -284,12 +284,8 @@ function provus_calvin_preprocess_breadcrumb(&$variables) {
       }
       elseif ($news_type == 'Publication') {
         $variables['breadcrumb'][] = [
-          'text' => t('Home'),
-          'url' => '/'
-        ];
-        $variables['breadcrumb'][] = [
           'text' => t('Publications'),
-          'url' => '/publications'
+          'url' => '/news?title=&news_type=' . $node->field_news_type->target_id,
         ];
       }
       else {
