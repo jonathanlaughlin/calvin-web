@@ -20874,8 +20874,7 @@ footer.site-footer {
   background-color: #232323;
   padding: 0;
   color: #C8C8C8;
-  font-size: 0.875rem;
-  margin-top: 1.875rem; }
+  font-size: 0.875rem; }
   footer.site-footer .site-footer__top {
     max-width: 80rem;
     margin: 0 auto; }
@@ -22584,11 +22583,12 @@ body.node--type-provus-page .background-transparent #navbar-main {
       color: #000000; }
     .live-stream-node .main-content .content-body .video__placeholder {
       background-color: #000000;
-      color: white;
-      line-height: normal;
-      font-size: 1.875rem;
-      padding: 3.125rem 1.5rem;
-      margin-bottom: 1.5rem; }
+      margin-bottom: 1.5rem;
+      padding: 3.125rem 1.5rem; }
+      .live-stream-node .main-content .content-body .video__placeholder * {
+        color: white;
+        line-height: normal;
+        font-size: 1.875rem; }
   .live-stream-node .sidebar-content {
     max-width: 100%;
     border-left: none; }

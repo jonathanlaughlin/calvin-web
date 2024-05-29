@@ -94,16 +94,9 @@
                 <div class="video">
                   {{ content.field_youtube_embed }}
                 </div>
-              {% elseif pre_live_start_date_time is not empty and live_start_date_time is not empty %}
+              {% elseif live_stream_message %}
                 <div class="video__placeholder">
-                  {{ "You are in the correct location for today's presentation!"|t }}<br/>
-                  {{ "The pre-show will begin at " ~ pre_live_start_date_time ~ " UTC. Presentation will begin at " ~ live_start_date_time ~ " UTC."|t }}<br/>
-                  {{ "The video feed will come up on this page. Note: If you visit before " ~ pre_live_start_date_time ~ " UTC,"|t }}<br/>
-                  {{ "please refresh your browser after " ~ pre_live_start_date_time ~ " UTC to begin the video feed OR"|t }}<br/>
-                  {{ "close down your browser and follow the link you used to get here"|t }}<br/>
-                  {{ "(either from your email reminder or from calvin.edu/january)"|t }}<br/>
-                  {{ "after " ~ pre_live_start_date_time ~ " UTC."|t }}<br/>
-                  {{ "Looking forward to a great event!"|t }}<br/>
+                  {{ live_stream_message }}
                 </div>
               {% endif %}
               {% if content.body|render %}
