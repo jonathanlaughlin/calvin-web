@@ -102,6 +102,16 @@ function calvin_admin_form_node_form_alter(&$form, FormStateInterface &$form_sta
 }
 
 /**
+ * Implements hook_page_attachements().
+ */
+function calvin_admin_page_attachments(array &$attachments) {
+  $attachments['#attached']['library'][] = 'calvin_admin/custom_css';
+  $attachments['#attached']['library'][] = 'calvin_admin/custom_js';
+}
+
+
+
+/**
  * Implements hook_token_info().
  */
 function calvin_admin_token_info() {
