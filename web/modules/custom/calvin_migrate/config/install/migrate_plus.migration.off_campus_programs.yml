@@ -102,6 +102,12 @@ source:
     -
       name: profile_cost
       label: 'profile Cost'
+    -
+      name: profiles
+      label: 'Profiles'
+    -
+      name: departments
+      label: 'Departments'
   constants:
     LOCATION_SEPARATOR: ' <br /> '
 process:
@@ -145,6 +151,14 @@ process:
       plugin: calvin_cost_estimate_exact
       source: cost_estimate_or_exact
   field_cost_description: cost_description
+  field_programs_departments:
+    -
+      plugin: calvin_get_identifier_reference
+      source: departments
+  field_program_directors:
+    -
+      plugin: calvin_get_identifier_reference
+      source: profiles
 destination:
   plugin: 'entity:node'
   default_bundle: off_campus_programs
