@@ -14,6 +14,7 @@ dependencies:
     - field.field.node.off_campus_programs.field_cost_estimate_or_exact
     - field.field.node.off_campus_programs.field_feature_image
     - field.field.node.off_campus_programs.field_gpa
+    - field.field.node.off_campus_programs.field_identifier
     - field.field.node.off_campus_programs.field_min_gpa_requirement
     - field.field.node.off_campus_programs.field_off_campus_dates
     - field.field.node.off_campus_programs.field_off_campus_location
@@ -23,6 +24,7 @@ dependencies:
     - field.field.node.off_campus_programs.field_program_directors
     - field.field.node.off_campus_programs.field_program_region
     - field.field.node.off_campus_programs.field_program_type
+    - field.field.node.off_campus_programs.field_programs_departments
     - field.field.node.off_campus_programs.layout_builder__layout
     - node.type.off_campus_programs
     - workflows.workflow.basic
@@ -251,6 +253,16 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
+  field_programs_departments:
+    type: entity_reference_autocomplete
+    weight: 36
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
   moderation_state:
     type: moderation_state_default
     weight: 8
@@ -313,4 +325,5 @@ content:
     settings: {  }
     third_party_settings: {  }
 hidden:
+  field_identifier: true
   layout_builder__layout: true
