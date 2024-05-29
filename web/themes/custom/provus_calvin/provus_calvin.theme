@@ -149,7 +149,7 @@ function provus_calvin_preprocess_block(&$variables) {
       if ($node->bundle() === 'department') {
         if ($node->hasField('field_academic_division') && $node->get('field_academic_division')->entity) {
           $override_eyebrow = $node->get('field_academic_division')->entity->getName();
-          $variables['content']['#data']['eyebrow'] = $override_eyebrow;
+          $variables['content']['#data']['eyebrow'] = t('School of ') . $override_eyebrow;
         }
         if (!$node->get('field_banner_title')->isEmpty()) {
           $variables['content']['#data']['title'] = $node->get('field_banner_title')->value;
@@ -310,6 +310,17 @@ function provus_calvin_preprocess_breadcrumb(&$variables) {
         'text' => t('Issue'),
         'url' => '/spark/issues'
       ];
+    }
+
+    if ($node && $node->bundle() == 'department') {
+      if ($node->field_academic_division->entity) {
+        // Add school in department node breadcrumb.
+        $school = $node->field_academic_division->entity;
+        $variables['breadcrumb'][] = [
+          'text' => ucwords($school->getName()),
+          'url' => $school->toUrl()
+        ];
+      }
     }
 
     // Attach current page.
