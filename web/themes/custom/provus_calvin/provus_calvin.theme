@@ -870,6 +870,15 @@ function provus_calvin_preprocess_node__live_streams(&$variables) {
     ];
   }
 
+  // Force to remove video if its expired.
+  if (!$event_node->get('field_video_expires')->isEmpty() &&
+    !$event_node->get('field_series')->isEmpty()) {
+    $expiration_date = $event_node->field_video_expires->value;
+    if (date('U') >= $expiration_date) {
+      $variables['streaming'] = FALSE;
+    }
+  }
+
   $variables['#cache']['max-age'] = 0;
 }
 
