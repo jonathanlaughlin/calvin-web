@@ -174,21 +174,6 @@ class CalvinEmsEventConnector {
     if (empty($events)) {
       return [];
     }
-
-    // Event type mapping.
-    $event_types = [
-      6 => 'Academic Calendar',
-      1 => 'Arts & Entertainment',
-      99 => 'Cancelled',
-      7 => 'Conferences',
-      2 => 'Faith & Worship',
-      4 => 'Multicultural',
-      77 => 'Normal',
-      8 => 'Other campus events',
-      3 => 'Lectures & Seminars',
-      5 => 'Sports',
-    ];
-
     // Loop through events.
     foreach ($events as $event) {
       // Check if node is existing.
@@ -210,10 +195,30 @@ class CalvinEmsEventConnector {
         $node = reset($node);
         $node_process = 'Updated';
       }
-
       // Event Type.
       $tid = '';
-      $event_type = !empty($event_types[$event['eventTypeId']]) ? $event_types[$event['eventTypeId']] : $event_types[8];
+      $ems_type_id = $event['eventTypeId'] ?? '';
+      // Event type mapping.
+      $event_type = 'Other campus events';
+      if (($ems_type_id == 4) || ($ems_type_id == 9) || ($ems_type_id == 10) || ($ems_type_id == 20) || ($ems_type_id == 25)) {
+        $event_type = 'Arts & Entertainment';
+      }
+      elseif (($ems_type_id == 1) || ($ems_type_id == 8) || ($ems_type_id == 39) || ($ems_type_id == 40) || ($ems_type_id == 41)) {
+        $event_type = 'Academic Calendar';
+      }
+      elseif ($ems_type_id == 5) {
+        $event_type = 'Conferences';
+      }
+      elseif ($ems_type_id == 37) {
+        $event_type = 'Faith & Worship';
+      }
+      elseif (($ems_type_id == 7) ||($ems_type_id == 12) || ($ems_type_id == 13) || ($ems_type_id == 23)) {
+        $event_type = 'Lectures & Seminars';
+      }
+      elseif (($ems_type_id == 11) || ($ems_type_id == 27)) {
+        $event_type = 'Sports';
+      }
+      // Load term name.
       if (!empty($event_type)) {
         $term = $this->entityTypeManager
           ->getStorage('taxonomy_term')
