@@ -1,0 +1,6 @@
+calvin_admin.live_event_settings:
+  title: 'Live Event Settings'
+  description: 'Live Event Settings'
+  route_name: calvin_admin.live_event_settings
+  parent: system.admin_config_content
+  weight: 0
