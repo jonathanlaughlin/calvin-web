@@ -402,7 +402,7 @@ body[class*="layout"] {
                   }
                 }
               }
-              span.tbm-link {
+              button.tbm-link {
                 @include media-breakpoint-down(lg) {
                   &:hover {
                     color: $white !important;
@@ -422,7 +422,7 @@ body[class*="layout"] {
 
           .tbm-item.level-3 {
             > .tbm-link-container {
-              span.tbm-link,
+              button.tbm-link,
               a {
                 @include media-breakpoint-up(lg) {
                   font-family: $font-body-secondary;
@@ -437,7 +437,7 @@ body[class*="layout"] {
                   }
                 }
               }
-              span.tbm-link {
+              button.tbm-link {
                 @include media-breakpoint-down(lg) {
                   &:hover {
                     color: $white !important;
@@ -1001,6 +1001,14 @@ body[class*="layout"] {
           background: rgba(0, 0, 0, 0.4);
           z-index: 102;
         }
+  
+      }
+
+      // TB Menu button overrides.
+      button.tbm-link {
+        background: transparent;
+        border: none;
+        color: $white;
       }
     }
   }
