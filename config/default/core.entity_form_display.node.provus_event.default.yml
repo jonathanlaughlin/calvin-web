@@ -13,6 +13,7 @@ dependencies:
     - field.field.node.provus_event.field_content_manager
     - field.field.node.provus_event.field_course_type
     - field.field.node.provus_event.field_departments
+    - field.field.node.provus_event.field_event_news_category
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_featured
     - field.field.node.provus_event.field_geolocation
@@ -46,6 +47,7 @@ dependencies:
     - field_group
     - geolocation_address
     - geolocation_google_maps
+    - inline_entity_form
     - link
     - media_library
     - metatag
@@ -173,6 +175,12 @@ content:
       match_limit: 10
       size: 60
       placeholder: ''
+    third_party_settings: {  }
+  field_event_news_category:
+    type: options_select
+    weight: 38
+    region: content
+    settings: {  }
     third_party_settings: {  }
   field_event_type:
     type: options_select
@@ -597,14 +605,22 @@ content:
     third_party_settings:
       conditional_fields: {  }
   field_presenters:
-    type: entity_reference_autocomplete
+    type: inline_entity_form_complex
     weight: 27
     region: content
     settings:
+      form_mode: default
+      override_labels: false
+      label_singular: ''
+      label_plural: ''
+      allow_new: true
+      allow_existing: true
       match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+      allow_duplicate: false
+      collapsible: true
+      collapsed: true
+      revision: false
+      removed_reference: optional
     third_party_settings: {  }
   field_price:
     type: string_textfield

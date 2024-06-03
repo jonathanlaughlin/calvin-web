@@ -1,0 +1,11 @@
+uuid: 54d4b3cc-bf5c-4a5a-bf7d-37586c9146a0
+langcode: en
+status: true
+dependencies: {  }
+id: events_by_category
+block_id: 'views_block:provus_events-block_1'
+category: provus_views
+label: 'Events by Category'
+image_path: ''
+image_alt: ''
+weight: -100
