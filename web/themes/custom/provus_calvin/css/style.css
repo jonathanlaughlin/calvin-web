@@ -22595,11 +22595,12 @@ body.node--type-provus-page .background-transparent #navbar-main {
       color: #000000; }
     .live-stream-node .main-content .content-body .video__placeholder {
       background-color: #000000;
-      color: white;
-      line-height: normal;
-      font-size: 1.875rem;
-      padding: 3.125rem 1.5rem;
-      margin-bottom: 1.5rem; }
+      margin-bottom: 1.5rem;
+      padding: 3.125rem 1.5rem; }
+      .live-stream-node .main-content .content-body .video__placeholder * {
+        color: white;
+        line-height: normal;
+        font-size: 1.875rem; }
   .live-stream-node .sidebar-content {
     max-width: 100%;
     border-left: none; }

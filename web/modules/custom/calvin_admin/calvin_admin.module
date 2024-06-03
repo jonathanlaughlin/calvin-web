@@ -80,7 +80,7 @@ function calvin_admin_form_node_form_alter(&$form, FormStateInterface &$form_sta
           'checked' => TRUE
         ]
       ]
-    ];
+    ];   
   }
 
   // Remove default helptext for the ff fields.
