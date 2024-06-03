@@ -224,6 +224,9 @@
             },
             "drupal/smart_date": {
                 "3177760: Smart Date patch to work with calendar.": "https://www.drupal.org/files/issues/2023-09-30/smart_date-support_calendar_module-3177760-13.patch"
+            },
+            "drupal/tb_megamenu": {
+                "3378533: Accessibility issue on span menu.": "https://www.drupal.org/files/issues/2023-08-01/tb_megamenu-replace-span-with-button-3378533-1.patch"
             }
         }
     },

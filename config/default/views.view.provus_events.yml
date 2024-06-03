@@ -4338,7 +4338,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<div class=\"event__share\">\r\n<h4>Share This:</h4>\r\n<a href=\"'https://www.facebook.com/sharer/sharer.php?u={{ view_node }}\"><i class=\"fa-brands fa-facebook-f\"></i></a>\r\n<a href=\"'https://twitter.com/share?url={{ view_node }}\"><i class=\"fa-brands fa-twitter\"></i></a>\r\n</div>"
+            text: "<div class=\"event__share\">\r\n<h4>{{ Share This|t }}:</h4>\r\n<a href=\"'https://www.facebook.com/sharer/sharer.php?u={{ view_node }}\" aria-label=\"{{ 'Share on Facebook'|t }}\"><i class=\"fa-brands fa-facebook-f\"></i></a>\r\n<a href=\"'https://twitter.com/share?url={{ view_node }}\" aria-label=\"{{ 'Share on X'|t }}\"><i class=\"fa-brands fa-twitter\"></i></a>\r\n</div>"
             make_link: false
             path: ''
             absolute: false

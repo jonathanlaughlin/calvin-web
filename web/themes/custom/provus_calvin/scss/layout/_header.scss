@@ -402,7 +402,7 @@ body[class*="layout"] {
                   }
                 }
               }
-              span.tbm-link {
+              button.tbm-link {
                 @include media-breakpoint-down(lg) {
                   &:hover {
                     color: $white !important;
@@ -422,7 +422,7 @@ body[class*="layout"] {
 
           .tbm-item.level-3 {
             > .tbm-link-container {
-              span.tbm-link,
+              button.tbm-link,
               a {
                 @include media-breakpoint-up(lg) {
                   font-family: $font-body-secondary;
@@ -437,7 +437,7 @@ body[class*="layout"] {
                   }
                 }
               }
-              span.tbm-link {
+              button.tbm-link {
                 @include media-breakpoint-down(lg) {
                   &:hover {
                     color: $white !important;
@@ -467,8 +467,13 @@ body[class*="layout"] {
         line-height: rem-calc(53);
         text-decoration: none;
         padding: rem-calc(5) rem-calc(25);
+        border-top: none;
+        border-left: none;
+        border-right: none;
         border-bottom: rem-calc(1) solid $primary-darker;
         width: calc(100% - 86px);
+        background: none !important;
+        text-align: left;
 
         @include media-breakpoint-up(lg) {
           width: 100%;
@@ -494,6 +499,7 @@ body[class*="layout"] {
         > .tbm-item {
           > .tbm-link-container {
             > * {
+              color: $white;
               @include media-breakpoint-up(lg) {
                 padding: 0;
                 margin: rem-calc(10) rem-calc(20);
@@ -1001,6 +1007,7 @@ body[class*="layout"] {
           background: rgba(0, 0, 0, 0.4);
           z-index: 102;
         }
+
       }
     }
   }
