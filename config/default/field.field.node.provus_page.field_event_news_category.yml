@@ -1,0 +1,29 @@
+uuid: 141adb92-056d-4f57-a515-c4170b3c5203
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_event_news_category
+    - node.type.provus_page
+    - taxonomy.vocabulary.event_news_category
+id: node.provus_page.field_event_news_category
+field_name: field_event_news_category
+entity_type: node
+bundle: provus_page
+label: 'Event/News Category'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      event_news_category: event_news_category
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

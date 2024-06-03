@@ -11,6 +11,7 @@ dependencies:
     - field.field.node.provus_page.field_content_manager
     - field.field.node.provus_page.field_departments
     - field.field.node.provus_page.field_editors
+    - field.field.node.provus_page.field_event_news_category
     - field.field.node.provus_page.field_location
     - field.field.node.provus_page.field_provus_media_files
     - field.field.node.provus_page.field_questions_contact
@@ -278,6 +279,7 @@ hidden:
   field_content_manager: true
   field_departments: true
   field_editors: true
+  field_event_news_category: true
   field_location: true
   field_provus_media_files: true
   field_questions_contact: true
