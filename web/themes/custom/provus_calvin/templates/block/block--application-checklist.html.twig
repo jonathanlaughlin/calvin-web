@@ -3,7 +3,7 @@
   <div class="container application-check-list">
     <div class="application-check-list__header">
       <h2>{{ 'Application checklist for'|t }}…</h2>
-      <select id="application-check-list">
+      <select id="application-check-list" aria-label="{{ 'Application Checklist Filter'|t }}">
         {% if content.app_checklist_items %}
           {% for item in content.app_checklist_items %}
             {% if loop.first %}
