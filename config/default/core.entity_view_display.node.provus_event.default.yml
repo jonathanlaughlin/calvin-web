@@ -13,6 +13,7 @@ dependencies:
     - field.field.node.provus_event.field_content_manager
     - field.field.node.provus_event.field_course_type
     - field.field.node.provus_event.field_departments
+    - field.field.node.provus_event.field_event_news_category
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_featured
     - field.field.node.provus_event.field_geolocation
@@ -138,6 +139,14 @@ content:
       link: true
     third_party_settings: {  }
     weight: 111
+    region: content
+  field_event_news_category:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 145
     region: content
   field_event_type:
     type: entity_reference_label

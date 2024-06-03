@@ -3,9 +3,9 @@ langcode: en
 status: true
 dependencies: {  }
 id: stories
-block_id: 'views_block:provus_news-block_1'
+block_id: 'views_block:provus_news-news_stories'
 category: provus_views
 label: Stories
 image_path: ''
 image_alt: ''
-weight: null
+weight: -100

@@ -1,0 +1,11 @@
+uuid: a113024d-cbed-45f7-9429-d2b46e5f15ca
+langcode: en
+status: true
+dependencies: {  }
+id: news_by_category
+block_id: 'views_block:provus_news-block_1'
+category: provus_views
+label: 'News by Category'
+image_path: ''
+image_alt: ''
+weight: -100
