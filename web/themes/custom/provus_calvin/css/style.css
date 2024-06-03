@@ -21476,8 +21476,13 @@ body[class*="layout"] .header {
       line-height: 3.3125rem;
       text-decoration: none;
       padding: 0.3125rem 1.5625rem;
+      border-top: none;
+      border-left: none;
+      border-right: none;
       border-bottom: 0.0625rem solid #6e232c;
-      width: calc(100% - 86px); }
+      width: calc(100% - 86px);
+      background: none !important;
+      text-align: left; }
       @media (min-width: 62rem) {
         body[class*="layout"] .header .tbm-link {
           width: 100%;
@@ -21496,15 +21501,17 @@ body[class*="layout"] .header {
       -webkit-flex-wrap: wrap;
           -ms-flex-wrap: wrap;
               flex-wrap: wrap; }
-      @media (min-width: 62rem) {
-        body[class*="layout"] .header .tbm-nav > .tbm-item > .tbm-link-container > * {
-          padding: 0;
-          margin: 0.625rem 1.25rem;
-          border-bottom: 0.1875rem solid transparent; }
-          body[class*="layout"] .header .tbm-nav > .tbm-item > .tbm-link-container > *:hover {
-            color: white;
-            text-decoration: none;
-            border-color: #F3CD01; } }
+      body[class*="layout"] .header .tbm-nav > .tbm-item > .tbm-link-container > * {
+        color: white; }
+        @media (min-width: 62rem) {
+          body[class*="layout"] .header .tbm-nav > .tbm-item > .tbm-link-container > * {
+            padding: 0;
+            margin: 0.625rem 1.25rem;
+            border-bottom: 0.1875rem solid transparent; }
+            body[class*="layout"] .header .tbm-nav > .tbm-item > .tbm-link-container > *:hover {
+              color: white;
+              text-decoration: none;
+              border-color: #F3CD01; } }
     body[class*="layout"] .header .tbm-submenu-header-previous, body[class*="layout"] .header .tbm-submenu-toggle {
       width: 5.375rem;
       position: relative;
@@ -21906,10 +21913,6 @@ body[class*="layout"] #navbar-main {
       height: 100%;
       background: rgba(0, 0, 0, 0.4);
       z-index: 102; }
-    body[class*="layout"] #navbar-main > .container button.tbm-link {
-      background: transparent;
-      border: none;
-      color: white; }
 
 .tbm.animate:not(.tbm--mobile) .tbm-item.animating > .tbm-submenu {
   display: grid !important; }
