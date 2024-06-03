@@ -252,17 +252,17 @@
             <ul class="social-media">
               {% if content.field_instagram_link|render %}
               <li>
-                <a href="{{ content.field_instagram_link[0]['#url'] }}"><i class="fa-brands fa-instagram"></i></a>
+                <a href="{{ content.field_instagram_link[0]['#url'] }}" aria-label="{{ 'Share on Instagram'|t }}"><i class="fa-brands fa-instagram"></i></a>
               </li>
               {% endif %}
               {% if content.field_facebook_link|render %}
               <li>
-                <a href="{{ content.field_facebook_link[0]['#url'] }}"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="{{ content.field_facebook_link[0]['#url'] }}" aria-label="{{ 'Share on Facebook'|t }}"><i class="fa-brands fa-facebook-f"></i></a>
               </li>
               {% endif %}
               {% if content.field_twitter_link|render %}
               <li>
-                <a class="twitter-cta" href="{{ content.field_twitter_link[0]['#url'] }}">{% include '@provus_calvin/images/twitter-x.svg' %}</a>
+                <a class="twitter-cta" href="{{ content.field_twitter_link[0]['#url'] }}" aria-label="{{ 'Share on X'|t }}">{% include '@provus_calvin/images/twitter-x.svg' %}</a>
               </li>
               {% endif %}
             </ul>
