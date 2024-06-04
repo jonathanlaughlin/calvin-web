@@ -29,6 +29,12 @@ process:
   body/format:
     plugin: default_value
     default_value: full_html
+  path/pathauto: 
+    plugin: default_value
+    default_value: 0 # Disable pathauto.
+  path/alias: 
+    plugin: pmsi_scraper_process
+    source: source_file_pathname
   uid:
     plugin: default_value
     default_value: 1
