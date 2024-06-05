@@ -15,6 +15,7 @@ dependencies:
     - field.field.node.provus_event.field_course_type
     - field.field.node.provus_event.field_departments
     - field.field.node.provus_event.field_event_news_category
+    - field.field.node.provus_event.field_event_semester
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_featured
     - field.field.node.provus_event.field_geolocation
@@ -79,6 +80,7 @@ hidden:
   field_course_type: true
   field_departments: true
   field_event_news_category: true
+  field_event_semester: true
   field_event_type: true
   field_featured: true
   field_geolocation: true

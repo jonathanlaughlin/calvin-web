@@ -12,6 +12,7 @@ dependencies:
     - field.storage.node.field_buy_tickets
     - field.storage.node.field_buy_tickets_deadline
     - field.storage.node.field_course_type
+    - field.storage.node.field_event_semester
     - field.storage.node.field_event_type
     - field.storage.node.field_geolocation
     - field.storage.node.field_on_campus_location
@@ -26,6 +27,9 @@ dependencies:
     - taxonomy.vocabulary.event_course_type
     - taxonomy.vocabulary.event_school_year
     - taxonomy.vocabulary.event_type
+  content:
+    - 'taxonomy_term:event_type:88437377-b71b-418e-bd59-1aab69ed3ca3'
+    - 'taxonomy_term:news_type:49b18687-4c8d-47a4-aeef-8f8bf133f90c'
   module:
     - address
     - better_exposed_filters
@@ -514,6 +518,69 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
+        field_event_semester:
+          id: field_event_semester
+          table: node__field_event_semester
+          field: field_event_semester
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: ''
+          exclude: false
+          alter:
+            alter_text: false
+            text: ''
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: ''
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: false
+          element_wrapper_type: ''
+          element_wrapper_class: ''
+          element_default_classes: true
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: true
+          click_sort_column: target_id
+          type: entity_reference_label
+          settings:
+            link: false
+          group_column: target_id
+          group_columns: {  }
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
       exposed_form:
         type: bef
         options:
@@ -839,7 +906,7 @@ display:
         options:
           grouping:
             -
-              field: field_course_type
+              field: field_event_semester
               rendered: true
               rendered_strip: true
           row_class: ''
@@ -854,6 +921,7 @@ display:
             field_course_type: field_course_type
             field_school_year: field_school_year
             field_provus_smartdate: field_provus_smartdate
+            field_event_semester: field_event_semester
           info:
             title:
               sortable: 0
@@ -863,8 +931,6 @@ display:
               empty_column: 0
               responsive: ''
             field_course_type:
-              sortable: 0
-              default_sort_order: asc
               align: ''
               separator: ''
               empty_column: 0
@@ -877,6 +943,13 @@ display:
               empty_column: 0
               responsive: ''
             field_provus_smartdate:
+              sortable: 0
+              default_sort_order: asc
+              align: ''
+              separator: ''
+              empty_column: 0
+              responsive: ''
+            field_event_semester:
               sortable: 0
               default_sort_order: asc
               align: ''
@@ -920,6 +993,7 @@ display:
         - user.permissions
       tags:
         - 'config:field.storage.node.field_course_type'
+        - 'config:field.storage.node.field_event_semester'
         - 'config:field.storage.node.field_provus_smartdate'
         - 'config:field.storage.node.field_school_year'
   admission_events_slider:
@@ -4452,7 +4526,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<div class=\"event__share\">\r\n<h4>{{ Share This|t }}:</h4>\r\n<a href=\"'https://www.facebook.com/sharer/sharer.php?u={{ view_node }}\" aria-label=\"{{ 'Share on Facebook'|t }}\"><i class=\"fa-brands fa-facebook-f\"></i></a>\r\n<a href=\"'https://twitter.com/share?url={{ view_node }}\" aria-label=\"{{ 'Share on X'|t }}\"><i class=\"fa-brands fa-twitter\"></i></a>\r\n</div>"
+            text: "<div class=\"event__share\">\r\n<h4>{{ 'Share This'|t }}:</h4>\r\n<a href=\"'https://www.facebook.com/sharer/sharer.php?u={{ view_node }}\" aria-label=\"{{ 'Share on Facebook'|t }}\"><i class=\"fa-brands fa-facebook-f\"></i></a>\r\n<a href=\"'https://twitter.com/share?url={{ view_node }}\" aria-label=\"{{ 'Share on X'|t }}\"><i class=\"fa-brands fa-twitter\"></i></a>\r\n</div>"
             make_link: false
             path: ''
             absolute: false

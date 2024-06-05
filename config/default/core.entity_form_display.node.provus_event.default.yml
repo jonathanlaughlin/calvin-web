@@ -14,6 +14,7 @@ dependencies:
     - field.field.node.provus_event.field_course_type
     - field.field.node.provus_event.field_departments
     - field.field.node.provus_event.field_event_news_category
+    - field.field.node.provus_event.field_event_semester
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_featured
     - field.field.node.provus_event.field_geolocation
@@ -84,6 +85,23 @@ third_party_settings:
       region: content
       parent_name: ''
       weight: 24
+      format_type: fieldset
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        description: ''
+        required_fields: true
+    group_academic_calendar_fields:
+      children:
+        - field_course_type
+        - field_event_semester
+        - field_school_year
+        - field_hide_from_calendar
+      label: 'Academic Calendar Fields'
+      region: content
+      parent_name: ''
+      weight: 23
       format_type: fieldset
       format_settings:
         classes: ''
@@ -178,13 +196,19 @@ content:
     third_party_settings: {  }
   field_event_news_category:
     type: options_select
-    weight: 38
+    weight: 31
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_event_semester:
+    type: options_select
+    weight: 32
     region: content
     settings: {  }
     third_party_settings: {  }
   field_event_type:
     type: options_select
-    weight: 23
+    weight: 22
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -531,7 +555,7 @@ content:
           postal-code: false
   field_hide_from_calendar:
     type: boolean_checkbox
-    weight: 33
+    weight: 34
     region: content
     settings:
       display_label: true
@@ -716,7 +740,7 @@ content:
     third_party_settings: {  }
   field_school_year:
     type: options_select
-    weight: 32
+    weight: 33
     region: content
     settings: {  }
     third_party_settings: {  }

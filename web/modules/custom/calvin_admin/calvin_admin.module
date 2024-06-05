@@ -80,7 +80,33 @@ function calvin_admin_form_node_form_alter(&$form, FormStateInterface &$form_sta
           'checked' => TRUE
         ]
       ]
-    ];   
+    ];
+
+    $fields = [
+      'field_course_type',
+      'field_event_semester',
+      'field_school_year',
+    ];
+
+    $term_query = \Drupal::entityQuery('taxonomy_term')
+      ->accessCheck(TRUE)
+      ->condition('vid', 'event_type')
+      ->condition('name', 'Academic calendar');
+    $result = $term_query->execute();
+
+    if (!empty($result)) {
+      foreach ($fields as $field_name) {
+        if (isset($form[$field_name])) {
+          $form[$field_name]['#states'] = [
+            'required' => [
+              '#edit-field-event-type' => [
+                'value' => reset($result)
+              ]
+            ]
+          ];
+        }
+      }
+    }
   }
 
   // Remove default helptext for the ff fields.
