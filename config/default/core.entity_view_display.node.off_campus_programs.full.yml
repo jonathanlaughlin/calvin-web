@@ -24,6 +24,7 @@ dependencies:
     - field.field.node.off_campus_programs.field_program_directors
     - field.field.node.off_campus_programs.field_program_region
     - field.field.node.off_campus_programs.field_program_type
+    - field.field.node.off_campus_programs.field_programs_departments
     - field.field.node.off_campus_programs.layout_builder__layout
     - node.type.off_campus_programs
     - system.menu.off-campus-menu
@@ -728,12 +729,14 @@ hidden:
   addtoany: true
   field_content_manager: true
   field_feature_image: true
+  field_identifier: true
   field_min_gpa_requirement: true
   field_program_details_accordion: true
   field_program_details_descriptio: true
   field_program_details_header: true
   field_program_directors: true
   field_program_region: true
+  field_programs_departments: true
   field_related_programs: true
   layout_builder__layout: true
   search_api_excerpt: true

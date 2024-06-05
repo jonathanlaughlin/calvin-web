@@ -14,13 +14,13 @@ dependencies:
     - field.field.node.provus_event.field_content_manager
     - field.field.node.provus_event.field_course_type
     - field.field.node.provus_event.field_departments
+    - field.field.node.provus_event.field_event_news_category
+    - field.field.node.provus_event.field_event_semester
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_featured
     - field.field.node.provus_event.field_geolocation
     - field.field.node.provus_event.field_hide_from_calendar
     - field.field.node.provus_event.field_identifier
-    - field.field.node.provus_event.field_live_streaming
-    - field.field.node.provus_event.field_live_video_embed
     - field.field.node.provus_event.field_metatag
     - field.field.node.provus_event.field_metatags
     - field.field.node.provus_event.field_on_campus_location
@@ -133,13 +133,13 @@ hidden:
   field_content_manager: true
   field_course_type: true
   field_departments: true
+  field_event_news_category: true
+  field_event_semester: true
   field_event_type: true
   field_featured: true
   field_geolocation: true
   field_hide_from_calendar: true
   field_identifier: true
-  field_live_streaming: true
-  field_live_video_embed: true
   field_metatag: true
   field_metatags: true
   field_partnership_with: true

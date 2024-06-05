@@ -13,13 +13,13 @@ dependencies:
     - field.field.node.provus_event.field_content_manager
     - field.field.node.provus_event.field_course_type
     - field.field.node.provus_event.field_departments
+    - field.field.node.provus_event.field_event_news_category
+    - field.field.node.provus_event.field_event_semester
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_featured
     - field.field.node.provus_event.field_geolocation
     - field.field.node.provus_event.field_hide_from_calendar
     - field.field.node.provus_event.field_identifier
-    - field.field.node.provus_event.field_live_streaming
-    - field.field.node.provus_event.field_live_video_embed
     - field.field.node.provus_event.field_metatag
     - field.field.node.provus_event.field_metatags
     - field.field.node.provus_event.field_on_campus_location
@@ -141,6 +141,22 @@ content:
     third_party_settings: {  }
     weight: 111
     region: content
+  field_event_news_category:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 145
+    region: content
+  field_event_semester:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 146
+    region: content
   field_event_type:
     type: entity_reference_label
     label: above
@@ -173,30 +189,6 @@ content:
       link_to_entity: false
     third_party_settings: {  }
     weight: 137
-    region: content
-  field_live_streaming:
-    type: link
-    label: above
-    settings:
-      trim_length: 80
-      url_only: false
-      url_plain: false
-      rel: ''
-      target: ''
-    third_party_settings: {  }
-    weight: 110
-    region: content
-  field_live_video_embed:
-    type: link
-    label: above
-    settings:
-      trim_length: 80
-      url_only: false
-      url_plain: false
-      rel: ''
-      target: ''
-    third_party_settings: {  }
-    weight: 108
     region: content
   field_metatag:
     type: metatag_empty_formatter

@@ -34,11 +34,13 @@
       .video {
         &__placeholder {
           background-color: $black;
-          color: $white;
-          line-height: normal;
-          font-size: rem-calc(30);
-          padding: rem-calc(50) rem-calc(24);
           margin-bottom: rem-calc(24);
+          padding: rem-calc(50) rem-calc(24);
+          * {
+            color: $white;
+            line-height: normal;
+            font-size: rem-calc(30);
+          }
         }
       }
     }

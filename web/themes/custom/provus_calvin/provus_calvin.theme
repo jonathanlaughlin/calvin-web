@@ -5,6 +5,7 @@
  * Functions to support theming in the SASS Starterkit subtheme.
  */
 
+use Drupal\calvin_admin\Form\LiveEventSettings;
 use Drupal\Core\Form\FormStateInterface;
 use Drupal\node\NodeInterface;
 use Drupal\Core\Url;
@@ -149,7 +150,7 @@ function provus_calvin_preprocess_block(&$variables) {
       if ($node->bundle() === 'department') {
         if ($node->hasField('field_academic_division') && $node->get('field_academic_division')->entity) {
           $override_eyebrow = $node->get('field_academic_division')->entity->getName();
-          $variables['content']['#data']['eyebrow'] = $override_eyebrow;
+          $variables['content']['#data']['eyebrow'] = t('School of ') . $override_eyebrow;
         }
         if (!$node->get('field_banner_title')->isEmpty()) {
           $variables['content']['#data']['title'] = $node->get('field_banner_title')->value;
@@ -284,12 +285,8 @@ function provus_calvin_preprocess_breadcrumb(&$variables) {
       }
       elseif ($news_type == 'Publication') {
         $variables['breadcrumb'][] = [
-          'text' => t('Home'),
-          'url' => '/'
-        ];
-        $variables['breadcrumb'][] = [
           'text' => t('Publications'),
-          'url' => '/publications'
+          'url' => '/news?title=&news_type=' . $node->field_news_type->target_id,
         ];
       }
       else {
@@ -310,6 +307,17 @@ function provus_calvin_preprocess_breadcrumb(&$variables) {
         'text' => t('Issue'),
         'url' => '/spark/issues'
       ];
+    }
+
+    if ($node && $node->bundle() == 'department') {
+      if ($node->field_academic_division->entity) {
+        // Add school in department node breadcrumb.
+        $school = $node->field_academic_division->entity;
+        $variables['breadcrumb'][] = [
+          'text' => ucwords($school->getName()),
+          'url' => $school->toUrl()
+        ];
+      }
     }
 
     // Attach current page.
@@ -826,20 +834,51 @@ function provus_calvin_preprocess_node__live_streams(&$variables) {
     ->load($event_nid);
   // Event start time.
   $start_time = $event_node->field_provus_smartdate->value ?? '';
+  $live_stream_message = FALSE;
   if (date('U') < $start_time) {
     $variables['streaming'] = FALSE;
-    $variables['pre_live_start_date_time'] = \Drupal::service('date.formatter')->format(($start_time - 1200), 'custom', 'H:i A');
-    $variables['live_start_date_time'] = \Drupal::service('date.formatter')->format($start_time, 'custom', 'H:i A');
-  }
-  elseif (date('U') > $start_time) {
-    $variables['streaming'] = FALSE;
-    $variables['pre_live_start_date_time'] = '';
-    $variables['live_start_date_time'] = '';
+    $pre_live_start_date_time = \Drupal::service('date.formatter')->format(($start_time - 1200), 'custom', 'H:i A');
+    $live_start_date_time = \Drupal::service('date.formatter')->format($start_time, 'custom', 'H:i A');
+
+    $config = \Drupal::config(LiveEventSettings::SETTINGS);
+    $config_message = $config->get('live_event_message');
+    if (!empty($config_message['value'])) {
+      $live_stream_message = str_replace(
+        '{{ pre_live_start_date_time }}', 
+        $pre_live_start_date_time,
+        $config_message['value']
+      );
+      $live_stream_message = str_replace(
+        '{{ live_start_date_time }}', 
+        $live_start_date_time,
+        $live_stream_message
+      );
+    }
   }
   // Compare start time with time now, -20 minutes.
   elseif (date('U') >= ($start_time - 1200)) {
     $variables['streaming'] = TRUE;
   }
+  elseif (date('U') > $start_time) {
+    $variables['streaming'] = TRUE;
+  }
+
+  if ($live_stream_message) {
+    $variables['live_stream_message'] = [
+      '#type' => 'markup',
+      '#markup' => $live_stream_message,
+    ];
+  }
+
+  // Force to remove video if its expired.
+  if (!$event_node->get('field_video_expires')->isEmpty() &&
+    !$event_node->get('field_series')->isEmpty()) {
+    $expiration_date = $event_node->field_video_expires->value;
+    if (date('U') >= $expiration_date) {
+      $variables['streaming'] = FALSE;
+    }
+  }
+
   $variables['#cache']['max-age'] = 0;
 }
 

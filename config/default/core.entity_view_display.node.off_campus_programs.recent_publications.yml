@@ -24,6 +24,7 @@ dependencies:
     - field.field.node.off_campus_programs.field_program_directors
     - field.field.node.off_campus_programs.field_program_region
     - field.field.node.off_campus_programs.field_program_type
+    - field.field.node.off_campus_programs.field_programs_departments
     - field.field.node.off_campus_programs.layout_builder__layout
     - image.style.recent_publications
     - node.type.off_campus_programs
@@ -68,6 +69,7 @@ hidden:
   field_cost_description: true
   field_cost_estimate_or_exact: true
   field_gpa: true
+  field_identifier: true
   field_min_gpa_requirement: true
   field_off_campus_dates: true
   field_off_campus_location: true
@@ -77,5 +79,6 @@ hidden:
   field_program_directors: true
   field_program_region: true
   field_program_type: true
+  field_programs_departments: true
   layout_builder__layout: true
   search_api_excerpt: true

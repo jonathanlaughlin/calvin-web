@@ -1,6 +1,7 @@
 _core:
   default_config_hash: 0oXWWjpzbUrr6h29liRUDKPlSHVrxkCexPj4pfUTaSU
 logout: false
+logged_in_redirect: '<front>'
 update_email: false
 update_language: false
 no_account_authenticated_user_role: false
@@ -9,4 +10,3 @@ force_authentication: false
 force_saml_only: false
 account_request_request_account: false
 account_request_create_account: false
-logged_in_redirect: '<front>'

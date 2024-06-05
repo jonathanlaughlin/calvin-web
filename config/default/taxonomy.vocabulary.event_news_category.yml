@@ -1,0 +1,8 @@
+uuid: 717b0368-caeb-40d6-b695-f728730f66d1
+langcode: en
+status: true
+dependencies: {  }
+name: 'Event/News Category'
+vid: event_news_category
+description: 'This is used to displayed related events on any given page, depending the the taxonomy the page builder selects.'
+weight: 0

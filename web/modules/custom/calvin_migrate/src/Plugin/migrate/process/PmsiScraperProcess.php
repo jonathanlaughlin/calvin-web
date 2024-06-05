@@ -105,6 +105,13 @@ class PmsiScraperProcess extends ProcessPluginBase {
     elseif ($destination_property == 'langcode') {
       return $item->langcode;
     }
+    elseif ($destination_property == 'path/alias') {
+      // If url contains this pattern, return updated url.
+      if (str_contains($item->url,'academics/departments-programs/')) {
+        return str_replace('academics/departments-programs/','major-programs/', $item->url);
+      }
+      return $item->url;
+    }
     else {
       return '';
     }

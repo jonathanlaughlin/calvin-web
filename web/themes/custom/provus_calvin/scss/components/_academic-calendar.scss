@@ -42,11 +42,9 @@
 
   .academic-calendar__caption {
     margin-bottom: rem-calc(30);
-    p {
-      font-size: rem-calc(20);
-      font-weight: 700;
-      color: $black;
-    }
+    font-size: rem-calc(20);
+    font-weight: 700;
+    color: $black;
   }
 
   #edit-field-school-year-target-id {
@@ -84,6 +82,7 @@
   }
 
   .view-content {
+    margin: 0;
     table {
       caption-side: top;
 

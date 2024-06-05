@@ -1,0 +1,12 @@
+custom_js:
+  version: 1.x
+  js:
+    js/custom_script.js: {}
+  dependencies:
+    - core/jquery
+
+custom_css:
+  version: 1.x
+  css:
+    theme:
+      css/admin.css: {}

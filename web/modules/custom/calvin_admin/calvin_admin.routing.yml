@@ -1,0 +1,7 @@
+calvin_admin.live_event_settings:
+  path: '/admin/config/live_event/settings'
+  defaults:
+    _form: '\Drupal\calvin_admin\Form\LiveEventSettings'
+    _title: 'Live Event Settings'
+  requirements:
+    _permission: 'administer live event settings'

@@ -1,0 +1,8 @@
+uuid: 1f61791a-f141-422d-bae9-cfad4712c2cc
+langcode: en
+status: true
+dependencies: {  }
+name: Semester
+vid: event_semester
+description: ''
+weight: 0

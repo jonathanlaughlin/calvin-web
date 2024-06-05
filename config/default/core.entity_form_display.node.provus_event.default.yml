@@ -13,13 +13,13 @@ dependencies:
     - field.field.node.provus_event.field_content_manager
     - field.field.node.provus_event.field_course_type
     - field.field.node.provus_event.field_departments
+    - field.field.node.provus_event.field_event_news_category
+    - field.field.node.provus_event.field_event_semester
     - field.field.node.provus_event.field_event_type
     - field.field.node.provus_event.field_featured
     - field.field.node.provus_event.field_geolocation
     - field.field.node.provus_event.field_hide_from_calendar
     - field.field.node.provus_event.field_identifier
-    - field.field.node.provus_event.field_live_streaming
-    - field.field.node.provus_event.field_live_video_embed
     - field.field.node.provus_event.field_metatag
     - field.field.node.provus_event.field_metatags
     - field.field.node.provus_event.field_on_campus_location
@@ -48,6 +48,7 @@ dependencies:
     - field_group
     - geolocation_address
     - geolocation_google_maps
+    - inline_entity_form
     - link
     - media_library
     - metatag
@@ -60,8 +61,6 @@ third_party_settings:
     group_january_series:
       children:
         - field_video_expires
-        - field_live_video_embed
-        - field_live_streaming
         - field_underwriters
         - field_partnership_with
         - field_provus_speaker
@@ -86,6 +85,23 @@ third_party_settings:
       region: content
       parent_name: ''
       weight: 24
+      format_type: fieldset
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        description: ''
+        required_fields: true
+    group_academic_calendar_fields:
+      children:
+        - field_course_type
+        - field_event_semester
+        - field_school_year
+        - field_hide_from_calendar
+      label: 'Academic Calendar Fields'
+      region: content
+      parent_name: ''
+      weight: 23
       format_type: fieldset
       format_settings:
         classes: ''
@@ -178,9 +194,21 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
+  field_event_news_category:
+    type: options_select
+    weight: 31
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_event_semester:
+    type: options_select
+    weight: 32
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   field_event_type:
     type: options_select
-    weight: 23
+    weight: 22
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -527,29 +555,11 @@ content:
           postal-code: false
   field_hide_from_calendar:
     type: boolean_checkbox
-    weight: 33
+    weight: 34
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
-  field_live_streaming:
-    type: link_default
-    weight: 34
-    region: content
-    settings:
-      placeholder_url: ''
-      placeholder_title: ''
-    third_party_settings:
-      conditional_fields: {  }
-  field_live_video_embed:
-    type: link_default
-    weight: 33
-    region: content
-    settings:
-      placeholder_url: ''
-      placeholder_title: ''
-    third_party_settings:
-      conditional_fields: {  }
   field_metatag:
     type: metatag_firehose
     weight: 8
@@ -575,7 +585,23 @@ content:
       placeholder: ''
     third_party_settings:
       conditional_fields:
-        39a58d01-8393-4fdf-a833-122da1060cc0:
+        c3c556b8-5ec8-42ba-933d-76f1b6cad302:
+          entity_type: node
+          bundle: provus_event
+          dependee: field_series
+          settings:
+            state: '!visible'
+            reset: false
+            condition: value
+            grouping: AND
+            values_set: 2
+            value: ''
+            values: _none
+            value_form: {  }
+            effect: show
+            effect_options: {  }
+            selector: ''
+        604616d7-abd8-4174-aaf7-46a50e9b288e:
           entity_type: node
           bundle: provus_event
           dependee: field_series
@@ -584,12 +610,10 @@ content:
             reset: false
             condition: value
             grouping: AND
-            values_set: 1
+            values_set: 5
             value: ''
-            values: {  }
-            value_form:
-              -
-                target_id: '3'
+            values: _none
+            value_form: {  }
             effect: show
             effect_options: {  }
             selector: ''
@@ -605,14 +629,22 @@ content:
     third_party_settings:
       conditional_fields: {  }
   field_presenters:
-    type: entity_reference_autocomplete
+    type: inline_entity_form_complex
     weight: 27
     region: content
     settings:
+      form_mode: default
+      override_labels: false
+      label_singular: ''
+      label_plural: ''
+      allow_new: true
+      allow_existing: true
       match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+      allow_duplicate: false
+      collapsible: true
+      collapsed: true
+      revision: false
+      removed_reference: optional
     third_party_settings: {  }
   field_price:
     type: string_textfield
@@ -658,7 +690,40 @@ content:
       match_limit: 10
       size: 60
       placeholder: ''
-    third_party_settings: {  }
+    third_party_settings:
+      conditional_fields:
+        20546557-c420-4c58-9a71-4030d49c6191:
+          entity_type: node
+          bundle: provus_event
+          dependee: field_series
+          settings:
+            state: '!visible'
+            reset: false
+            condition: value
+            grouping: AND
+            values_set: 2
+            value: ''
+            values: _none
+            value_form: {  }
+            effect: show
+            effect_options: {  }
+            selector: ''
+        ca971c7b-d823-42cb-a2a6-4c10c591d75e:
+          entity_type: node
+          bundle: provus_event
+          dependee: field_series
+          settings:
+            state: visible
+            reset: false
+            condition: value
+            grouping: AND
+            values_set: 5
+            value: ''
+            values: _none
+            value_form: {  }
+            effect: show
+            effect_options: {  }
+            selector: ''
   field_register:
     type: link_default
     weight: 17
@@ -675,7 +740,7 @@ content:
     third_party_settings: {  }
   field_school_year:
     type: options_select
-    weight: 32
+    weight: 33
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -711,7 +776,23 @@ content:
       placeholder: ''
     third_party_settings:
       conditional_fields:
-        ce204764-cf47-4848-aff8-e954762547e6:
+        8f5d32a4-d3c1-4423-8cee-f1cb91d8f4e6:
+          entity_type: node
+          bundle: provus_event
+          dependee: field_series
+          settings:
+            state: '!visible'
+            reset: false
+            condition: value
+            grouping: AND
+            values_set: 2
+            value: ''
+            values: _none
+            value_form: {  }
+            effect: show
+            effect_options: {  }
+            selector: ''
+        01a07b78-514f-4dbf-b2c9-9e5200564b70:
           entity_type: node
           bundle: provus_event
           dependee: field_series
@@ -720,12 +801,10 @@ content:
             reset: false
             condition: value
             grouping: AND
-            values_set: 1
+            values_set: 5
             value: ''
-            values: {  }
-            value_form:
-              -
-                target_id: '3'
+            values: _none
+            value_form: {  }
             effect: show
             effect_options: {  }
             selector: ''
@@ -736,7 +815,23 @@ content:
     settings: {  }
     third_party_settings:
       conditional_fields:
-        49557e06-cd41-4a77-bbe9-c9197ff91d67:
+        d4eb53a5-ee8f-422d-86b8-2e93a119155e:
+          entity_type: node
+          bundle: provus_event
+          dependee: field_series
+          settings:
+            state: '!visible'
+            reset: false
+            condition: value
+            grouping: AND
+            values_set: 2
+            value: ''
+            values: _none
+            value_form: {  }
+            effect: show
+            effect_options: {  }
+            selector: ''
+        687f394f-939c-4d99-bc01-08eff5635d4f:
           entity_type: node
           bundle: provus_event
           dependee: field_series
@@ -745,12 +840,10 @@ content:
             reset: false
             condition: value
             grouping: AND
-            values_set: 1
+            values_set: 5
             value: ''
-            values: {  }
-            value_form:
-              -
-                target_id: '3'
+            values: _none
+            value_form: {  }
             effect: show
             effect_options: {  }
             selector: ''
