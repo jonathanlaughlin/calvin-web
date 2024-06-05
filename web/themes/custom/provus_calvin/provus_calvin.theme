@@ -490,7 +490,7 @@ function provus_calvin_theme_suggestions_views_view_alter(array &$suggestions, a
 function provus_calvin_theme_suggestions_form_alter(array &$suggestions, array $variables) {
 
   // Check if the form ID is set.
-  if (isset($variables['element']['#id']) == 'views-exposed-form-provus-events-academic-calendar') {
+  if (isset($variables['element']['#id']) && $variables['element']['#id'] == 'views-exposed-form-provus-events-academic-calendar') {
     $suggestions[] = 'form__' . 'academic_calendar';
   }
 }
