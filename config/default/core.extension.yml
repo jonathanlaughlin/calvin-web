@@ -27,6 +27,7 @@ module:
   comment: 0
   conditional_fields: 0
   config: 0
+  config_ignore: 0
   config_pages: 0
   contact: 0
   content_moderation: 0
