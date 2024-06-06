@@ -1,0 +1,22 @@
+uuid: 2c2b1598-68e9-4ab0-9ff2-f186f083908e
+langcode: en
+status: true
+dependencies:
+  module:
+    - taxonomy
+id: school
+label: School
+type: 'canonical_entities:taxonomy_term'
+pattern: '[term:name]'
+selection_criteria:
+  94c22734-e7a2-47f1-b9ec-c61ed5234d94:
+    id: 'entity_bundle:taxonomy_term'
+    negate: false
+    uuid: 94c22734-e7a2-47f1-b9ec-c61ed5234d94
+    context_mapping:
+      taxonomy_term: taxonomy_term
+    bundles:
+      academic_division: academic_division
+selection_logic: and
+weight: -5
+relationships: {  }

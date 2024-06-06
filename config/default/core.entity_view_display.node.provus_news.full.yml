@@ -6,6 +6,7 @@ dependencies:
     - core.entity_view_mode.node.full
     - field.field.node.provus_news.body
     - field.field.node.provus_news.field_content_manager
+    - field.field.node.provus_news.field_departments
     - field.field.node.provus_news.field_event_news_category
     - field.field.node.provus_news.field_feature_image
     - field.field.node.provus_news.field_feature_image_caption
@@ -112,6 +113,22 @@ third_party_settings:
                 label: hidden
                 settings:
                   link_to_entity: false
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+          -
+            uuid: ad8ff38b-d72f-41a7-99cf-f3ae16c7373a
+            region: content
+            configuration:
+              id: 'field_block:node:provus_news:field_departments'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_label
+                label: above
+                settings:
+                  link: true
                 third_party_settings: {  }
             weight: 0
             additional: {  }
@@ -566,6 +583,14 @@ content:
       link: true
     third_party_settings: {  }
     weight: 10
+    region: content
+  field_departments:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 111
     region: content
   field_feature_image:
     type: entity_reference_entity_view

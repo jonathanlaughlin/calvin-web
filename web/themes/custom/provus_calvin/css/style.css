@@ -13623,11 +13623,8 @@ body.js-off-canvas-dialog-open::after {
         .path-academic-calendar .views-exposed-form .d-flex .academic-calendar__search #academic-calendar__reset {
           margin: 0 auto 0 1.875rem; } }
 
-.path-academic-calendar .academic-calendar__caption {
-  margin-bottom: 1.875rem;
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: #000000; }
+.path-academic-calendar h2, .path-academic-calendar .h2 {
+  margin-bottom: 1.875rem; }
 
 .path-academic-calendar #edit-field-school-year-target-id {
   display: -webkit-box;
@@ -13673,7 +13670,7 @@ body.js-off-canvas-dialog-open::after {
       padding: 0.625rem 0.9375rem; }
       .path-academic-calendar .view-content table th:nth-child(1), .path-academic-calendar .view-content table td:nth-child(1) {
         width: 70%; }
-      .path-academic-calendar .view-content table th:nth-child(2), .path-academic-calendar .view-content table th:nth-child(3), .path-academic-calendar .view-content table td:nth-child(2), .path-academic-calendar .view-content table td:nth-child(3) {
+      .path-academic-calendar .view-content table th:nth-child(2), .path-academic-calendar .view-content table th:nth-child(3), .path-academic-calendar .view-content table th:last-child, .path-academic-calendar .view-content table td:nth-child(2), .path-academic-calendar .view-content table td:nth-child(3), .path-academic-calendar .view-content table td:last-child {
         display: none; }
       .path-academic-calendar .view-content table th:nth-child(4), .path-academic-calendar .view-content table td:nth-child(4) {
         width: 30%; }
@@ -14935,8 +14932,7 @@ body.js-off-canvas-dialog-open::after {
       color: #8C2131; }
 
 .provus-card .card-body {
-  padding: 1.875rem 1.75rem 1.875rem 1.75rem;
-  min-height: 12.5rem; }
+  padding: 1.875rem 1.75rem 1.875rem 1.75rem; }
   @media (min-width: 48rem) {
     .provus-card .card-body {
       padding: 1.25rem 2.1875rem 1.25rem 2.1875rem; } }

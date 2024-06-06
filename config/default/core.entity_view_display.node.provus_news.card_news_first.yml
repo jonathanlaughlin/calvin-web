@@ -6,6 +6,7 @@ dependencies:
     - core.entity_view_mode.node.card_news_first
     - field.field.node.provus_news.body
     - field.field.node.provus_news.field_content_manager
+    - field.field.node.provus_news.field_departments
     - field.field.node.provus_news.field_event_news_category
     - field.field.node.provus_news.field_feature_image
     - field.field.node.provus_news.field_feature_image_caption
@@ -86,6 +87,7 @@ hidden:
   addtoany: true
   content_moderation_control: true
   field_content_manager: true
+  field_departments: true
   field_event_news_category: true
   field_feature_image_caption: true
   field_featured: true
