@@ -133,3 +133,30 @@
     }
   }
 }
+
+.node--type-provus-news  {
+  //Side bar.
+  .node-sidebar {
+    .block-field-blocknodeprovus-newsfield-person {
+      h2 {
+        @extend h4;
+      }
+    }
+    .card-img-top {
+      @include media-breakpoint-up(md) {
+        max-width: rem-calc(302);
+      }
+      img {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+
+        @include media-breakpoint-up(md) {
+          width: rem-calc(302);
+        }
+      }
+      .contact-person {
+        margin-top: rem-calc(32);
+      }
+    }
+  }
+}
