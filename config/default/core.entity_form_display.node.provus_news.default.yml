@@ -5,6 +5,7 @@ dependencies:
   config:
     - field.field.node.provus_news.body
     - field.field.node.provus_news.field_content_manager
+    - field.field.node.provus_news.field_departments
     - field.field.node.provus_news.field_event_news_category
     - field.field.node.provus_news.field_feature_image
     - field.field.node.provus_news.field_feature_image_caption
@@ -56,7 +57,17 @@ content:
     third_party_settings: {  }
   field_content_manager:
     type: entity_reference_autocomplete
-    weight: 51
+    weight: 27
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_departments:
+    type: entity_reference_autocomplete
+    weight: 24
     region: content
     settings:
       match_operator: CONTAINS
@@ -66,7 +77,7 @@ content:
     third_party_settings: {  }
   field_event_news_category:
     type: options_select
-    weight: 38
+    weight: 26
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -179,7 +190,7 @@ content:
     third_party_settings: {  }
   field_related_news:
     type: entity_reference_autocomplete
-    weight: 24
+    weight: 25
     region: content
     settings:
       match_operator: CONTAINS
