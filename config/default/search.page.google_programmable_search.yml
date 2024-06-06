@@ -7,7 +7,7 @@ dependencies:
 id: google_programmable_search
 label: 'Google Programmable Search'
 path: google
-weight: 0
+weight: -10
 plugin: google_cse_search
 configuration:
   cx: '018048405667004147961:iim8wfnedio'
