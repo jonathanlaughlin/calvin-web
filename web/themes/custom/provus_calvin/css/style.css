@@ -22593,7 +22593,10 @@ body.node--type-provus-page .background-transparent #navbar-main {
     .live-stream-node .main-content .content-body .video__placeholder {
       background-color: #000000;
       margin-bottom: 1.5rem;
-      padding: 3.125rem 1.5rem; }
+      padding: 3.125rem 1.5rem;
+      color: white;
+      line-height: normal;
+      font-size: 1.875rem; }
       .live-stream-node .main-content .content-body .video__placeholder * {
         color: white;
         line-height: normal;
