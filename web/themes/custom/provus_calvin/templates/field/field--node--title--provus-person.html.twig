@@ -31,8 +31,6 @@
 
 <span{{ attributes.addClass(classes) }}>
   {% for name in names %}
-    {% set first_name = name.given is not empty ? name.given ~ ',' : name.given %}
-    {% set middle_name = name.middle is not empty ? name.middle ~ ',' : name.middle %}
-    {{ first_name ~ ' ' ~ middle_name ~ ' ' ~ name.family }}
+    {{ name.given ~ ' ' ~ name.middle ~ ' ' ~ name.family }}
   {% endfor %}
 </span>
