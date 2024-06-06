@@ -268,11 +268,11 @@ function provus_calvin_preprocess_breadcrumb(&$variables) {
     if ($node && $node->bundle() == 'provus_news') {
       $news_type = null;
       if ($node->field_news_type->entity) {
-        $news_type = $node->field_news_type->entity->getName();
+        $news_type = strtolower($node->field_news_type->entity->getName());
       }
 
       array_pop($variables['breadcrumb']);
-      if ($news_type == 'Spark') {
+      if ($news_type == 'spark') {
         $variables['breadcrumb'][] = [
           'text' => t('Spark'),
           'url' => '/spark'
@@ -283,7 +283,7 @@ function provus_calvin_preprocess_breadcrumb(&$variables) {
           'url' => '/spark/articles'
         ];
       }
-      elseif ($news_type == 'Publication') {
+      elseif ($news_type == 'publication') {
         $variables['breadcrumb'][] = [
           'text' => t('Publications'),
           'url' => '/news?title=&news_type=' . $node->field_news_type->target_id,
