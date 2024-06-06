@@ -17,8 +17,8 @@ dependencies:
     - taxonomy.vocabulary.news_type
     - taxonomy.vocabulary.spark_sub_type
   content:
-    - 'taxonomy_term:audience:c7b83be3-a01f-4845-95d7-716b8637276d'
-    - 'taxonomy_term:event_type:76a60d1f-1d1c-44f9-9c90-4193d0fa0bbb'
+    - 'taxonomy_term:news_type:49b18687-4c8d-47a4-aeef-8f8bf133f90c'
+    - 'taxonomy_term:spark_sub_type:08b3d25d-239b-4da6-9973-256147e77048'
   module:
     - better_exposed_filters
     - datetime
@@ -2267,6 +2267,21 @@ display:
                     filter_rewrite_values: '- Any -|Select a Category'
                   collapsible: false
                   is_secondary: false
+      sorts:
+        field_provus_publish_date_value:
+          id: field_provus_publish_date_value
+          table: node__field_provus_publish_date
+          field: field_provus_publish_date_value
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: datetime
+          order: DESC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
+          granularity: second
       filters:
         status:
           id: status
@@ -2304,7 +2319,7 @@ display:
           entity_type: node
           entity_field: title
           plugin_id: string
-          operator: word
+          operator: contains
           value: ''
           group: 1
           exposed: true
@@ -2324,8 +2339,11 @@ display:
               authenticated: authenticated
               anonymous: '0'
               administrator: '0'
-              content_writer: '0'
-              content_approver: '0'
+              event_editor: '0'
+              news_author: '0'
+              contributor: '0'
+              manager: '0'
+              azure_administrator: '0'
             placeholder: ''
           is_grouped: false
           group_info:
@@ -2441,6 +2459,7 @@ display:
       defaults:
         title: false
         exposed_form: false
+        sorts: false
         filters: false
         filter_groups: false
       display_description: ''
@@ -2967,22 +2986,6 @@ display:
           offset: 0
           items_per_page: 10
       sorts:
-        created:
-          id: created
-          table: node_field_data
-          field: created
-          relationship: none
-          group_type: group
-          admin_label: ''
-          entity_type: node
-          entity_field: created
-          plugin_id: date
-          order: DESC
-          expose:
-            label: ''
-            field_identifier: ''
-          exposed: false
-          granularity: second
         field_provus_publish_date_value_1:
           id: field_provus_publish_date_value_1
           table: node__field_provus_publish_date
@@ -2996,7 +2999,7 @@ display:
             label: ''
             field_identifier: ''
           exposed: false
-          granularity: second
+          granularity: day
       arguments:
         nid:
           id: nid
