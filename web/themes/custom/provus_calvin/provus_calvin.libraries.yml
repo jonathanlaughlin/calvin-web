@@ -5,6 +5,7 @@ global-styling:
     js/barrio.js: {}
     js/custom.js: {}
     js/admin.js: {}
+    js/auto-height.js: { minified: true }
   css:
     component:
       css/style.css: { weight: 100  }
@@ -12,6 +13,7 @@ global-styling:
     - core/jquery
     - core/drupal
     - core/popperjs
+    - provus_calvin/jquery_match_height
 
 lightslider:
   remote: sachinchoolur/lightslider
@@ -138,3 +140,10 @@ acalog:
     js/acalog.js : { minified: true }
   dependencies:
     - provus_calvin/acalog-widget
+
+jquery_match_height:
+  js:
+    node_modules/jquery-match-height/dist/jquery.matchHeight-min.js: { minified: true }
+  dependencies:
+    - core/drupal
+    - core/jquery

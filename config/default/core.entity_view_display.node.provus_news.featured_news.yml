@@ -6,6 +6,7 @@ dependencies:
     - core.entity_view_mode.node.featured_news
     - field.field.node.provus_news.body
     - field.field.node.provus_news.field_content_manager
+    - field.field.node.provus_news.field_departments
     - field.field.node.provus_news.field_event_news_category
     - field.field.node.provus_news.field_feature_image
     - field.field.node.provus_news.field_feature_image_caption
@@ -173,6 +174,7 @@ content:
     region: content
 hidden:
   field_content_manager: true
+  field_departments: true
   field_event_news_category: true
   field_migrated_author: true
   field_provus_tags: true

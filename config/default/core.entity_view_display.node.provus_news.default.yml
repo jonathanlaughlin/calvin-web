@@ -5,6 +5,7 @@ dependencies:
   config:
     - field.field.node.provus_news.body
     - field.field.node.provus_news.field_content_manager
+    - field.field.node.provus_news.field_departments
     - field.field.node.provus_news.field_event_news_category
     - field.field.node.provus_news.field_feature_image
     - field.field.node.provus_news.field_feature_image_caption
@@ -60,6 +61,14 @@ content:
       link: true
     third_party_settings: {  }
     weight: 7
+    region: content
+  field_departments:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 111
     region: content
   field_event_news_category:
     type: entity_reference_label
