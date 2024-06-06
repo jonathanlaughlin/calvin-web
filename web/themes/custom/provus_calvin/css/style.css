@@ -22593,7 +22593,10 @@ body.node--type-provus-page .background-transparent #navbar-main {
     .live-stream-node .main-content .content-body .video__placeholder {
       background-color: #000000;
       margin-bottom: 1.5rem;
-      padding: 3.125rem 1.5rem; }
+      padding: 3.125rem 1.5rem;
+      color: white;
+      line-height: normal;
+      font-size: 1.875rem; }
       .live-stream-node .main-content .content-body .video__placeholder * {
         color: white;
         line-height: normal;
@@ -23583,6 +23586,12 @@ body.node--type-provus-page .background-transparent #navbar-main {
   .region-header-form .form-item-sort-bef-combine,
   .region-header-form .form-actions {
     display: none; }
+
+.path-spark #block-provus-calvin-content {
+  margin-bottom: 3.75rem; }
+
+.path-spark nav ul.pagination {
+  margin-bottom: 0; }
 
 .node--type-student-organization .node-body iframe {
   max-width: -webkit-fill-available;
