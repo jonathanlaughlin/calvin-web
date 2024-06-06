@@ -23587,6 +23587,12 @@ body.node--type-provus-page .background-transparent #navbar-main {
   .region-header-form .form-actions {
     display: none; }
 
+.path-spark #block-provus-calvin-content {
+  margin-bottom: 3.75rem; }
+
+.path-spark nav ul.pagination {
+  margin-bottom: 0; }
+
 .node--type-student-organization .node-body iframe {
   max-width: -webkit-fill-available;
   max-width: -moz-available;
