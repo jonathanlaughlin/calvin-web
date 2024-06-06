@@ -38,6 +38,7 @@ dependencies:
     - link
     - node
     - smart_date
+    - smart_date_recur
     - taxonomy
     - text
     - user
@@ -452,8 +453,8 @@ display:
           label: Date
           exclude: false
           alter:
-            alter_text: false
-            text: ''
+            alter_text: true
+            text: "{% set start_day = field_provus_smartdate__value| date('j')  %}\r\n{% set end_day = field_provus_smartdate__end_value | date('j')  %}\r\n{% if start_day != end_day %}\r\n    {% set range = start_day ~ '-' ~ end_day %}\r\n    {{ field_provus_smartdate__value| date('M ') ~ range ~  field_provus_smartdate__value| date(', Y ') }}\r\n{% else %}\r\n    {{ field_provus_smartdate__value| date('M j, Y') }}\r\n{% endif %}"
             make_link: false
             path: ''
             absolute: false
@@ -491,22 +492,22 @@ display:
           empty_zero: false
           hide_alter_empty: true
           click_sort_column: value
-          type: smartdate_default
+          type: smartdate_dailyrange
           settings:
             timezone_override: ''
-            format: date_only
+            format: compact
             force_chronological: false
             add_classes: false
             time_wrapper: false
-            localize: false
+            localize: 0
             parts:
               start: start
-              end: '0'
-              duration: '0'
+              end: end
+              duration: 0
             duration:
               separator: ' | '
               unit: ''
-              decimals: 2
+              decimals: '2'
               suffix: h
           group_column: value
           group_columns: {  }
