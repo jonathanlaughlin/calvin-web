@@ -25,6 +25,8 @@ dependencies:
     - system.menu.department-menu
     - views.view.majors_and_programs
     - views.view.provus_events
+    - views.view.provus_news
+    - views.view.provus_people
   module:
     - bootstrap_layout_builder
     - layout_builder
@@ -336,7 +338,37 @@ third_party_settings:
               context_mapping: {  }
               views_label: 'Upcoming Events'
               items_per_page: none
+            weight: 4
+            additional:
+              layout_builder_styles_style:
+                summary: 0
+          -
+            uuid: bff5ea70-c361-4c4a-a8c5-84abbaaee534
+            region: blb_region_col_1
+            configuration:
+              id: 'views_block:provus_people-faculty'
+              label: ''
+              label_display: '0'
+              provider: views
+              context_mapping: {  }
+              views_label: ''
+              items_per_page: none
             weight: 2
+            additional:
+              layout_builder_styles_style:
+                summary: 0
+          -
+            uuid: d30e639c-9489-4271-b637-5c81b1d0732a
+            region: blb_region_col_1
+            configuration:
+              id: 'views_block:provus_news-department_related_news'
+              label: ''
+              label_display: '0'
+              provider: views
+              context_mapping: {  }
+              views_label: ''
+              items_per_page: none
+            weight: 3
             additional:
               layout_builder_styles_style:
                 summary: 0
