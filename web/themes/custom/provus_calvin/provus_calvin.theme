@@ -229,9 +229,6 @@ function provus_calvin_preprocess_block(&$variables) {
       }
     }
   }
-  if ($variables['derivative_plugin_id'] === 'node:provus_news:field_person') {
-    $variables['content'][0]['#suffix'] = '<hr>';
-  }
 }
 
 
