@@ -81,7 +81,7 @@ third_party_settings:
         - field_on_campus_location
         - field_address
         - field_geolocation
-      label: Location
+      label: Address
       region: content
       parent_name: ''
       weight: 24
