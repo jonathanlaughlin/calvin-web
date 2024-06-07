@@ -1,0 +1,11 @@
+uuid: 06fbfd66-2cba-4fb4-b80f-bc0fc6dfc88f
+langcode: en
+status: true
+dependencies: {  }
+id: news_by_department
+block_id: 'views_block:provus_news-department_related_news'
+category: provus_views
+label: 'News by Department'
+image_path: ''
+image_alt: ''
+weight: -100

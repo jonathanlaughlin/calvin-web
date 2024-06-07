@@ -1,0 +1,11 @@
+uuid: ce708fb5-bde5-448b-a686-0c24534ce7e1
+langcode: en
+status: true
+dependencies: {  }
+id: faculty_by_department
+block_id: 'views_block:provus_people-faculty'
+category: provus_views
+label: 'Faculty by Department'
+image_path: ''
+image_alt: ''
+weight: -100

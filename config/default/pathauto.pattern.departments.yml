@@ -7,12 +7,12 @@ dependencies:
 id: departments
 label: Departments
 type: 'canonical_entities:node'
-pattern: 'academics/[node:title]'
+pattern: 'academics/[node:field_academic_division:0:entity]/[node:title]'
 selection_criteria:
-  a0ac9929-d2f6-425c-97ce-d2b3be975bd1:
+  9c04dd30-0886-4b8e-8b56-c18093588e46:
     id: 'entity_bundle:node'
     negate: false
-    uuid: a0ac9929-d2f6-425c-97ce-d2b3be975bd1
+    uuid: 9c04dd30-0886-4b8e-8b56-c18093588e46
     context_mapping:
       node: node
     bundles:
