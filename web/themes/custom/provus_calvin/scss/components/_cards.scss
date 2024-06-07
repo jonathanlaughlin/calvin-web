@@ -559,7 +559,6 @@
 
   .card-body {
     padding: rem-calc(30 28 30 28);
-    min-height: rem-calc(200);
 
     @include media-breakpoint-up(md) {
       padding: rem-calc(20 35 20 35);

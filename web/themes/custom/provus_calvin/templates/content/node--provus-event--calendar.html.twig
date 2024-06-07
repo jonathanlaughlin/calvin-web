@@ -78,12 +78,36 @@
 ]
 %}
 {% set ongoing = '' %}
-{% set ongoing_end_date = (content.field_provus_smartdate.0.end.date is not empty) ? content.field_provus_smartdate.0.end.date.value['#markup']|date('U') : content.field_provus_smartdate.0.start.date.value['#markup']|date('U') %}
-{% if ('now'|date('U') >= content.field_provus_smartdate.0.start.date.value['#markup']|date('U')) and ('now'|date('U') <= ongoing_end_date) %}
+
+ 
+{% set ongoing_end_date = 
+  (content.field_provus_smartdate.0['#end_value'] is not empty) ? 
+  content.field_provus_smartdate.0['#end_value'] : content.field_provus_smartdate.0['#value']
+%}
+
+{% if ('now'|date('U') >= content.field_provus_smartdate.0['#value']) and ('now'|date('U') <= ongoing_end_date) %}
   {% set ongoing = 'Ongoing: ' %}
 {% endif %}
-{% set start_date = (content.field_provus_smartdate.0.start.date is not empty) ? content.field_provus_smartdate.0.start.date.value['#markup']|date('M d, Y g:iA') : '' %}
-{% set end_date = (content.field_provus_smartdate.0.end.date is not empty) ? content.field_provus_smartdate.0.end.date.value['#markup']|date('M d, Y g:iA') : content.field_provus_smartdate.0.end.time.value['#markup']|upper %}
+
+{% set start_date = 
+  (content.field_provus_smartdate.0['#value'] is not empty) ? 
+  content.field_provus_smartdate.0['#value']|date('M d, Y g:iA') : '' 
+%}
+{% set start_time = start_date|date('g:iA') %}
+
+{% set end_date = 
+  (content.field_provus_smartdate.0.end is not empty) ? 
+  content.field_provus_smartdate.0['#end_value']|date('M d, Y g:iA') : 
+  content.field_provus_smartdate.0['#end_value']|date('g:iA')
+%}
+{% set end_time = end_date|date('g:iA') %}
+
+{# All day event #}
+{% if start_time == '12:00AM'  and end_time == '11:59PM' %}
+  {% set start_date = start_date|date('M d, Y') %}
+  {% set end_date = end_date|date('M d, Y') %}
+{% endif %}
+
 <div{{ attributes.addClass(classes) }}>
   {% block content %}
     {% if content.field_banner_image|render %}
@@ -109,7 +133,10 @@
       <div class="event-calendar__date-location">
         <div class="event-calendar__date-location__date">
           <i class="fa-solid fa-clock"></i>
-          {{ ongoing ~ start_date ~ content.field_provus_smartdate.0.separator['#markup'] ~ end_date }}
+          {{ ongoing }}
+          {{ start_date }}
+          {{ content.field_provus_smartdate.0.separator['#markup'] ?? "-" }} 
+          {{ end_date }}
         </div>
         {% if content.field_on_campus_location|render %}
           <div class="event-calendar__date-location__location">

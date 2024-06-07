@@ -38,6 +38,9 @@ source:
     -
       name: news_type
       label: 'News Type'
+    -
+      name: publish_date
+      label: 'Publish Date'
 process:
   nid:
     -
@@ -59,11 +62,18 @@ process:
       ignore_case: true
       default_values:
         status: 1
+  field_provus_publish_date:
+    -
+      plugin: format_date
+      source: publish_date
+      from_format: 'Y-n-j g:i A'
+      to_format: Y-m-d
 destination:
   plugin: 'entity:node'
   default_bundle: provus_news
   overwrite_properties:
     - field_news_type
+    - field_provus_publish_date
 migration_dependencies:
   required:
     - news_and_stories_csv_import

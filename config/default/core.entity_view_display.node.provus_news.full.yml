@@ -6,6 +6,7 @@ dependencies:
     - core.entity_view_mode.node.full
     - field.field.node.provus_news.body
     - field.field.node.provus_news.field_content_manager
+    - field.field.node.provus_news.field_departments
     - field.field.node.provus_news.field_event_news_category
     - field.field.node.provus_news.field_feature_image
     - field.field.node.provus_news.field_feature_image_caption
@@ -23,7 +24,6 @@ dependencies:
     - field.field.node.provus_news.field_spark_sub_type
     - field.field.node.provus_news.field_story_type
     - node.type.provus_news
-    - views.view.provus_news
   module:
     - bootstrap_layout_builder
     - ctools
@@ -34,7 +34,6 @@ dependencies:
     - options
     - text
     - user
-    - views
 third_party_settings:
   layout_builder:
     enabled: true
@@ -210,25 +209,6 @@ third_party_settings:
                   link: true
                 third_party_settings: {  }
             weight: 1
-            additional: {  }
-          -
-            uuid: 8ee458ac-2b6b-473c-b495-16d5f0c3663c
-            region: blb_region_col_1
-            configuration:
-              id: 'field_block:node:provus_news:field_person'
-              label: Person
-              label_display: '0'
-              provider: layout_builder
-              context_mapping:
-                entity: layout_builder.entity
-                view_mode: view_mode
-              formatter:
-                type: entity_reference_label
-                label: visually_hidden
-                settings:
-                  link: true
-                third_party_settings: {  }
-            weight: -1
             additional: {  }
           -
             uuid: e47bcf68-9aeb-4658-8303-dbe1b0a0b37b
@@ -449,21 +429,29 @@ third_party_settings:
               view_mode: social_links
               context_mapping:
                 entity: layout_builder.entity
-            weight: 0
+            weight: -2
             additional: {  }
           -
-            uuid: 18fe2fd8-94d4-4dc2-9c0a-528441710f4d
+            uuid: 0c1f7d25-d6e6-4386-8cf7-b9f86ae6a232
             region: blb_region_col_2
             configuration:
-              id: 'views_block:provus_news-provus_news_latest_news_sidebar'
-              label: ''
-              label_display: '0'
-              provider: views
-              context_mapping: {  }
-              views_label: ''
-              items_per_page: none
-            weight: 1
-            additional: {  }
+              id: 'field_block:node:provus_news:field_person'
+              label: 'Authors:'
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_entity_view
+                label: hidden
+                settings:
+                  view_mode: sidebar_presenters
+                third_party_settings: {  }
+            weight: -1
+            additional:
+              layout_builder_styles_style:
+                summary: 0
         third_party_settings: {  }
       -
         layout_id: 'bootstrap_layout_builder:blb_col_1'
@@ -662,6 +650,7 @@ content:
     region: content
 hidden:
   field_content_manager: true
+  field_departments: true
   field_event_news_category: true
   field_migrated_author: true
   field_provus_tags: true
