@@ -465,6 +465,15 @@ function provus_calvin_preprocess_block__page_title_block(&$variables) {
       else {
         $variables['content']['#title'] = t('Calvin News');
       }
+
+      if ($node->field_news_type->entity) {
+        $news_type = $node->field_news_type->entity->getName();
+
+        // Alter page title for spark content.
+        if ($news_type == 'Spark') {
+          $variables['content']['#title'] = t('Spark');
+        }
+      }
       break;
   }
   $variables['type'] = $node->bundle();
