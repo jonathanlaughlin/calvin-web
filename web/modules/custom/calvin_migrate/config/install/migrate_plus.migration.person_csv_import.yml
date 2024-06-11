@@ -125,6 +125,8 @@ source:
     -
       name: short_bio
       label: 'Short Bio'
+  constants:
+    admin_uid: 1
 process:
   field_identifier: id
   field_id: field_id
@@ -177,7 +179,7 @@ process:
   field_room: room_number
   field_professional_experience/value: education
   field_biography/value: biography
-  field_education/value: 
+  field_education/value:
     plugin: calvin_empty_coalesce
     source:
       - professional_experience
@@ -210,6 +212,14 @@ process:
       callable: strip_tags
       source: pedagogy
   field_short_description/value: short_bio
+  uid: constants/admin_uid
+  moderation_state:
+    plugin: static_map
+    source: state
+    default_value: published
+    map:
+      '0': draft
+      '1': published
 destination:
   plugin: 'entity:node'
   default_bundle: provus_person
