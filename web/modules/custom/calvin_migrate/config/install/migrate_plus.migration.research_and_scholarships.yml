@@ -117,6 +117,17 @@ process:
     -
       plugin: calvin_get_identifier_reference
       source: scholarships
+  path/auto:
+    plugin: default_value
+    default_value: true
+  moderation_state:
+    -
+      plugin: static_map
+      source: status
+      default_value: published
+      map:
+        - draft
+        - published
 destination:
   plugin: 'entity:node'
   default_bundle: research_scholarship
