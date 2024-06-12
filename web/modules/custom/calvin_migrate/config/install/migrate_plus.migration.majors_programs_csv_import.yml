@@ -59,6 +59,8 @@ source:
     -
       name: image_alt
       label: 'Image Alt'
+  constants:
+    admin_uid: 1
 process:
   field_identifier: id
   title: title
@@ -86,6 +88,7 @@ process:
     plugin: migration_lookup
     migration: majors_programs_media_csv_import
     source: id
+  uid: constants/admin_uid
   moderation_state:
     plugin: static_map
     source: state

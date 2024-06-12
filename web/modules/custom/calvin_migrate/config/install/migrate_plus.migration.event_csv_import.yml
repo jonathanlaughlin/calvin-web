@@ -104,6 +104,8 @@ source:
     -
       name: student_orgs
       label: 'Student Orgs'
+  constants:
+    admin_uid: 1
 process:
   field_identifier: id
   title: title
@@ -190,6 +192,7 @@ process:
   field_live_video_embed/uri: live_video_embed
   field_live_streaming/uri: live_streaming
   field_underwriters: underwriters
+  uid: constants/admin_uid
   moderation_state:
     plugin: static_map
     source: state

@@ -95,6 +95,8 @@ source:
     -
       name: staff
       label: Staff
+  constants:
+    admin_uid: 1
 process:
   field_identifier: id
   field_code: code
@@ -156,6 +158,14 @@ process:
       plugin: calvin_get_office_hours
       source: office_hours
   field_hours_description/value: hours_description
+  uid: constants/admin_uid
+  moderation_state:
+    plugin: static_map
+    source: state
+    default_value: published
+    map:
+      '0': draft
+      '1': published
 destination:
   plugin: 'entity:node'
   default_bundle: place
