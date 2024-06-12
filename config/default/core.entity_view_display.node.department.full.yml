@@ -137,17 +137,19 @@ third_party_settings:
               label_display: visible
               provider: menu_block
               context_mapping: {  }
-              follow: false
+              follow: true
               follow_parent: child
               label_link: false
               label_type: block
               level: 1
               depth: 0
-              expand_all_items: false
+              expand_all_items: true
               parent: 'department-menu:'
               suggestion: department_menu
             weight: 0
-            additional: {  }
+            additional:
+              layout_builder_styles_style:
+                summary: 0
           -
             uuid: da3fccff-5a62-4f47-b3b4-585a6196398c
             region: content
@@ -332,11 +334,11 @@ third_party_settings:
             region: blb_region_col_1
             configuration:
               id: 'views_block:provus_events-block_events_list'
-              label: upcoming
+              label: 'Upcoming Events'
               label_display: visible
               provider: views
               context_mapping: {  }
-              views_label: upcoming
+              views_label: 'Upcoming Events'
               items_per_page: none
             weight: 4
             additional:
@@ -369,6 +371,21 @@ third_party_settings:
               views_label: ''
               items_per_page: none
             weight: 3
+            additional:
+              layout_builder_styles_style:
+                summary: 0
+          -
+            uuid: 659dd70b-691b-4d8e-9900-e34fcf40a4d2
+            region: blb_region_col_1
+            configuration:
+              id: 'views_block:provus_events-block_events_upcoming'
+              label: ''
+              label_display: visible
+              provider: views
+              context_mapping: {  }
+              views_label: ''
+              items_per_page: none
+            weight: 5
             additional:
               layout_builder_styles_style:
                 summary: 0

@@ -398,6 +398,7 @@ display:
           tokenize: false
       display_extenders: {  }
       block_description: Faculty
+      block_hide_empty: true
     cache_metadata:
       max-age: -1
       contexts:
