@@ -394,7 +394,7 @@ display:
           admin_label: ''
           plugin_id: text_custom
           empty: false
-          content: "<h2 class=\"card-title text-center\">Excellent [current-page:title] Faculty</h2>\r\n<p class=\"card-description text-center\">[custom:field_faculty_view_description]</p>"
+          content: "<h2 class=\"card-title text-center\">[current-page:title] Faculty</h2>\r\n<p class=\"card-description text-center\">[custom:field_faculty_view_description]</p>"
           tokenize: false
       display_extenders: {  }
       block_description: Faculty
