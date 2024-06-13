@@ -44,6 +44,8 @@ source:
     -
       name: articles
       label: 'Related Articles'
+  constants:
+    admin_uid: 1
 process:
   field_identifier: id
   title: title
@@ -64,6 +66,14 @@ process:
     migration: issue_media_csv_import
     source: id
   field_issue_link/uri: issue_link
+  uid: constants/admin_uid
+  moderation_state:
+    plugin: static_map
+    source: state
+    default_value: published
+    map:
+      '0': draft
+      '1': published
 destination:
   plugin: 'entity:node'
   default_bundle: issue
