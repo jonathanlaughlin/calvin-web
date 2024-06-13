@@ -22399,7 +22399,8 @@ body.node--type-provus-page .background-transparent #navbar-main {
     .view-provus-events.view-display-id-event_content .event__off-campus p {
       margin: 0;
       text-decoration: none;
-      color: #616161; }
+      color: #616161;
+      text-transform: none; }
   .view-provus-events.view-display-id-event_content .event__deadline {
     font-family: "Montserrat", sans-serif;
     font-weight: 400;
