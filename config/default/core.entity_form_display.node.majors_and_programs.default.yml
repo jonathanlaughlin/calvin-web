@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - field.field.node.majors_and_programs.field_academic_division
     - field.field.node.majors_and_programs.field_banner_image
     - field.field.node.majors_and_programs.field_catalog_code_api
     - field.field.node.majors_and_programs.field_content_manager
@@ -22,7 +23,6 @@ dependencies:
     - field.field.node.majors_and_programs.field_metatag
     - field.field.node.majors_and_programs.field_program_requirements
     - field.field.node.majors_and_programs.field_program_start
-    - field.field.node.majors_and_programs.field_school
     - field.field.node.majors_and_programs.layout_builder__layout
     - node.type.majors_and_programs
     - workflows.workflow.basic
@@ -43,6 +43,16 @@ content:
     weight: 16
     region: content
     settings: {  }
+    third_party_settings: {  }
+  field_academic_division:
+    type: entity_reference_autocomplete
+    weight: 2
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   field_banner_image:
     type: media_library_widget
@@ -182,16 +192,6 @@ content:
   field_program_start:
     type: entity_reference_autocomplete
     weight: 9
-    region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
-    third_party_settings: {  }
-  field_school:
-    type: entity_reference_autocomplete
-    weight: 6
     region: content
     settings:
       match_operator: CONTAINS

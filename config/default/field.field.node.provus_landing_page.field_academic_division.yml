@@ -1,0 +1,29 @@
+uuid: 560d64f3-9b39-4deb-a00b-6c4e6db5b76c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_academic_division
+    - node.type.provus_landing_page
+    - taxonomy.vocabulary.academic_division
+id: node.provus_landing_page.field_academic_division
+field_name: field_academic_division
+entity_type: node
+bundle: provus_landing_page
+label: School
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      academic_division: academic_division
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

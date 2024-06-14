@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.node.provus_landing_page.body
+    - field.field.node.provus_landing_page.field_academic_division
     - field.field.node.provus_landing_page.field_content_manager
     - field.field.node.provus_landing_page.field_departments
     - field.field.node.provus_landing_page.field_majors_and_programs
@@ -169,6 +170,22 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 3
             additional: {  }
+          -
+            uuid: 4f4908b9-fc63-4fcc-8c58-9d1508d2e7ed
+            region: content
+            configuration:
+              id: 'field_block:node:provus_landing_page:field_academic_division'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_label
+                label: above
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 4
+            additional: {  }
         third_party_settings: {  }
   layout_builder_restrictions:
     allowed_block_categories: {  }
@@ -275,6 +292,14 @@ content:
     third_party_settings: {  }
     weight: -20
     region: blb_region_col_1
+  field_academic_division:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 103
+    region: content
   field_content_manager:
     type: entity_reference_label
     label: above

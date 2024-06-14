@@ -1,13 +1,13 @@
-uuid: ea30c7b8-75e9-4654-9440-9379a18add96
+uuid: 7011e6a8-8211-4988-be58-c2775101cf51
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_school
+    - field.storage.node.field_academic_division
     - node.type.majors_and_programs
-    - node.type.provus_landing_page
-id: node.majors_and_programs.field_school
-field_name: field_school
+    - taxonomy.vocabulary.academic_division
+id: node.majors_and_programs.field_academic_division
+field_name: field_academic_division
 entity_type: node
 bundle: majors_and_programs
 label: School
@@ -17,13 +17,13 @@ translatable: false
 default_value: {  }
 default_value_callback: ''
 settings:
-  handler: 'default:node'
+  handler: 'default:taxonomy_term'
   handler_settings:
     target_bundles:
-      provus_landing_page: provus_landing_page
+      academic_division: academic_division
     sort:
-      field: _none
-      direction: ASC
+      field: name
+      direction: asc
     auto_create: false
     auto_create_bundle: ''
 field_type: entity_reference

@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.full
+    - field.field.node.majors_and_programs.field_academic_division
     - field.field.node.majors_and_programs.field_banner_image
     - field.field.node.majors_and_programs.field_catalog_code_api
     - field.field.node.majors_and_programs.field_content_manager
@@ -23,7 +24,6 @@ dependencies:
     - field.field.node.majors_and_programs.field_metatag
     - field.field.node.majors_and_programs.field_program_requirements
     - field.field.node.majors_and_programs.field_program_start
-    - field.field.node.majors_and_programs.field_school
     - field.field.node.majors_and_programs.layout_builder__layout
     - node.type.majors_and_programs
     - views.view.majors_and_programs
@@ -83,6 +83,22 @@ third_party_settings:
               context_mapping:
                 entity: layout_builder.entity
             weight: 2
+            additional: {  }
+          -
+            uuid: c99113f1-6138-4315-b50e-1deda7970670
+            region: content
+            configuration:
+              id: 'field_block:node:majors_and_programs:field_academic_division'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_label
+                label: above
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 3
             additional: {  }
         third_party_settings: {  }
       -
@@ -229,6 +245,14 @@ content:
     third_party_settings: {  }
     weight: -20
     region: content
+  field_academic_division:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 103
+    region: content
   field_catalog_code_api:
     type: string
     label: above
@@ -344,14 +368,6 @@ content:
       link: true
     third_party_settings: {  }
     weight: 109
-    region: content
-  field_school:
-    type: entity_reference_label
-    label: above
-    settings:
-      link: true
-    third_party_settings: {  }
-    weight: 107
     region: content
   links:
     settings: {  }

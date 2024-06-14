@@ -28,8 +28,8 @@ dependencies:
     - taxonomy.vocabulary.event_school_year
     - taxonomy.vocabulary.event_type
   content:
-    - 'taxonomy_term:event_type:88437377-b71b-418e-bd59-1aab69ed3ca3'
-    - 'taxonomy_term:news_type:49b18687-4c8d-47a4-aeef-8f8bf133f90c'
+    - 'taxonomy_term:level_of_study:f2b3cc5b-1491-45e0-a7fe-503ef53c4e2d'
+    - 'taxonomy_term:primary_function:a511a971-4b24-4147-bf42-3282d66cfdf0'
   module:
     - address
     - better_exposed_filters
@@ -1785,7 +1785,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<article>\r\n  <div class=\"mini-date\">\r\n    <div class=\"mini-date-left\">\r\n      <div class=\"mini-date-top\">\r\n        {{ field_provus_smartdate_value }}\r\n      </div>\r\n      <div class=\"mini-date-bottom\">\r\n        {{ field_provus_smartdate_value_1 }}\r\n      </div>\r\n    </div>\r\n    <div class=\"mini-date-right\">\r\n      <div class=\"mini-date-title\">\r\n        <h3>\r\n         {{ title }} \r\n        </h3>\r\n      </div>\r\n      <div class=\"mini-date-fulldate\">\r\n       <div class=\"day-time\">{{ field_provus_smartdate }}\r\n       {% if field_provus_smartdate_value_2  != '12:00 AM' and field_provus_smartdate_end_value != '11:59 PM' %}\r\n             | {{ field_provus_smartdate_value_2 }} - {{ field_provus_smartdate_end_value }} \r\n       {% else %}\r\n             | <i class=\"fa-solid fa-clock\"></i> all day\r\n       {% endif %}\r\n       </div>\r\n       <div class=\"location\">{{ field_on_campus_location  }}</div>\r\n      </div>\r\n    </div>\r\n  </div>\r\n</article>"
+            text: "<article>\r\n <div class=\"mini-date\">\r\n <div class=\"mini-date-left\">\r\n <div class=\"mini-date-top\">\r\n {{ field_provus_smartdate_value }}\r\n </div>\r\n <div class=\"mini-date-bottom\">\r\n {{ field_provus_smartdate_value_1 }}\r\n </div>\r\n </div>\r\n <div class=\"mini-date-right\">\r\n <div class=\"mini-date-title\">\r\n <h3>\r\n {{ title }} \r\n </h3>\r\n </div>\r\n <div class=\"mini-date-fulldate\">\r\n <div class=\"day-time\">{{ field_provus_smartdate }}\r\n {% if field_provus_smartdate_value_2 != '12:00 AM' and field_provus_smartdate_end_value != '11:59 PM' %}\r\n | {{ field_provus_smartdate_value_2 }} - {{ field_provus_smartdate_end_value }} \r\n {% else %}\r\n | <i class=\"fa-solid fa-clock\"></i> all day\r\n {% endif %}\r\n </div>\r\n <div class=\"location\">{{ field_on_campus_location }}</div>\r\n </div>\r\n </div>\r\n </div>\r\n</article>"
             make_link: false
             path: ''
             absolute: false
@@ -3400,7 +3400,7 @@ display:
           exclude: true
           alter:
             alter_text: true
-            text: "{% if field_geolocation %}\r\n<div class=\"event__off-campus\"><i class=\"fas fa-map-marker-alt\"></i><p>\r\n  {% if field_places %}\r\n    <a href=\"/node/{{ field_places }}\">{{ field_on_campus_location__value }}</a>\r\n  {% else %}\r\n    {{ field_on_campus_location__value }}\r\n  {% endif %}\r\n</p></div>\r\n{% endif %}"
+            text: "<div class=\"event__off-campus\"><i class=\"fas fa-map-marker-alt\"></i><p>\r\n  {% if field_places %}\r\n    <a href=\"/node/{{ field_places }}\">{{ field_on_campus_location__value }}</a>\r\n  {% else %}\r\n    {{ field_on_campus_location__value }}\r\n  {% endif %}\r\n</p></div>\r\n"
             make_link: false
             path: ''
             absolute: false

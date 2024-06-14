@@ -1,0 +1,11 @@
+uuid: 0767d148-637c-4e18-9f82-4819bc50ad58
+langcode: en
+status: true
+dependencies: {  }
+id: programs_by_school
+block_id: 'views_block:majors_and_programs-block_2'
+category: provus_views
+label: 'Programs by School'
+image_path: ''
+image_alt: ''
+weight: -100
