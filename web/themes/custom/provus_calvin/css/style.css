@@ -12624,8 +12624,8 @@ a:hover h2, a:hover .h2, a:hover h3, a:hover .h3, a:hover .node--type-majors-and
     background: transparent !important; }
 
 a > .layout-builder__link-wrapped {
-  position: absolute;
-  width: 9.375rem;
+  position: absolute !important;
+  width: 9.375rem !important;
   height: auto;
   text-indent: 0 !important;
   top: 0.75rem;

@@ -250,8 +250,8 @@ $lb-window-summary: #F9F5FF;
 }
 
 a > .layout-builder__link-wrapped {
-  position: absolute;
-  width: rem-calc(150);
+  position: absolute !important;
+  width: rem-calc(150) !important;
   height: auto;
   text-indent: 0 !important;
   top: rem-calc(12);
