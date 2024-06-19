@@ -1,0 +1,25 @@
+uuid: d7e844db-6cb5-4c14-997d-87c8d0c7ffbe
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:provus_card:80cece8b-e409-4394-8096-a16fd3bc3920'
+  module:
+    - block_content
+  theme:
+    - provus_calvin
+id: provus_calvin_megamenuartscardcard1818496937
+theme: provus_calvin
+region: menu_blocks
+weight: 0
+provider: null
+plugin: 'block_content:80cece8b-e409-4394-8096-a16fd3bc3920'
+settings:
+  id: 'block_content:80cece8b-e409-4394-8096-a16fd3bc3920'
+  label: 'Megamenu arts card (Card) - 1818496937'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

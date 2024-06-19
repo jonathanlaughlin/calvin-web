@@ -1,0 +1,25 @@
+uuid: 798331f3-4307-47d7-9c88-6cb0452de6c2
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:provus_card:5568de26-9e98-4e42-ab5d-75d42f1a0485'
+  module:
+    - block_content
+  theme:
+    - provus_calvin
+id: provus_calvin_megamenuathleticscardcard1449514921
+theme: provus_calvin
+region: menu_blocks
+weight: 0
+provider: null
+plugin: 'block_content:5568de26-9e98-4e42-ab5d-75d42f1a0485'
+settings:
+  id: 'block_content:5568de26-9e98-4e42-ab5d-75d42f1a0485'
+  label: 'Megamenu athletics card (Card) - 1449514921'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

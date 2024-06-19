@@ -1,0 +1,25 @@
+uuid: bd62ccdd-0316-442c-9d5b-2208a33a781e
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:provus_card:5960b4e6-9117-484c-a319-446aa6ccbf76'
+  module:
+    - block_content
+  theme:
+    - provus_calvin
+id: provus_calvin_megamenuadmissionscardcard2096363193
+theme: provus_calvin
+region: menu_blocks
+weight: 0
+provider: null
+plugin: 'block_content:5960b4e6-9117-484c-a319-446aa6ccbf76'
+settings:
+  id: 'block_content:5960b4e6-9117-484c-a319-446aa6ccbf76'
+  label: 'Megamenu admissions card (Card) - 2096363193'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

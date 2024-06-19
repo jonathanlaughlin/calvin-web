@@ -1,0 +1,25 @@
+uuid: bbd8de43-fc4c-4318-8321-a66ddf0734da
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:provus_card:612aad1e-7b78-42e2-9c6d-9b0327d98ddf'
+  module:
+    - block_content
+  theme:
+    - provus_calvin
+id: provus_calvin_megamenuacademicscardcard732923912
+theme: provus_calvin
+region: menu_blocks
+weight: 0
+provider: null
+plugin: 'block_content:612aad1e-7b78-42e2-9c6d-9b0327d98ddf'
+settings:
+  id: 'block_content:612aad1e-7b78-42e2-9c6d-9b0327d98ddf'
+  label: 'Megamenu academics card (Card) - 732923912'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }
