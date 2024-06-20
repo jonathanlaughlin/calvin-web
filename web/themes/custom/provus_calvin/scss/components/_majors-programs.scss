@@ -335,6 +335,12 @@
               @include media-breakpoint-up(md) {
                 justify-content: flex-start;
               }
+
+              label.form-check-label {
+                position: relative;
+                height: auto;
+                width: auto;
+              }
             }
           }
         }
@@ -731,3 +737,4 @@
     }
   }
 }
+

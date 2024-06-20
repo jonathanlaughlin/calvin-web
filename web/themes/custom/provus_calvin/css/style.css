@@ -17023,6 +17023,10 @@ a.list-group-item {
             -webkit-justify-content: flex-start;
                 -ms-flex-pack: start;
                     justify-content: flex-start; } }
+        .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .form-composite .form-radios > .js-form-item label.form-check-label {
+          position: relative;
+          height: auto;
+          width: auto; }
 
 .view-display-id-majors_and_programs .field--type-entity-reference {
   margin: 0; }
