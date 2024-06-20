@@ -272,10 +272,11 @@
             }
             li {
               padding-left: 0 !important;
-              &:first-child {
-                display: none;
+              display: none;
+              &:nth-child(5),&:nth-child(8) {
+                display: block;
               }
-              &:nth-child(2) {
+              &:nth-child(5) {
                 @include media-breakpoint-down(md) {
                   padding-left: 0;
                 }

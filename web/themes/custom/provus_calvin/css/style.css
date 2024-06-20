@@ -16961,11 +16961,12 @@ a.list-group-item {
                 -ms-flex-pack: start;
                     justify-content: flex-start; } }
         .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .bef-links ul li {
-          padding-left: 0 !important; }
-          .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .bef-links ul li:first-child {
-            display: none; }
+          padding-left: 0 !important;
+          display: none; }
+          .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .bef-links ul li:nth-child(5), .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .bef-links ul li:nth-child(8) {
+            display: block; }
           @media (max-width: 47.99875rem) {
-            .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .bef-links ul li:nth-child(2) {
+            .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .bef-links ul li:nth-child(5) {
               padding-left: 0; } }
           .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .bef-links ul li:last-child {
             padding: 0; }
