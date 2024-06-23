@@ -11,7 +11,7 @@ _core:
   default_config_hash: 73bBl0mQ4I5Md9_FoI1V9MErX_I6ykC9gNKwLqb80Ko
 name: 'Basic HTML'
 format: basic_html
-weight: 0
+weight: -9
 filters:
   filter_html:
     id: filter_html
@@ -19,7 +19,7 @@ filters:
     status: true
     weight: -10
     settings:
-      allowed_html: '<br> <p class="blockquote-author blockquote-position"> <h2> <h3> <h4> <h5> <h6> <ol class="styled" reversed start> <ul class="styled"> <strong> <em> <blockquote> <a href data-entity-type data-entity-uuid data-entity-substitution> <li> <drupal-media data-entity-type data-entity-uuid alt data-caption data-align>'
+      allowed_html: '<br> <p class="blockquote-author blockquote-position text-align-left text-align-center text-align-right text-align-justify"> <h2 class="text-align-left text-align-center text-align-right text-align-justify"> <h3 class="text-align-left text-align-center text-align-right text-align-justify"> <h4 class="text-align-left text-align-center text-align-right text-align-justify"> <h5 class="text-align-left text-align-center text-align-right text-align-justify"> <h6 class="text-align-left text-align-center text-align-right text-align-justify"> <ol class="styled" reversed start> <ul class="styled"> <strong> <em> <blockquote> <a href data-entity-type data-entity-uuid data-entity-substitution> <li> <drupal-media data-entity-type data-entity-uuid alt data-caption data-align>'
       filter_html_help: false
       filter_html_nofollow: false
   filter_align:

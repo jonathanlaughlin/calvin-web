@@ -62,7 +62,7 @@
   {% block content %}
     <div{{ content_attributes.addClass('component__large-banner-inner container') }}>
       <div class="component__large-banner-content">
-        {% if banner_small == 'True' and content.field_eyebrow %}
+        {% if content.field_eyebrow %}
           <span class="large-banner-eyebrow">{{ content.field_eyebrow }}</span>
         {% endif %}
         {% if content.field_provus_title %}

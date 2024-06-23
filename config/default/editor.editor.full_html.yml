@@ -15,6 +15,7 @@ settings:
     items:
       - heading
       - style
+      - alignment
       - bold
       - italic
       - strikethrough
@@ -35,6 +36,12 @@ settings:
       - sourceEditing
       - drupalMedia
   plugins:
+    ckeditor5_alignment:
+      enabled_alignments:
+        - center
+        - justify
+        - left
+        - right
     ckeditor5_codeBlock:
       languages:
         -

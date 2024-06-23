@@ -58,6 +58,10 @@ dependencies:
     - core.entity_view_display.node.student_organization.full
     - filter.format.basic_html
     - filter.format.full_html
+    - media.type.document
+    - media.type.image
+    - media.type.local_video
+    - media.type.remote_video
     - node.type.bootstrap_site_alert
     - node.type.department
     - node.type.issue
@@ -78,6 +82,7 @@ dependencies:
     - contextual
     - filter
     - layout_builder
+    - media
     - node
     - system
     - toolbar
@@ -119,8 +124,12 @@ permissions:
   - 'create bootstrap_site_alert content'
   - 'create call_out block content'
   - 'create department content'
+  - 'create document media'
+  - 'create image media'
   - 'create issue content'
   - 'create live_streams content'
+  - 'create local_video media'
+  - 'create media'
   - 'create oembed_iframe block content'
   - 'create off_campus_programs content'
   - 'create photo_gallery_item block content'
@@ -157,6 +166,7 @@ permissions:
   - 'create provus_testimonial block content'
   - 'create provus_timeline block content'
   - 'create provus_timeline_item block content'
+  - 'create remote_video media'
   - 'create research_scholarship content'
   - 'create schedule_events block content'
   - 'create sidebar_custom_menu block content'
@@ -167,6 +177,17 @@ permissions:
   - 'create video block content'
   - 'delete any call_out block content'
   - 'delete any call_out block content revisions'
+  - 'delete any document media'
+  - 'delete any image media'
+  - 'delete any local_video media'
+  - 'delete any media'
+  - 'delete any provus_media block content'
+  - 'delete any remote_video media'
+  - 'delete media'
+  - 'delete own document media'
+  - 'delete own image media'
+  - 'delete own local_video media'
+  - 'delete own remote_video media'
   - 'edit any app_checklist_item block content'
   - 'edit any app_checklist_other_info_item block content'
   - 'edit any app_checklist_step_item block content'
@@ -175,8 +196,11 @@ permissions:
   - 'edit any bootstrap_site_alert content'
   - 'edit any call_out block content'
   - 'edit any department content'
+  - 'edit any document media'
+  - 'edit any image media'
   - 'edit any issue content'
   - 'edit any live_streams content'
+  - 'edit any local_video media'
   - 'edit any oembed_iframe block content'
   - 'edit any off_campus_programs content'
   - 'edit any photo_gallery_item block content'
@@ -216,6 +240,7 @@ permissions:
   - 'edit any provus_testimonial block content'
   - 'edit any provus_timeline block content'
   - 'edit any provus_timeline_item block content'
+  - 'edit any remote_video media'
   - 'edit any research_scholarship content'
   - 'edit any schedule_events block content'
   - 'edit any sidebar_custom_menu block content'
@@ -226,8 +251,11 @@ permissions:
   - 'edit any video block content'
   - 'edit own bootstrap_site_alert content'
   - 'edit own department content'
+  - 'edit own document media'
+  - 'edit own image media'
   - 'edit own issue content'
   - 'edit own live_streams content'
+  - 'edit own local_video media'
   - 'edit own off_campus_programs content'
   - 'edit own place content'
   - 'edit own policies content'
@@ -235,6 +263,7 @@ permissions:
   - 'edit own provus_news content'
   - 'edit own provus_page content'
   - 'edit own provus_person content'
+  - 'edit own remote_video media'
   - 'edit own research_scholarship content'
   - 'edit own student_organization content'
   - 'revert any call_out block content revisions'
@@ -251,6 +280,8 @@ permissions:
   - 'revert provus_person revisions'
   - 'revert research_scholarship revisions'
   - 'revert student_organization revisions'
+  - 'update any media'
+  - 'update media'
   - 'use basic transition create_new_draft'
   - 'use basic transition publish'
   - 'use basic transition send_to_draft'
@@ -258,6 +289,7 @@ permissions:
   - 'use basic transition unpublish'
   - 'use text format basic_html'
   - 'use text format full_html'
+  - 'view all media revisions'
   - 'view all revisions'
   - 'view any app_checklist_item block content history'
   - 'view any app_checklist_other_info_item block content history'
@@ -310,6 +342,7 @@ permissions:
   - 'view live_streams revisions'
   - 'view off_campus_programs revisions'
   - 'view own unpublished content'
+  - 'view own unpublished media'
   - 'view place revisions'
   - 'view policies revisions'
   - 'view provus_event revisions'

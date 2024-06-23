@@ -28,8 +28,8 @@ dependencies:
     - taxonomy.vocabulary.event_school_year
     - taxonomy.vocabulary.event_type
   content:
+    - 'taxonomy_term:event_type:3687cd12-9fdd-4f06-ac2e-0c0947218704'
     - 'taxonomy_term:level_of_study:f2b3cc5b-1491-45e0-a7fe-503ef53c4e2d'
-    - 'taxonomy_term:primary_function:a511a971-4b24-4147-bf42-3282d66cfdf0'
   module:
     - address
     - better_exposed_filters
@@ -682,7 +682,7 @@ display:
           plugin_id: taxonomy_index_tid
           operator: or
           value:
-            - 439
+            - 462
           group: 1
           exposed: false
           expose:

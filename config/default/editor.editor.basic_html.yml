@@ -14,6 +14,7 @@ settings:
   toolbar:
     items:
       - heading
+      - alignment
       - bold
       - italic
       - '|'
@@ -24,6 +25,12 @@ settings:
       - drupalMedia
       - style
   plugins:
+    ckeditor5_alignment:
+      enabled_alignments:
+        - center
+        - justify
+        - left
+        - right
     ckeditor5_heading:
       enabled_headings:
         - heading2

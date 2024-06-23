@@ -20,7 +20,9 @@ settings:
   provider: provus_core
   title: 'Majors & Programs'
   subtitle: "100+ Bachelor's and Master's programs that span the humanities, sciences, and everything in between."
-  image: null
+  image: '19968'
+  eyebrow: ''
+  links: {  }
 visibility:
   request_path:
     id: request_path
