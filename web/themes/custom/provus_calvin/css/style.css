@@ -19593,6 +19593,49 @@ body.lg-on {
     height: 1.25rem;
     width: 1.25rem; }
 
+table {
+  background: #fff;
+  border: solid 1px #ddd;
+  margin-bottom: 1.25rem;
+  table-layout: auto; }
+
+table caption {
+  background: transparent;
+  color: #222;
+  font-size: 1rem;
+  font-weight: bold; }
+
+table thead {
+  background: #eee; }
+
+table thead tr th, table thead tr td {
+  color: #222;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0.5rem 0.625rem 0.625rem; }
+
+table tfoot {
+  background: #eee; }
+
+table tfoot tr th, table tfoot tr td {
+  color: #222;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0.5rem 0.625rem 0.625rem; }
+
+table tr th, table tr td {
+  color: #222;
+  font-size: 0.875rem;
+  padding: 0.5625rem 0.625rem;
+  text-align: left; }
+
+table tr.even, table tr.alt, table tr:nth-of-type(even) {
+  background: #F5F5F5; }
+
+table thead tr th, table tfoot tr th, table tfoot tr td, table tbody tr th, table tbody tr td, table tr td {
+  display: table-cell;
+  line-height: 1.125rem; }
+
 .nav-tabs .nav-link.active,
 .nav-tabs .nav-item.show .nav-link {
   color: white; }
