@@ -12557,8 +12557,8 @@ a:hover h2, a:hover .h2, a:hover h3, a:hover .h3, a:hover .node--type-majors-and
   margin: 0 !important; }
 
 #layout-builder-modal a.tabledrag-handle .handle {
-  -webkit-background-size: 100px 100px !important;
-          background-size: 100px !important; }
+  width: 30px;
+  height: 30px; }
 
 #drupal-off-canvas .media-library-item,
 #layout-builder-modal .media-library-item {
@@ -12718,7 +12718,7 @@ a > .layout-builder__link-wrapped {
 .layout-builder-active .layout-builder__layout {
   margin-top: 0; }
   .layout-builder-active .layout-builder__layout:hover .layout-builder__add-block {
-    opacity: 1; }
+    opacity: 99; }
 
 .layout-builder-active .section-row {
   position: relative; }
@@ -12777,7 +12777,7 @@ a > .layout-builder__link-wrapped {
   position: relative;
   margin: 0; }
   .layout-builder-active .layout-builder__section:hover .layout-builder__add-block {
-    opacity: 1; }
+    opacity: 99; }
   .layout-builder-active .layout-builder__section:hover .contextual, .layout-builder-active .layout-builder__section:hover .contextual.open {
     right: auto;
     left: 0; }
@@ -12833,7 +12833,8 @@ a > .layout-builder__link-wrapped {
   width: 40px;
   height: 40px;
   color: #1C2B54 !important;
-  text-decoration: none; }
+  text-decoration: none;
+  z-index: 99; }
   .layout-builder-active .layout-builder__link:last-child,
   .layout-builder-active .layout-builder__link:not(:focus):last-child {
     border-right: 0 !important; }
@@ -12996,7 +12997,7 @@ a > .layout-builder__link-wrapped {
   .layout-builder-active .layout-builder__section:hover .layout-builder__link--remove,
   .layout-builder-active .layout-builder__section:hover .layout-builder__link--configure,
   .layout-builder-active .layout-builder__section:hover .layout-builder__link--add-section-to-library {
-    opacity: 1; }
+    opacity: 99; }
 
 .layout-builder-active .layout-builder__section:not(.gin-lb--disable-section-focus):hover:after {
   border: 0 !important;
