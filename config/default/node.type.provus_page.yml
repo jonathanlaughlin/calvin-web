@@ -7,8 +7,8 @@ dependencies:
 third_party_settings:
   menu_ui:
     available_menus:
-      - main
-    parent: 'main:'
+      - basic-page-menu
+    parent: 'basic-page-menu:'
 name: 'Basic Page'
 type: provus_page
 description: ''
