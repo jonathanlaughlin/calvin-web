@@ -12441,6 +12441,9 @@ a:hover h2, a:hover .h2, a:hover h3, a:hover .h3, a:hover .node--type-majors-and
   .button-align-stacked .field .field__item {
     margin-bottom: 0.9375rem; }
 
+.block-provus-button {
+  margin-bottom: 1.875rem; }
+
 .layout-builder-add-block .table-striped > tbody > tr:nth-of-type(odd) > * {
   --bs-table-accent-bg: $white !important; }
 
@@ -13883,6 +13886,9 @@ body.js-off-canvas-dialog-open::after {
     @media (max-width: 47.99875rem) {
       .accordion-item .accordion-collapse {
         padding: 1.25rem 2.25rem 1.25rem 2.25rem; } }
+
+.block-provus-accordion {
+  margin-bottom: 1.875rem; }
 
 .block-application-checklist {
   margin-bottom: 3.75rem; }
@@ -19784,15 +19790,15 @@ nav.tabs ul li.nav-item.active a {
     color: #000000;
     border: 0.0625rem solid #F3CD01; }
 
-main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline) {
+main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline):not(.events__container) {
   list-style: none;
   padding-left: 0; }
-  main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline) li {
+  main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline):not(.events__container) li {
     position: relative;
     padding-left: 0.9375rem;
     line-height: 1.5625rem;
     margin-bottom: 0.3125rem; }
-    main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline) li:before {
+    main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline):not(.events__container) li:before {
       content: '';
       position: absolute;
       top: 0.625rem;
@@ -19955,10 +19961,12 @@ blockquote,
   .node-sidebar .field--label-above > div:first-child {
     font-weight: bold; }
 
-.highlighted {
+.highlighted,
+.lead {
   font-size: 1.3125rem;
   line-height: 1.9375rem; }
-  .highlighted * {
+  .highlighted *,
+  .lead * {
     font-size: 1.3125rem;
     line-height: 1.9375rem; }
 
@@ -22080,9 +22088,7 @@ body.node--type-provus-page .background-transparent #navbar-main {
 
 .breadcrumb {
   margin: 0.9375rem 0 1.875rem 0.9375rem; }
-  .breadcrumb li:before {
-    display: none; }
-  .breadcrumb li a {
+  .breadcrumb li {
     color: #616161;
     font-family: "Montserrat", sans-serif;
     font-size: 0.75rem;
@@ -22090,8 +22096,18 @@ body.node--type-provus-page .background-transparent #navbar-main {
     font-weight: 400;
     line-height: normal;
     text-decoration: none; }
-    .breadcrumb li a:hover, .breadcrumb li a:focus {
-      text-decoration: underline; }
+    .breadcrumb li:before {
+      display: none; }
+    .breadcrumb li a {
+      color: #616161;
+      font-family: "Montserrat", sans-serif;
+      font-size: 0.75rem;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      text-decoration: none; }
+      .breadcrumb li a:hover, .breadcrumb li a:focus {
+        text-decoration: underline; }
 
 .bg-primary {
   background-color: #EFF6FF !important; }
@@ -22874,8 +22890,8 @@ body.node--type-provus-page .background-transparent #navbar-main {
   .node--type-off-campus-programs .large-banner a.btn-apply {
     display: inline-block;
     margin-top: 0.9375rem;
-    pading-top: 0.75rem;
-    pading-bottom: 0.75rem; }
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem; }
 
 .node--type-off-campus-programs .flex-column-reverse {
   padding-bottom: 3.75rem; }

@@ -1,4 +1,4 @@
-main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline) {
+main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline):not(.events__container) {
   list-style: none;
   padding-left: 0;
 
@@ -212,7 +212,8 @@ blockquote,
   }
 }
 
-.highlighted {
+.highlighted,
+.lead {
   font-size: rem-calc(21);
   line-height: rem-calc(31);
 

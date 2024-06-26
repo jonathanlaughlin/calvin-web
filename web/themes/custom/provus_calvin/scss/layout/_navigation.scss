@@ -125,6 +125,13 @@
 .breadcrumb {
   margin: rem-calc(15 0 30 15);
   li {
+    color: $gray;
+    font-family: $font-body;
+    font-size: rem-calc(12);
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-decoration: none;
     &:before {
       display: none;
     }
