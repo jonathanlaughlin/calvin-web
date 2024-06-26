@@ -841,13 +841,17 @@ function provus_calvin_preprocess_node__live_streams(&$variables) {
   $event_node = \Drupal::entityTypeManager()
     ->getStorage('node')
     ->load($event_nid);
+  // Early bail if there is no event.
+  if (!$event_node) {
+    return;
+  }
   // Event start time.
   $start_time = $event_node->field_provus_smartdate->value ?? '';
   $live_stream_message = FALSE;
   if (date('U') < $start_time) {
     $variables['streaming'] = FALSE;
-    $pre_live_start_date_time = \Drupal::service('date.formatter')->format(($start_time - 1200), 'custom', 'H:i A');
-    $live_start_date_time = \Drupal::service('date.formatter')->format($start_time, 'custom', 'H:i A');
+    $pre_live_start_date_time = \Drupal::service('date.formatter')->format(($start_time - 1200), 'custom', 'h:i A');
+    $live_start_date_time = \Drupal::service('date.formatter')->format($start_time, 'custom', 'h:i A');
 
     $config = \Drupal::config(LiveEventSettings::SETTINGS);
     $config_message = $config->get('live_event_message');
