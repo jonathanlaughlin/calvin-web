@@ -162,7 +162,8 @@ $lb-window-summary: #F9F5FF;
 }
 
 #layout-builder-modal a.tabledrag-handle .handle {
-  background-size: 100px !important;
+  width: 30px;
+  height: 30px;
 }
 
 // Fixes for media library image display in lb modal.
@@ -382,7 +383,7 @@ a > .layout-builder__link-wrapped {
 
       // Display "Add block" button.
       .layout-builder__add-block {
-        opacity: 1;
+        opacity: 99;
       }
     }
   }
@@ -454,7 +455,7 @@ a > .layout-builder__link-wrapped {
     &:hover {
       // Display "Add block" button.
       .layout-builder__add-block {
-        opacity: 1;
+        opacity: 99;
       }
 
       .contextual, .contextual.open {
@@ -525,6 +526,7 @@ a > .layout-builder__link-wrapped {
     height: 40px;
     color: $primary-accent !important;
     text-decoration: none;
+    z-index: 99;
 
     &:last-child {
       border-right:  0 !important;
@@ -714,7 +716,7 @@ a > .layout-builder__link-wrapped {
       .layout-builder__link--remove,
       .layout-builder__link--configure,
       .layout-builder__link--add-section-to-library {
-        opacity: 1;
+        opacity: 99;
       }
     }
   }

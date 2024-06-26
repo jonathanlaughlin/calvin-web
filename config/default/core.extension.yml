@@ -102,7 +102,6 @@ module:
   mysql: 0
   name: 0
   node: 0
-  oauth_login_oauth2: 0
   oembed_lazyload: 0
   options: 0
   path: 0

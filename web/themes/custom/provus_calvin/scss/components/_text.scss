@@ -1,4 +1,4 @@
-main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled) {
+main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline) {
   list-style: none;
   padding-left: 0;
 
@@ -55,6 +55,9 @@ li {
 
 ol, ul, ul:not(.nav):not(.contextual-links) {
   padding-left: 0 !important;
+}
+
+ol, ul {
   &.styled {
     li {
       list-style: none;
@@ -69,10 +72,6 @@ ol, ul, ul:not(.nav):not(.contextual-links) {
         font-weight: 900;
         -webkit-text-stroke: rem-calc(0.9) $white;
         margin-right: rem-calc(20);
-      }
-
-      * {
-        display: contents;
       }
     }
     .ck-list-bogus-paragraph {
