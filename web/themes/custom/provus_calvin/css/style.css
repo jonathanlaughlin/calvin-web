@@ -19741,15 +19741,15 @@ nav.tabs ul li.nav-item.active a {
     color: #000000;
     border: 0.0625rem solid #F3CD01; }
 
-main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled) {
+main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline) {
   list-style: none;
   padding-left: 0; }
-  main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled) li {
+  main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline) li {
     position: relative;
     padding-left: 0.9375rem;
     line-height: 1.5625rem;
     margin-bottom: 0.3125rem; }
-    main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled) li:before {
+    main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline) li:before {
       content: '';
       position: absolute;
       top: 0.625rem;
@@ -19785,26 +19785,26 @@ li {
 
 ol, ul, ul:not(.nav):not(.contextual-links) {
   padding-left: 0 !important; }
-  ol.styled li, ul.styled li, ul:not(.nav):not(.contextual-links).styled li {
-    list-style: none;
-    padding-left: 0;
-    display: -webkit-box;
-    display: -webkit-flex;
-    display: -ms-flexbox;
-    display: flex; }
-    ol.styled li::before, ul.styled li::before, ul:not(.nav):not(.contextual-links).styled li::before {
-      font-family: "Font Awesome 5 Free";
-      content: '\f00c';
-      color: #F3CD01;
-      position: initial;
-      background: none;
-      font-weight: 900;
-      -webkit-text-stroke: 0.05625rem white;
-      margin-right: 1.25rem; }
-    ol.styled li *, ul.styled li *, ul:not(.nav):not(.contextual-links).styled li * {
-      display: contents; }
-  ol.styled .ck-list-bogus-paragraph, ul.styled .ck-list-bogus-paragraph, ul:not(.nav):not(.contextual-links).styled .ck-list-bogus-paragraph {
-    display: inline; }
+
+ol.styled li, ul.styled li {
+  list-style: none;
+  padding-left: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex; }
+  ol.styled li::before, ul.styled li::before {
+    font-family: "Font Awesome 5 Free";
+    content: '\f00c';
+    color: #F3CD01;
+    position: initial;
+    background: none;
+    font-weight: 900;
+    -webkit-text-stroke: 0.05625rem white;
+    margin-right: 1.25rem; }
+
+ol.styled .ck-list-bogus-paragraph, ul.styled .ck-list-bogus-paragraph {
+  display: inline; }
 
 .text-muted {
   color: #C2002F; }
