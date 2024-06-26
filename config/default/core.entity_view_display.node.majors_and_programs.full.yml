@@ -89,17 +89,22 @@ third_party_settings:
             region: content
             configuration:
               id: 'field_block:node:majors_and_programs:field_academic_division'
+              label: School
               label_display: '0'
+              provider: layout_builder
               context_mapping:
                 entity: layout_builder.entity
+                view_mode: view_mode
               formatter:
                 type: entity_reference_label
-                label: above
+                label: hidden
                 settings:
                   link: true
                 third_party_settings: {  }
             weight: 3
-            additional: {  }
+            additional:
+              layout_builder_styles_style:
+                summary: 0
         third_party_settings: {  }
       -
         layout_id: layout_twocol_section
