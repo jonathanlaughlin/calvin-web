@@ -229,6 +229,13 @@ function provus_calvin_preprocess_block(&$variables) {
       }
     }
   }
+  // Do not show label if view has no result.
+  if (!empty($variables['content']['#type']) && $variables['content']['#type'] == 'view') {
+    $view = $variables['content']['#view'];
+    if (empty($view->result) && !empty($variables['label'])) {
+      unset($variables['label']);
+    }
+  }
 }
 
 
