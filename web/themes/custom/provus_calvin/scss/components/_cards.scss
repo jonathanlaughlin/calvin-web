@@ -151,6 +151,7 @@
 .card-wrapper.provus-card-bg {
   .card {
     min-height: rem-calc(215);
+    aspect-ratio: 1/.7;
     border-radius: 0;
     background-size: cover;
     background-repeat: no-repeat;

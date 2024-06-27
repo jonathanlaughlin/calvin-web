@@ -7,14 +7,6 @@ dependencies:
 name: card_person
 label: 'Card Person'
 effects:
-  e39c55dd-b666-46a5-b487-801c503d0589:
-    uuid: e39c55dd-b666-46a5-b487-801c503d0589
-    id: image_scale_and_crop
-    weight: 1
-    data:
-      width: 315
-      height: 315
-      anchor: center-center
   141dbe0d-3fe9-4eb6-9f2e-194556912428:
     uuid: 141dbe0d-3fe9-4eb6-9f2e-194556912428
     id: focal_point_scale_and_crop
