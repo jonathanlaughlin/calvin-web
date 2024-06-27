@@ -209,6 +209,7 @@
         $(this).find("li.with-submenu, li.menu-item--expanded").each(function(){
           $(this).prepend("<a class='arrow' href='#'></a>");
         });
+        $(this).find('li.with-submenu.menu-item--active-trail > a.arrow').addClass('expanded');
         $(this).find("li.with-submenu a.arrow, li.menu-item--expanded a.arrow").click(function(e) {
           e.preventDefault();
           if ($(this).hasClass('expanded')) {

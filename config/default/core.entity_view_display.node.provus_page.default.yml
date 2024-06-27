@@ -125,11 +125,11 @@ third_party_settings:
               label_display: visible
               provider: menu_block
               context_mapping: {  }
-              follow: true
+              follow: false
               follow_parent: child
               label_link: false
-              label_type: parent
-              level: 1
+              label_type: root
+              level: 2
               depth: 0
               expand_all_items: true
               parent: 'basic-page-menu:'

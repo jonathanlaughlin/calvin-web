@@ -54,15 +54,21 @@
         font-size: rem-calc(12);
         line-height: rem-calc(40);
         font-weight: 500;
-        color: $black !important;
+        color: $black;
         text-decoration: none;
         padding: 0 rem-calc(25);
         display: block;
         position: relative;
+        &.active {
+          text-decoration: underline;
+          font-weight: 600;
+          color: $primary !important;
+        }
 
         &:hover {
           text-decoration: underline;
           font-weight: 600;
+          color: $primary !important;
         }
       }
 
@@ -106,6 +112,11 @@
           display: none;
           li {
             border-bottom: none;
+          }
+        }
+        &.menu-item--active-trail {
+          ul {
+            display: block;
           }
         }
       }

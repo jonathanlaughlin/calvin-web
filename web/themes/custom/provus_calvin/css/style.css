@@ -19007,16 +19007,23 @@ body.lg-on {
         font-size: 0.75rem;
         line-height: 2.5rem;
         font-weight: 500;
-        color: #000000 !important;
+        color: #000000;
         text-decoration: none;
         padding: 0 1.5625rem;
         display: block;
         position: relative; }
+        .menu-blockbasic-page-menu ul.nav li a.active,
+        .block-sidebar-custom-menu ul.nav li a.active,
+        .node-sidebar .block-menu ul.nav li a.active {
+          text-decoration: underline;
+          font-weight: 600;
+          color: #8C2131 !important; }
         .menu-blockbasic-page-menu ul.nav li a:hover,
         .block-sidebar-custom-menu ul.nav li a:hover,
         .node-sidebar .block-menu ul.nav li a:hover {
           text-decoration: underline;
-          font-weight: 600; }
+          font-weight: 600;
+          color: #8C2131 !important; }
       .menu-blockbasic-page-menu ul.nav li ul.menu li::before,
       .block-sidebar-custom-menu ul.nav li ul.menu li::before,
       .node-sidebar .block-menu ul.nav li ul.menu li::before {
@@ -19077,6 +19084,12 @@ body.lg-on {
           .node-sidebar .block-menu ul.nav li.with-submenu ul li,
           .node-sidebar .block-menu ul.nav li.menu-item--expanded ul li {
             border-bottom: none; }
+        .menu-blockbasic-page-menu ul.nav li.with-submenu.menu-item--active-trail ul, .menu-blockbasic-page-menu ul.nav li.menu-item--expanded.menu-item--active-trail ul,
+        .block-sidebar-custom-menu ul.nav li.with-submenu.menu-item--active-trail ul,
+        .block-sidebar-custom-menu ul.nav li.menu-item--expanded.menu-item--active-trail ul,
+        .node-sidebar .block-menu ul.nav li.with-submenu.menu-item--active-trail ul,
+        .node-sidebar .block-menu ul.nav li.menu-item--expanded.menu-item--active-trail ul {
+          display: block; }
 
 .block-sidebar-custom-menu {
   margin-top: 0;
