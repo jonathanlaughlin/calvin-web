@@ -84,27 +84,6 @@ third_party_settings:
                 entity: layout_builder.entity
             weight: 2
             additional: {  }
-          -
-            uuid: c99113f1-6138-4315-b50e-1deda7970670
-            region: content
-            configuration:
-              id: 'field_block:node:majors_and_programs:field_academic_division'
-              label: School
-              label_display: '0'
-              provider: layout_builder
-              context_mapping:
-                entity: layout_builder.entity
-                view_mode: view_mode
-              formatter:
-                type: entity_reference_label
-                label: hidden
-                settings:
-                  link: true
-                third_party_settings: {  }
-            weight: 3
-            additional:
-              layout_builder_styles_style:
-                summary: 0
         third_party_settings: {  }
       -
         layout_id: layout_twocol_section

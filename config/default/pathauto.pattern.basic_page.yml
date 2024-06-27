@@ -1,0 +1,22 @@
+uuid: 31b58bbe-71a2-4df6-b021-a2916959018d
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: basic_page
+label: 'Basic page'
+type: 'canonical_entities:node'
+pattern: '[node:menu-link:parent:url:path]/[node:menu-link]'
+selection_criteria:
+  4241e9fa-0084-4a9b-bc28-1761ca58d15d:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: 4241e9fa-0084-4a9b-bc28-1761ca58d15d
+    context_mapping:
+      node: node
+    bundles:
+      provus_page: provus_page
+selection_logic: and
+weight: -5
+relationships: {  }

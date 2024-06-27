@@ -271,7 +271,9 @@
       margin-bottom: rem-calc(110);
     }
   }
+}
 
+.component__large-banner {
   .large-banner-links {
     a {
       min-width: initial;
@@ -279,13 +281,13 @@
       font-size: rem-calc(12);
       line-height: rem-calc(16);
       font-family: $font-heading;
-
+  
       @include media-breakpoint-up(md) {
         min-width: rem-calc(100);
         font-size: rem-calc(15);
         min-width: rem-calc(115);
       }
-
+  
       &:last-child {
         margin-right: -10px;
       }
