@@ -14332,19 +14332,20 @@ body.js-off-canvas-dialog-open::after {
       height: 33.4375rem; }
       .component__large-banner--small .component__large-banner-inner {
         margin-bottom: 6.875rem; } }
-  .component__large-banner--small .large-banner-links a {
-    min-width: initial;
-    padding: 0.8125rem 1.0625rem;
-    font-size: 0.75rem;
-    line-height: 1rem;
-    font-family: "Fjalla One", sans-serif; }
-    @media (min-width: 48rem) {
-      .component__large-banner--small .large-banner-links a {
-        min-width: 6.25rem;
-        font-size: 0.9375rem;
-        min-width: 7.1875rem; } }
-    .component__large-banner--small .large-banner-links a:last-child {
-      margin-right: -0.625rem; }
+
+.component__large-banner .large-banner-links a {
+  min-width: initial;
+  padding: 0.8125rem 1.0625rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-family: "Fjalla One", sans-serif; }
+  @media (min-width: 48rem) {
+    .component__large-banner .large-banner-links a {
+      min-width: 6.25rem;
+      font-size: 0.9375rem;
+      min-width: 7.1875rem; } }
+  .component__large-banner .large-banner-links a:last-child {
+    margin-right: -0.625rem; }
 
 .block-calvin-custom-banner .large-banner-body p {
   font-size: 1rem;
@@ -16625,6 +16626,8 @@ a.list-group-item {
   margin-top: 1.875rem; }
   .view-footer .more-link {
     text-align: center; }
+    .view-footer .more-link a:hover, .view-footer .more-link a:focus {
+      background: #1C2B54; }
 
 .list-wrapper .list-style.icon-left .list {
   -webkit-box-align: center;

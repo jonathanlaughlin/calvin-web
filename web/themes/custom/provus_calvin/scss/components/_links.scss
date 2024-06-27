@@ -34,6 +34,11 @@ a.list-group-item {
     a {
       @extend .btn;
       @extend .btn-primary;
+
+      &:hover, 
+      &:focus {
+        background: $primary-accent;
+      }
     }
   }
 }
