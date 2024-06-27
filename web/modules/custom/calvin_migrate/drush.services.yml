@@ -1,0 +1,5 @@
+services:
+  calvin_migrate.commands:
+    class: Drupal\calvin_migrate\Commands\CalvinMigrateCommands
+    tags:
+      - { name: drush.command }

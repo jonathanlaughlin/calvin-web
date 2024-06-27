@@ -1,0 +1,120 @@
+langcode: en
+status: true
+dependencies: {  }
+id: spark_csv_import
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: spark
+label: 'Import Spark'
+source:
+  plugin: csv
+  path: modules/custom/calvin_migrate/import/spark/spark.csv
+  delimiter: ','
+  enclosure: '"'
+  header_offset: 0
+  ids:
+    - id
+  fields:
+    -
+      name: id
+      label: 'Unique ID'
+    -
+      name: title
+      label: Title
+    -
+      name: url_title
+      label: 'URL Title'
+    -
+      name: summary
+      label: 'Summary'
+    -
+      name: authors
+      label: 'Authors'
+    -
+      name: publish_date
+      label: 'Published Date'
+    -
+      name: image
+      label: 'Image'
+    -
+      name: body
+      label: 'Body'
+    -
+      name: news_type
+      label: 'Source'
+    -
+      name: issues
+      label: 'Issues'
+    -
+      name: sub_type
+      label: 'Sub Section'
+  constants:
+    admin_uid: 1
+process:
+  field_identifier: id
+  title: title
+  body/summary: summary
+  body/value: body
+  body/format:
+    plugin: default_value
+    default_value: full_html
+  field_news_type:
+    -
+      plugin: entity_generate
+      source: news_type
+      value_key: name
+      bundle_key: vid
+      bundle: news_type
+      entity_type: taxonomy_term
+      ignore_case: true
+      default_values:
+        status: 1
+  field_person/target_id:
+    -
+      plugin: calvin_get_author_by_title
+      source: author
+  field_migrated_author:
+    -
+      plugin: calvin_get_author_from_json
+      source: author
+  field_provus_publish_date:
+    -
+      plugin: format_date
+      source: publish_date
+      from_format: 'Y-m-d'
+      to_format: Y-m-d
+  field_feature_image/target_id:
+    plugin: migration_lookup
+    migration: spark_media_csv_import
+    source: id
+  field_related_issue:
+    -
+      plugin: calvin_get_identifier_reference
+      source: issues
+  field_spark_sub_type:
+    -
+      plugin: entity_generate
+      source: sub_type
+      value_key: name
+      bundle_key: vid
+      bundle: spark_sub_type
+      entity_type: taxonomy_term
+      ignore_case: true
+      default_values:
+        status: 1
+  uid: constants/admin_uid
+  moderation_state:
+    plugin: static_map
+    source: state
+    default_value: published
+    map:
+      '0': draft
+      '1': published
+destination:
+  plugin: 'entity:node'
+  default_bundle: provus_news
+migration_dependencies:
+  required:
+    - spark_media_csv_import
