@@ -104,3 +104,44 @@ a > .layout-builder__link-wrapped {
     }
   }
 }
+
+/* Fix edit button position for full width blocks. */
+.layout-builder-active .layout-builder__section {
+  .container-fluid, .container {
+    .component__large-banner,
+    .block-provus-testimonial,
+    .featured-top,
+    .request-more-info-form,
+    .slideshow-with-thumbs-container,
+    .section-hr {
+      .contextual.open {
+        button.trigger {
+          left: rem-calc(100);
+        }
+      }
+      button.trigger {
+        left: rem-calc(100);
+      }
+      .contextual-links  {
+        margin-left: rem-calc(100);
+      }
+    }
+  }
+}
+
+/* Fix for tables inside form */
+.ief-entity-table {
+  .ief-tabledrag-header {
+    width: 40px;
+  }
+  .inline-entity-form-block_content-label {
+    width: 30%;
+  }
+  div.ief-entity-operations {
+    overflow-x:auto !important;
+  }
+}
+
+.glb-table .tabledrag-handle::after {
+  display: none;
+}
