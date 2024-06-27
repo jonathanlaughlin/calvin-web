@@ -206,7 +206,10 @@
 
       // Sidebar Menu.
       $('.menu--basic-page-menu, .block-sidebar-custom-menu, .block-menu').each(function () {
-        $(this).find("li.with-submenu a, li.menu-item--expanded a").click(function(e) {
+        $(this).find("li.with-submenu, li.menu-item--expanded").each(function(){
+          $(this).prepend("<a class='arrow' href='#'></a>");
+        });
+        $(this).find("li.with-submenu a.arrow, li.menu-item--expanded a.arrow").click(function(e) {
           e.preventDefault();
           if ($(this).hasClass('expanded')) {
             $(this).removeClass('expanded');

@@ -19021,45 +19021,62 @@ body.lg-on {
       .block-sidebar-custom-menu ul.nav li ul.menu li::before,
       .node-sidebar .block-menu ul.nav li ul.menu li::before {
         content: none !important; }
-      .menu-blockbasic-page-menu ul.nav li.with-submenu > a::after, .menu-blockbasic-page-menu ul.nav li.menu-item--expanded > a::after,
-      .block-sidebar-custom-menu ul.nav li.with-submenu > a::after,
-      .block-sidebar-custom-menu ul.nav li.menu-item--expanded > a::after,
-      .node-sidebar .block-menu ul.nav li.with-submenu > a::after,
-      .node-sidebar .block-menu ul.nav li.menu-item--expanded > a::after {
-        content: " ";
-        background: url("../images/caret-right.svg");
-        background-repeat: no-repeat;
-        position: absolute;
-        height: 0.6875rem;
-        width: 0.9375rem;
-        top: 50%;
-        -webkit-transform: translateY(-50%);
-             -o-transform: translateY(-50%);
-                transform: translateY(-50%);
-        right: 15px;
-        -webkit-transition: all 0.3s ease-in-out;
-        -o-transition: all 0.3s ease-in-out;
-        transition: all 0.3s ease-in-out; }
-      .menu-blockbasic-page-menu ul.nav li.with-submenu > a.expanded::after, .menu-blockbasic-page-menu ul.nav li.menu-item--expanded > a.expanded::after,
-      .block-sidebar-custom-menu ul.nav li.with-submenu > a.expanded::after,
-      .block-sidebar-custom-menu ul.nav li.menu-item--expanded > a.expanded::after,
-      .node-sidebar .block-menu ul.nav li.with-submenu > a.expanded::after,
-      .node-sidebar .block-menu ul.nav li.menu-item--expanded > a.expanded::after {
-        -webkit-transform: rotate(90deg);
-             -o-transform: rotate(90deg);
-                transform: rotate(90deg); }
-      .menu-blockbasic-page-menu ul.nav li.with-submenu ul, .menu-blockbasic-page-menu ul.nav li.menu-item--expanded ul,
-      .block-sidebar-custom-menu ul.nav li.with-submenu ul,
-      .block-sidebar-custom-menu ul.nav li.menu-item--expanded ul,
-      .node-sidebar .block-menu ul.nav li.with-submenu ul,
-      .node-sidebar .block-menu ul.nav li.menu-item--expanded ul {
-        display: none; }
-        .menu-blockbasic-page-menu ul.nav li.with-submenu ul li, .menu-blockbasic-page-menu ul.nav li.menu-item--expanded ul li,
-        .block-sidebar-custom-menu ul.nav li.with-submenu ul li,
-        .block-sidebar-custom-menu ul.nav li.menu-item--expanded ul li,
-        .node-sidebar .block-menu ul.nav li.with-submenu ul li,
-        .node-sidebar .block-menu ul.nav li.menu-item--expanded ul li {
-          border-bottom: none; }
+      .menu-blockbasic-page-menu ul.nav li.with-submenu, .menu-blockbasic-page-menu ul.nav li.menu-item--expanded,
+      .block-sidebar-custom-menu ul.nav li.with-submenu,
+      .block-sidebar-custom-menu ul.nav li.menu-item--expanded,
+      .node-sidebar .block-menu ul.nav li.with-submenu,
+      .node-sidebar .block-menu ul.nav li.menu-item--expanded {
+        position: relative; }
+        .menu-blockbasic-page-menu ul.nav li.with-submenu > a.arrow, .menu-blockbasic-page-menu ul.nav li.menu-item--expanded > a.arrow,
+        .block-sidebar-custom-menu ul.nav li.with-submenu > a.arrow,
+        .block-sidebar-custom-menu ul.nav li.menu-item--expanded > a.arrow,
+        .node-sidebar .block-menu ul.nav li.with-submenu > a.arrow,
+        .node-sidebar .block-menu ul.nav li.menu-item--expanded > a.arrow {
+          position: absolute;
+          right: 0;
+          top: 0;
+          width: 40px;
+          height: 40px;
+          z-index: 999; }
+          .menu-blockbasic-page-menu ul.nav li.with-submenu > a.arrow::after, .menu-blockbasic-page-menu ul.nav li.menu-item--expanded > a.arrow::after,
+          .block-sidebar-custom-menu ul.nav li.with-submenu > a.arrow::after,
+          .block-sidebar-custom-menu ul.nav li.menu-item--expanded > a.arrow::after,
+          .node-sidebar .block-menu ul.nav li.with-submenu > a.arrow::after,
+          .node-sidebar .block-menu ul.nav li.menu-item--expanded > a.arrow::after {
+            content: " ";
+            background: url("../images/caret-right.svg");
+            background-repeat: no-repeat;
+            position: absolute;
+            height: 0.6875rem;
+            width: 0.9375rem;
+            top: 50%;
+            -webkit-transform: translateY(-50%);
+                 -o-transform: translateY(-50%);
+                    transform: translateY(-50%);
+            right: 15px;
+            -webkit-transition: all 0.3s ease-in-out;
+            -o-transition: all 0.3s ease-in-out;
+            transition: all 0.3s ease-in-out; }
+        .menu-blockbasic-page-menu ul.nav li.with-submenu > a.expanded::after, .menu-blockbasic-page-menu ul.nav li.menu-item--expanded > a.expanded::after,
+        .block-sidebar-custom-menu ul.nav li.with-submenu > a.expanded::after,
+        .block-sidebar-custom-menu ul.nav li.menu-item--expanded > a.expanded::after,
+        .node-sidebar .block-menu ul.nav li.with-submenu > a.expanded::after,
+        .node-sidebar .block-menu ul.nav li.menu-item--expanded > a.expanded::after {
+          -webkit-transform: rotate(90deg);
+               -o-transform: rotate(90deg);
+                  transform: rotate(90deg); }
+        .menu-blockbasic-page-menu ul.nav li.with-submenu ul, .menu-blockbasic-page-menu ul.nav li.menu-item--expanded ul,
+        .block-sidebar-custom-menu ul.nav li.with-submenu ul,
+        .block-sidebar-custom-menu ul.nav li.menu-item--expanded ul,
+        .node-sidebar .block-menu ul.nav li.with-submenu ul,
+        .node-sidebar .block-menu ul.nav li.menu-item--expanded ul {
+          display: none; }
+          .menu-blockbasic-page-menu ul.nav li.with-submenu ul li, .menu-blockbasic-page-menu ul.nav li.menu-item--expanded ul li,
+          .block-sidebar-custom-menu ul.nav li.with-submenu ul li,
+          .block-sidebar-custom-menu ul.nav li.menu-item--expanded ul li,
+          .node-sidebar .block-menu ul.nav li.with-submenu ul li,
+          .node-sidebar .block-menu ul.nav li.menu-item--expanded ul li {
+            border-bottom: none; }
 
 .block-sidebar-custom-menu {
   margin-top: 0;
