@@ -1,0 +1,23 @@
+uuid: 56b5967f-8839-42ac-ac3a-8ad9083eb247
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_button
+    - field.storage.block_content.field_provus_alignment
+  module:
+    - options
+id: block_content.provus_button.field_provus_alignment
+field_name: field_provus_alignment
+entity_type: block_content
+bundle: provus_button
+label: Alignment
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: left
+default_value_callback: ''
+settings: {  }
+field_type: list_string
