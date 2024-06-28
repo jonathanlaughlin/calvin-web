@@ -3,6 +3,7 @@ footer.site-footer {
   padding: 0;
   color: $footer-link;
   font-size: rem-calc(14);
+  margin-top: 0 !important;
 
   .site-footer__top {
     max-width: rem-calc(1280px);
@@ -265,14 +266,5 @@ footer.site-footer {
         }
       }
     }
-  }
-}
-
-// Footer spacing on certain contnet types.
-body.node--type-provus-page,
-body.node--type-policies,
-body.node--type-research-scholarship {
-  footer {
-    margin-top: rem-calc(100);
   }
 }
