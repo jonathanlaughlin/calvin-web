@@ -1,5 +1,5 @@
 provus_core.news_hub:
-  path: '/news-hub'
+  path: '/news'
   defaults:
     _controller: '\Drupal\provus_core\Controller\NewsHub::page'
     _title: 'Calvin News'
