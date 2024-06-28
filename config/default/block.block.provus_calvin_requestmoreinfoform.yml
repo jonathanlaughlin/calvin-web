@@ -5,6 +5,7 @@ dependencies:
   module:
     - node
     - provus_core
+    - system
   theme:
     - provus_calvin
 id: provus_calvin_requestmoreinfoform
@@ -38,3 +39,7 @@ visibility:
       provus_person: provus_person
       research_scholarship: research_scholarship
       student_organization: student_organization
+  request_path:
+    id: request_path
+    negate: true
+    pages: '/node/*/layout'
