@@ -159,5 +159,15 @@
 }
 
 .block-provus-button {
-  margin-bottom: rem-calc(30);
+  margin-bottom: rem-calc(50);
+  // Alignment.
+  &.button-align-left .field__items {
+    justify-content: left;
+  }
+  &.button-align-center .field__items {
+    justify-content: center;
+  }
+  &.button-align-right .field__items {
+    justify-content: right;
+  }
 }

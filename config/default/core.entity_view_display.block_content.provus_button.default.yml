@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - block_content.type.provus_button
+    - field.field.block_content.provus_button.field_provus_alignment
     - field.field.block_content.provus_button.field_provus_button_arrangement
     - field.field.block_content.provus_button.field_provus_links
   module:
@@ -16,6 +17,13 @@ targetEntityType: block_content
 bundle: provus_button
 mode: default
 content:
+  field_provus_alignment:
+    type: list_key
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
   field_provus_button_arrangement:
     type: list_key
     label: hidden
@@ -39,4 +47,5 @@ content:
     third_party_settings: {  }
     weight: 0
     region: content
-hidden: {  }
+hidden:
+  search_api_excerpt: true
