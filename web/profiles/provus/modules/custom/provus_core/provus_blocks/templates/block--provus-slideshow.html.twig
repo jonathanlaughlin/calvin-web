@@ -80,7 +80,9 @@
         {% endif %}
       {% endfor %}
       </div>
-      <div class="play-pause-controls"></div>
+      {% if content.field_provus_slideshow_autoplay[0]['#markup'] == 'true' %}
+        <div class="play-pause-controls"></div>
+      {% endif %}
     </div>
   {% endblock %}
 </div>
