@@ -4,7 +4,6 @@
  * @file
  * Install and uninstall functions for the Calvin module.
  */
-use Drupal\path_alias\Entity\PathAlias;
 use Drupal\taxonomy\Entity\Term;
 use Drupal\taxonomy\Entity\Vocabulary;
 
