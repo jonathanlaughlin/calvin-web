@@ -40,7 +40,7 @@ function calvin_admin_update_10001() {
       ]);
       $term->save();
     }
-  } 
+  }
 }
 
 /**
@@ -93,6 +93,85 @@ function calvin_admin_update_10003() {
     $nodes = \Drupal::entityTypeManager()->getStorage('node')->loadMultiple($nids);
     foreach($nodes as $node) {
       $node->delete();
+    }
+  }
+}
+
+/**
+ * CUDV01-278: URL Fixes.
+ */
+function calvin_admin_update_10004() {
+  $mapping = [
+    '/major-programs/art-and-design/' => '/academics/school-humanities-arts-and-social-sciences/art-and-design/',
+    '/major-programs/asian-studies/' => '/academics/school-humanities-arts-and-social-sciences/asian-studies/',
+    '/major-programs/biology/' => '/academics/school-stem/biology/',
+    '/major-programs/business/' => '/academics/school-business/business/',
+    '/major-programs/chemistry-biochemistry/' => '/academics/school-stem/chemistry-biochemistry/',
+    '/major-programs/chinese/' => '/academics/school-humanities-arts-and-social-sciences/chinese/',
+    '/major-programs/cohorts/' => '/academics/school-health/cohorts/',
+    '/major-programs/communication/' => '/academics/school-humanities-arts-and-social-sciences/communication/',
+    '/major-programs/congregational-ministry-studies/' => '/academics/school-humanities-arts-and-social-sciences/congregational-ministry-studies/',
+    '/major-programs/dutch/' => '/academics/school-humanities-arts-and-social-sciences/dutch/',
+    '/major-programs/economics/' => '/academics/school-humanities-arts-and-social-sciences/economics/',
+    '/major-programs/education/' => '/academics/school-education/education/',
+    '/major-programs/engineering/' => '/academics/school-humanities-arts-and-social-sciences/engineering/',
+    '/major-programs/english/' => '/academics/school-humanities-arts-and-social-sciences/english/',
+    '/major-programs/french/' => '/academics/school-humanities-arts-and-social-sciences/french/',
+    '/major-programs/gender-studies/' => '/academics/school-humanities-arts-and-social-sciences/gender-studies/',
+    '/major-programs/geo/' => '/academics/school-stem/geo/',
+    '/major-programs/german/' => '/academics/school-humanities-arts-and-social-sciences/german/',
+    '/major-programs/history/' => '/academics/school-humanities-arts-and-social-sciences/history/',
+    '/major-programs/japanese/' => '/academics/school-humanities-arts-and-social-sciences/japanese/',
+    '/major-programs/kinesiology/' => '/academics/school-health/kinesiology/',
+    '/major-programs/korean/' => '/academics/school-humanities-arts-and-social-sciences/korean/',
+    '/major-programs/master-of-education/' => '/academics/school-education/master-of-education/',
+    '/major-programs/mathematics-statistics/' => '/academics/school-stem/mathematics-statistics/',
+    '/major-programs/music/' => '/academics/school-humanities-arts-and-social-sciences/music/',
+    '/major-programs/neuroscience/' => '/academics/school-health/neuroscience/',
+    '/major-programs/nursing/' => '/academics/school-health/nursing/',
+    '/major-programs/philosophy/' => '/academics/school-humanities-arts-and-social-sciences/philosophy/',
+    '/major-programs/physics-astronomy/' => '/academics/school-stem/physics-astronomy/',
+    '/major-programs/politics-economics/' => '/academics/school-humanities-arts-and-social-sciences/politics-economics/',
+    '/major-programs/pre-law/' => '/academics/school-humanities-arts-and-social-sciences/pre-law/',
+    '/major-programs/pre-professional-health/' => '/academics/school-health/pre-professional-health/',
+    '/major-programs/psychology/' => '/academics/school-stem/psychology/',
+    '/major-programs/public-health/' => '/academics/school-health/public-health/',
+    '/major-programs/religion/' => '/academics/school-humanities-arts-and-social-sciences/religion/',
+    '/major-programs/science-education-studies/' => '/academics/school-education/science-education-studies/',
+    '/major-programs/social-work/' => '/academics/school-humanities-arts-and-social-sciences/social-work/',
+    '/major-programs/sociology/' => '/academics/school-humanities-arts-and-social-sciences/sociology/',
+    '/major-programs/spanish-immersion/' => '/academics/school-humanities-arts-and-social-sciences/spanish-immersion/',
+    '/major-programs/spanish/' => '/academics/school-humanities-arts-and-social-sciences/spanish/',
+    '/major-programs/speech-pathology-audiology/' => '/academics/school-health/speech-pathology-audiology/',
+    '/major-programs/urban-studies/' => '/academics/school-humanities-arts-and-social-sciences/urban-studies/',
+    '/major-programs/calvin-theatre-company/' => '/academics/departments-programs/calvin-theatre-company/',
+    '/major-programs/center-art-gallery/' => '/academics/departments-programs/center-art-gallery/',
+    '/major-programs/fyres/' => '/academics/departments-programs/fyres/',
+  ];
+  // Load all path alias with defined alias.
+  $query = \Drupal::entityQuery('path_alias')
+    ->condition('alias', 'major-programs', 'CONTAINS')
+    ->accessCheck(TRUE);
+  $aliasIds = $query->execute();
+  if (!empty($aliasIds)) {
+    $paths = \Drupal::entityTypeManager()->getStorage('path_alias')->loadMultiple($aliasIds);
+    foreach ($paths as $path) {
+      // Get path alias.
+      $alias = $path->alias->value ?? '';
+      // Construct end alias.
+      $alias_array = explode('/', $alias);
+      array_shift($alias_array);
+      array_shift($alias_array);
+      array_shift($alias_array);
+      $end_alias = implode('/', $alias_array);
+      // Loop through mapping.
+      foreach ($mapping as $alias_map => $new_alias) {
+        // If match, replace alias.
+        if (str_contains($alias, $alias_map)) {
+          $path->alias = $new_alias . $end_alias;
+          $path->save();
+        }
+      }
     }
   }
 }
