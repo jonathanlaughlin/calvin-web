@@ -14751,7 +14751,8 @@ body.js-off-canvas-dialog-open::after {
   -webkit-background-size: cover;
           background-size: cover;
   background-repeat: no-repeat;
-  background-position: center; }
+  background-position: center;
+  max-width: 100%; }
   @media only screen and (min-width: 26.5625rem) and (max-width: 47.9375rem) {
     .card-wrapper.provus-card-bg .card {
       min-height: 25rem; } }
