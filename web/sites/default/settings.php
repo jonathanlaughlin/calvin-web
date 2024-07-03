@@ -50,3 +50,22 @@ $settings['http_client_config']['timeout'] = 120;
  */
 $settings['ems_event_client_id'] = 'yfcUXnpvQo-rJfUXNh2Nxw';
 $settings['ems_event_secret'] = 'JQHpkSFTvnnlat5KwWeUrz2QHBloL97-hBKnZbF4syo';
+
+$uri = $_SERVER['REQUEST_URI'];
+$url_to_match = '/go';
+$subdirectory_toredirect = '/go';
+if( strpos( $uri, $url_to_match ) === 0) {
+
+  $redirect_uri = str_replace( $url_to_match , "", $uri );
+  if ( ( php_sapi_name() != "cli" ) ) {
+    header( 'HTTP/1.0 301 Moved Permanently');
+    header( 'Location: https://www.' . $_SERVER[ 'HTTP_HOST' ] . $subdirectory_toredirect . $redirect_uri );
+
+    if (extension_loaded('newrelic')) {
+      newrelic_name_transaction("redirect");
+    }
+
+    exit();
+  }
+
+}
