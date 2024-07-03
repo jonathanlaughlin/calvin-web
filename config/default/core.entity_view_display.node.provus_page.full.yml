@@ -125,7 +125,7 @@ third_party_settings:
               label_display: visible
               provider: menu_block
               context_mapping: {  }
-              follow: true
+              follow: false
               follow_parent: child
               label_link: false
               label_type: root
