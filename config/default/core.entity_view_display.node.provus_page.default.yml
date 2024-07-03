@@ -127,7 +127,7 @@ third_party_settings:
               context_mapping: {  }
               follow: false
               follow_parent: child
-              label_link: false
+              label_link: true
               label_type: root
               level: 2
               depth: 0
