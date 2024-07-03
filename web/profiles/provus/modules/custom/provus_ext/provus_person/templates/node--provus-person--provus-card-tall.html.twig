@@ -45,11 +45,11 @@
       {% endif %}
       <div class="card-body">
         <h3 class="card-title">{{ label }}</h3>
-        {% if content.body|render or content.titles|render or content.telephone|render %}
+        {% if content.email|render or content.title|render or content.phone|render %}
           <div class="card-text">
-            <div>{{ content.titles }}</div>
-            <div>{{ content.body }}</div>
-            <div>{{ content.telephone }}</div>
+            <div class="title mb-2">{{ content.title }}</div>
+            <div class="phone"><span class="fas fa-phone"></span> {{ content.phone }}</div>
+            <div class="email"><span class="far fa-envelope"></span> {{ content.email }}</div>
           </div>
         {% endif %}
       </div>
