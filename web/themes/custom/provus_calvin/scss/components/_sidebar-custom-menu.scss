@@ -48,9 +48,9 @@
     }
     li {
       list-style: none;
-      border: solid rem-calc(1) $gray-lightest3;
       margin-bottom: 0 !important;
       a {
+        border-bottom: solid rem-calc(1) $gray-lightest3;
         font-size: rem-calc(12);
         line-height: rem-calc(40);
         font-weight: 500;
@@ -111,11 +111,11 @@
         ul {
           display: none;
           li {
-            border-bottom: none;
+            padding-left: rem-calc(15);
           }
         }
         &.menu-item--active-trail {
-          ul {
+          & > ul {
             display: block;
           }
         }

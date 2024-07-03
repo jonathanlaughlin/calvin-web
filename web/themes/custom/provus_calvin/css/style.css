@@ -12102,6 +12102,134 @@ a > .layout-builder__link-wrapped {
   .path-node:not(.node--type-majors-and-programs):not(.node--type-department) article {
     padding: 0 1.125rem; } }
 
+/* Fix edit button position for full width blocks. */
+.layout-builder-active .layout-builder__section .container-fluid .component__large-banner .contextual.open button.trigger, .layout-builder-active .layout-builder__section .container-sm .component__large-banner .contextual.open button.trigger, .layout-builder-active .layout-builder__section .container-md .component__large-banner .contextual.open button.trigger, .layout-builder-active .layout-builder__section .container-lg .component__large-banner .contextual.open button.trigger, .layout-builder-active .layout-builder__section .container-xl .component__large-banner .contextual.open button.trigger, .layout-builder-active .layout-builder__section .container-xxl .component__large-banner .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-fluid .block-provus-testimonial .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-sm .block-provus-testimonial .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-md .block-provus-testimonial .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-lg .block-provus-testimonial .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-xl .block-provus-testimonial .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-xxl .block-provus-testimonial .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-fluid .featured-top .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-sm .featured-top .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-md .featured-top .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-lg .featured-top .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-xl .featured-top .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-xxl .featured-top .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-fluid .request-more-info-form .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-sm .request-more-info-form .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-md .request-more-info-form .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-lg .request-more-info-form .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-xl .request-more-info-form .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-xxl .request-more-info-form .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-fluid .slideshow-with-thumbs-container .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-sm .slideshow-with-thumbs-container .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-md .slideshow-with-thumbs-container .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-lg .slideshow-with-thumbs-container .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-xl .slideshow-with-thumbs-container .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-xxl .slideshow-with-thumbs-container .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-fluid .section-hr .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-sm .section-hr .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-md .section-hr .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-lg .section-hr .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-xl .section-hr .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container-xxl .section-hr .contextual.open button.trigger, .layout-builder-active .layout-builder__section .container .component__large-banner .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container .block-provus-testimonial .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container .featured-top .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container .request-more-info-form .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container .slideshow-with-thumbs-container .contextual.open button.trigger,
+.layout-builder-active .layout-builder__section .container .section-hr .contextual.open button.trigger {
+  left: 6.25rem; }
+
+.layout-builder-active .layout-builder__section .container-fluid .component__large-banner button.trigger, .layout-builder-active .layout-builder__section .container-sm .component__large-banner button.trigger, .layout-builder-active .layout-builder__section .container-md .component__large-banner button.trigger, .layout-builder-active .layout-builder__section .container-lg .component__large-banner button.trigger, .layout-builder-active .layout-builder__section .container-xl .component__large-banner button.trigger, .layout-builder-active .layout-builder__section .container-xxl .component__large-banner button.trigger,
+.layout-builder-active .layout-builder__section .container-fluid .block-provus-testimonial button.trigger,
+.layout-builder-active .layout-builder__section .container-sm .block-provus-testimonial button.trigger,
+.layout-builder-active .layout-builder__section .container-md .block-provus-testimonial button.trigger,
+.layout-builder-active .layout-builder__section .container-lg .block-provus-testimonial button.trigger,
+.layout-builder-active .layout-builder__section .container-xl .block-provus-testimonial button.trigger,
+.layout-builder-active .layout-builder__section .container-xxl .block-provus-testimonial button.trigger,
+.layout-builder-active .layout-builder__section .container-fluid .featured-top button.trigger,
+.layout-builder-active .layout-builder__section .container-sm .featured-top button.trigger,
+.layout-builder-active .layout-builder__section .container-md .featured-top button.trigger,
+.layout-builder-active .layout-builder__section .container-lg .featured-top button.trigger,
+.layout-builder-active .layout-builder__section .container-xl .featured-top button.trigger,
+.layout-builder-active .layout-builder__section .container-xxl .featured-top button.trigger,
+.layout-builder-active .layout-builder__section .container-fluid .request-more-info-form button.trigger,
+.layout-builder-active .layout-builder__section .container-sm .request-more-info-form button.trigger,
+.layout-builder-active .layout-builder__section .container-md .request-more-info-form button.trigger,
+.layout-builder-active .layout-builder__section .container-lg .request-more-info-form button.trigger,
+.layout-builder-active .layout-builder__section .container-xl .request-more-info-form button.trigger,
+.layout-builder-active .layout-builder__section .container-xxl .request-more-info-form button.trigger,
+.layout-builder-active .layout-builder__section .container-fluid .slideshow-with-thumbs-container button.trigger,
+.layout-builder-active .layout-builder__section .container-sm .slideshow-with-thumbs-container button.trigger,
+.layout-builder-active .layout-builder__section .container-md .slideshow-with-thumbs-container button.trigger,
+.layout-builder-active .layout-builder__section .container-lg .slideshow-with-thumbs-container button.trigger,
+.layout-builder-active .layout-builder__section .container-xl .slideshow-with-thumbs-container button.trigger,
+.layout-builder-active .layout-builder__section .container-xxl .slideshow-with-thumbs-container button.trigger,
+.layout-builder-active .layout-builder__section .container-fluid .section-hr button.trigger,
+.layout-builder-active .layout-builder__section .container-sm .section-hr button.trigger,
+.layout-builder-active .layout-builder__section .container-md .section-hr button.trigger,
+.layout-builder-active .layout-builder__section .container-lg .section-hr button.trigger,
+.layout-builder-active .layout-builder__section .container-xl .section-hr button.trigger,
+.layout-builder-active .layout-builder__section .container-xxl .section-hr button.trigger, .layout-builder-active .layout-builder__section .container .component__large-banner button.trigger,
+.layout-builder-active .layout-builder__section .container .block-provus-testimonial button.trigger,
+.layout-builder-active .layout-builder__section .container .featured-top button.trigger,
+.layout-builder-active .layout-builder__section .container .request-more-info-form button.trigger,
+.layout-builder-active .layout-builder__section .container .slideshow-with-thumbs-container button.trigger,
+.layout-builder-active .layout-builder__section .container .section-hr button.trigger {
+  left: 6.25rem; }
+
+.layout-builder-active .layout-builder__section .container-fluid .component__large-banner .contextual-links, .layout-builder-active .layout-builder__section .container-sm .component__large-banner .contextual-links, .layout-builder-active .layout-builder__section .container-md .component__large-banner .contextual-links, .layout-builder-active .layout-builder__section .container-lg .component__large-banner .contextual-links, .layout-builder-active .layout-builder__section .container-xl .component__large-banner .contextual-links, .layout-builder-active .layout-builder__section .container-xxl .component__large-banner .contextual-links,
+.layout-builder-active .layout-builder__section .container-fluid .block-provus-testimonial .contextual-links,
+.layout-builder-active .layout-builder__section .container-sm .block-provus-testimonial .contextual-links,
+.layout-builder-active .layout-builder__section .container-md .block-provus-testimonial .contextual-links,
+.layout-builder-active .layout-builder__section .container-lg .block-provus-testimonial .contextual-links,
+.layout-builder-active .layout-builder__section .container-xl .block-provus-testimonial .contextual-links,
+.layout-builder-active .layout-builder__section .container-xxl .block-provus-testimonial .contextual-links,
+.layout-builder-active .layout-builder__section .container-fluid .featured-top .contextual-links,
+.layout-builder-active .layout-builder__section .container-sm .featured-top .contextual-links,
+.layout-builder-active .layout-builder__section .container-md .featured-top .contextual-links,
+.layout-builder-active .layout-builder__section .container-lg .featured-top .contextual-links,
+.layout-builder-active .layout-builder__section .container-xl .featured-top .contextual-links,
+.layout-builder-active .layout-builder__section .container-xxl .featured-top .contextual-links,
+.layout-builder-active .layout-builder__section .container-fluid .request-more-info-form .contextual-links,
+.layout-builder-active .layout-builder__section .container-sm .request-more-info-form .contextual-links,
+.layout-builder-active .layout-builder__section .container-md .request-more-info-form .contextual-links,
+.layout-builder-active .layout-builder__section .container-lg .request-more-info-form .contextual-links,
+.layout-builder-active .layout-builder__section .container-xl .request-more-info-form .contextual-links,
+.layout-builder-active .layout-builder__section .container-xxl .request-more-info-form .contextual-links,
+.layout-builder-active .layout-builder__section .container-fluid .slideshow-with-thumbs-container .contextual-links,
+.layout-builder-active .layout-builder__section .container-sm .slideshow-with-thumbs-container .contextual-links,
+.layout-builder-active .layout-builder__section .container-md .slideshow-with-thumbs-container .contextual-links,
+.layout-builder-active .layout-builder__section .container-lg .slideshow-with-thumbs-container .contextual-links,
+.layout-builder-active .layout-builder__section .container-xl .slideshow-with-thumbs-container .contextual-links,
+.layout-builder-active .layout-builder__section .container-xxl .slideshow-with-thumbs-container .contextual-links,
+.layout-builder-active .layout-builder__section .container-fluid .section-hr .contextual-links,
+.layout-builder-active .layout-builder__section .container-sm .section-hr .contextual-links,
+.layout-builder-active .layout-builder__section .container-md .section-hr .contextual-links,
+.layout-builder-active .layout-builder__section .container-lg .section-hr .contextual-links,
+.layout-builder-active .layout-builder__section .container-xl .section-hr .contextual-links,
+.layout-builder-active .layout-builder__section .container-xxl .section-hr .contextual-links, .layout-builder-active .layout-builder__section .container .component__large-banner .contextual-links,
+.layout-builder-active .layout-builder__section .container .block-provus-testimonial .contextual-links,
+.layout-builder-active .layout-builder__section .container .featured-top .contextual-links,
+.layout-builder-active .layout-builder__section .container .request-more-info-form .contextual-links,
+.layout-builder-active .layout-builder__section .container .slideshow-with-thumbs-container .contextual-links,
+.layout-builder-active .layout-builder__section .container .section-hr .contextual-links {
+  margin-left: 6.25rem; }
+
+/* Fix for tables inside form */
+.ief-entity-table .ief-tabledrag-header {
+  width: 40px; }
+
+.ief-entity-table .inline-entity-form-block_content-label {
+  width: 30%; }
+
+.ief-entity-table div.ief-entity-operations {
+  overflow-x: auto !important; }
+
+.glb-table .tabledrag-handle::after {
+  display: none !important; }
+
 /*
  * Generic header styles:
  * All arguments are optional. If not defined, the defaults below will be used
@@ -12442,7 +12570,22 @@ a:hover h2, a:hover .h2, a:hover h3, a:hover .h3, a:hover .node--type-majors-and
     margin-bottom: 0.9375rem; }
 
 .block-provus-button {
-  margin-bottom: 1.875rem; }
+  margin-bottom: 3.125rem; }
+  .block-provus-button.button-align-left .field__items {
+    -webkit-box-pack: left;
+    -webkit-justify-content: left;
+        -ms-flex-pack: left;
+            justify-content: left; }
+  .block-provus-button.button-align-center .field__items {
+    -webkit-box-pack: center;
+    -webkit-justify-content: center;
+        -ms-flex-pack: center;
+            justify-content: center; }
+  .block-provus-button.button-align-right .field__items {
+    -webkit-box-pack: right;
+    -webkit-justify-content: right;
+        -ms-flex-pack: right;
+            justify-content: right; }
 
 .layout-builder-add-block .table-striped > tbody > tr:nth-of-type(odd) > * {
   --bs-table-accent-bg: $white !important; }
@@ -14369,7 +14512,7 @@ body.js-off-canvas-dialog-open::after {
     .breadcrumb {
       padding: 0 !important; } }
   .breadcrumb .breadcrumb-item {
-    font-size: 0.6875rem;
+    font-size: 0.75rem;
     line-height: 0.8125rem; }
     .breadcrumb .breadcrumb-item:not(:last-child)::after {
       content: "/";
@@ -14603,6 +14746,7 @@ body.js-off-canvas-dialog-open::after {
 
 .card-wrapper.provus-card-bg .card {
   min-height: 13.4375rem;
+  aspect-ratio: 1/.7;
   border-radius: 0;
   -webkit-background-size: cover;
           background-size: cover;
@@ -14980,11 +15124,6 @@ body.js-off-canvas-dialog-open::after {
       font-size: 1rem;
       line-height: 1.5rem;
       color: #616161; }
-  .provus-card .card-body .field__item a {
-    font-family: "Montserrat", sans-serif;
-    font-size: 1rem;
-    line-height: 1.5rem;
-    color: #616161; }
 
 .group-provus_card_person > .row-cols-md-4 > * {
   width: 100%; }
@@ -19002,11 +19141,11 @@ body.lg-on {
     .block-sidebar-custom-menu ul.nav li,
     .node-sidebar .block-menu ul.nav li {
       list-style: none;
-      border: solid 0.0625rem #EDEDED;
       margin-bottom: 0 !important; }
       .menu-blockbasic-page-menu ul.nav li a,
       .block-sidebar-custom-menu ul.nav li a,
       .node-sidebar .block-menu ul.nav li a {
+        border-bottom: solid 0.0625rem #EDEDED;
         font-size: 0.75rem;
         line-height: 2.5rem;
         font-weight: 500;
@@ -19086,12 +19225,12 @@ body.lg-on {
           .block-sidebar-custom-menu ul.nav li.menu-item--expanded ul li,
           .node-sidebar .block-menu ul.nav li.with-submenu ul li,
           .node-sidebar .block-menu ul.nav li.menu-item--expanded ul li {
-            border-bottom: none; }
-        .menu-blockbasic-page-menu ul.nav li.with-submenu.menu-item--active-trail ul, .menu-blockbasic-page-menu ul.nav li.menu-item--expanded.menu-item--active-trail ul,
-        .block-sidebar-custom-menu ul.nav li.with-submenu.menu-item--active-trail ul,
-        .block-sidebar-custom-menu ul.nav li.menu-item--expanded.menu-item--active-trail ul,
-        .node-sidebar .block-menu ul.nav li.with-submenu.menu-item--active-trail ul,
-        .node-sidebar .block-menu ul.nav li.menu-item--expanded.menu-item--active-trail ul {
+            padding-left: 0.9375rem; }
+        .menu-blockbasic-page-menu ul.nav li.with-submenu.menu-item--active-trail > ul, .menu-blockbasic-page-menu ul.nav li.menu-item--expanded.menu-item--active-trail > ul,
+        .block-sidebar-custom-menu ul.nav li.with-submenu.menu-item--active-trail > ul,
+        .block-sidebar-custom-menu ul.nav li.menu-item--expanded.menu-item--active-trail > ul,
+        .node-sidebar .block-menu ul.nav li.with-submenu.menu-item--active-trail > ul,
+        .node-sidebar .block-menu ul.nav li.menu-item--expanded.menu-item--active-trail > ul {
           display: block; }
 
 .block-sidebar-custom-menu {
@@ -19823,15 +19962,15 @@ nav.tabs ul li.nav-item.active a {
     color: #000000;
     border: 0.0625rem solid #F3CD01; }
 
-main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline):not(.events__container) {
+main ul:not(.nav):not(.menu):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline):not(.events__container) {
   list-style: none;
   padding-left: 0; }
-  main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline):not(.events__container) li {
+  main ul:not(.nav):not(.menu):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline):not(.events__container) li {
     position: relative;
     padding-left: 0.9375rem;
     line-height: 1.5625rem;
     margin-bottom: 0.3125rem; }
-    main ul:not(.nav):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline):not(.events__container) li:before {
+    main ul:not(.nav):not(.menu):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline):not(.events__container) li:before {
       content: '';
       position: absolute;
       top: 0.625rem;
@@ -20966,7 +21105,8 @@ footer.site-footer {
   background-color: #232323;
   padding: 0;
   color: #C8C8C8;
-  font-size: 0.875rem; }
+  font-size: 0.875rem;
+  margin-top: 0 !important; }
   footer.site-footer .site-footer__top {
     max-width: 80rem;
     margin: 0 auto; }
@@ -21208,11 +21348,6 @@ footer.site-footer {
       color: #FFFFFF; }
       footer.site-footer .block-provus-button .field--name-field-provus-links a:hover {
         color: #8C2131; }
-
-body.node--type-provus-page footer,
-body.node--type-policies footer,
-body.node--type-research-scholarship footer {
-  margin-top: 6.25rem; }
 
 body[class*="layout"] .navbar-brand img {
   max-width: 8.875rem; }
