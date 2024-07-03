@@ -807,6 +807,11 @@ function provus_calvin_preprocess_node__provus_person(&$variables) {
     $variables['parent_node_bundle'] = $node->bundle();
   }
 
+
+  $variables['content']['title'] = $variables['node']->get('field_academic_title')->value;
+  $variables['content']['phone'] = $variables['node']->get('field_telephone')->value;
+  $variables['content']['email'] = $variables['node']->get('field_provus_email')->value;
+
   $variables['#cache']['tags'] = [
     'node_type:provus_news',
     'node_type:provus_event',
