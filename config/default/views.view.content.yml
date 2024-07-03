@@ -559,13 +559,13 @@ display:
           columns:
             node_bulk_form: node_bulk_form
             title: title
-            field_news_type: field_news_type
+            view_node: view_node
+            type: type
             name: name
-            field_provus_publish_date: field_provus_publish_date
             status: status
             changed: changed
             operations: operations
-          default: field_provus_publish_date
+          default: changed
           info:
             node_bulk_form:
               align: ''
@@ -579,8 +579,15 @@ display:
               separator: ''
               empty_column: false
               responsive: ''
-            field_news_type:
-              sortable: true
+            view_node:
+              sortable: false
+              default_sort_order: asc
+              align: ''
+              separator: ''
+              empty_column: false
+              responsive: ''
+            type:
+              sortable: false
               default_sort_order: asc
               align: ''
               separator: ''
@@ -593,13 +600,6 @@ display:
               separator: ''
               empty_column: false
               responsive: priority-low
-            field_provus_publish_date:
-              sortable: true
-              default_sort_order: desc
-              align: ''
-              separator: ''
-              empty_column: false
-              responsive: ''
             status:
               sortable: true
               default_sort_order: asc
@@ -613,7 +613,7 @@ display:
               align: ''
               separator: ''
               empty_column: false
-              responsive: priority-low
+              responsive: ''
             operations:
               align: ''
               separator: ''
@@ -2160,8 +2160,26 @@ display:
           empty_zero: false
           hide_alter_empty: true
           destination: true
+      sorts:
+        changed:
+          id: changed
+          table: users_field_data
+          field: changed
+          relationship: uid
+          group_type: group
+          admin_label: ''
+          entity_type: user
+          entity_field: changed
+          plugin_id: date
+          order: ASC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
+          granularity: second
       defaults:
         fields: false
+        sorts: false
       display_extenders: {  }
       path: admin/content/node
       menu:
