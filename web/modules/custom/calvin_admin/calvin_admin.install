@@ -179,7 +179,7 @@ function calvin_admin_update_10004() {
 /**
  * CUDV01-280: Remove .html content.
  */
-function calvin_admin_update_10005() {
+function calvin_admin_update_10006() {
   // Query all alias that has index.html.
   $query = \Drupal::entityQuery('path_alias')
     ->condition('alias', 'index.html', 'CONTAINS')
@@ -191,13 +191,8 @@ function calvin_admin_update_10005() {
     foreach($paths as $path) {
       // Get path alias.
       $alias = $path->alias->value ?? '';
-      // Construct end alias.
-      $alias_array = explode('/', $alias);
-
-      // Remove the index.html.
-      if (!empty($alias_array) && end($alias_array) === 'index.html') {
-        array_pop($alias_array);
-        $path->alias = implode('/', $alias_array) . '/';
+      if (str_contains($alias, 'index.html')) {
+        $path->alias = str_replace('/index.html', '', $alias);
         $path->save();
       }
     }
