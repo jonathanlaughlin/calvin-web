@@ -175,3 +175,31 @@ function calvin_admin_update_10004() {
     }
   }
 }
+
+/**
+ * CUDV01-280: Remove .html content.
+ */
+function calvin_admin_update_10005() {
+  // Query all alias that has index.html.
+  $query = \Drupal::entityQuery('path_alias')
+    ->condition('alias', 'index.html', 'CONTAINS')
+    ->accessCheck(TRUE);
+  $aliasIds = $query->execute();
+  if (!empty($aliasIds)) {
+    $paths = \Drupal::entityTypeManager()->getStorage('path_alias')->loadMultiple($aliasIds);
+    
+    foreach($paths as $path) {
+      // Get path alias.
+      $alias = $path->alias->value ?? '';
+      // Construct end alias.
+      $alias_array = explode('/', $alias);
+
+      // Remove the index.html.
+      if (!empty($alias_array) && end($alias_array) === 'index.html') {
+        array_pop($alias_array);
+        $path->alias = implode('/', $alias_array) . '/';
+        $path->save();
+      }
+    }
+  }
+}
