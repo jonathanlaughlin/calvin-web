@@ -93,7 +93,7 @@
         "drupal/feeds_ex": "^1.0@beta",
         "drupal/feeds_tamper": "^2.0@beta",
         "drupal/field_group": "^3.4",
-        "drupal/focal_point": "2.0.2",
+        "drupal/focal_point": "^2.1",
         "drupal/fontawesome": "2.26",
         "drupal/fullcalendar_block": "1.0.4",
         "drupal/geofield": "^1.57",
@@ -216,6 +216,7 @@
             "drupal/bootstrap_site_alert": {
                 "3281928: HTML markup shown as encoded characters": "https://git.drupalcode.org/project/bootstrap_site_alert/-/merge_requests/5.diff"
             },
+
             "drupal/default_content_deploy": {
                 "3376835: Fix layout builder references to inline blocks": "https://www.drupal.org/files/issues/2023-07-25/default_content_deploy-layout-builder-inline-blocks-reference-3376835-2.patch"
             },
@@ -228,6 +229,9 @@
             },
             "drupal/tb_megamenu": {
                 "3378533: Accessibility issue on span menu.": "https://www.drupal.org/files/issues/2023-08-01/tb_megamenu-replace-span-with-button-3378533-1.patch"
+            },
+            "drupal/focal_point": {
+                "2906631: Focal point caching issue.": "https://www.drupal.org/files/issues/2023-08-08/focal_point_2906631.patch"
             }
         }
     },
