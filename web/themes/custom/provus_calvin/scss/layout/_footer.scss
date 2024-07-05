@@ -246,11 +246,22 @@ footer.site-footer {
         margin: 0;
         text-align: center;
         color: $footer-link;
+        display: inline-block;
 
         @include media-breakpoint-up(lg) {
           text-align: left;
           font-size: rem-calc(13);
           line-height: rem-calc(21);
+        }
+      }
+      .footer-login {
+        display: inline-block;
+        a {
+          font-size: rem-calc(14);
+          color: $white;
+          border-left: rem-calc(1) solid $white;
+          padding-left: rem-calc(15);
+          margin-left: rem-calc(15);
         }
       }
     }
