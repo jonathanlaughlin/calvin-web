@@ -17,8 +17,9 @@ dependencies:
     - taxonomy.vocabulary.news_type
     - taxonomy.vocabulary.spark_sub_type
   content:
-    - 'taxonomy_term:news_type:49b18687-4c8d-47a4-aeef-8f8bf133f90c'
-    - 'taxonomy_term:spark_sub_type:08b3d25d-239b-4da6-9973-256147e77048'
+    - 'taxonomy_term:audience:c7b83be3-a01f-4845-95d7-716b8637276d'
+    - 'taxonomy_term:event_type:f3d45b08-792d-41cc-a1c4-a29559d1e0ad'
+    - 'taxonomy_term:level_of_study:f2b3cc5b-1491-45e0-a7fe-503ef53c4e2d'
   module:
     - better_exposed_filters
     - datetime
@@ -29,6 +30,7 @@ dependencies:
     - statistics
     - taxonomy
     - user
+    - verf
     - views_bootstrap
 _core:
   default_config_hash: YO1ROnc89TAUPATWbJWa2ifOYdHM074MftsCzUIyfOk
@@ -2393,6 +2395,14 @@ display:
                     filter_rewrite_values: '- Any -|Select a Category'
                   collapsible: false
                   is_secondary: false
+              field_related_issue_target_id_verf:
+                plugin_id: default
+                advanced:
+                  sort_options: false
+                  rewrite:
+                    filter_rewrite_values: '- Any -|Select an Issue'
+                  collapsible: false
+                  is_secondary: false
       sorts:
         field_provus_publish_date_value:
           id: field_provus_publish_date_value
@@ -2578,6 +2588,69 @@ display:
           hierarchy: false
           limit: true
           error_message: true
+        field_related_issue_target_id_verf:
+          id: field_related_issue_target_id_verf
+          table: node__field_related_issue
+          field: field_related_issue_target_id_verf
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: verf
+          operator: in
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_related_issue_target_id_verf_op
+            label: 'Related Issue (VERF selector)'
+            description: ''
+            use_operator: false
+            operator: field_related_issue_target_id_verf_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: field_related_issue_target_id_verf
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              event_editor: '0'
+              news_author: '0'
+              contributor: '0'
+              manager: '0'
+              azure_administrator: '0'
+            reduce: 0
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          verf_target_bundles:
+            issue: issue
+            bootstrap_site_alert: '0'
+            department: '0'
+            live_streams: '0'
+            majors_and_programs: '0'
+            off_campus_programs: '0'
+            place: '0'
+            policies: '0'
+            provus_event: '0'
+            provus_landing_page: '0'
+            provus_news: '0'
+            provus_page: '0'
+            provus_person: '0'
+            research_scholarship: '0'
+            student_organization: '0'
+          show_unpublished: 0
       filter_groups:
         operator: AND
         groups:
@@ -2604,6 +2677,8 @@ display:
         - user.permissions
       tags:
         - 'config:field.storage.node.field_feature_image'
+        - 'config:views.view.provus_news'
+        - node_list
   provus_news_latest_news_sidebar:
     id: provus_news_latest_news_sidebar
     display_title: 'Featured News Sidebar'
