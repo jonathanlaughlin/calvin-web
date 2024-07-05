@@ -42,6 +42,13 @@
   .card-header {
     padding: $card-spacing;
   }
+
+  &.card-tall {
+    .card-title *,
+    .email * {
+      color: $black !important;
+    }
+  }
 }
 
 .card-header {
