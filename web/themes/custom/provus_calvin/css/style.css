@@ -14323,6 +14323,17 @@ body.js-off-canvas-dialog-open::after {
         height: 100%;
         -webkit-clip-path: polygon(0% 0%, 15% 0%, 85% 100%, 0% 100%);
                 clip-path: polygon(0% 0%, 15% 0%, 85% 100%, 0% 100%); } }
+  .component__large-banner::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0.9;
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(7%, #000000), color-stop(0.01%, #000000), color-stop(32%, rgba(0, 0, 0, 0.2)));
+    background: -webkit-linear-gradient(top, #000000 7%, #000000 0.01%, rgba(0, 0, 0, 0.2) 32%);
+    background: -o-linear-gradient(top, #000000 7%, #000000 0.01%, rgba(0, 0, 0, 0.2) 32%);
+    background: linear-gradient(to bottom, #000000 7%, #000000 0.01%, rgba(0, 0, 0, 0.2) 32%);
+    z-index: 11; }
   .component__large-banner-inner {
     display: -webkit-box;
     display: -webkit-flex;
