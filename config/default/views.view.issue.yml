@@ -77,7 +77,7 @@ display:
         type: some
         options:
           offset: 0
-          items_per_page: 5
+          items_per_page: 4
       exposed_form:
         type: basic
         options:
@@ -169,7 +169,7 @@ display:
           admin_label: ''
           plugin_id: text_custom
           empty: false
-          content: '<a href="/spark/issue" class="btn btn-primary">View all past issues</a>'
+          content: '<a href="/spark/articles" class="btn btn-primary">View all Spark articles</a>'
           tokenize: false
       display_extenders: {  }
     cache_metadata:
