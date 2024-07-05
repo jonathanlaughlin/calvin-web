@@ -44,12 +44,18 @@
         </div>
       {% endif %}
       <div class="card-body">
-        <h3 class="card-title">{{ label }}</h3>
+        <h3 class="card-title"><a href="{{ url }}">{{ label }}</a></h3>
         {% if content.email|render or content.title|render or content.phone|render %}
           <div class="card-text">
-            <div class="title mb-2">{{ content.title }}</div>
-            <div class="phone"><span class="fas fa-phone"></span> {{ content.phone }}</div>
-            <div class="email"><span class="far fa-envelope"></span> {{ content.email }}</div>
+            {% if content.title|render %}
+              <div class="title mb-2">{{ content.title }}</div>
+            {% endif %}
+            {% if content.phone|render %}
+              <div class="phone"><span class="fas fa-phone"></span> {{ content.phone }}</div>
+            {% endif %}
+            {% if content.email|render %}
+              <div class="email"><span class="far fa-envelope"></span> <a href="mailto:{{ content.email }}">{{ content.email }}</a></div>
+            {% endif %}
           </div>
         {% endif %}
       </div>
