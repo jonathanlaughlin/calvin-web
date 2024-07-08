@@ -357,6 +357,7 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
       // Else get the latest issue.
       $query = \Drupal::entityQuery('node')
         ->condition('type', 'issue')
+        ->condition('status', 1)
         ->sort('field_provus_publish_date', 'DESC')
         ->range(0, 1)
         ->accessCheck(TRUE);
@@ -370,7 +371,6 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
     } else {
       unset($filters['field_related_issue_target_id']);
     }
-
     $view->display_handler->overrideOption('filters', $filters); // override filter options.
   }
 
