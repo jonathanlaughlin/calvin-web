@@ -21,6 +21,7 @@ dependencies:
     - bootstrap_layout_builder
     - calvin_blocks
     - layout_builder
+    - layout_builder_restrictions
     - menu_block
     - text
     - user
@@ -289,6 +290,17 @@ third_party_settings:
               layout_builder_styles_style:
                 summary: 0
         third_party_settings: {  }
+  layout_builder_restrictions:
+    allowed_block_categories: {  }
+    entity_view_mode_restriction:
+      allowed_layouts:
+        - 'bootstrap_layout_builder:blb_col_1'
+        - 'bootstrap_layout_builder:blb_col_2'
+        - 'bootstrap_layout_builder:blb_col_3'
+        - 'bootstrap_layout_builder:blb_col_4'
+      denylisted_blocks: {  }
+      allowlisted_blocks: {  }
+      restricted_categories: {  }
 id: node.provus_page.default
 targetEntityType: node
 bundle: provus_page

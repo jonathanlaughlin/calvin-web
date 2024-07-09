@@ -145,7 +145,18 @@ nav.tabs ul {
 .nav-tabs {
   border: none;
   margin-bottom: rem-calc(32);
+  .region-alert-banner & {
+    margin-bottom: 0;
+  }
 }
+
+nav.tabs {
+  .region-alert-banner & {
+    margin-bottom: 0;
+  }
+}
+
+
 
 .block-provus-tabs {
   margin-bottom: rem-calc(60);
