@@ -316,17 +316,6 @@ function provus_calvin_preprocess_breadcrumb(&$variables) {
       ];
     }
 
-    if ($node && $node->bundle() == 'department') {
-      if ($node->field_academic_division->entity) {
-        // Add school in department node breadcrumb.
-        $school = $node->field_academic_division->entity;
-        $variables['breadcrumb'][] = [
-          'text' => ucwords($school->getName()),
-          'url' => $school->toUrl()
-        ];
-      }
-    }
-
     // Attach current page.
     $variables['breadcrumb'][] = [
       'text' => $node->getTitle()
