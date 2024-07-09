@@ -7,6 +7,8 @@ dependencies:
 third_party_settings:
   menu_ui:
     available_menus:
+      - basic-page-menu
+      - department-menu
       - main
     parent: 'main:'
 name: Department
