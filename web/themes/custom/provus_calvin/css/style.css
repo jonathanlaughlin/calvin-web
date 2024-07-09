@@ -20023,6 +20023,11 @@ nav.tabs ul li.nav-item.active a {
 .nav-tabs {
   border: none;
   margin-bottom: 2rem; }
+  .region-alert-banner .nav-tabs {
+    margin-bottom: 0; }
+
+.region-alert-banner nav.tabs {
+  margin-bottom: 0; }
 
 .block-provus-tabs {
   margin-bottom: 3.75rem;

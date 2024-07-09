@@ -26,8 +26,10 @@ dependencies:
     - node.type.provus_event
     - taxonomy.vocabulary.event_course_type
     - taxonomy.vocabulary.event_school_year
+    - taxonomy.vocabulary.event_series
     - taxonomy.vocabulary.event_type
   content:
+    - 'taxonomy_term:event_series:05209f2d-80fd-4fbc-8029-d94556303aa3'
     - 'taxonomy_term:event_type:3687cd12-9fdd-4f06-ac2e-0c0947218704'
     - 'taxonomy_term:level_of_study:f2b3cc5b-1491-45e0-a7fe-503ef53c4e2d'
   module:
