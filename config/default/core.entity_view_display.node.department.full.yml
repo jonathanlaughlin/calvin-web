@@ -22,7 +22,7 @@ dependencies:
     - field.field.node.department.field_twitter_page
     - field.field.node.department.layout_builder__layout
     - node.type.department
-    - system.menu.department-menu
+    - system.menu.basic-page-menu
     - views.view.majors_and_programs
     - views.view.provus_events
     - views.view.provus_news
@@ -129,28 +129,6 @@ third_party_settings:
             weight: 1
             additional: {  }
           -
-            uuid: f857bdc3-f339-430e-815f-d16b3390a18c
-            region: blb_region_col_2
-            configuration:
-              id: 'menu_block:department-menu'
-              label: 'Department Menu'
-              label_display: visible
-              provider: menu_block
-              context_mapping: {  }
-              follow: true
-              follow_parent: child
-              label_link: false
-              label_type: block
-              level: 1
-              depth: 0
-              expand_all_items: true
-              parent: 'department-menu:'
-              suggestion: department_menu
-            weight: 0
-            additional:
-              layout_builder_styles_style:
-                summary: 0
-          -
             uuid: da3fccff-5a62-4f47-b3b4-585a6196398c
             region: content
             configuration:
@@ -202,6 +180,28 @@ third_party_settings:
             additional:
               layout_builder_styles_style:
                 summary: summary
+          -
+            uuid: 56ff37ff-15ef-4578-b29b-a8fe2973b1c4
+            region: blb_region_col_2
+            configuration:
+              id: 'menu_block:basic-page-menu'
+              label: 'Basic Page Menu'
+              label_display: visible
+              provider: menu_block
+              context_mapping: {  }
+              follow: true
+              follow_parent: child
+              label_link: true
+              label_type: active_item
+              level: 1
+              depth: 0
+              expand_all_items: true
+              parent: 'basic-page-menu:'
+              suggestion: basic_page_menu
+            weight: 1
+            additional:
+              layout_builder_styles_style:
+                summary: 0
         third_party_settings: {  }
       -
         layout_id: 'bootstrap_layout_builder:blb_col_1'
