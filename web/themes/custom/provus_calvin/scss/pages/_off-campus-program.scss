@@ -334,3 +334,25 @@
     }
   }
 }
+.views-blockoff-campus-program-block-1 {
+  h2 {
+    text-align: center;
+  }  
+  .views-exposed-form {
+    left: auto;
+    background: none;
+    transform: none;
+    width: 100%;
+    .d-flex.flex-wrap {
+      align-items: center;
+      justify-content: center;
+      .bef-links ul li a {
+        color: $black;
+        border-color: $black;
+      }
+    }
+  }
+  table {
+    border: none;
+  }
+}

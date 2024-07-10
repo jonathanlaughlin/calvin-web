@@ -217,18 +217,6 @@
       margin: rem-calc(40) 0;
       padding: 0 0 rem-calc(40);
       border-bottom: rem-calc(1) solid $gray-lightest2;
-      * {
-        @include p-large;
-        color: $gray;
-      }
-
-      a {
-        color: $primary;
-
-        * {
-          color: $primary;
-        }
-      }
     }
 
     &__location {

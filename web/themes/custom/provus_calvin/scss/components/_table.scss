@@ -51,3 +51,16 @@ table thead tr th,table tfoot tr th,table tfoot tr td,table tbody tr th,table tb
     display: table-cell;
     line-height: 1.125rem
 }
+
+table {
+    tr.row_select a, tr.row_hover a {
+        color: $primary !important;
+        outline: none;
+        text-decoration: underline;
+        &:hover,
+        &:focus {
+            color: $black !important;
+            text-decoration: none;
+        }
+    }
+}

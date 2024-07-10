@@ -19892,6 +19892,14 @@ table thead tr th, table tfoot tr th, table tfoot tr td, table tbody tr th, tabl
   display: table-cell;
   line-height: 1.125rem; }
 
+table tr.row_select a, table tr.row_hover a {
+  color: #8C2131 !important;
+  outline: none;
+  text-decoration: underline; }
+  table tr.row_select a:hover, table tr.row_select a:focus, table tr.row_hover a:hover, table tr.row_hover a:focus {
+    color: #000000 !important;
+    text-decoration: none; }
+
 .nav-tabs .nav-link.active,
 .nav-tabs .nav-item.show .nav-link {
   color: white; }
@@ -22777,16 +22785,6 @@ body.node--type-provus-page .background-transparent #navbar-main {
     margin: 2.5rem 0;
     padding: 0 0 2.5rem;
     border-bottom: 0.0625rem solid #DCDCDC; }
-    .view-provus-events.view-display-id-event_content .event__body * {
-      font-family: "Montserrat", sans-serif;
-      font-weight: 400;
-      font-size: 1rem;
-      line-height: 1.5rem;
-      color: #616161; }
-    .view-provus-events.view-display-id-event_content .event__body a {
-      color: #8C2131; }
-      .view-provus-events.view-display-id-event_content .event__body a * {
-        color: #8C2131; }
   .view-provus-events.view-display-id-event_content .event__location__address {
     font-family: "Montserrat", sans-serif;
     font-weight: 400;
@@ -23402,6 +23400,32 @@ body.node--type-provus-page .background-transparent #navbar-main {
       height: fit-content;
       width: 11.875rem;
       padding: 0.75rem 0; }
+
+.views-blockoff-campus-program-block-1 h2, .views-blockoff-campus-program-block-1 .h2 {
+  text-align: center; }
+
+.views-blockoff-campus-program-block-1 .views-exposed-form {
+  left: auto;
+  background: none;
+  -webkit-transform: none;
+       -o-transform: none;
+          transform: none;
+  width: 100%; }
+  .views-blockoff-campus-program-block-1 .views-exposed-form .d-flex.flex-wrap {
+    -webkit-box-align: center;
+    -webkit-align-items: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: center;
+    -webkit-justify-content: center;
+        -ms-flex-pack: center;
+            justify-content: center; }
+    .views-blockoff-campus-program-block-1 .views-exposed-form .d-flex.flex-wrap .bef-links ul li a {
+      color: #000000;
+      border-color: #000000; }
+
+.views-blockoff-campus-program-block-1 table {
+  border: none; }
 
 .node--type-provus-person #block-provus-calvin-page-title {
   margin-bottom: 0; }

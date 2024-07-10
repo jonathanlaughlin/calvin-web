@@ -10,8 +10,6 @@ dependencies:
     - taxonomy.vocabulary.degree_options
     - taxonomy.vocabulary.delivery_mode
     - taxonomy.vocabulary.level_of_study
-  content:
-    - 'taxonomy_term:event_news_category:d9e74a94-30b0-42f6-b19b-0d3b994fd444'
   module:
     - better_exposed_filters
     - node
@@ -968,7 +966,7 @@ display:
     display_plugin: block
     position: 2
     display_options:
-      title: 'Explore Opportunities in Business'
+      title: 'Explore Programs'
       pager:
         type: none
         options:
@@ -1065,113 +1063,6 @@ display:
           value:
             majors_and_programs: majors_and_programs
           group: 1
-        title:
-          id: title
-          table: node_field_data
-          field: title
-          relationship: none
-          group_type: group
-          admin_label: ''
-          entity_type: node
-          entity_field: title
-          plugin_id: string
-          operator: word
-          value: ''
-          group: 1
-          exposed: false
-          expose:
-            operator_id: title_op
-            label: ''
-            description: ''
-            use_operator: false
-            operator: title_op
-            operator_limit_selection: false
-            operator_list: {  }
-            identifier: title
-            required: false
-            remember: false
-            multiple: false
-            remember_roles:
-              authenticated: authenticated
-              anonymous: '0'
-              administrator: '0'
-              content_writer: '0'
-              content_approver: '0'
-            placeholder: ''
-          is_grouped: false
-          group_info:
-            label: ''
-            description: ''
-            identifier: ''
-            optional: true
-            widget: select
-            multiple: false
-            remember: false
-            default_group: All
-            default_group_multiple: {  }
-            group_items: {  }
-        field_level_of_study_target_id:
-          id: field_level_of_study_target_id
-          table: node__field_level_of_study
-          field: field_level_of_study_target_id
-          relationship: none
-          group_type: group
-          admin_label: ''
-          plugin_id: taxonomy_index_tid
-          operator: or
-          value:
-            338: 338
-          group: 2
-          exposed: true
-          expose:
-            operator_id: field_level_of_study_target_id_op
-            label: ''
-            description: ''
-            use_operator: false
-            operator: field_level_of_study_target_id_op
-            operator_limit_selection: false
-            operator_list: {  }
-            identifier: level_of_study
-            required: false
-            remember: false
-            multiple: false
-            remember_roles:
-              authenticated: authenticated
-              anonymous: '0'
-              administrator: '0'
-              content_writer: '0'
-              content_approver: '0'
-            reduce: false
-          is_grouped: false
-          group_info:
-            label: 'Level of Study (field_level_of_study)'
-            description: ''
-            identifier: level_of_study
-            optional: true
-            widget: radios
-            multiple: false
-            remember: false
-            default_group: All
-            default_group_multiple: {  }
-            group_items:
-              1:
-                title: ''
-                operator: or
-                value: {  }
-              2:
-                title: ''
-                operator: or
-                value: {  }
-              3:
-                title: ''
-                operator: or
-                value: {  }
-          reduce_duplicates: false
-          vid: level_of_study
-          type: select
-          hierarchy: false
-          limit: true
-          error_message: true
       filter_groups:
         operator: OR
         groups:
@@ -1199,18 +1090,7 @@ display:
       use_more_text: more
       link_display: custom_url
       link_url: /major-and-programs
-      header:
-        area_text_custom:
-          id: area_text_custom
-          table: views
-          field: area_text_custom
-          relationship: none
-          group_type: group
-          admin_label: ''
-          plugin_id: text_custom
-          empty: false
-          content: '<p class="text-center">Calvin has more than XX Business programs for whatever your interest might be. We also offer <a href="#">more scholarships</a> than anyone else.<p>'
-          tokenize: false
+      header: {  }
       footer:
         area_text_custom:
           id: area_text_custom
@@ -1231,7 +1111,6 @@ display:
         - 'languages:language_content'
         - 'languages:language_interface'
         - url
-        - user
         - 'user.node_grants:view'
         - user.permissions
       tags: {  }
