@@ -198,3 +198,27 @@ function calvin_admin_update_10006() {
     }
   }
 }
+
+/**
+ * CUDV01-271: Make focal point work on migrated images.
+ */
+function calvin_admin_update_10007() {
+  $entity_type_manager = \Drupal::entityTypeManager();
+  $file_storage = $entity_type_manager->getStorage('file');
+  $query = $file_storage->getQuery()
+    ->accessCheck(FALSE)
+    ->condition('uri', 'public://images/%/https:/%', 'LIKE');
+  $file_ids = $query->execute();
+  if (!empty($file_ids)) {
+    $files = $file_storage->loadMultiple($file_ids);
+    foreach ($files as $file) {
+      $uri = $file->getFileUri();
+      if (strpos($uri, 'https://') !== false) {
+        // Replace 'http://' with 'https://'
+        $new_uri = str_replace('https://', 'https/', $uri);
+        $file->setFileUri($new_uri);
+        $file->save();
+      }
+    }
+  }
+}
