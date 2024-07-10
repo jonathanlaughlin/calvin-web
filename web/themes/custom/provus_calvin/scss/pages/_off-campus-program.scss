@@ -354,5 +354,20 @@
   }
   table {
     border: none;
+    thead {
+      background: none;
+    }
+    tr:nth-of-type(even),
+    tr:nth-of-type(odd) {
+      background: none;
+    }
+    tr {
+      &:hover, &.hover {
+        background: none !important;
+        td, th {
+          background: none !important;
+        }
+      }
+    }
   }
 }

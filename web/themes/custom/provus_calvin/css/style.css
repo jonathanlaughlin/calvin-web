@@ -23426,6 +23426,15 @@ body.node--type-provus-page .background-transparent #navbar-main {
 
 .views-blockoff-campus-program-block-1 table {
   border: none; }
+  .views-blockoff-campus-program-block-1 table thead {
+    background: none; }
+  .views-blockoff-campus-program-block-1 table tr:nth-of-type(even),
+  .views-blockoff-campus-program-block-1 table tr:nth-of-type(odd) {
+    background: none; }
+  .views-blockoff-campus-program-block-1 table tr:hover, .views-blockoff-campus-program-block-1 table tr.hover {
+    background: none !important; }
+    .views-blockoff-campus-program-block-1 table tr:hover td, .views-blockoff-campus-program-block-1 table tr:hover th, .views-blockoff-campus-program-block-1 table tr.hover td, .views-blockoff-campus-program-block-1 table tr.hover th {
+      background: none !important; }
 
 .node--type-provus-person #block-provus-calvin-page-title {
   margin-bottom: 0; }
