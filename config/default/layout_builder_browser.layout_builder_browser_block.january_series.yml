@@ -1,0 +1,11 @@
+uuid: f7bd474f-1d96-4528-b000-a28491da1fa6
+langcode: en
+status: true
+dependencies: {  }
+id: january_series
+block_id: 'views_block:provus_advanced_calendar-block_1'
+category: provus_views
+label: 'January Series'
+image_path: ''
+image_alt: ''
+weight: -100

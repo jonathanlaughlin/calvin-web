@@ -1,0 +1,11 @@
+uuid: beba7514-e8bc-4806-9591-9c64ce872f1d
+langcode: en
+status: true
+dependencies: {  }
+id: basic_page_menu
+block_id: 'menu_block:basic-page-menu'
+category: provus_system_blocks
+label: 'Basic Page Menu'
+image_path: ''
+image_alt: ''
+weight: -100
