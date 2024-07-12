@@ -52,14 +52,83 @@ $settings['ems_event_client_id'] = 'yfcUXnpvQo-rJfUXNh2Nxw';
 $settings['ems_event_secret'] = 'JQHpkSFTvnnlat5KwWeUrz2QHBloL97-hBKnZbF4syo';
 
 $uri = $_SERVER['REQUEST_URI'];
-$url_to_match = '/go';
-$subdirectory_toredirect = '/go';
-if( strpos( $uri, $url_to_match ) === 0) {
 
-  $redirect_uri = str_replace( $url_to_match , "", $uri );
+$gourl_to_match = '/go/';
+$archieveurl_to_match = '/archive/';
+$cgiurl_to_match = '/cgi-bin/';
+$libraryurl_to_match = '/library/';
+$hhurl_to_match = '/hh/';
+
+if( strpos( $uri, $gourl_to_match ) === 0) {
+
+  $redirect_uri = str_replace( $gourl_to_match , "", $uri );
   if ( ( php_sapi_name() != "cli" ) ) {
     header( 'HTTP/1.0 301 Moved Permanently');
-    header( 'Location: https://www.' . $_SERVER[ 'HTTP_HOST' ] . $subdirectory_toredirect . $redirect_uri );
+    header( 'Location: https://www.' . $_SERVER[ 'HTTP_HOST' ] . $gourl_to_match . $redirect_uri );
+
+    if (extension_loaded('newrelic')) {
+      newrelic_name_transaction("redirect");
+    }
+
+    exit();
+  }
+
+}
+
+elseif( strpos( $uri, $archieveurl_to_match ) === 0) {
+
+  $redirect_uri = str_replace( $archieveurl_to_match , "", $uri );
+  if ( ( php_sapi_name() != "cli" ) ) {
+    header( 'HTTP/1.0 301 Moved Permanently');
+    header( 'Location: https://www.' . $_SERVER[ 'HTTP_HOST' ] . $archieveurl_to_match . $redirect_uri );
+
+    if (extension_loaded('newrelic')) {
+      newrelic_name_transaction("redirect");
+    }
+
+    exit();
+  }
+
+}
+
+elseif( strpos( $uri, $cgiurl_to_match ) === 0) {
+
+  $redirect_uri = str_replace( $cgiurl_to_match , "", $uri );
+  if ( ( php_sapi_name() != "cli" ) ) {
+    header( 'HTTP/1.0 301 Moved Permanently');
+    header( 'Location: https://www.' . $_SERVER[ 'HTTP_HOST' ] . $cgiurl_to_match . $redirect_uri );
+
+    if (extension_loaded('newrelic')) {
+      newrelic_name_transaction("redirect");
+    }
+
+    exit();
+  }
+
+}
+
+elseif( strpos( $uri, $libraryurl_to_match ) === 0) {
+
+  $redirect_uri = str_replace( $libraryurl_to_match , "", $uri );
+  if ( ( php_sapi_name() != "cli" ) ) {
+    header( 'HTTP/1.0 301 Moved Permanently');
+    header( 'Location: https://www.' . $_SERVER[ 'HTTP_HOST' ] . $libraryurl_to_match . $redirect_uri );
+
+    if (extension_loaded('newrelic')) {
+      newrelic_name_transaction("redirect");
+    }
+
+    exit();
+  }
+
+}
+
+elseif( strpos( $uri, $hhurl_to_match ) === 0) {
+
+  $redirect_uri = str_replace( $hhurl_to_match , "", $uri );
+  if ( ( php_sapi_name() != "cli" ) ) {
+    header( 'HTTP/1.0 301 Moved Permanently');
+    header( 'Location: https://www.' . $_SERVER[ 'HTTP_HOST' ] . $hhurl_to_match . $redirect_uri );
 
     if (extension_loaded('newrelic')) {
       newrelic_name_transaction("redirect");

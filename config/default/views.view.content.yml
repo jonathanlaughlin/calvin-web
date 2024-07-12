@@ -559,7 +559,7 @@ display:
           columns:
             node_bulk_form: node_bulk_form
             title: title
-            view_node: view_node
+            field_provus_smartdate_value: field_provus_smartdate_value
             type: type
             name: name
             status: status
@@ -579,8 +579,8 @@ display:
               separator: ''
               empty_column: false
               responsive: ''
-            view_node:
-              sortable: false
+            field_provus_smartdate_value:
+              sortable: true
               default_sort_order: asc
               align: ''
               separator: ''

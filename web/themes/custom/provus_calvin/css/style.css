@@ -15454,9 +15454,6 @@ body.js-off-canvas-dialog-open::after {
     text-decoration: underline; }
   .sidebar-presenters .card-img-top {
     margin-bottom: 0.9375rem; }
-    .sidebar-presenters .card-img-top img {
-      width: 4.875rem;
-      aspect-ratio: 1/1; }
   .sidebar-presenters .card-title {
     font-family: "Montserrat", sans-serif;
     font-size: 1rem;
