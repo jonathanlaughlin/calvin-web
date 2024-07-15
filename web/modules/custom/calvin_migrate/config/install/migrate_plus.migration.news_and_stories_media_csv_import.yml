@@ -81,6 +81,4 @@ process:
 destination:
   plugin: 'entity:media'
   default_bundle: image
-migration_dependencies:
-  required:
-    - news_and_stories_images_csv_import
+migration_dependencies: null

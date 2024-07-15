@@ -56,10 +56,7 @@ process:
     -
       plugin: get
       source: id
-  title:
-    -
-      plugin: get
-      source: title
+  title: title
   body/value: body
   body/format:
     plugin: default_value
@@ -76,7 +73,7 @@ process:
     -
       plugin: format_date
       source: publish_date
-      from_format: 'm/d/Y g:i A'
+      from_format: 'Y-m-d'
       to_format: Y-m-d
   field_person/target_id:
     -
@@ -108,8 +105,4 @@ process:
 destination:
   plugin: 'entity:node'
   default_bundle: provus_news
-migration_dependencies:
-  required:
-    - news_and_stories_images_csv_import
-    - news_and_stories_media_csv_import
-    - person_csv_import
+migration_dependencies: null
