@@ -21410,7 +21410,9 @@ footer.site-footer {
       @media (min-width: 75rem) {
         footer.site-footer .site-footer__bottom .container {
           padding: 0 1.5625rem; } }
-      footer.site-footer .site-footer__bottom .container p {
+      footer.site-footer .site-footer__bottom .container .title {
+        display: none; }
+      footer.site-footer .site-footer__bottom .container .field--name-field-provus-body {
         font-size: 0.75rem;
         line-height: 1.3125rem;
         font-weight: 300;
@@ -21419,12 +21421,16 @@ footer.site-footer {
         color: #C8C8C8;
         display: inline-block; }
         @media (min-width: 62rem) {
-          footer.site-footer .site-footer__bottom .container p {
+          footer.site-footer .site-footer__bottom .container .field--name-field-provus-body {
             text-align: left;
             font-size: 0.8125rem;
             line-height: 1.3125rem; } }
+      footer.site-footer .site-footer__bottom .container > div {
+        display: inline-block; }
       footer.site-footer .site-footer__bottom .container .footer-login {
         display: inline-block; }
+        footer.site-footer .site-footer__bottom .container .footer-login ul {
+          list-style-type: none; }
         footer.site-footer .site-footer__bottom .container .footer-login a {
           font-size: 0.875rem;
           color: white;
