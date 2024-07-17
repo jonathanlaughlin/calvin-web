@@ -268,7 +268,7 @@ function provus_calvin_preprocess_breadcrumb(&$variables) {
     if ($node->bundle() == 'majors_and_programs') {
       $variables['breadcrumb'][] = [
         'text' => t('Majors & Programs'),
-        'url' => '/majors-and-programs'
+        'url' => '/majors-programs'
       ];
     }
 
