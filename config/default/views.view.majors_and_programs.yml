@@ -1122,7 +1122,7 @@ display:
     display_options:
       display_description: ''
       display_extenders: {  }
-      path: majors-and-programs
+      path: majors-programs
     cache_metadata:
       max-age: -1
       contexts:
