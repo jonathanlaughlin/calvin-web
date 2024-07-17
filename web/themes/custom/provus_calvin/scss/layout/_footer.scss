@@ -239,7 +239,12 @@ footer.site-footer {
       @include media-breakpoint-up(xl) {
         padding: rem-calc(0 25);
       }
-      p {
+
+      .title {
+        display: none;
+      }
+
+      .field--name-field-provus-body {
         font-size: rem-calc(12);
         line-height: rem-calc(21);
         font-weight: 300;
@@ -254,8 +259,14 @@ footer.site-footer {
           line-height: rem-calc(21);
         }
       }
+      > div {
+        display: inline-block;
+      }
       .footer-login {
         display: inline-block;
+        ul {
+          list-style-type: none;
+        }
         a {
           font-size: rem-calc(14);
           color: $white;

@@ -222,3 +222,20 @@ function calvin_admin_update_10007() {
     }
   }
 }
+
+/**
+ * CUDV01-297: Update footer block text.
+ */
+function calvin_admin_update_10008() {
+  $entity_type_manager = \Drupal::entityTypeManager();
+  $footer = $entity_type_manager->getStorage('block_content');
+  $footer_block = $footer->load(11);
+  if ($footer_block) {
+    $footer_block->set('field_provus_title', 'Footer Copyright Text');
+    $footer_block->set('field_provus_body', [
+      'value' => '© 2024 Calvin University | All rights reserved',
+      'format' => 'full_html'
+    ]);
+    $footer_block->save();
+  }
+}
