@@ -48,6 +48,9 @@ source:
     -
       name: author
       label: Author
+    -
+      name: filename
+      label: Filename
   constants:
     DRUPAL_FILE_DIRECTORY: 'public://images/'
 process:
@@ -55,7 +58,7 @@ process:
     -
       plugin: callback
       callable: basename
-      source: featured_image
+      source: filename
     -
       plugin: skip_on_empty
       method: row

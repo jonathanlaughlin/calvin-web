@@ -17,4 +17,4 @@ env:
 install:
   - composer --verbose install
   - echo "StrictHostKeyChecking no" > ~/.ssh/config
-  - .travis/deploy.sh
+  - travis_wait 30 .travis/deploy.sh
