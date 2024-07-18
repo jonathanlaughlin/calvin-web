@@ -3398,6 +3398,10 @@ function calvin_admin_update_10009() {
           'filename' => $filename,
       ]);
 
+    if (empty($file) || empty($media)) {
+      continue;
+    }
+  
     $fid = array_key_first($file);
 
     foreach($media as $media_entity) {
