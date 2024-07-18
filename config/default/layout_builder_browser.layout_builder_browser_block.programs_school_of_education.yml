@@ -1,0 +1,11 @@
+uuid: 89849038-1b47-4c9d-ae7a-4a50f3e52a17
+langcode: en
+status: true
+dependencies: {  }
+id: programs_school_of_education
+block_id: 'views_block:majors_and_programs-block_5'
+category: provus_views
+label: 'Programs | School of Education'
+image_path: ''
+image_alt: ''
+weight: -100

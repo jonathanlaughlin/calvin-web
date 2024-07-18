@@ -1400,3 +1400,7 @@ body.js-off-canvas-dialog-open::after {
   left: rem-calc(66) !important;
   width: rem-calc(252) !important;
 }
+
+.ck-source-editing-area textarea {
+  height: 100% !important;
+}

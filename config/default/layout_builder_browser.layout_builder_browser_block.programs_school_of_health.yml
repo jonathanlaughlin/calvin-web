@@ -1,0 +1,11 @@
+uuid: e71028b6-59e6-4c14-af49-077c3361f744
+langcode: en
+status: true
+dependencies: {  }
+id: programs_school_of_health
+block_id: 'views_block:majors_and_programs-block_4'
+category: provus_views
+label: 'Programs | School of Health'
+image_path: ''
+image_alt: ''
+weight: -100

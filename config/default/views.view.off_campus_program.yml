@@ -889,27 +889,24 @@ display:
             default_group_multiple: {  }
             group_items:
               1:
+                title: Semester
+                operator: or
+                value:
+                  491: '491'
+                  488: '488'
+                  487: '487'
+                  486: '486'
+                  490: '490'
+                  489: '489'
+                  527: '527'
+              2:
                 title: 'Short Term'
                 operator: or
                 value:
-                  482: '482'
                   494: '494'
                   493: '493'
                   492: '492'
-              2:
-                title: 'Spring Semester'
-                operator: or
-                value:
-                  490: '490'
-                  489: '489'
-                  486: '486'
-              3:
-                title: 'Fall Semester'
-                operator: or
-                value:
-                  488: '488'
-                  491: '491'
-                  487: '487'
+                  482: '482'
           reduce_duplicates: true
           vid: off_campus_program_type
           type: select

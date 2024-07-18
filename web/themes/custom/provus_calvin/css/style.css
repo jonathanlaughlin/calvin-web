@@ -12518,9 +12518,9 @@ a:hover h2, a:hover .h2, a:hover h3, a:hover .h3, a:hover .node--type-majors-and
     -webkit-transform: translateY(-50%);
          -o-transform: translateY(-50%);
             transform: translateY(-50%); }
-  .cta-link:hover {
+  .cta-link:hover, .cta-link:focus {
     color: #C2002F;
-    text-decoration: underline; }
+    text-decoration: none; }
 
 .btn-outline-primary, .layout-builder-active #edit-revert {
   color: #8C2131;
@@ -12591,7 +12591,7 @@ a:hover h2, a:hover .h2, a:hover h3, a:hover .h3, a:hover .node--type-majors-and
   --bs-table-accent-bg: $white !important; }
 
 .layout-builder-add-block table tbody tr td {
-  border-bottom: 1px solid #616161; }
+  border-bottom: 1px solid #222222; }
 
 .layout-builder-add-block .tabledrag-toggle-weight-wrapper {
   display: none; }
@@ -12847,7 +12847,7 @@ a > .layout-builder__link-wrapped {
 .layout-builder-active .region-content {
   padding-top: 1.25rem; }
   .layout-builder-active .region-content .block-help-block {
-    background: #616161;
+    background: #222222;
     border: 1px solid #343a40;
     margin-left: auto;
     margin-right: auto;
@@ -13650,6 +13650,9 @@ body.js-off-canvas-dialog-open::after {
   left: 4.125rem !important;
   width: 15.75rem !important; }
 
+.ck-source-editing-area textarea {
+  height: 100% !important; }
+
 /**
  * @file
  * Styles for Tour theme.
@@ -13793,7 +13796,7 @@ body.js-off-canvas-dialog-open::after {
     .path-academic-calendar #edit-field-school-year-target-id ul li:last-child {
       padding-left: 1.875rem; }
     .path-academic-calendar #edit-field-school-year-target-id ul li a {
-      border-color: #616161;
+      border-color: #222222;
       color: #000000;
       min-width: 8.125rem; }
 
@@ -14856,7 +14859,7 @@ body.js-off-canvas-dialog-open::after {
 .provus-card-tall .card-date {
   margin: 1rem 0 0.5rem;
   font-size: 0.875rem;
-  color: #616161;
+  color: #222222;
   text-decoration: none; }
 
 .provus-card-tall .card-img-top {
@@ -15133,12 +15136,12 @@ body.js-off-canvas-dialog-open::after {
     font-family: "Montserrat", sans-serif;
     font-size: 1rem;
     line-height: 1.5rem;
-    color: #616161; }
+    color: #222222; }
     .provus-card .card-body .card-text p, .provus-card .card-body .card-text span {
       font-family: "Montserrat", sans-serif;
       font-size: 1rem;
       line-height: 1.5rem;
-      color: #616161; }
+      color: #222222; }
 
 .group-provus_card_person > .row-cols-md-4 > * {
   width: 100%; }
@@ -15202,7 +15205,7 @@ body.js-off-canvas-dialog-open::after {
         font-family: "Montserrat", sans-serif;
         font-size: 0.875rem;
         line-height: 1.3125rem;
-        color: #616161; }
+        color: #222222; }
     .node--view-mode-provus-card-person .card-img-top,
     .block-provus-card-person .card-img-top {
       border-radius: 0;
@@ -15357,7 +15360,7 @@ body.js-off-canvas-dialog-open::after {
 
 .contact-card .address {
   font-family: "Montserrat", sans-serif;
-  color: #616161;
+  color: #222222;
   font-size: 0.875rem;
   font-weight: 400;
   line-height: 1.3125rem; }
@@ -16047,7 +16050,7 @@ body.js-off-canvas-dialog-open::after {
           -ms-flex-align: start;
               align-items: flex-start;
       padding-right: 1.25rem;
-      color: #616161;
+      color: #222222;
       font-size: 1rem;
       line-height: 1.5rem;
       font-family: "Montserrat", sans-serif;
@@ -16145,7 +16148,7 @@ body.js-off-canvas-dialog-open::after {
   .mini-date-right .mini-date-fulldate {
     font-size: 1rem;
     line-height: 1.4375rem;
-    color: #616161; }
+    color: #222222; }
     .mini-date-right .mini-date-fulldate svg {
       color: #C2002F; }
     .mini-date-right .mini-date-fulldate .location {
@@ -16491,19 +16494,19 @@ body.js-off-canvas-dialog-open::after {
   padding: 0.6875rem; }
 
 .form-control::-webkit-input-placeholder {
-  color: #616161; }
+  color: #222222; }
 
 .form-control::-moz-placeholder {
-  color: #616161; }
+  color: #222222; }
 
 .form-control::-ms-input-placeholder {
-  color: #616161; }
+  color: #222222; }
 
 .form-control::placeholder {
-  color: #616161; }
+  color: #222222; }
 
 .form-control::-webkit-input-placeholder {
-  color: #616161; }
+  color: #222222; }
 
 .search-block-form .content {
   width: 100%; }
@@ -16521,7 +16524,7 @@ body.js-off-canvas-dialog-open::after {
       font-family: "Font Awesome 5 Free";
       font-weight: 900;
       font-size: 0.875rem;
-      color: #616161;
+      color: #222222;
       content: "\f002";
       position: absolute;
       top: 0.875rem;
@@ -16672,9 +16675,9 @@ body.js-off-canvas-dialog-open::after {
       font-family: "Montserrat", sans-serif;
       font-size: 0.875rem;
       line-height: 1.3125rem;
-      color: #616161;
+      color: #222222;
       font-weight: 400;
-      color: #616161; }
+      color: #222222; }
     .block-provus-stat-group .col .stat-group-number * {
       color: #8C2131;
       font-family: "Fjalla One", sans-serif;
@@ -16959,7 +16962,7 @@ a.list-group-item {
     font-size: 0.75rem;
     font-weight: 400;
     line-height: 0.9375rem;
-    color: #616161; }
+    color: #222222; }
     @media (min-width: 48rem) {
       .majors-programs__delivery {
         width: 30%; } }
@@ -16998,7 +17001,7 @@ a.list-group-item {
     font-size: 0.75rem;
     font-weight: 400;
     line-height: 0.9375rem;
-    color: #616161;
+    color: #222222;
     margin-top: 0.5rem; }
     @media (min-width: 48rem) {
       .majors-programs__degree {
@@ -17592,6 +17595,9 @@ a.list-group-item {
         text-decoration: underline;
         position: relative;
         padding-right: 1.5625rem; }
+        .multi-image__second .link a:hover, .multi-image__second .link a:focus, .multi-image__first .link a:hover, .multi-image__first .link a:focus {
+          color: #8C2131;
+          text-decoration: none; }
         @media (min-width: 48rem) {
           .multi-image__second .link a, .multi-image__first .link a {
             font-size: 1.75rem;
@@ -17932,7 +17938,7 @@ a.list-group-item {
   margin-top: 0;
   font-size: 1rem;
   line-height: 1.5rem;
-  color: #616161;
+  color: #222222;
   font-family: "Montserrat", sans-serif; }
 
 .exclude-node-title .block-page-title-block {
@@ -18152,7 +18158,7 @@ body.lg-on {
           text-decoration: underline; }
         .gallery-container__items .card .card-body .card-subtitle {
           font-weight: 400;
-          color: #616161;
+          color: #222222;
           font-size: 0.875rem;
           line-height: 1.5rem; }
   @media (min-width: 48rem) {
@@ -18702,7 +18708,7 @@ body.lg-on {
       color: #000000;
       font-size: 0.625rem;
       line-height: 0.75rem;
-      color: #616161; }
+      color: #222222; }
       #block-provus-calvin-fullcalendarblock .fc-daygrid-event .fc-event-main .fc-event-title::first-line {
         font-weight: 600;
         text-transform: uppercase; }
@@ -18947,7 +18953,7 @@ body.lg-on {
     line-height: 1.5rem;
     max-width: 42.375rem;
     margin: 0 auto;
-    color: #616161;
+    color: #222222;
     margin-top: 0.625rem;
     text-align: center; }
   .block-schedule-events .events__wrapper .events__container {
@@ -19016,7 +19022,7 @@ body.lg-on {
               font-size: 1rem;
               line-height: 1.5rem;
               font-weight: 400;
-              color: #616161; }
+              color: #222222; }
               .block-schedule-events .events__wrapper .events__container .events-row .events-group__item .body p a {
                 color: #000000;
                 position: relative;
@@ -19466,7 +19472,7 @@ body.lg-on {
           width: auto;
           margin-bottom: 1rem;
           max-width: 22.25rem;
-          color: #616161; }
+          color: #222222; }
           .slide-show-with-items-container .slide-show-item-content .text-container .slide-body *__link {
             color: inherit; }
             .slide-show-with-items-container .slide-show-item-content .text-container .slide-body *__link:hover {
@@ -20065,35 +20071,26 @@ main ul:not(.nav):not(.menu):not(.contextual-links):not(.list-group):not(.styled
       left: 0.1875rem;
       width: 0.1875rem;
       height: 0.1875rem;
-      background-color: #616161; }
+      background-color: #222222; }
 
 li {
   font-family: "Montserrat", sans-serif;
   font-size: 1rem;
   font-style: normal;
   font-weight: 400;
-  color: #616161;
+  color: #222222;
   line-height: 2.375rem; }
 
-.ck-content ol, ol {
-  counter-reset: my-counter 0;
-  list-style-type: none !important; }
-  .ck-content ol li::before, ol li::before {
-    font-size: 1rem;
-    line-height: 2.375rem;
-    counter-increment: my-counter;
-    content: counter(my-counter) ".";
-    margin-right: 0.625rem; }
-  .ck-content ol .ck-list-bogus-paragraph, ol .ck-list-bogus-paragraph {
-    display: inline; }
+.ck-content ol .ck-list-bogus-paragraph, ol .ck-list-bogus-paragraph {
+  display: inline; }
 
 .ck-content ul {
   margin-left: 1.25rem; }
   .ck-content ul.styled {
     margin-left: 0; }
 
-ol, ul, ul:not(.nav):not(.contextual-links) {
-  padding-left: 0 !important; }
+main ol, main ul, main ul:not(.nav):not(.contextual-links) {
+  padding-left: 1.25rem !important; }
 
 ol.styled li, ul.styled li {
   list-style: none;
@@ -20139,7 +20136,7 @@ body, p {
   font-family: "Montserrat", sans-serif;
   font-size: 1rem;
   line-height: 1.5rem;
-  color: #616161; }
+  color: #222222; }
 
 .toastify,
 .glb-form-element,
@@ -21402,6 +21399,8 @@ footer.site-footer {
   footer.site-footer .site-footer__bottom {
     background-color: #121212;
     padding: 0.75rem 0; }
+    footer.site-footer .site-footer__bottom p {
+      color: white; }
     footer.site-footer .site-footer__bottom .container {
       max-width: 80rem; }
       @media (min-width: 62rem) {
@@ -21942,7 +21941,7 @@ body[class*="layout"] .header {
       body[class*="layout"] .header .tbm-block span,
       body[class*="layout"] .header .tbm-block a {
         font-family: "Montserrat", sans-serif;
-        color: #616161;
+        color: #222222;
         font-weight: 400;
         font-size: 0.8125rem;
         line-height: 1.5625rem;
@@ -22356,7 +22355,7 @@ body.node--type-provus-page .background-transparent #navbar-main {
 .breadcrumb {
   margin: 0.9375rem 0 1.875rem 0.9375rem; }
   .breadcrumb li {
-    color: #616161;
+    color: #222222;
     font-family: "Montserrat", sans-serif;
     font-size: 0.75rem;
     font-style: normal;
@@ -22366,7 +22365,7 @@ body.node--type-provus-page .background-transparent #navbar-main {
     .breadcrumb li:before {
       display: none; }
     .breadcrumb li a {
-      color: #616161;
+      color: #222222;
       font-family: "Montserrat", sans-serif;
       font-size: 0.75rem;
       font-style: normal;
@@ -22699,7 +22698,7 @@ body.node--type-provus-page .background-transparent #navbar-main {
       -webkit-align-items: center;
           -ms-flex-align: center;
               align-items: center;
-      color: #616161; }
+      color: #222222; }
       @media (min-width: 48rem) {
         .view-provus-events.view-display-id-event_content .event__date-time__item {
           padding: 0.9375rem 1.25rem; } }
@@ -22730,7 +22729,7 @@ body.node--type-provus-page .background-transparent #navbar-main {
     .view-provus-events.view-display-id-event_content .event__off-campus p {
       margin: 0;
       text-decoration: none;
-      color: #616161;
+      color: #222222;
       text-transform: none; }
   .view-provus-events.view-display-id-event_content .event__deadline {
     font-family: "Montserrat", sans-serif;
@@ -22794,7 +22793,7 @@ body.node--type-provus-page .background-transparent #navbar-main {
     font-size: 1rem;
     line-height: 1.5rem; }
     .view-provus-events.view-display-id-event_content .event__location__address * {
-      color: #616161; }
+      color: #222222; }
     .view-provus-events.view-display-id-event_content .event__location__address h4, .view-provus-events.view-display-id-event_content .event__location__address .h4 {
       color: #000000;
       margin: 0 0 1.875rem; }
@@ -22961,7 +22960,7 @@ body.node--type-provus-page .background-transparent #navbar-main {
       line-height: 1.8125rem;
       font-weight: 500;
       font-style: italic;
-      color: #616161;
+      color: #222222;
       margin-top: 0; }
     .live-stream-node .live-stream-header .type {
       display: -webkit-box;
@@ -23200,7 +23199,7 @@ body.node--type-provus-page .background-transparent #navbar-main {
     line-height: 1.5rem;
     font-weight: 500;
     font-style: italic;
-    color: #616161; }
+    color: #222222; }
   .node--type-off-campus-programs .field-blocknodeoff-campus-programsfield-program-directors .card-body .card-contact {
     margin-top: 0.625rem;
     display: -webkit-box;
@@ -23242,7 +23241,7 @@ body.node--type-provus-page .background-transparent #navbar-main {
     font-size: 1rem;
     line-height: 1.5rem;
     text-align: center;
-    color: #616161;
+    color: #222222;
     max-width: 49.1875rem;
     margin: 0 auto; }
   .node--type-off-campus-programs .program-details .field--name-field-program-details-accordion {
@@ -23311,7 +23310,7 @@ body.node--type-provus-page .background-transparent #navbar-main {
         font-weight: 400;
         text-transform: uppercase; }
       .node--type-off-campus-programs .views-blockoff-campus-program-related-off-campus-programs .content .view-content table td {
-        color: #616161; }
+        color: #222222; }
       .node--type-off-campus-programs .views-blockoff-campus-program-related-off-campus-programs .content .view-content table td.views-field-field-banner-image {
         padding: 1.4375rem 0; }
         .node--type-off-campus-programs .views-blockoff-campus-program-related-off-campus-programs .content .view-content table td.views-field-field-banner-image img {
@@ -23324,7 +23323,7 @@ body.node--type-provus-page .background-transparent #navbar-main {
         padding: 1.5625rem 0.625rem;
         font-size: 0.875rem;
         line-height: 1.3125rem;
-        color: #616161; }
+        color: #222222; }
         .node--type-off-campus-programs .views-blockoff-campus-program-related-off-campus-programs .content .view-content table td.views-field-title a,
         .node--type-off-campus-programs .views-blockoff-campus-program-related-off-campus-programs .content .view-content table td.views-field-field-off-campus-dates a,
         .node--type-off-campus-programs .views-blockoff-campus-program-related-off-campus-programs .content .view-content table td.views-field-field-gpa a {
@@ -23705,7 +23704,7 @@ body.node--type-provus-page .background-transparent #navbar-main {
       line-height: 1.5rem;
       margin: 0 0 1.5625rem;
       display: block;
-      color: #616161; }
+      color: #222222; }
       .place-node .main-content .content-body .geolocation__location .room-number {
         display: inline-block;
         margin-right: 0.3125rem; }
@@ -23819,7 +23818,7 @@ body.node--type-provus-page .background-transparent #navbar-main {
       line-height: 1.8125rem;
       font-weight: 500;
       font-style: italic;
-      color: #616161;
+      color: #222222;
       margin-top: 0; }
     .place-node .place-header .type {
       display: block;
@@ -23881,7 +23880,7 @@ body.node--type-provus-page .background-transparent #navbar-main {
 .view-provus-basic-search .views-field-search-api-url,
 .view-provus-basic-search .views-field-search-api-excerpt {
   font-size: 0.875rem;
-  color: #616161;
+  color: #222222;
   line-height: 1.5rem;
   font-weight: 400; }
 
@@ -23931,7 +23930,7 @@ body.node--type-provus-page .background-transparent #navbar-main {
 .views-exposed-filter-blockprovus-basic-search-page-1 .form-type-textfield {
   margin: 0.3125rem; }
   .views-exposed-filter-blockprovus-basic-search-page-1 .form-type-textfield .form-control {
-    color: #616161;
+    color: #222222;
     border: 1px solid #D6D6D6;
     font-size: 1rem;
     font-weight: 400px;

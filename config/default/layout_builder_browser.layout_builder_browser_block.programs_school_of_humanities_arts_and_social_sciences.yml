@@ -1,0 +1,11 @@
+uuid: 8d7f835e-8429-41db-9af3-1b6607b00c94
+langcode: en
+status: true
+dependencies: {  }
+id: programs_school_of_humanities_arts_and_social_sciences
+block_id: 'views_block:majors_and_programs-block_6'
+category: provus_views
+label: 'Programs | School of Humanities, Arts and Social Sciences'
+image_path: ''
+image_alt: ''
+weight: -100

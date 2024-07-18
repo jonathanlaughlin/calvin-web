@@ -230,6 +230,10 @@ footer.site-footer {
     background-color: $background-black;
     padding: rem-calc(12 0);
 
+    p {
+      color: $white;
+    }
+
     .container {
       max-width: rem-calc(1280px);
       @include media-breakpoint-up(lg) {
