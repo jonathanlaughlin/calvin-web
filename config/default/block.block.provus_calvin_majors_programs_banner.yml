@@ -27,4 +27,4 @@ visibility:
   request_path:
     id: request_path
     negate: false
-    pages: "/majors-and-programs\r\n/majors-and-programs?*"
+    pages: "/majors-programs\r\n/majors-programs?*"

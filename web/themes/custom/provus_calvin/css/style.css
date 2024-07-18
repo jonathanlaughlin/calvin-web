@@ -14508,8 +14508,8 @@ body.js-off-canvas-dialog-open::after {
   font-size: 1rem;
   font-weight: 400; }
 
-.node--type-majors-and-programs .component__large-banner,
-.path-majors-and-programs .component__large-banner,
+.node--type-majors-programs .component__large-banner,
+.path-majors-programs .component__large-banner,
 .node--type-provus-page .component__large-banner {
   margin-bottom: 0; }
 
