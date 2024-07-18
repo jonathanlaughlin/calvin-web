@@ -48,6 +48,9 @@ source:
     -
       name: author
       label: Author
+    - 
+      name: news_type
+      label: News Type
     -
       name: filename
       label: Filename
