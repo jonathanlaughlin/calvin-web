@@ -1,0 +1,11 @@
+uuid: aac306d9-a865-45d7-8b58-a13996d2f286
+langcode: en
+status: true
+dependencies: {  }
+id: programs_school_of_graduate_and_continuing_studies
+block_id: 'views_block:majors_and_programs-block_8'
+category: provus_views
+label: 'Programs | School of Graduate and Continuing Studies'
+image_path: ''
+image_alt: ''
+weight: -100

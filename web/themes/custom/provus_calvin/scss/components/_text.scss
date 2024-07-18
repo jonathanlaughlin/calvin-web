@@ -30,17 +30,6 @@ li {
 }
 
 .ck-content ol, ol {
-  counter-reset: my-counter 0;
-  list-style-type: none !important;
-  li {
-    &::before {
-      font-size: rem-calc(16);
-      line-height: rem-calc(38);
-      counter-increment: my-counter;
-      content: counter(my-counter) ".";
-      margin-right: rem-calc(10);
-    }
-  }
   .ck-list-bogus-paragraph {
     display: inline;
   }
@@ -52,9 +41,10 @@ li {
     margin-left: 0;
   }
 }
-
-ol, ul, ul:not(.nav):not(.contextual-links) {
-  padding-left: 0 !important;
+main {
+  ol, ul, ul:not(.nav):not(.contextual-links) {
+    padding-left: rem-calc(20) !important;
+  }
 }
 
 ol, ul {

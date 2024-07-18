@@ -1,0 +1,11 @@
+uuid: 99238ce9-cad9-4633-849f-6c7f67679d9f
+langcode: en
+status: true
+dependencies: {  }
+id: programs_school_of_stem
+block_id: 'views_block:majors_and_programs-block_7'
+category: provus_views
+label: 'Programs | School of STEM'
+image_path: ''
+image_alt: ''
+weight: -100

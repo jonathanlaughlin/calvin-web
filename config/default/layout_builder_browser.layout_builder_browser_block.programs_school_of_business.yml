@@ -1,0 +1,11 @@
+uuid: bc4c3aef-7afa-46fe-95a0-3fd5fc2aadcc
+langcode: en
+status: true
+dependencies: {  }
+id: programs_school_of_business
+block_id: 'views_block:majors_and_programs-block_3'
+category: provus_views
+label: 'Programs | School of Business'
+image_path: ''
+image_alt: ''
+weight: -100
