@@ -500,6 +500,20 @@ function calvin_admin_form_alter(&$form, FormStateInterface &$form_state, $form_
       $form['elements']['birthday']['day']['#options'][$i] = $i;
     }
   }
+
+  if (!empty($form['#id']) && $form['#id'] === 'views-exposed-form-majors-and-programs-majors-and-programs') {
+
+    // Get option grad and undergrad.
+    $options = [];
+    foreach($form['level_of_study']['#options'] as $key => $option) {
+      if (strtolower($option) == 'graduate' || strtolower($option) == 'undergraduate') {
+        $options[$key] = $option;
+      }
+    }
+
+    // Apply the new option.
+    $form['level_of_study']['#options'] = $options;
+  }
 }
 
 /**

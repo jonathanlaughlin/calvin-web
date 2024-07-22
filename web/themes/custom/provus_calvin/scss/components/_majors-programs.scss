@@ -115,10 +115,7 @@
     background-color: $background-grey-v2;
     display: flex;
     align-items: center;
-
-    @include media-breakpoint-up(lg) {
-      padding: 0 rem-calc(30);
-    }
+    padding: 0 rem-calc(30);
 
     .js-form-item-title {
       .search-icon {
@@ -188,11 +185,16 @@
           }
         }
 
+        .majors-programs__search {
+          display: flex;
+          justify-content: center;
+          column-gap: rem-calc(25);
+        }
+
         .js-form-item-title {
-          margin: auto 0 auto auto !important;
           width: 100%;
           max-width: rem-calc(995);
-          padding: rem-calc(40) rem-calc(25);
+          padding: rem-calc(40) 0;
 
           @include media-breakpoint-up(lg) {
             padding: rem-calc(40) 0;
@@ -272,11 +274,8 @@
             }
             li {
               padding-left: 0 !important;
-              display: none;
-              &:nth-child(5),&:nth-child(8) {
-                display: block;
-              }
-              &:nth-child(5) {
+      
+              &:first-child {
                 @include media-breakpoint-down(md) {
                   padding-left: 0;
                 }
@@ -738,4 +737,3 @@
     }
   }
 }
-

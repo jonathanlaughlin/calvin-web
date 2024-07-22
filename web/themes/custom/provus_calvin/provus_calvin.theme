@@ -264,14 +264,6 @@ function provus_calvin_preprocess_breadcrumb(&$variables) {
         'url' => '/events/day'
       ];
     }
-    // Marjors & Programs.
-    if ($node->bundle() == 'majors_and_programs') {
-      $variables['breadcrumb'][] = [
-        'text' => t('Majors & Programs'),
-        'url' => '/majors-and-programs'
-      ];
-    }
-
     if ($node && $node->bundle() == 'provus_news') {
       $news_type = null;
       if ($node->field_news_type->entity) {

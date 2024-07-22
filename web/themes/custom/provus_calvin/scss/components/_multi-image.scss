@@ -51,6 +51,12 @@
         position: relative;
         padding-right: 25px;
 
+        &:hover,
+        &:focus {
+          color: $primary;
+          text-decoration: none;
+        }
+
         @include media-breakpoint-up(md) {
           font-size: rem-calc(28);
           line-height: rem-calc(38);
