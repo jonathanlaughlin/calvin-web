@@ -6,8 +6,7 @@
  */
 use Drupal\Core\Entity\EntityInterface;
 use Drupal\Core\Form\FormStateInterface;
-use Drupal\taxonomy\Entity\Term;
-use Drupal\taxonomy\Entity\Vocabulary;
+use Drupal\Core\Cache\Cache;
 
 /**
  * Implements hook_form_FORM_ID_alter().
@@ -562,5 +561,15 @@ function calvin_admin_node_presave(EntityInterface $entity) {
         ]
       ]);
     }
+  }
+}
+
+/**
+ * Implements hook_ENTITY_TYPE_presave().
+ */
+function calvin_admin_block_content_presave(EntityInterface $entity) {
+  if (!$entity->isNew()) {
+    $tags[] = 'block:' . $entity->id();
+    Cache::invalidateTags($tags);
   }
 }
