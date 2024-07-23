@@ -4,5 +4,5 @@ status: true
 dependencies: {  }
 name: Region
 vid: program_region
-description: 'off Campus Program Region'
+description: 'Off-Campus Program Region'
 weight: 0

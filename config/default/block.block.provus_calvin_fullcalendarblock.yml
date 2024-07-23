@@ -10,7 +10,7 @@ dependencies:
 id: provus_calvin_fullcalendarblock
 theme: provus_calvin
 region: content
-weight: -13
+weight: -17
 provider: null
 plugin: fullcalendar_block
 settings:

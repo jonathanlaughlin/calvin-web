@@ -2,7 +2,7 @@ uuid: ddc052da-dae6-4eff-91d9-36d3b49c1bf1
 langcode: en
 status: true
 dependencies: {  }
-name: 'Sub Type'
+name: Spark
 vid: spark_sub_type
-description: ''
+description: 'Filter by category'
 weight: 0
