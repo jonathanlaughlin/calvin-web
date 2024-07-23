@@ -1,0 +1,28 @@
+uuid: 8e59d28f-2f28-4cbe-8317-4b0215914809
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.provus_news
+  module:
+    - system
+    - views
+  theme:
+    - provus_calvin
+id: provus_calvin_exposedformprovus_newsall_publications
+theme: provus_calvin
+region: content
+weight: -21
+provider: null
+plugin: 'views_exposed_filter_block:provus_news-all_publications'
+settings:
+  id: 'views_exposed_filter_block:provus_news-all_publications'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /publications

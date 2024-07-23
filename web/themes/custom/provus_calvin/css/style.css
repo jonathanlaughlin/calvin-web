@@ -19218,12 +19218,17 @@ body.lg-on {
   .block-sidebar-custom-menu ul.nav,
   .node-sidebar .block-menu ul.nav {
     display: none;
-    margin: 0; }
+    margin: 0;
+    padding-left: 0 !important; }
     @media (min-width: 48rem) {
       .menu-blockbasic-page-menu ul.nav,
       .block-sidebar-custom-menu ul.nav,
       .node-sidebar .block-menu ul.nav {
         display: block; } }
+    .menu-blockbasic-page-menu ul.nav ul,
+    .block-sidebar-custom-menu ul.nav ul,
+    .node-sidebar .block-menu ul.nav ul {
+      padding-left: 0 !important; }
     .menu-blockbasic-page-menu ul.nav li,
     .block-sidebar-custom-menu ul.nav li,
     .node-sidebar .block-menu ul.nav li {
@@ -21539,6 +21544,9 @@ body[class*="layout"] .header {
         line-height: 2.375rem;
         font-weight: 400;
         opacity: 0.7; }
+        body[class*="layout"] .header__info--mobile .nav-item .nav-link:hover, body[class*="layout"] .header__info--mobile .nav-item .nav-link:focus {
+          color: white;
+          opacity: 1; }
       body[class*="layout"] .header__info--mobile .header__info {
         display: block; }
         body[class*="layout"] .header__info--mobile .header__info__content {
@@ -21596,6 +21604,9 @@ body[class*="layout"] .header {
           line-height: 2.375rem;
           font-weight: 400;
           opacity: 0.7; }
+          body[class*="layout"] .header__secondary--mobile .nav-item .nav-link:hover, body[class*="layout"] .header__secondary--mobile .nav-item .nav-link:focus {
+            color: white;
+            opacity: 1; }
   body[class*="layout"] .header__primary nav {
     padding: 0; }
   body[class*="layout"] .header__primary .nav-item .nav-link {
@@ -22044,7 +22055,7 @@ body[class*="layout"] .header {
         width: 100%; }
       body[class*="layout"] .header .tbm--mobile .tbm-item .tbm-link {
         font-family: "Montserrat", sans-serif;
-        color: white;
+        color: white !important;
         font-weight: 500;
         font-size: 0.9375rem;
         line-height: 1.5;
@@ -22058,8 +22069,9 @@ body[class*="layout"] .header {
             line-height: 1.5625rem;
             padding: 0.625rem 1.25rem;
             border-bottom: 0; } }
-        body[class*="layout"] .header .tbm--mobile .tbm-item .tbm-link:hover {
-          background-color: transparent; }
+        body[class*="layout"] .header .tbm--mobile .tbm-item .tbm-link:hover, body[class*="layout"] .header .tbm--mobile .tbm-item .tbm-link:focus {
+          background-color: transparent;
+          text-decoration: underline !important; }
 
 body[class*="layout"] #navbar-top {
   background: #000000;
