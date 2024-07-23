@@ -48,6 +48,15 @@
     .email * {
       color: $black !important;
     }
+    .card-title a {
+      &:hover,
+      &:focus {
+        color: $primary-shade !important;
+        span {
+          color: $primary-shade !important;
+        }
+      }
+    }
   }
 }
 

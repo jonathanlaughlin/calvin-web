@@ -57,3 +57,12 @@
 .file {
   padding-left: 0;
 }
+
+main {
+  ul, ol {
+    li {
+      margin-bottom: rem-calc(20);
+      line-height: 1.5rem;
+    }
+  }
+}
