@@ -229,10 +229,7 @@ footer.site-footer {
   .site-footer__bottom {
     background-color: $background-black;
     padding: rem-calc(12 0);
-
-    p {
-      color: $white;
-    }
+    opacity: 75% !important;
 
     .container {
       max-width: rem-calc(1280px);
@@ -248,28 +245,41 @@ footer.site-footer {
         display: none;
       }
 
-      .field--name-field-provus-body {
-        font-size: rem-calc(12);
-        line-height: rem-calc(21);
-        font-weight: 300;
-        margin: 0;
-        text-align: center;
-        color: $footer-link;
+      .block-provus-basic-text {
         display: inline-block;
+      }
 
-        @include media-breakpoint-up(lg) {
-          text-align: left;
-          font-size: rem-calc(13);
-          line-height: rem-calc(21);
+      .field--name-field-provus-body {
+        * {
+          color: $white !important;
         }
+        p, a {
+          font-size: rem-calc(12);
+          line-height: rem-calc(21);
+          font-weight: 300;
+          margin: 0;
+          text-align: center;
+          display: inline-block;
+          
+
+          @include media-breakpoint-up(lg) {
+            text-align: left;
+            font-size: rem-calc(13);
+            line-height: rem-calc(21);
+          }
+        }
+
+        strong {
+          font-weight: 600 !important;
+        }
+
       }
-      > div {
-        display: inline-block;
-      }
+      
       .footer-login {
         display: inline-block;
         ul {
           list-style-type: none;
+          padding: 0;
         }
         a {
           font-size: rem-calc(14);

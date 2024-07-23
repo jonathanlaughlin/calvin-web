@@ -86,6 +86,11 @@ function provus_calvin_preprocess_links(&$vars) {
  * Implements hook_preprocess_HOOK() for block templates.
  */
 function provus_calvin_preprocess_block(&$variables) {
+  if ($variables['derivative_plugin_id'] == '37b57104-3a1d-49cf-9200-e9670499ed60') {
+    if (!empty($variables['content']['#block_content'])) {
+      $variables['#cache']['tags'][] = 'block:' . $variables['content']['#block_content']->id();
+    }
+  }
   if ($variables['base_plugin_id'] === 'inline_block') {
     // Assign class identifier to all inline block.
     $variables['attributes']['class'][] = "provus-component";
