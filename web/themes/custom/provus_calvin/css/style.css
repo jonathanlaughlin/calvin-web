@@ -14682,6 +14682,10 @@ body.js-off-canvas-dialog-open::after {
   .card.card-tall .card-title *,
   .card.card-tall .email * {
     color: #000000 !important; }
+  .card.card-tall .card-title a:hover, .card.card-tall .card-title a:focus {
+    color: #8C2131 !important; }
+    .card.card-tall .card-title a:hover span, .card.card-tall .card-title a:focus span {
+      color: #8C2131 !important; }
 
 .card-header {
   padding: 1rem 1.25rem; }
@@ -16919,6 +16923,10 @@ a.list-group-item {
 
 .file {
   padding-left: 0; }
+
+main ul li, main ol li {
+  margin-bottom: 1.25rem;
+  line-height: 1.5rem; }
 
 .majors-programs {
   display: -webkit-box;
@@ -20103,25 +20111,28 @@ li {
 main ol, main ul, main ul:not(.nav):not(.contextual-links) {
   padding-left: 1.25rem !important; }
 
-ol.styled li, ul.styled li {
-  list-style: none;
-  padding-left: 0;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
-  display: flex; }
-  ol.styled li::before, ul.styled li::before {
-    font-family: "Font Awesome 5 Free";
-    content: '\f00c';
-    color: #F3CD01;
-    position: initial;
-    background: none;
-    font-weight: 900;
-    -webkit-text-stroke: 0.05625rem white;
-    margin-right: 1.25rem; }
+ol.styled, ul.styled {
+  padding-left: 0 !important; }
+  ol.styled li, ul.styled li {
+    list-style: none;
+    padding-left: 1.875rem;
+    position: relative; }
+    ol.styled li::before, ul.styled li::before {
+      font-family: "Font Awesome 5 Free";
+      content: '\f00c';
+      color: #F3CD01;
+      position: initial;
+      background: none;
+      font-weight: 900;
+      -webkit-text-stroke: 0.05625rem white;
+      margin-right: 1.25rem;
+      position: absolute;
+      left: 0; }
+  ol.styled .ck-list-bogus-paragraph, ul.styled .ck-list-bogus-paragraph {
+    display: inline; }
 
-ol.styled .ck-list-bogus-paragraph, ul.styled .ck-list-bogus-paragraph {
-  display: inline; }
+main ul.styled, main ul.styled:not(.nav):not(.contextual-links) {
+  padding-left: 0 !important; }
 
 .text-muted {
   color: #C2002F; }

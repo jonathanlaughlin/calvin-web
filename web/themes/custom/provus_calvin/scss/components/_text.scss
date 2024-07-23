@@ -49,10 +49,11 @@ main {
 
 ol, ul {
   &.styled {
+    padding-left: 0 !important;
     li {
       list-style: none;
-      padding-left: 0;
-      display: flex;
+      padding-left: rem-calc(30);
+      position: relative;
       &::before {
         font-family: "Font Awesome 5 Free";
         content: '\f00c';
@@ -62,12 +63,18 @@ ol, ul {
         font-weight: 900;
         -webkit-text-stroke: rem-calc(0.9) $white;
         margin-right: rem-calc(20);
+        position: absolute;
+        left: 0;
       }
     }
     .ck-list-bogus-paragraph {
       display: inline;
     }
   }
+}
+
+main ul.styled, main ul.styled:not(.nav):not(.contextual-links) {
+  padding-left: 0 !important;
 }
 
 // Muted colors
