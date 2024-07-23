@@ -51,8 +51,18 @@
 {% endif %}
 <div{{ attributes.addClass(classes) }}>
   {% if content.field_provus_media_image|render %}
-    <div class="component__large-banner-bg component__large-banner-bg--desktop" style="background: url('{{ file_url(content.field_provus_media_image[0]['#media'].field_media_image.entity.uri.value | image_style(background_image_style)) }}') no-repeat center right;"></div>
-    <div class="component__large-banner-bg component__large-banner-bg--mobile" style="background: url('{{ file_url(content.field_provus_media_image[0]['#media'].field_media_image.entity.uri.value | image_style(background_image_style ~ '_mobile')) }}') no-repeat center right;"></div>
+    <div class="
+      component__large-banner-bg 
+      component__large-banner-bg--desktop" 
+      style="background: url('{{ file_url(content.field_provus_media_image[0]['#media'].field_media_image.entity.uri.value | image_style(background_image_style)) }}')
+       no-repeat center right;">
+    </div>
+    <div class="
+      component__large-banner-bg 
+      component__large-banner-bg--mobile" 
+      style="background: url('{{ file_url(content.field_provus_media_image[0]['#media'].field_media_image.entity.uri.value | image_style(background_image_style ~ '_mobile')) }}') 
+      no-repeat center right;">
+    </div>
   {% endif %}
   {{ title_prefix }}
   {% if label %}
@@ -60,42 +70,52 @@
   {% endif %}
   {{ title_suffix }}
   {% block content %}
-    <div{{ content_attributes.addClass('component__large-banner-inner container') }}>
-      <div class="component__large-banner-content">
-        {% if content.field_eyebrow %}
-          <span class="large-banner-eyebrow">{{ content.field_eyebrow }}</span>
-        {% endif %}
-        {% if content.field_provus_title %}
-          <h1 class="large-banner-title">{{ content.field_provus_title }}</h1>
-        {% endif %}
-        {% if content.field_program[0]['#title'] is not empty or content.field_location[0]['#title'] is not empty %}
-          <div class="large-banner-tags">
-            {% if content.field_program[0]['#title'] is not empty %}
-              <span class="program">{{ content.field_program[0]['#title'] }}</span>
-            {% endif %}
-            {% if content.field_location[0]['#title'] is not empty %}
-              <span class="location">{{ content.field_location[0]['#title'] }}</span>
-            {% endif %}
-          </div>
-        {% endif %}
-        {% if content.field_provus_body %}
-          <div class="large-banner-body">{{ content.field_provus_body }}</div>
-        {% endif %}
-        {% if content.field_provus_links %}
-          <div class="large-banner-links">
-          {% for key, item in content.field_provus_links %}
-            {% if key|first != '#' %}
-              <a class="btn btn-primary " href="{{ item['#url'] }}">{{ item['#title'] }}</a>
-            {% endif %}
-          {% endfor %}
+    {% if content.field_eyebrow or 
+      content.field_provus_title or 
+      content.field_program[0]['#title'] is not empty or
+      content.field_location[0]['#title'] or 
+      content.field_location[0]['#title'] is not empty or 
+      content.field_provus_body or
+      content.field_provus_links or
+      content.field_badge_image
+    %}
+      <div{{ content_attributes.addClass('component__large-banner-inner container') }}>
+        <div class="component__large-banner-content">
+          {% if content.field_eyebrow %}
+            <span class="large-banner-eyebrow">{{ content.field_eyebrow }}</span>
+          {% endif %}
+          {% if content.field_provus_title %}
+            <h1 class="large-banner-title">{{ content.field_provus_title }}</h1>
+          {% endif %}
+          {% if content.field_program[0]['#title'] is not empty or content.field_location[0]['#title'] is not empty %}
+            <div class="large-banner-tags">
+              {% if content.field_program[0]['#title'] is not empty %}
+                <span class="program">{{ content.field_program[0]['#title'] }}</span>
+              {% endif %}
+              {% if content.field_location[0]['#title'] is not empty %}
+                <span class="location">{{ content.field_location[0]['#title'] }}</span>
+              {% endif %}
+            </div>
+          {% endif %}
+          {% if content.field_provus_body %}
+            <div class="large-banner-body">{{ content.field_provus_body }}</div>
+          {% endif %}
+          {% if content.field_provus_links %}
+            <div class="large-banner-links">
+            {% for key, item in content.field_provus_links %}
+              {% if key|first != '#' %}
+                <a class="btn btn-primary " href="{{ item['#url'] }}">{{ item['#title'] }}</a>
+              {% endif %}
+            {% endfor %}
+            </div>
+          {% endif %}
+        </div>
+        {% if content.field_badge_image|render %}
+          <div class="component__large-banner-badge">
+            <img src="{{ file_url(content.field_badge_image[0]['#media'].field_media_image.entity.uri.value | image_style('large_banner_badge')) }}" alt="badge">
           </div>
         {% endif %}
       </div>
-      {% if content.field_badge_image|render %}
-        <div class="component__large-banner-badge">
-          <img src="{{ file_url(content.field_badge_image[0]['#media'].field_media_image.entity.uri.value | image_style('large_banner_badge')) }}" alt="badge">
-        </div>
-      {% endif %}
-    </div>
+    {% endif %}
   {% endblock %}
 </div>

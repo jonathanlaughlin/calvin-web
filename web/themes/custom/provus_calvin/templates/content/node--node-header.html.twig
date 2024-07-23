@@ -86,8 +86,18 @@
 
 <div{{ attributes.addClass(classes) }}>
   {% if content.field_banner_image|render %}
-    <div class="component__large-banner-bg component__large-banner-bg--desktop" style="background: url('{{ node.field_banner_image|file_uri|image_style('provus_short_banner') }}') no-repeat center right;"></div>
-    <div class="component__large-banner-bg component__large-banner-bg--mobile" style="background: url('{{ node.field_banner_image|file_uri|image_style('provus_short_banner_mobile') }}') no-repeat center right;"></div>
+    <div class="
+      component__large-banner-bg 
+      component__large-banner-bg--desktop" 
+      style="background: url('{{ node.field_banner_image|file_uri|image_style('provus_short_banner') }}') 
+      no-repeat center right;">
+    </div>
+    <div class="
+      component__large-banner-bg 
+      component__large-banner-bg--mobile" 
+      style="background: url('{{ node.field_banner_image|file_uri|image_style('provus_short_banner_mobile') }}') 
+      no-repeat center right;">
+    </div>
   {% endif %}
   {{ title_prefix }}
   {{ title_suffix }}
