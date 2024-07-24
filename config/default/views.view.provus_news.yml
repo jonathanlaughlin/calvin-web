@@ -3795,7 +3795,7 @@ display:
         footer: false
       css_class: container
       display_description: ''
-      use_more: true
+      use_more: false
       use_more_always: true
       use_more_text: 'See all Publications'
       link_display: custom_url
@@ -3812,7 +3812,18 @@ display:
           empty: false
           content: "<h2 class=\"card-title text-center\">Recent Publications</h2>\r\n<p class=\"text-center\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam vel sodales odio. Phasellus vestibulum luctus massa a condimentum. </p>"
           tokenize: false
-      footer: {  }
+      footer:
+        area_text_custom:
+          id: area_text_custom
+          table: views
+          field: area_text_custom
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text_custom
+          empty: false
+          content: "<div class=\"text-center\">\r\n    <a href=\"/publications\" class=\"btn btn-primary\">See all Publications</a>\r\n</div>"
+          tokenize: false
       display_extenders: {  }
       block_description: 'Recent Publications'
     cache_metadata:
