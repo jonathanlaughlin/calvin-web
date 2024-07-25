@@ -63,11 +63,9 @@ class CalvinMigrateCommands extends DrushCommands {
 
     $counter = 0;
     foreach($nids as $nid) {
-      $old_alias = \Drupal::service('path_alias.manager')->getAliasByPath('/node/' . $nid);
-      $alias_arr = explode("/", $old_alias);
-      if (!empty($alias_arr)) {
-        $url_title = end($alias_arr);
 
+      $url_title = $this->getUrlTitle($nid);
+      if (!empty($url_title)) {
         $redirect = \Drupal::entityTypeManager()
           ->getStorage('redirect')
           ->loadByProperties([
@@ -105,10 +103,8 @@ class CalvinMigrateCommands extends DrushCommands {
 
     $counter = 0;
     foreach($nids as $nid) {
-      $old_alias = \Drupal::service('path_alias.manager')->getAliasByPath('/node/' . $nid);
-      $alias_arr = explode("/", $old_alias);
-      if (!empty($alias_arr)) {
-        $url_title = end($alias_arr);
+      $url_title = $this->getUrlTitle($nid);
+        if (!empty($url_title)) {
         $node = Node::load($nid);
 
         $publish_date_arr = explode('-', $node->field_provus_publish_date->value);
@@ -207,5 +203,25 @@ class CalvinMigrateCommands extends DrushCommands {
       ->accessCheck(TRUE);  // Enable access checking
     
     return $query->execute();
+  }
+
+  private function getUrlTitle($nid) {
+    $redirects = \Drupal::entityTypeManager()
+      ->getStorage('redirect')
+      ->loadByProperties([
+        'redirect_redirect' => 'internal:/node/' . $nid
+      ]);
+    $url_title = "";
+    if (!empty($redirects)) {
+      foreach ($redirects as $redirect) {
+        if (str_contains($redirect->redirect_source->path, 'news/archive')) {
+          $source = explode("/", $redirect->redirect_source->path);
+          $url_title = end($source);
+          break;
+        }
+      }
+    }
+
+    return $url_title;
   }
 }
