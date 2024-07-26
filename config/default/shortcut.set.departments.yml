@@ -1,0 +1,6 @@
+uuid: 466d4995-ce33-4ec4-be9a-52d88e274afa
+langcode: en
+status: true
+dependencies: {  }
+id: departments
+label: Departments
