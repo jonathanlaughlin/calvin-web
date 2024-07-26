@@ -92,7 +92,7 @@ display:
         options:
           offset: 0
           items_per_page: 15
-          total_pages: 3
+          total_pages: null
           id: 0
           tags:
             next: Next
