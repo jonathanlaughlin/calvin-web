@@ -1034,7 +1034,7 @@ display:
           groupby_times_custom: null
           theme_style: '1'
           groupby_field: ''
-          multiday_theme: '0'
+          multiday_theme: '1'
           multiday_hidden: {  }
           granularity_links:
             day: view.provus_advanced_calendar.events_day
