@@ -3,5 +3,6 @@ _core:
 mode: simple
 ignored_config_entities:
   - calvin_admin.live_event_settings
+  - samlauth.authentication
   - 'tb_megamenu.menu_config.main__provus_calvin:block_config'
   - 'tb_megamenu.menu_config.main__provus_calvin:menu_config'
