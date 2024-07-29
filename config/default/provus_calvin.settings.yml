@@ -9,7 +9,9 @@ logo:
   use_default: 0
   path: themes/custom/provus_calvin/logo.png
 favicon:
-  use_default: 1
+  use_default: 0
+  path: 'public://favicon.ico'
+  mimetype: image/vnd.microsoft.icon
 bootstrap_barrio_source: '0'
 bootstrap_barrio_fluid_container: 0
 bootstrap_barrio_region_clean_alert_banner: 0
@@ -98,3 +100,18 @@ bootstrap_barrio_system_messages: ''
 bootstrap_barrio_table_style: ''
 bootstrap_barrio_table_hover: 0
 bootstrap_barrio_table_head: ''
+bootstrap_barrio_container: container
+bootstrap_barrio_region_clean_top_info_menu: 0
+bootstrap_barrio_region_class_top_info_menu: row
+bootstrap_barrio_region_clean_menu_blocks: 0
+bootstrap_barrio_region_class_menu_blocks: row
+bootstrap_barrio_region_clean_megamenu: 0
+bootstrap_barrio_region_class_megamenu: row
+bootstrap_barrio_region_clean_popular_search: 0
+bootstrap_barrio_region_class_popular_search: row
+bootstrap_barrio_region_clean_title: 0
+bootstrap_barrio_region_class_title: row
+bootstrap_barrio_breadcrumb_divider: ''
+bootstrap_barrio_button_type: primary
+bootstrap_barrio_float_label: 0
+bootstrap_barrio_checkbox: ''
