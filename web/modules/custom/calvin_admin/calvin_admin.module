@@ -447,8 +447,10 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
   }
 
   if ($display_id == 'related_off_campus_programs') {
-    $region = $node->get('field_program_region')->target_id;
-
+    $region = [];
+    if ($node) {
+      $region = $node->get('field_program_region')->target_id;
+    }
     if (!empty($region)) {
       $filters['field_program_region_target_id']['value'] = [];
       $filters['field_program_region_target_id']['value'][] = $region;
