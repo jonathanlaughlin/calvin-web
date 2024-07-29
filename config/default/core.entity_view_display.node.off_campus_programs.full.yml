@@ -15,6 +15,7 @@ dependencies:
     - field.field.node.off_campus_programs.field_cost_estimate_or_exact
     - field.field.node.off_campus_programs.field_feature_image
     - field.field.node.off_campus_programs.field_gpa
+    - field.field.node.off_campus_programs.field_identifier
     - field.field.node.off_campus_programs.field_min_gpa_requirement
     - field.field.node.off_campus_programs.field_off_campus_dates
     - field.field.node.off_campus_programs.field_off_campus_location
@@ -27,7 +28,7 @@ dependencies:
     - field.field.node.off_campus_programs.field_programs_departments
     - field.field.node.off_campus_programs.layout_builder__layout
     - node.type.off_campus_programs
-    - system.menu.off-campus-menu
+    - system.menu.basic-page-menu
     - views.view.off_campus_program
   module:
     - bootstrap_layout_builder
@@ -212,28 +213,6 @@ third_party_settings:
           context_mapping: {  }
         components:
           -
-            uuid: 9221bc94-b166-4043-bd69-0bc0eff54a8f
-            region: blb_region_col_2
-            configuration:
-              id: 'menu_block:off-campus-menu'
-              label: 'Off-Campus Programs'
-              label_display: visible
-              provider: menu_block
-              context_mapping: {  }
-              follow: false
-              follow_parent: child
-              label_link: false
-              label_type: block
-              level: 1
-              depth: 0
-              expand_all_items: true
-              parent: 'off-campus-menu:'
-              suggestion: off_campus_menu
-            weight: 1
-            additional:
-              layout_builder_styles_style:
-                summary_only: 0
-          -
             uuid: 3aca7adc-06b3-4ea0-a46b-ba5da32d3b34
             region: blb_region_col_1
             configuration:
@@ -322,6 +301,28 @@ third_party_settings:
                 settings:
                   view_mode: sidebar_presenters
                 third_party_settings: {  }
+            weight: 3
+            additional:
+              layout_builder_styles_style:
+                summary: 0
+          -
+            uuid: cfa265e7-f5e7-4658-937c-f38d39c50fe2
+            region: blb_region_col_2
+            configuration:
+              id: 'menu_block:basic-page-menu'
+              label: 'Basic Page Menu'
+              label_display: visible
+              provider: menu_block
+              context_mapping: {  }
+              follow: false
+              follow_parent: child
+              label_link: true
+              label_type: fixed
+              level: 1
+              depth: 0
+              expand_all_items: true
+              parent: 'basic-page-menu:menu_link_content:bf36cd55-b570-469e-8ff8-46ff0f7ba7a1'
+              suggestion: basic_page_menu
             weight: 2
             additional:
               layout_builder_styles_style:
