@@ -126,15 +126,15 @@ class MajorsAndProgramsNodeBanner extends BlockBase implements ContainerFactoryP
     // Links.
     $links = [
       [
-        '#url' => '/',
+        '#url' => '/admissions/contact/request',
         '#title' => $this->t('Request Info'),
       ],
       [
-        '#url' => '/',
+        '#url' => 'https://admissions.calvin.edu/portal/visit',
         '#title' => $this->t('Apply'),
       ],
       [
-        '#url' => '/',
+        '#url' => '/admissions/apply',
         '#title' => $this->t('Visit'),
       ]
     ];
