@@ -1,13 +1,23 @@
 uuid: e9663364-d632-4949-a8ae-e5a2f389ceae
 langcode: en
 status: true
-dependencies: {  }
+dependencies:
+  module:
+    - focal_point
 name: news_article
 label: 'News Article'
 effects:
   900c5303-0be3-42a1-8ca6-d68418bfe918:
     uuid: 900c5303-0be3-42a1-8ca6-d68418bfe918
     id: image_convert
-    weight: 1
+    weight: -9
     data:
       extension: webp
+  8881deed-737b-453f-9027-7ce30c7d2f17:
+    uuid: 8881deed-737b-453f-9027-7ce30c7d2f17
+    id: focal_point_scale_and_crop
+    weight: -10
+    data:
+      width: 1196
+      height: 598
+      crop_type: focal_point
