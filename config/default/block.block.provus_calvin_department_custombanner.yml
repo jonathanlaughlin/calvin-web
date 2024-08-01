@@ -23,13 +23,13 @@ settings:
   image: '4733'
   links:
     -
-      url: '#'
+      url: 'https://calvin.edu/admissions/contact/request'
       link_text: 'Request info'
     -
-      url: '#'
+      url: 'https://calvin.edu/admissions/apply'
       link_text: Apply
     -
-      url: '#'
+      url: 'https://admissions.calvin.edu/portal/visit'
       link_text: Visit
   eyebrow: 'Calvin University'
 visibility:

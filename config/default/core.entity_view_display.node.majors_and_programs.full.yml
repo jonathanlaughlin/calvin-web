@@ -166,6 +166,26 @@ third_party_settings:
             additional:
               layout_builder_styles_style:
                 summary: 0
+          -
+            uuid: adfa076a-dc80-410c-97f1-098b4c4efd8a
+            region: second
+            configuration:
+              id: 'field_block:node:majors_and_programs:field_program_requirements'
+              label: 'Program Requirements'
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: text_default
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 4
+            additional:
+              layout_builder_styles_style:
+                summary: 0
         third_party_settings: {  }
       -
         layout_id: layout_onecol
