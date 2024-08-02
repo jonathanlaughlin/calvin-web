@@ -21,4 +21,4 @@ visibility:
   request_path:
     id: request_path
     negate: false
-    pages: "/news/all\r\n/news/all?*\r\n/news\r\n/news?*\r\n/search/*\r\n/events/day\r\n/events/day?*\r\n/events/day/*\r\n/events/week\r\n/events/week?*\r\n/events/week/*\r\n/events/month\r\n/events/month?*\r\n/events/month/*\r\n/spark/articles\r\n/spark/articles?*\r\n/academic-calendar\r\n/academic-calendar?*\r\n/publications\r\n/publications?*"
+    pages: "/news/all\r\n/news/all?*\r\n/news\r\n/news?*\r\n/search/*\r\n/events/day\r\n/events/day?*\r\n/events/day/*\r\n/events/week\r\n/events/week?*\r\n/events/week/*\r\n/events/month\r\n/events/month?*\r\n/events/month/*\r\n/spark/articles\r\n/spark/articles?*\r\n/academic-calendar\r\n/academic-calendar?*\r\n/publications\r\n/publications?*\r\n/people\r\n/people?*"
