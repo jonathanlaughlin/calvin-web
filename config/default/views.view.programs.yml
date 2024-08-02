@@ -452,7 +452,7 @@ display:
       use_more_always: false
       use_more_text: 'All Programs'
       link_display: custom_url
-      link_url: /majors-and-programs
+      link_url: /majors-programs
       footer:
         area_text_custom:
           id: area_text_custom
