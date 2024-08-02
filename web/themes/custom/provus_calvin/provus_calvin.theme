@@ -563,6 +563,12 @@ function provus_calvin_preprocess_views_view(&$variables) {
   elseif ($view->current_display === 'faculty_majors_programs') {
     $variables['#attached']['library'][] = 'provus_calvin/faculty-slider';
   }
+
+  elseif ($view->current_display === 'related_sparks') {
+    if (!empty($view->result)) {
+      $variables['rows'][0]['#rows'][0]['#view_mode'] = 'card_news_wide';
+    }
+  }
 }
 
 /**

@@ -4,7 +4,7 @@ status: true
 dependencies:
   module:
     - focal_point
-name: wide_focal_point_1090_
+name: wide_focal_point_1090
 label: 'Wide Focal Point (1090)'
 effects:
   63beaa58-fc35-4ab6-8576-250074d03b40:

@@ -1,0 +1,113 @@
+uuid: e62b0b6f-bb07-4240-9976-5b77d80cbcb5
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.card_news_wide
+    - field.field.node.provus_news.body
+    - field.field.node.provus_news.field_content_manager
+    - field.field.node.provus_news.field_departments
+    - field.field.node.provus_news.field_event_news_category
+    - field.field.node.provus_news.field_feature_image
+    - field.field.node.provus_news.field_feature_image_caption
+    - field.field.node.provus_news.field_featured
+    - field.field.node.provus_news.field_identifier
+    - field.field.node.provus_news.field_metatag
+    - field.field.node.provus_news.field_migrated_author
+    - field.field.node.provus_news.field_news_type
+    - field.field.node.provus_news.field_person
+    - field.field.node.provus_news.field_podcast_link
+    - field.field.node.provus_news.field_provus_publish_date
+    - field.field.node.provus_news.field_provus_tags
+    - field.field.node.provus_news.field_related_issue
+    - field.field.node.provus_news.field_related_news
+    - field.field.node.provus_news.field_spark_sub_type
+    - field.field.node.provus_news.field_story_type
+    - node.type.provus_news
+  module:
+    - datetime
+    - layout_builder
+    - smart_trim
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+_core:
+  default_config_hash: bXRXrsT4oe76cKZwWr2OO68X5Ex4SjyXuADgGJaL57Y
+id: node.provus_news.card_news_wide
+targetEntityType: node
+bundle: provus_news
+mode: card_news_wide
+content:
+  body:
+    type: smart_trim
+    label: hidden
+    settings:
+      trim_length: 100
+      trim_type: chars
+      trim_suffix: ...
+      wrap_output: false
+      wrap_class: trimmed
+      more:
+        display_link: false
+        target_blank: false
+        link_trim_only: false
+        class: more-link
+        text: More
+        aria_label: 'Read more about [node:title]'
+        token_browser: ''
+      summary_handler: full
+      trim_options:
+        text: true
+        trim_zero: false
+        replace_tokens: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_feature_image:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: featured_image
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_provus_publish_date:
+    type: datetime_default
+    label: hidden
+    settings:
+      timezone_override: ''
+      format_type: news_card
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_provus_tags:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden:
+  addtoany: true
+  content_moderation_control: true
+  field_content_manager: true
+  field_departments: true
+  field_event_news_category: true
+  field_feature_image_caption: true
+  field_featured: true
+  field_identifier: true
+  field_metatag: true
+  field_migrated_author: true
+  field_news_type: true
+  field_person: true
+  field_podcast_link: true
+  field_related_issue: true
+  field_related_news: true
+  field_spark_sub_type: true
+  field_story_type: true
+  links: true
+  search_api_excerpt: true
