@@ -7,10 +7,10 @@ features:
   favicon: 1
 logo:
   use_default: 0
-  path: themes/custom/provus_calvin/logo.png
+  path: 'public://logo.png'
 favicon:
   use_default: 0
-  path: 'public://favicon.ico'
+  path: 'public://favicon_0.ico'
   mimetype: image/vnd.microsoft.icon
 bootstrap_barrio_source: '0'
 bootstrap_barrio_fluid_container: 0

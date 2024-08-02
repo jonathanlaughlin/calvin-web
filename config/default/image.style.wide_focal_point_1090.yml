@@ -1,0 +1,17 @@
+uuid: 7d888b9e-bed2-441f-995b-52ade19a9783
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: wide_focal_point_1090
+label: 'Wide Focal Point (1090)'
+effects:
+  63beaa58-fc35-4ab6-8576-250074d03b40:
+    uuid: 63beaa58-fc35-4ab6-8576-250074d03b40
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 1090
+      height: 545
+      crop_type: focal_point

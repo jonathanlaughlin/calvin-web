@@ -1,0 +1,10 @@
+uuid: 05d577e8-4aea-4e0e-855d-4b6756c86313
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.card_news_wide
+label: 'Card News Wide'
+targetEntityType: node
+cache: true
