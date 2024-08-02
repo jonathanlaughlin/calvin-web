@@ -1,0 +1,10 @@
+uuid: 454448f1-3c6f-404d-a0ae-2a4b2fe2575e
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.featured_image
+label: 'Featured Image'
+targetEntityType: media
+cache: true

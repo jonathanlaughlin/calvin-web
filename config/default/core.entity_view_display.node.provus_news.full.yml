@@ -300,13 +300,10 @@ third_party_settings:
                 entity: layout_builder.entity
                 view_mode: view_mode
               formatter:
-                type: media_thumbnail
+                type: entity_reference_entity_view
                 label: hidden
                 settings:
-                  image_link: ''
-                  image_style: news_article
-                  image_loading:
-                    attribute: lazy
+                  view_mode: featured_image
                 third_party_settings: {  }
             weight: 0
             additional:
