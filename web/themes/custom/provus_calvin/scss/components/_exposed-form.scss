@@ -90,7 +90,8 @@
       }
     }
     .js-form-item-news-type,
-    .js-form-item-field-spark-sub-type-target-id  {
+    .js-form-item-field-spark-sub-type-target-id,
+    .js-form-item-field-job-function-value  {
       position: relative;
       display: flex;
       align-items: center;
@@ -223,8 +224,10 @@
   }
 }
 
-.path-spark {
-  .views-exposed-filter-blockprovus-news-page-spark {
+.path-spark,
+.path-people {
+  .views-exposed-filter-blockprovus-news-page-spark,
+  .view-display-id-people_listing {
     padding: 0 rem-calc(15);
 
     @include media-breakpoint-up(md) {
@@ -257,7 +260,9 @@
       }
 
       .js-form-item-field-spark-sub-type-target-id,
-      .js-form-item-field-related-issue-target-id-verf {
+      .js-form-item-field-related-issue-target-id-verf,
+      .js-form-item-field-type-of-profile-target-id-verf,
+      .js-form-item-field-job-function-value {
         padding-top: rem-calc(30) !important;
 
         @include media-breakpoint-up(lg) {
@@ -265,12 +270,13 @@
         }
       }
 
-      .js-form-item-field-spark-sub-type-target-id {
+      .js-form-item-field-spark-sub-type-target-id,
+      .js-form-item-field-job-function-value {
         position: relative;
         padding-left: 0 !important;
         border-left: none !important;
 
-        width: auto !important;
+        width: auto !important; 
 
         @include media-breakpoint-up(lg) {
           
@@ -286,7 +292,8 @@
         }
       }
 
-      .js-form-item-field-related-issue-target-id-verf {
+      .js-form-item-field-related-issue-target-id-verf,
+      .js-form-item-field-type-of-profile-target-id-verf {
         width: max-content !important;
         position: relative;
         display: flex;

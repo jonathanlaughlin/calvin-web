@@ -9,9 +9,11 @@ dependencies:
     - node.type.majors_and_programs
     - node.type.provus_person
   module:
+    - better_exposed_filters
     - node
     - options
     - user
+    - verf
     - views_bootstrap
 _core:
   default_config_hash: gppa2Vx3fgJrLJPCXsM-r1_U9Ffm0TsxdVELt0bCeSY
@@ -97,7 +99,7 @@ display:
             offset: false
             offset_label: Offset
       exposed_form:
-        type: basic
+        type: bef
         options:
           submit_button: Apply
           reset_button: false
@@ -106,6 +108,28 @@ display:
           expose_sort_order: true
           sort_asc_label: Asc
           sort_desc_label: Desc
+          text_input_required: 'Select any filter and click on Apply to see results'
+          text_input_required_format: null
+          bef:
+            general:
+              autosubmit: false
+              autosubmit_exclude_textfield: false
+              autosubmit_textfield_delay: 500
+              autosubmit_hide: false
+              input_required: false
+              allow_secondary: false
+              secondary_label: 'Advanced options'
+              secondary_open: false
+              reset_button_always_show: false
+            sort:
+              plugin_id: default
+            filter:
+              title:
+                plugin_id: default
+              field_job_function_value:
+                plugin_id: default
+              field_type_of_profile_target_id:
+                plugin_id: default
       access:
         type: perm
         options:
@@ -177,7 +201,7 @@ display:
           col_xs: none
           col_sm: none
           col_md: col-md-12
-          col_lg: col-lg-4
+          col_lg: col-lg-3
           col_xl: none
       row:
         type: 'entity:node'
@@ -746,13 +770,96 @@ display:
         - user.permissions
       tags:
         - 'config:field.storage.node.field_faculty'
-  page_1:
-    id: page_1
+  people_listing:
+    id: people_listing
     display_title: Page
     display_plugin: page
     position: 1
     display_options:
+      pager:
+        type: full
+        options:
+          offset: 0
+          items_per_page: 12
+          total_pages: null
+          id: 0
+          tags:
+            next: ››
+            previous: ‹‹
+            first: '« First'
+            last: 'Last »'
+          expose:
+            items_per_page: false
+            items_per_page_label: 'Items per page'
+            items_per_page_options: '5, 10, 25, 50'
+            items_per_page_options_all: false
+            items_per_page_options_all_label: '- All -'
+            offset: false
+            offset_label: Offset
+          quantity: 9
+      exposed_form:
+        type: bef
+        options:
+          submit_button: Apply
+          reset_button: false
+          reset_button_label: Reset
+          exposed_sorts_label: 'Sort by'
+          expose_sort_order: true
+          sort_asc_label: Asc
+          sort_desc_label: Desc
+          text_input_required: 'Select any filter and click on Apply to see results'
+          text_input_required_format: full_html
+          bef:
+            general:
+              autosubmit: true
+              autosubmit_exclude_textfield: true
+              autosubmit_textfield_delay: 500
+              autosubmit_hide: true
+              input_required: false
+              allow_secondary: false
+              secondary_label: 'Advanced options'
+              secondary_open: false
+              reset_button_always_show: false
+            filter:
+              title:
+                plugin_id: default
+                advanced:
+                  placeholder_text: 'Search People'
+                  collapsible: false
+                  is_secondary: false
+              field_job_function_value:
+                plugin_id: default
+                advanced:
+                  sort_options: false
+                  rewrite:
+                    filter_rewrite_values: '- Any -|Select a Job function'
+                  collapsible: false
+                  is_secondary: false
+              field_type_of_profile_target_id_verf:
+                plugin_id: default
+                advanced:
+                  sort_options: false
+                  rewrite:
+                    filter_rewrite_values: '- Any -|Select a Profile'
+                  collapsible: false
+                  is_secondary: false
       sorts:
+        created:
+          id: created
+          table: node_field_data
+          field: created
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: node
+          entity_field: created
+          plugin_id: date
+          order: DESC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
+          granularity: second
         field_name_family:
           id: field_name_family
           table: node__field_name
@@ -779,8 +886,215 @@ display:
             label: ''
             field_identifier: ''
           exposed: false
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            provus_person: provus_person
+          expose:
+            operator_limit_selection: false
+            operator_list: {  }
+        title:
+          id: title
+          table: node_field_data
+          field: title
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: node
+          entity_field: title
+          plugin_id: string
+          operator: contains
+          value: ''
+          group: 1
+          exposed: true
+          expose:
+            operator_id: title_op
+            label: ''
+            description: ''
+            use_operator: false
+            operator: title_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: title
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              event_editor: '0'
+              news_author: '0'
+              contributor: '0'
+              manager: '0'
+              azure_administrator: '0'
+            placeholder: ''
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+        field_job_function_value:
+          id: field_job_function_value
+          table: node__field_job_function
+          field: field_job_function_value
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: list_field
+          operator: or
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_job_function_value_op
+            label: 'Job Function (field_job_function)'
+            description: ''
+            use_operator: false
+            operator: field_job_function_value_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: field_job_function_value
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              event_editor: '0'
+              news_author: '0'
+              contributor: '0'
+              manager: '0'
+              azure_administrator: '0'
+            reduce: false
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+        field_type_of_profile_target_id_verf:
+          id: field_type_of_profile_target_id_verf
+          table: node__field_type_of_profile
+          field: field_type_of_profile_target_id_verf
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: verf
+          operator: in
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_type_of_profile_target_id_verf_op
+            label: 'Type of Profile (VERF selector)'
+            description: ''
+            use_operator: false
+            operator: field_type_of_profile_target_id_verf_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: field_type_of_profile_target_id_verf
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              event_editor: '0'
+              news_author: '0'
+              contributor: '0'
+              manager: '0'
+              azure_administrator: '0'
+            reduce: 0
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          verf_target_bundles:
+            profile_type: profile_type
+            academic_department: '0'
+            academic_division: '0'
+            academic_subjects: '0'
+            audience: '0'
+            basic_page_type: '0'
+            degree_options: '0'
+            delivery_mode: '0'
+            department: '0'
+            event_course_type: '0'
+            event_news_category: '0'
+            event_school_year: '0'
+            event_semester: '0'
+            event_series: '0'
+            event_type: '0'
+            issue_source: '0'
+            level_of_study: '0'
+            location: '0'
+            news_type: '0'
+            off_campus_program_type: '0'
+            place_type: '0'
+            primary_function: '0'
+            program: '0'
+            program_region: '0'
+            provus_category_person: '0'
+            provus_tags: '0'
+            spark_sub_type: '0'
+          show_unpublished: 0
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
       defaults:
+        use_ajax: false
+        pager: false
+        exposed_form: false
         sorts: false
+        filters: false
+        filter_groups: false
+      use_ajax: false
+      exposed_block: false
       display_extenders: {  }
       path: people
     cache_metadata:
@@ -788,10 +1102,13 @@ display:
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
+        - url
         - url.query_args
         - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:views.view.provus_people'
+        - taxonomy_term_list
   published_people:
     id: published_people
     display_title: 'Published People'
