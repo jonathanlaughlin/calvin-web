@@ -79,7 +79,6 @@
 %}
 {% set ongoing = '' %}
 
- 
 {% set ongoing_end_date = 
   (content.field_provus_smartdate.0['#end_value'] is not empty) ? 
   content.field_provus_smartdate.0['#end_value'] : content.field_provus_smartdate.0['#value']
@@ -96,7 +95,7 @@
 {% set start_time = start_date|date('g:iA') %}
 
 {% set end_date = 
-  (content.field_provus_smartdate.0.end is not empty) ? 
+  (content.field_provus_smartdate.0['#end_value'] is not empty) ? 
   content.field_provus_smartdate.0['#end_value']|date('M d, Y g:iA') : 
   content.field_provus_smartdate.0['#end_value']|date('g:iA')
 %}
