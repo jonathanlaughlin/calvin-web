@@ -513,6 +513,12 @@ function calvin_admin_views_query_alter($view, $query) {
         'args' => [],
       ];
       $query->where = $new_where;
+      $query->orderby = [
+        [
+          'field' => 'node__field_provus_smartdate.field_provus_smartdate_value',
+          'direction' => 'ASC',
+        ],
+      ];
     }
   }
 }
