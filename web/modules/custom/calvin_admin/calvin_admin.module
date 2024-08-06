@@ -469,12 +469,26 @@ function calvin_admin_views_query_alter($view, $query) {
     if ($view->current_display == 'events_day') {
       // Altered query property directly since setter is not avail.
       $new_where = $query->where;
-      $timestamp = '';
+      $start_timestamp = '';
+      $end_timestamp = '';
       foreach ($query->where as $group_id => $group) {
         foreach ($group['conditions'] as $index => $condition) {
           if ($condition['operator'] == 'formula') {
             unset($new_where[$group_id]['conditions'][$index]);
-            $timestamp = strtotime(reset($condition['value']));
+            $date_str = reset($condition['value']);
+            // Create a DateTime object from the date string
+            $start_date = DateTime::createFromFormat(
+              'YmdH:i:s',
+              $date_str . '00:00:00', 
+              new DateTimeZone('America/New_York')
+            );
+            $start_timestamp = $start_date->getTimestamp();
+            $end_date = DateTime::createFromFormat(
+              'YmdH:i:s',
+              $date_str . '23:59:59', 
+              new DateTimeZone('America/New_York')
+            );
+            $end_timestamp = $end_date->getTimestamp();
           }
         }
         if (empty($new_where[$group_id]['conditions'])) {
@@ -486,27 +500,18 @@ function calvin_admin_views_query_alter($view, $query) {
         'conditions' => [
           [
             'field' => 'node__field_provus_smartdate.field_provus_smartdate_value',
-            'value' => $timestamp,
+            'value' => $end_timestamp,
             'operator' => '<=',
-          ]
-        ],
-        'type' => 'AND',
-        'args' => [],
-      ];
-
-      // Force adding date range here.
-      $new_where[] = [
-        'conditions' => [
+          ],
           [
             'field' => 'node__field_provus_smartdate.field_provus_smartdate_end_value',
-            'value' => $timestamp,
+            'value' => $start_timestamp,
             'operator' => '>=',
           ]
         ],
         'type' => 'AND',
         'args' => [],
       ];
-
       $query->where = $new_where;
     }
   }
