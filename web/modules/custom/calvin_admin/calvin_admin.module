@@ -405,7 +405,8 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
   if ($view->id() === 'provus_advanced_calendar') {
     if ($display_id == 'block_3') {
       if (!empty($node) && $node->bundle() === 'provus_event') {
-        if (isset($arguments['field_provus_smartdate_value_year_month'])) {
+        if (isset($arguments['field_provus_smartdate_value_year_month']) &&
+          !$node->get('field_provus_smartdate')->isEmpty()) {
           $start_date = $node->field_provus_smartdate->value;
           $year_month = date('Ym', $start_date);
   
@@ -476,7 +477,6 @@ function calvin_admin_views_query_alter($view, $query) {
           if ($condition['operator'] == 'formula') {
             unset($new_where[$group_id]['conditions'][$index]);
             $date_str = reset($condition['value']);
-            // Create a DateTime object from the date string
             $start_date = DateTime::createFromFormat(
               'YmdH:i:s',
               $date_str . '00:00:00', 
