@@ -402,18 +402,21 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
     $view->display_handler->overrideOption('filters', $filters); // override filter options.
   }
 
-  if ($view->id() === 'provus_advanced_calendar' && $display_id == 'block_3') {
-    if (!empty($node) && $node->bundle() === 'provus_event') {
-      if (isset($arguments['field_provus_smartdate_value_year_month'])) {
-        $start_date = $node->field_provus_smartdate->value;
-        $year_month = date('Ym', $start_date);
-
-        // Override the contextual link.
-        $arguments['field_provus_smartdate_value_year_month']['default_argument_options']['argument'] = $year_month;
-        $view->display_handler->handlers['argument']['field_provus_smartdate_value_year_month']
-          ->options['default_argument_type'] = 'fixed';
-        $view->display_handler->handlers['argument']['field_provus_smartdate_value_year_month']
-          ->options['default_argument_options']['argument'] = $year_month;
+  if ($view->id() === 'provus_advanced_calendar') {
+    if ($display_id == 'block_3') {
+      if (!empty($node) && $node->bundle() === 'provus_event') {
+        if (isset($arguments['field_provus_smartdate_value_year_month']) &&
+          !$node->get('field_provus_smartdate')->isEmpty()) {
+          $start_date = $node->field_provus_smartdate->value;
+          $year_month = date('Ym', $start_date);
+  
+          // Override the contextual link.
+          $arguments['field_provus_smartdate_value_year_month']['default_argument_options']['argument'] = $year_month;
+          $view->display_handler->handlers['argument']['field_provus_smartdate_value_year_month']
+            ->options['default_argument_type'] = 'fixed';
+          $view->display_handler->handlers['argument']['field_provus_smartdate_value_year_month']
+            ->options['default_argument_options']['argument'] = $year_month;
+        }
       }
     }
   }
@@ -455,6 +458,67 @@ function calvin_admin_views_pre_view($view, $display_id, &$args){
       $filters['field_program_region_target_id']['value'] = [];
       $filters['field_program_region_target_id']['value'][] = $region;
       $view->display_handler->overrideOption('filters', $filters); // override filter options.
+    }
+  }
+}
+
+/**
+ * Implements hook_views_query_alter().
+ */
+function calvin_admin_views_query_alter($view, $query) {
+  if ($view->id() == 'provus_advanced_calendar') {
+    if ($view->current_display == 'events_day') {
+      // Altered query property directly since setter is not avail.
+      $new_where = $query->where;
+      $start_timestamp = '';
+      $end_timestamp = '';
+      foreach ($query->where as $group_id => $group) {
+        foreach ($group['conditions'] as $index => $condition) {
+          if ($condition['operator'] == 'formula') {
+            unset($new_where[$group_id]['conditions'][$index]);
+            $date_str = reset($condition['value']);
+            $start_date = DateTime::createFromFormat(
+              'YmdH:i:s',
+              $date_str . '00:00:00', 
+              new DateTimeZone('America/New_York')
+            );
+            $start_timestamp = $start_date->getTimestamp();
+            $end_date = DateTime::createFromFormat(
+              'YmdH:i:s',
+              $date_str . '23:59:59', 
+              new DateTimeZone('America/New_York')
+            );
+            $end_timestamp = $end_date->getTimestamp();
+          }
+        }
+        if (empty($new_where[$group_id]['conditions'])) {
+          unset($new_where[$group_id]);
+        }
+      }
+      // Force adding date range here.
+      $new_where[] = [
+        'conditions' => [
+          [
+            'field' => 'node__field_provus_smartdate.field_provus_smartdate_value',
+            'value' => $end_timestamp,
+            'operator' => '<=',
+          ],
+          [
+            'field' => 'node__field_provus_smartdate.field_provus_smartdate_end_value',
+            'value' => $start_timestamp,
+            'operator' => '>=',
+          ]
+        ],
+        'type' => 'AND',
+        'args' => [],
+      ];
+      $query->where = $new_where;
+      $query->orderby = [
+        [
+          'field' => 'node__field_provus_smartdate.field_provus_smartdate_value',
+          'direction' => 'ASC',
+        ],
+      ];
     }
   }
 }
