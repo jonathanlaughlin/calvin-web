@@ -123,8 +123,6 @@ module:
   redirect: 0
   responsive_image: 0
   rest: 0
-  saml_sp: 0
-  saml_sp_drupal_login: 0
   samlauth: 0
   samlauth_user_fields: 0
   samlauth_user_roles: 0

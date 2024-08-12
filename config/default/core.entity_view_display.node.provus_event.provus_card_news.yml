@@ -79,25 +79,30 @@ content:
     weight: 4
     region: content
   field_provus_smartdate:
-    type: smartdate_default
+    type: smartdate_custom
     label: hidden
     settings:
-      timezone_override: UTC
-      format_type: medium
-      format: date_only
-      force_chronological: false
-      add_classes: false
-      time_wrapper: false
-      localize: false
-      parts:
-        start: start
-        end: '0'
-        duration: '0'
-      duration:
-        separator: ' | '
-        unit: ''
-        decimals: 2
-        suffix: h
+      separator: ' - '
+      time_diff:
+        future_format: '@interval hence'
+        past_format: '@interval ago'
+        granularity: '2'
+        refresh: '60'
+        enabled: 0
+        description: ''
+      date_format: 'D, M j Y'
+      custom_date_format: ''
+      timezone: ''
+      tooltip:
+        date_format: long
+        custom_date_format: ''
+      join: ', '
+      time_format: 'g:ia'
+      time_hour_format: 'g:ia'
+      allday_label: 'All day'
+      date_first: '1'
+      ampm_reduce: '1'
+      site_time_toggle: '1'
     third_party_settings: {  }
     weight: 3
     region: content
