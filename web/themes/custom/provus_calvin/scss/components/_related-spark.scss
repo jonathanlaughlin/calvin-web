@@ -9,12 +9,7 @@
   .g-4 {
     > div:first-child {
       width: 100%;
-      .card-img-top {
-        height: rem-calc(400);
-        img {
-          height: rem-calc(400);
-        }
-      }
+      height: auto;
     }
   }
   
