@@ -106,7 +106,7 @@
 {% if start_time == '12:00AM'  and end_time == '11:59PM' %}
   {# Check if multiple day event #}
   {% if start_date|date('M d, Y') == end_date|date('M d, Y') %}
-    {% set all_day_date = start_date|date('M d, Y | All Day') %}
+    {% set all_day_date = start_date|date('M d, Y') ~ ' | All Day' %}
   {% else %}
     {% set all_day_date = start_date|date('M d, Y') ~ ' - ' ~ end_date|date('M d, Y') ~ ' | All Day' %}
   {% endif %}
