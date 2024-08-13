@@ -844,6 +844,32 @@ display:
                   collapsible: false
                   is_secondary: false
       sorts:
+        field_name_given:
+          id: field_name_given
+          table: node__field_name
+          field: field_name_given
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: standard
+          order: ASC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
+        field_name_family:
+          id: field_name_family
+          table: node__field_name
+          field: field_name_family
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: standard
+          order: ASC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
         created:
           id: created
           table: node_field_data
@@ -860,32 +886,6 @@ display:
             field_identifier: ''
           exposed: false
           granularity: second
-        field_name_family:
-          id: field_name_family
-          table: node__field_name
-          field: field_name_family
-          relationship: none
-          group_type: group
-          admin_label: ''
-          plugin_id: standard
-          order: ASC
-          expose:
-            label: ''
-            field_identifier: ''
-          exposed: false
-        field_name_given:
-          id: field_name_given
-          table: node__field_name
-          field: field_name_given
-          relationship: none
-          group_type: group
-          admin_label: ''
-          plugin_id: standard
-          order: ASC
-          expose:
-            label: ''
-            field_identifier: ''
-          exposed: false
       filters:
         status:
           id: status

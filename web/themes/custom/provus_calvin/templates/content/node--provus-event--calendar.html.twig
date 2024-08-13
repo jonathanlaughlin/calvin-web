@@ -102,7 +102,14 @@
 {% set end_time = end_date|date('g:iA') %}
 
 {# All day event #}
+{% set all_day_date = null %}
 {% if start_time == '12:00AM'  and end_time == '11:59PM' %}
+  {# Check if multiple day event #}
+  {% if start_date|date('M d, Y') == end_date|date('M d, Y') %}
+    {% set all_day_date = start_date|date('M d, Y | All Day') %}
+  {% else %}
+    {% set all_day_date = start_date|date('M d, Y') ~ ' - ' ~ end_date|date('M d, Y') ~ ' | All Day' %}
+  {% endif %}
   {% set start_date = start_date|date('M d, Y') %}
   {% set end_date = end_date|date('M d, Y') %}
 {% endif %}
@@ -133,9 +140,13 @@
         <div class="event-calendar__date-location__date">
           <i class="fa-solid fa-clock"></i>
           {{ ongoing }}
-          {{ start_date }}
-          {{ content.field_provus_smartdate.0.separator['#markup'] ?? "-" }} 
-          {{ end_date }}
+          {% if all_day_date is not empty %}
+            {{ all_day_date }}
+          {% else %}
+            {{ start_date }}
+            {{ content.field_provus_smartdate.0.separator['#markup'] ?? "-" }} 
+            {{ end_date }}
+          {% endif %}
         </div>
         {% if content.field_on_campus_location|render %}
           <div class="event-calendar__date-location__location">
