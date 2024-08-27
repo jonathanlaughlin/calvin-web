@@ -164,6 +164,7 @@ function provus_calvin_preprocess_block(&$variables) {
         if (!$node->get('field_banner_subtitle')->isEmpty()) {
           $variables['content']['#data']['subtitle'] = $node->get('field_banner_subtitle')->value;
         }
+        _provus_update_banner_links($variables);
       }
     }
     $variables['#cache']['contexts'][] = 'url.path';
@@ -240,6 +241,10 @@ function provus_calvin_preprocess_block(&$variables) {
     if (empty($view->result) && !empty($variables['label'])) {
       unset($variables['label']);
     }
+  }
+
+  if ($variables['base_plugin_id'] == 'calvin_majors_and_programs_node_banner') {
+    _provus_update_banner_links($variables);
   }
 }
 
@@ -948,4 +953,46 @@ function _provus_calvin_get_media_image_url(\Drupal\Core\Field\FieldItemListInte
   }
 
   return $image_url;
+}
+
+
+function _provus_update_banner_links(&$vars) {
+  // Get the entity or node object of the current page if available.
+  $node = \Drupal::routeMatch()->getParameter('entity');
+  if (\Drupal::routeMatch()->getParameter('node')) {
+    $node = \Drupal::routeMatch()->getParameter('node');
+  }
+  elseif (\Drupal::routeMatch()->getParameter('node_preview')) {
+    $node = \Drupal::routeMatch()->getParameter('node_preview');
+  }
+
+  // Early bail if not node.
+  if (!($node && $node instanceof NodeInterface)) {
+    return;
+  }
+  // Override links here.
+  $links = [
+    'field_provus_banner_cta1_ovr',
+    'field_provus_banner_cta2_ovr',
+    'field_provus_banner_cta3_ovr'
+  ];
+
+  $content = &$vars['content'];
+
+  foreach ($links as $index => $field) {
+    if ($node->hasField($field) && 
+    !$node->get($field)->isEmpty()) {
+      if (empty($content['#data']['links'][$index])) {
+        continue;
+      }
+      if (Url::fromUri($node->get($field)->uri)->toString() != '') {
+        $content['#data']['links'][$index]['#url'] = 
+        Url::fromUri($node->get($field)->uri)->toString();
+      }
+      if ($node->get($field)->title != '') {
+        $content['#data']['links'][$index]['#title'] = 
+        $node->get($field)->title;
+      }
+    }
+  }
 }
