@@ -1,0 +1,19 @@
+uuid: 25ce2946-620b-4aad-a059-61bb1ba6c06d
+langcode: en
+status: true
+dependencies:
+  module:
+    - link
+    - node
+id: node.field_provus_banner_cta2_ovr
+field_name: field_provus_banner_cta2_ovr
+entity_type: node
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -17,6 +17,9 @@ dependencies:
     - field.field.node.department.field_faculty_view_description
     - field.field.node.department.field_identifier
     - field.field.node.department.field_instagram_link
+    - field.field.node.department.field_provus_banner_cta1_ovr
+    - field.field.node.department.field_provus_banner_cta2_ovr
+    - field.field.node.department.field_provus_banner_cta3_ovr
     - field.field.node.department.field_questions_contact
     - field.field.node.department.field_twitter_page
     - field.field.node.department.layout_builder__layout
@@ -37,6 +40,9 @@ third_party_settings:
         - field_banner_image
         - field_banner_title
         - field_banner_subtitle
+        - field_provus_banner_cta1_ovr
+        - field_provus_banner_cta2_ovr
+        - field_provus_banner_cta3_ovr
       label: Banner
       region: content
       parent_name: ''
@@ -161,6 +167,30 @@ content:
   field_instagram_link:
     type: link_default
     weight: 11
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_provus_banner_cta1_ovr:
+    type: link_default
+    weight: 10
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_provus_banner_cta2_ovr:
+    type: link_default
+    weight: 11
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_provus_banner_cta3_ovr:
+    type: link_default
+    weight: 12
     region: content
     settings:
       placeholder_url: ''
