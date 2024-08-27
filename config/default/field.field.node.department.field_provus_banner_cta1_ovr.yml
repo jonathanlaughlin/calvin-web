@@ -1,0 +1,23 @@
+uuid: 3898824c-3d38-42d7-941f-5608978af249
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_provus_banner_cta1_ovr
+    - node.type.department
+  module:
+    - link
+id: node.department.field_provus_banner_cta1_ovr
+field_name: field_provus_banner_cta1_ovr
+entity_type: node
+bundle: department
+label: 'Banner CTA1 Override'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link
