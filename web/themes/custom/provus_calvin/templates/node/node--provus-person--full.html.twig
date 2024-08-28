@@ -240,37 +240,44 @@
               <span class="fa-solid fa-envelope"></span><a href="mailto:{{ content.field_provus_email.0 }}">{{ content.field_provus_email.0 }}</a>
             </div>
             {% endif %}
-            {% if content.field_person_address|render %}
-            <div class="location with-icon">
-              <span class="fa-solid fa-location-dot"></span>{{ content.field_person_address.0 }}
+            {% if content.field_building|render %}
+              <div class="location with-icon">
+                <span class="fa-solid fa-location-dot"></span>
+                <a href="{{ content.field_building.0['#url'] }}">{{ content.field_room.0 }} {{ content.field_building.0['#title'] }}</a>
+              </div>
+            {% endif %}
+          </div>
+          <hr>
+          {% if content.field_instagram_link|render or
+            content.field_facebook_link|render or
+            content.field_twitter_link|render or 
+            content.field_personal_website|render
+          %}
+            <div class="sidebar-content__group">
+              <h2>{{ 'Where to Find Me'|t }}</h2>
+              <ul class="social-media">
+                {% if content.field_instagram_link|render %}
+                <li>
+                  <a href="{{ content.field_instagram_link[0]['#url'] }}" aria-label="{{ 'Share on Instagram'|t }}"><i class="fa-brands fa-instagram"></i></a>
+                </li>
+                {% endif %}
+                {% if content.field_facebook_link|render %}
+                <li>
+                  <a href="{{ content.field_facebook_link[0]['#url'] }}" aria-label="{{ 'Share on Facebook'|t }}"><i class="fa-brands fa-facebook-f"></i></a>
+                </li>
+                {% endif %}
+                {% if content.field_twitter_link|render %}
+                <li>
+                  <a class="twitter-cta" href="{{ content.field_twitter_link[0]['#url'] }}" aria-label="{{ 'Share on X'|t }}">{% include '@provus_calvin/images/twitter-x.svg' %}</a>
+                </li>
+                {% endif %}
+              </ul>
+              {% if content.field_personal_website|render %}
+                <a href="{{ content.field_personal_website[0]['#url'] }}" target="_blank" class="btn btn-primary personal-website">{{ 'Visit personal website'|t }}</a>
+              {% endif %}
             </div>
-            {% endif %}
-          </div>
           <hr>
-          <div class="sidebar-content__group">
-            <h2>{{ 'Where to Find Me'|t }}</h2>
-            <ul class="social-media">
-              {% if content.field_instagram_link|render %}
-              <li>
-                <a href="{{ content.field_instagram_link[0]['#url'] }}" aria-label="{{ 'Share on Instagram'|t }}"><i class="fa-brands fa-instagram"></i></a>
-              </li>
-              {% endif %}
-              {% if content.field_facebook_link|render %}
-              <li>
-                <a href="{{ content.field_facebook_link[0]['#url'] }}" aria-label="{{ 'Share on Facebook'|t }}"><i class="fa-brands fa-facebook-f"></i></a>
-              </li>
-              {% endif %}
-              {% if content.field_twitter_link|render %}
-              <li>
-                <a class="twitter-cta" href="{{ content.field_twitter_link[0]['#url'] }}" aria-label="{{ 'Share on X'|t }}">{% include '@provus_calvin/images/twitter-x.svg' %}</a>
-              </li>
-              {% endif %}
-            </ul>
-            {% if content.field_personal_website|render %}
-              <a href="{{ content.field_personal_website[0]['#url'] }}" target="_blank" class="btn btn-primary personal-website">{{ 'Visit personal website'|t }}</a>
-            {% endif %}
-          </div>
-          <hr>
+          {% endif %}
         </div>
       </div>
     </div>
