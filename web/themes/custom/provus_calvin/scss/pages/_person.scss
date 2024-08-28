@@ -238,7 +238,7 @@
       @include media-breakpoint-up(lg) {
         padding-left: rem-calc(35);
       }
-  
+      
       img {
         width: 100%;
         aspect-ratio: 1 / 1;
@@ -258,8 +258,14 @@
         svg {
           width: rem-calc(15);
           height: rem-calc(15);
-          color: $black;
+          color: $primary;
           margin-right: rem-calc(7);
+          &.fa-location-dot {
+            margin-right: rem-calc(3);
+          }
+        }
+        a {
+          font-weight: 500;
         }
       }
 
