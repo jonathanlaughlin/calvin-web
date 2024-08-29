@@ -7,6 +7,7 @@ use Drupal\Core\Config\ConfigFactoryInterface;
 use Drupal\Core\Entity\EntityTypeManager;
 use Drupal\Core\Form\FormStateInterface;
 use Drupal\Core\Plugin\ContainerFactoryPluginInterface;
+use Drupal\Core\Url;
 use Symfony\Component\DependencyInjection\ContainerInterface;
 use Drupal\media\Entity\Media;
 
@@ -160,8 +161,8 @@ class CustomBanner extends BlockBase implements ContainerFactoryPluginInterface 
         ];
       }
     }
-
-    return [
+  
+    $data = [
       '#data' => [
         'eyebrow' => $this->configuration['eyebrow'] ?? '',
         'title' => $this->configuration['title'],
@@ -177,6 +178,52 @@ class CustomBanner extends BlockBase implements ContainerFactoryPluginInterface 
         ],
       ],
     ];
+
+    // Update CTA on Department Node.
+    $node = \Drupal::routeMatch()->getParameter('entity');
+    if (\Drupal::routeMatch()->getParameter('node')) {
+      $node = \Drupal::routeMatch()->getParameter('node');
+    }
+    elseif (\Drupal::routeMatch()->getParameter('node_preview')) {
+      $node = \Drupal::routeMatch()->getParameter('node_preview');
+    }
+
+    // Early bail.
+    if (empty($node)) {
+      return $data;
+    }
+
+    if ($node->bundle() != 'department') {
+      return $data;
+    }
+  
+    // Reset Links.
+    $data['#data']['links'] = [];
+
+    // Override links here.
+    $drupal_fields = [
+      'field_provus_banner_cta1_ovr',
+      'field_provus_banner_cta2_ovr',
+      'field_provus_banner_cta3_ovr'
+    ];
+
+    foreach ($drupal_fields as $field) {
+      $node_cta['#url'] = '';
+      $node_cta['#title'] = '';
+
+      if ($node->hasField($field) && 
+      !$node->get($field)->isEmpty()) {
+        if (Url::fromUri($node->get($field)->uri)->toString() != '') {
+          $node_cta['#url'] = Url::fromUri($node->get($field)->uri)->toString();
+        }
+        if ($node->get($field)->title != '') {
+          $node_cta['#title'] = $node->get($field)->title;
+        }
+      }
+      $data['#data']['links'][] = $node_cta;
+    }
+    
+    return $data;
   }
 
 }
