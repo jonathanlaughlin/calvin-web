@@ -23757,8 +23757,12 @@ body.node--type-provus-page .background-transparent #navbar-main {
       .person-node .sidebar-content__group .with-icon svg {
         width: 0.9375rem;
         height: 0.9375rem;
-        color: #000000;
+        color: #8C2131;
         margin-right: 0.4375rem; }
+        .person-node .sidebar-content__group .with-icon svg.fa-location-dot {
+          margin-right: 0.1875rem; }
+      .person-node .sidebar-content__group .with-icon a {
+        font-weight: 500; }
     .person-node .sidebar-content__group .social-media {
       margin: 0;
       padding: 0;
