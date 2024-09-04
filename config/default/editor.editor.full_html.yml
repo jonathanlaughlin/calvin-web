@@ -13,6 +13,8 @@ editor: ckeditor5
 settings:
   toolbar:
     items:
+      - undo
+      - redo
       - heading
       - style
       - alignment

@@ -5,33 +5,44 @@ dependencies:
   config:
     - filter.format.basic_html
     - filter.format.full_html
+    - media.type.image
+    - media.type.remote_video
+    - node.type.provus_event
     - node.type.provus_news
-    - taxonomy.vocabulary.news_type
-    - taxonomy.vocabulary.provus_tags
     - workflows.workflow.basic
   module:
     - content_moderation
     - contextual
     - filter
+    - media
     - node
     - system
-    - taxonomy
     - toolbar
     - tour
 id: news_author
-label: 'News Author'
+label: 'News and Events Editor'
 weight: 6
 is_admin: null
 permissions:
   - 'access content overview'
   - 'access contextual links'
+  - 'access media overview'
   - 'access toolbar'
   - 'access tour'
+  - 'create image media'
+  - 'create provus_event content'
   - 'create provus_news content'
-  - 'create terms in news_type'
-  - 'create terms in provus_tags'
+  - 'create remote_video media'
+  - 'edit any image media'
+  - 'edit any provus_event content'
   - 'edit any provus_news content'
+  - 'edit any remote_video media'
+  - 'edit own image media'
+  - 'edit own provus_event content'
   - 'edit own provus_news content'
+  - 'edit own remote_video media'
+  - 'revert provus_event revisions'
+  - 'revert provus_news revisions'
   - 'use basic transition create_new_draft'
   - 'use basic transition publish'
   - 'use basic transition send_to_draft'
@@ -42,4 +53,6 @@ permissions:
   - 'view any unpublished content'
   - 'view latest version'
   - 'view own unpublished content'
+  - 'view provus_event revisions'
+  - 'view provus_news revisions'
   - 'view the administration theme'

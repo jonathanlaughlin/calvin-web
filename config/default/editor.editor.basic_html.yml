@@ -13,6 +13,8 @@ editor: ckeditor5
 settings:
   toolbar:
     items:
+      - undo
+      - redo
       - heading
       - alignment
       - bold
@@ -43,6 +45,18 @@ settings:
       startIndex: true
     ckeditor5_style:
       styles:
+        -
+          label: 'Button Primary'
+          element: '<a class="btn btn-primary">'
+        -
+          label: 'Button Secondary'
+          element: '<a class="btn btn-secondary">'
+        -
+          label: 'Button Tertiary'
+          element: '<a class="btn btn-tertiary">'
+        -
+          label: 'CTA Link'
+          element: '<a class="cta-link">'
         -
           label: 'OL Styled'
           element: '<ol class="styled">'

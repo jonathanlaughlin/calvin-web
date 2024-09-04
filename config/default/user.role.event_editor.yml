@@ -5,9 +5,9 @@ dependencies:
   config:
     - filter.format.basic_html
     - filter.format.full_html
+    - media.type.image
+    - media.type.remote_video
     - node.type.provus_event
-    - taxonomy.vocabulary.event_series
-    - taxonomy.vocabulary.event_type
     - workflows.workflow.basic
   module:
     - content_moderation
@@ -16,7 +16,6 @@ dependencies:
     - media
     - node
     - system
-    - taxonomy
     - toolbar
     - tour
 id: event_editor
@@ -27,13 +26,18 @@ permissions:
   - 'access content'
   - 'access content overview'
   - 'access contextual links'
+  - 'access media overview'
   - 'access toolbar'
   - 'access tour'
+  - 'create image media'
   - 'create provus_event content'
-  - 'create terms in event_series'
-  - 'create terms in event_type'
+  - 'create remote_video media'
+  - 'edit any image media'
   - 'edit any provus_event content'
+  - 'edit any remote_video media'
+  - 'edit own image media'
   - 'edit own provus_event content'
+  - 'edit own remote_video media'
   - 'revert provus_event revisions'
   - 'use basic transition create_new_draft'
   - 'use basic transition publish'

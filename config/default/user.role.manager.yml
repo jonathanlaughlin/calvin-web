@@ -42,7 +42,6 @@ dependencies:
     - block_content.type.provus_timeline
     - block_content.type.provus_timeline_item
     - block_content.type.schedule_events
-    - block_content.type.sidebar_custom_menu
     - block_content.type.student_leadership_item
     - block_content.type.this_or_that
     - block_content.type.this_or_that_item
@@ -58,18 +57,18 @@ dependencies:
     - core.entity_view_display.node.student_organization.full
     - filter.format.basic_html
     - filter.format.full_html
-    - media.type.document
     - media.type.image
-    - media.type.local_video
     - media.type.remote_video
     - node.type.bootstrap_site_alert
     - node.type.department
     - node.type.issue
     - node.type.live_streams
+    - node.type.majors_and_programs
     - node.type.off_campus_programs
     - node.type.place
     - node.type.policies
     - node.type.provus_event
+    - node.type.provus_landing_page
     - node.type.provus_news
     - node.type.provus_page
     - node.type.provus_person
@@ -94,6 +93,7 @@ permissions:
   - 'access block library'
   - 'access content overview'
   - 'access contextual links'
+  - 'access media overview'
   - 'access toolbar'
   - 'administer nodes'
   - 'configure all department node layout overrides'
@@ -116,21 +116,12 @@ permissions:
   - 'configure editable research_scholarship node layout overrides'
   - 'configure editable student_organization node layout overrides'
   - 'create and edit custom blocks'
-  - 'create app_checklist_item block content'
-  - 'create app_checklist_other_info_item block content'
-  - 'create app_checklist_step_item block content'
-  - 'create application_checklist block content'
   - 'create body_with_sidebar_menu block content'
   - 'create bootstrap_site_alert content'
   - 'create call_out block content'
-  - 'create department content'
-  - 'create document media'
   - 'create image media'
   - 'create issue content'
   - 'create live_streams content'
-  - 'create local_video media'
-  - 'create media'
-  - 'create oembed_iframe block content'
   - 'create off_campus_programs content'
   - 'create photo_gallery_item block content'
   - 'create place content'
@@ -142,12 +133,9 @@ permissions:
   - 'create provus_cta block content'
   - 'create provus_divider_line block content'
   - 'create provus_event content'
-  - 'create provus_files_list block content'
   - 'create provus_group block content'
-  - 'create provus_group_automatic block content'
   - 'create provus_heading block content'
   - 'create provus_inline_anchor_menu block content'
-  - 'create provus_large_banner block content'
   - 'create provus_list block content'
   - 'create provus_list_item block content'
   - 'create provus_media block content'
@@ -156,7 +144,6 @@ permissions:
   - 'create provus_person content'
   - 'create provus_person_list block content'
   - 'create provus_photo_gallery block content'
-  - 'create provus_short_banner block content'
   - 'create provus_slideshow block content'
   - 'create provus_slideshow_item block content'
   - 'create provus_stat_group block content'
@@ -169,25 +156,9 @@ permissions:
   - 'create remote_video media'
   - 'create research_scholarship content'
   - 'create schedule_events block content'
-  - 'create sidebar_custom_menu block content'
   - 'create student_leadership_item block content'
   - 'create student_organization content'
-  - 'create this_or_that block content'
-  - 'create this_or_that_item block content'
   - 'create video block content'
-  - 'delete any call_out block content'
-  - 'delete any call_out block content revisions'
-  - 'delete any document media'
-  - 'delete any image media'
-  - 'delete any local_video media'
-  - 'delete any media'
-  - 'delete any provus_media block content'
-  - 'delete any remote_video media'
-  - 'delete media'
-  - 'delete own document media'
-  - 'delete own image media'
-  - 'delete own local_video media'
-  - 'delete own remote_video media'
   - 'edit any app_checklist_item block content'
   - 'edit any app_checklist_other_info_item block content'
   - 'edit any app_checklist_step_item block content'
@@ -196,12 +167,10 @@ permissions:
   - 'edit any bootstrap_site_alert content'
   - 'edit any call_out block content'
   - 'edit any department content'
-  - 'edit any document media'
   - 'edit any image media'
   - 'edit any issue content'
   - 'edit any live_streams content'
-  - 'edit any local_video media'
-  - 'edit any oembed_iframe block content'
+  - 'edit any majors_and_programs content'
   - 'edit any off_campus_programs content'
   - 'edit any photo_gallery_item block content'
   - 'edit any place content'
@@ -220,6 +189,7 @@ permissions:
   - 'edit any provus_group_automatic block content'
   - 'edit any provus_heading block content'
   - 'edit any provus_inline_anchor_menu block content'
+  - 'edit any provus_landing_page content'
   - 'edit any provus_large_banner block content'
   - 'edit any provus_list block content'
   - 'edit any provus_list_item block content'
@@ -243,7 +213,6 @@ permissions:
   - 'edit any remote_video media'
   - 'edit any research_scholarship content'
   - 'edit any schedule_events block content'
-  - 'edit any sidebar_custom_menu block content'
   - 'edit any student_leadership_item block content'
   - 'edit any student_organization content'
   - 'edit any this_or_that block content'
@@ -251,15 +220,15 @@ permissions:
   - 'edit any video block content'
   - 'edit own bootstrap_site_alert content'
   - 'edit own department content'
-  - 'edit own document media'
   - 'edit own image media'
   - 'edit own issue content'
   - 'edit own live_streams content'
-  - 'edit own local_video media'
+  - 'edit own majors_and_programs content'
   - 'edit own off_campus_programs content'
   - 'edit own place content'
   - 'edit own policies content'
   - 'edit own provus_event content'
+  - 'edit own provus_landing_page content'
   - 'edit own provus_news content'
   - 'edit own provus_page content'
   - 'edit own provus_person content'
@@ -271,6 +240,7 @@ permissions:
   - 'revert department revisions'
   - 'revert issue revisions'
   - 'revert live_streams revisions'
+  - 'revert majors_and_programs revisions'
   - 'revert off_campus_programs revisions'
   - 'revert place revisions'
   - 'revert policies revisions'
@@ -280,8 +250,6 @@ permissions:
   - 'revert provus_person revisions'
   - 'revert research_scholarship revisions'
   - 'revert student_organization revisions'
-  - 'update any media'
-  - 'update media'
   - 'use basic transition create_new_draft'
   - 'use basic transition publish'
   - 'use basic transition send_to_draft'
@@ -289,7 +257,6 @@ permissions:
   - 'use basic transition unpublish'
   - 'use text format basic_html'
   - 'use text format full_html'
-  - 'view all media revisions'
   - 'view all revisions'
   - 'view any app_checklist_item block content history'
   - 'view any app_checklist_other_info_item block content history'
@@ -340,6 +307,7 @@ permissions:
   - 'view issue revisions'
   - 'view latest version'
   - 'view live_streams revisions'
+  - 'view majors_and_programs revisions'
   - 'view off_campus_programs revisions'
   - 'view own unpublished content'
   - 'view own unpublished media'
