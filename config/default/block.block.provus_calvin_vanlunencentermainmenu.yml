@@ -1,0 +1,25 @@
+uuid: 73ed4122-f775-444b-96e8-e7bb951e3764
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+    - tb_megamenu
+  theme:
+    - provus_calvin
+id: provus_calvin_vanlunencentermainmenu
+theme: provus_calvin
+region: primary_menu
+weight: -21
+provider: null
+plugin: 'tb_megamenu_menu_block:van-lunen-center-main-menu'
+settings:
+  id: 'tb_megamenu_menu_block:van-lunen-center-main-menu'
+  label: 'Van Lunen Center Main Menu'
+  label_display: '0'
+  provider: tb_megamenu
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/van-lunen-center\r\n/van-lunen-center/*"

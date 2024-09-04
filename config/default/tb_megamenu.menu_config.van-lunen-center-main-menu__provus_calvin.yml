@@ -1,0 +1,13 @@
+uuid: 1b3fcfae-0a76-48ba-8dac-dc6cd271cc0f
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.van-lunen-center-main-menu
+  theme:
+    - provus_calvin
+id: van-lunen-center-main-menu__provus_calvin
+menu: van-lunen-center-main-menu
+theme: provus_calvin
+block_config: '[]'
+menu_config: '[]'
