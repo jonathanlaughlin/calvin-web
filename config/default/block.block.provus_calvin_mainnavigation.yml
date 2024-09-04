@@ -3,13 +3,14 @@ langcode: en
 status: true
 dependencies:
   module:
+    - system
     - tb_megamenu
   theme:
     - provus_calvin
 id: provus_calvin_mainnavigation
 theme: provus_calvin
 region: primary_menu
-weight: 0
+weight: -22
 provider: null
 plugin: 'tb_megamenu_menu_block:main'
 settings:
@@ -17,4 +18,8 @@ settings:
   label: 'Main navigation'
   label_display: '0'
   provider: tb_megamenu
-visibility: {  }
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: "/de-vries-institute\r\n/de-vries-institute/*\r\n/van-lunen-center\r\n/van-lunen-center/*\r\n\r\n"

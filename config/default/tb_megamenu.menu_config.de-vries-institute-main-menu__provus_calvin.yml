@@ -1,0 +1,13 @@
+uuid: 10b3a955-3813-42ca-b123-9cf1247a7f62
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.de-vries-institute-main-menu
+  theme:
+    - provus_calvin
+id: de-vries-institute-main-menu__provus_calvin
+menu: de-vries-institute-main-menu
+theme: provus_calvin
+block_config: '[]'
+menu_config: '[]'

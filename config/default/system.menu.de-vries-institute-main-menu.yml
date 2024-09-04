@@ -1,0 +1,8 @@
+uuid: 978a6806-defc-48fa-8fc5-eaa43e9400f2
+langcode: en
+status: true
+dependencies: {  }
+id: de-vries-institute-main-menu
+label: 'De Vries Institute Main Menu'
+description: ''
+locked: false
