@@ -21,16 +21,7 @@ settings:
   title: 'Banner Title'
   subtitle: ''
   image: '4733'
-  links:
-    -
-      url: 'https://calvin.edu/admissions/contact/request'
-      link_text: 'Request info'
-    -
-      url: 'https://calvin.edu/admissions/apply'
-      link_text: Apply
-    -
-      url: 'https://admissions.calvin.edu/portal/visit'
-      link_text: Visit
+  links: {  }
   eyebrow: 'Calvin University'
 visibility:
   'entity_bundle:node':

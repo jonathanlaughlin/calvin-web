@@ -6,6 +6,7 @@ use Drupal\Core\Block\BlockBase;
 use Drupal\Core\Config\ConfigFactoryInterface;
 use Drupal\Core\Entity\EntityTypeManager;
 use Drupal\Core\Plugin\ContainerFactoryPluginInterface;
+use Drupal\Core\Url;
 use Symfony\Component\DependencyInjection\ContainerInterface;
 use Symfony\Component\HttpFoundation\RequestStack;
 
@@ -85,7 +86,14 @@ class MajorsAndProgramsNodeBanner extends BlockBase implements ContainerFactoryP
   }
 
   public function build() {
-    $node = $this->request->attributes->get('node');
+    // Get the entity or node object of the current page if available.
+    $node = \Drupal::routeMatch()->getParameter('entity');
+    if (\Drupal::routeMatch()->getParameter('node')) {
+      $node = \Drupal::routeMatch()->getParameter('node');
+    }
+    elseif (\Drupal::routeMatch()->getParameter('node_preview')) {
+      $node = \Drupal::routeMatch()->getParameter('node_preview');
+    }
 
     if (empty($node)) {
       return [];
@@ -124,20 +132,30 @@ class MajorsAndProgramsNodeBanner extends BlockBase implements ContainerFactoryP
     }
 
     // Links.
-    $links = [
-      [
-        '#url' => '/admissions/contact/request',
-        '#title' => $this->t('Request Info'),
-      ],
-      [
-        '#url' => '/admissions/apply',
-        '#title' => $this->t('Apply'),
-      ],
-      [
-        '#url' => 'https://admissions.calvin.edu/portal/visit',
-        '#title' => $this->t('Visit'),
-      ]
+    $links = [];
+
+     // Override links here.
+    $drupal_fields = [
+      'field_provus_banner_cta1_ovr',
+      'field_provus_banner_cta2_ovr',
+      'field_provus_banner_cta3_ovr'
     ];
+
+    foreach ($drupal_fields as $field) {
+      $node_cta['#url'] = '';
+      $node_cta['#title'] = '';
+
+      if ($node->hasField($field) && 
+      !$node->get($field)->isEmpty()) {
+        if (Url::fromUri($node->get($field)->uri)->toString() != '') {
+          $node_cta['#url'] = Url::fromUri($node->get($field)->uri)->toString();
+        }
+        if ($node->get($field)->title != '') {
+          $node_cta['#title'] = $node->get($field)->title;
+        }
+      }
+      $links[] = $node_cta;
+    }
 
     return [
       '#data' => [

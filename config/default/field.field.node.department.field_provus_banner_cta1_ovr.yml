@@ -11,11 +11,16 @@ id: node.department.field_provus_banner_cta1_ovr
 field_name: field_provus_banner_cta1_ovr
 entity_type: node
 bundle: department
-label: 'Banner CTA1 Override'
+label: 'Banner CTA1'
 description: ''
 required: false
 translatable: false
-default_value: {  }
+default_value:
+  -
+    attributes: {  }
+    uri: 'internal:/admissions/contact/request'
+    title: 'Request info'
+    options: {  }
 default_value_callback: ''
 settings:
   title: 1

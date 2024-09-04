@@ -103,7 +103,7 @@
           {% if content.field_provus_links %}
             <div class="large-banner-links">
             {% for key, item in content.field_provus_links %}
-              {% if key|first != '#' %}
+              {% if key|first != '#' and item['#url'] != '' and item['#title'] != '' %}
                 <a class="btn btn-primary " href="{{ item['#url'] }}">{{ item['#title'] }}</a>
               {% endif %}
             {% endfor %}
