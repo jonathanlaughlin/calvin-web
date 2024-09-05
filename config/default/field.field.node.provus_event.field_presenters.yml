@@ -10,7 +10,7 @@ id: node.provus_event.field_presenters
 field_name: field_presenters
 entity_type: node
 bundle: provus_event
-label: Presenters
+label: Contact
 description: ''
 required: false
 translatable: false

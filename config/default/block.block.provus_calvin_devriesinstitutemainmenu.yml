@@ -1,4 +1,4 @@
-uuid: 3bef542e-5542-4685-8ae2-a86b5c812337
+uuid: 93ec37c6-7815-485d-8368-c75e766c4f5d
 langcode: en
 status: true
 dependencies:
@@ -10,13 +10,13 @@ dependencies:
 id: provus_calvin_devriesinstitutemainmenu
 theme: provus_calvin
 region: primary_menu
-weight: -20
+weight: 0
 provider: null
 plugin: 'tb_megamenu_menu_block:de-vries-institute-main-menu'
 settings:
   id: 'tb_megamenu_menu_block:de-vries-institute-main-menu'
   label: 'De Vries Institute Main Menu'
-  label_display: visible
+  label_display: '0'
   provider: tb_megamenu
 visibility:
   request_path:

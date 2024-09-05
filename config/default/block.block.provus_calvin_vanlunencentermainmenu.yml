@@ -1,4 +1,4 @@
-uuid: 73ed4122-f775-444b-96e8-e7bb951e3764
+uuid: d6cd84bc-fd84-4314-8172-4e8502692d3f
 langcode: en
 status: true
 dependencies:
@@ -10,7 +10,7 @@ dependencies:
 id: provus_calvin_vanlunencentermainmenu
 theme: provus_calvin
 region: primary_menu
-weight: -21
+weight: 0
 provider: null
 plugin: 'tb_megamenu_menu_block:van-lunen-center-main-menu'
 settings:

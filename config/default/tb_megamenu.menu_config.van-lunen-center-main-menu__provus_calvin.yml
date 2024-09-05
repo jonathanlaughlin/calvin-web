@@ -9,5 +9,5 @@ dependencies:
 id: van-lunen-center-main-menu__provus_calvin
 menu: van-lunen-center-main-menu
 theme: provus_calvin
-block_config: '[]'
-menu_config: '[]'
+block_config: '{"animation":"none","duration":400,"delay":200,"breakpoint":1200,"hide-mobile-menu":"","auto-arrow":"","always-show-submenu":"","number-columns":null}'
+menu_config: '{"menu_link_content:2b01ebb5-78b2-42a5-92e1-d92509c82bd4":{"rows_content":[],"submenu_config":{"width":"","class":"","group":"0"},"item_config":{"class":"","xicon":"","caption":"","alignsub":"","group":"0","hidewcol":"0","hidesub":"0","label":""}},"menu_link_content:f217d7a5-3397-4073-86c9-92afae7a0322":{"rows_content":[[{"col_content":[{"type":"menu_item","plugin_id":"menu_link_content:55c99ed5-e4c5-4c7e-9cf8-31057d3ba977","tb_item_config":[],"weight":"-50"},{"type":"menu_item","plugin_id":"menu_link_content:468964ae-11d2-402e-b52c-b5bcab19bb72","tb_item_config":[],"weight":"-49"},{"type":"menu_item","plugin_id":"menu_link_content:e0656bff-6246-46d4-99d3-d13374b48a67","tb_item_config":[],"weight":"-48"}],"col_config":[]}]]}}'

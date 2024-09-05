@@ -9,5 +9,35 @@ dependencies:
 id: de-vries-institute-main-menu__provus_calvin
 menu: de-vries-institute-main-menu
 theme: provus_calvin
-block_config: '[]'
-menu_config: '[]'
+block_config: |-
+  {
+      "animation": "none",
+      "duration": 400,
+      "delay": 200,
+      "breakpoint": 1200,
+      "hide-mobile-menu": "",
+      "auto-arrow": "1",
+      "always-show-submenu": "1",
+      "number-columns": null
+  }
+menu_config: |-
+  {
+      "menu_link_content:26e38f1f-1c8b-4af1-98a3-622b38bfb766": {
+          "rows_content": [],
+          "submenu_config": {
+              "width": "",
+              "class": "",
+              "group": "0"
+          },
+          "item_config": {
+              "class": "",
+              "xicon": "",
+              "caption": "",
+              "alignsub": "",
+              "group": "0",
+              "hidewcol": "0",
+              "hidesub": "0",
+              "label": ""
+          }
+      }
+  }
