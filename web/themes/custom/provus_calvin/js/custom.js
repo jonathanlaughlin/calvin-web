@@ -170,7 +170,7 @@
             }
           }
         });
-      }).observe($('.tbm-main')[0], {
+      }).observe($('.tbm')[0], {
         attributes: true,
         attributeFilter: ['class'],
         attributeOldValue: true,
