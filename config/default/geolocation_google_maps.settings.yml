@@ -1,6 +1,6 @@
 _core:
   default_config_hash: wNpilbhustdj8tLBsYJ6GPdxS5lUKU5rRei_XxSyd3A
-google_map_api_key: AIzaSyCnenrnZAEyLxd9v6HNO5i2dScT2O5hcYY
+google_map_api_key: AIzaSyAX-ILulTLhaZpIdwvyFHXi8viH4DEAbuQ
 google_map_api_server_key: ''
 use_current_language: false
 china_mode: false
@@ -8,7 +8,7 @@ google_maps_base_url: ''
 google_map_custom_url_parameters:
   region: ''
   language: ''
-  v: ''
+  v: quarterly
   client: ''
   channel: ''
   libraries: {  }
