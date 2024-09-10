@@ -15,6 +15,7 @@ dependencies:
     - field.storage.node.field_event_semester
     - field.storage.node.field_event_type
     - field.storage.node.field_geolocation
+    - field.storage.node.field_more_information_link
     - field.storage.node.field_on_campus_location
     - field.storage.node.field_places
     - field.storage.node.field_price
@@ -26,10 +27,8 @@ dependencies:
     - node.type.provus_event
     - taxonomy.vocabulary.event_course_type
     - taxonomy.vocabulary.event_school_year
-    - taxonomy.vocabulary.event_series
     - taxonomy.vocabulary.event_type
   content:
-    - 'taxonomy_term:event_series:05209f2d-80fd-4fbc-8029-d94556303aa3'
     - 'taxonomy_term:event_type:3687cd12-9fdd-4f06-ac2e-0c0947218704'
     - 'taxonomy_term:level_of_study:f2b3cc5b-1491-45e0-a7fe-503ef53c4e2d'
   module:
@@ -2811,7 +2810,7 @@ display:
           exclude: true
           alter:
             alter_text: true
-            text: "<div class=\"event__date-time__item\">\r\n<i class=\"fa-solid fa-calendar-days\"></i>{{ field_provus_smartdate }}\r\n</div>"
+            text: "<div class=\"event__date-time__item event__date-time__item-orig\">\r\n<i class=\"fa-solid fa-calendar-days\"></i>{{ field_provus_smartdate  }}\r\n</div>"
             make_link: false
             path: ''
             absolute: false
@@ -2854,7 +2853,7 @@ display:
             timezone_override: ''
             format: date_only
             force_chronological: false
-            add_classes: false
+            add_classes: true
             time_wrapper: true
             localize: false
             parts:
@@ -2928,7 +2927,7 @@ display:
           click_sort_column: value
           type: smartdate_custom
           settings:
-            separator: ' - '
+            separator: ' &#8211; '
             time_diff:
               enabled: 0
               future_format: '@interval hence'
@@ -2943,8 +2942,8 @@ display:
               date_format: long
               custom_date_format: ''
             join: ', '
-            time_format: 'g:i a'
-            time_hour_format: 'g:i a'
+            time_format: 'h:i a'
+            time_hour_format: 'h:i a'
             allday_label: 'All day'
             date_first: '1'
             ampm_reduce: 0
@@ -3883,19 +3882,19 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
-        body:
-          id: body
-          table: node__body
-          field: body
+        field_buy_tickets:
+          id: field_buy_tickets
+          table: node__field_buy_tickets
+          field: field_buy_tickets
           relationship: none
           group_type: group
           admin_label: ''
           plugin_id: field
           label: ''
-          exclude: false
+          exclude: true
           alter:
             alter_text: true
-            text: "{% if body__summary %}\r\n<div class=\"event__summary\">{{ body__summary|raw }}</div>\r\n{% endif %}\r\n<div class=\"event__body\">{{ body__value|raw }}</div>"
+            text: "{% if field_buy_tickets__uri is not empty and (field_buy_tickets_deadline_1 is empty or field_buy_tickets_deadline_1 > 'now'|date('U')) %}\r\n  <a href=\"{{ field_buy_tickets__uri }}\" class=\"btn btn-primary\">Buy Tickets</a>\r\n{% endif %}"
             make_link: false
             path: ''
             absolute: false
@@ -3927,15 +3926,20 @@ display:
           element_label_colon: false
           element_wrapper_type: ''
           element_wrapper_class: ''
-          element_default_classes: false
+          element_default_classes: true
           empty: ''
           hide_empty: false
           empty_zero: false
           hide_alter_empty: true
-          click_sort_column: value
-          type: text_default
-          settings: {  }
-          group_column: value
+          click_sort_column: uri
+          type: link
+          settings:
+            trim_length: 80
+            url_only: false
+            url_plain: false
+            rel: '0'
+            target: _blank
+          group_column: ''
           group_columns: {  }
           group_rows: true
           delta_limit: 0
@@ -3954,7 +3958,7 @@ display:
           admin_label: ''
           plugin_id: field
           label: ''
-          exclude: false
+          exclude: true
           alter:
             alter_text: true
             text: "{% if field_register__uri is not empty and (field_register_deadline_1 is empty or field_register_deadline_1 > 'now'|date('U')) %}\r\n<a href=\"{{ field_register__uri }}\" class=\"btn btn-primary\">Register Now</a>\r\n{% endif %}"
@@ -4012,10 +4016,10 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
-        field_buy_tickets:
-          id: field_buy_tickets
-          table: node__field_buy_tickets
-          field: field_buy_tickets
+        body:
+          id: body
+          table: node__body
+          field: body
           relationship: none
           group_type: group
           admin_label: ''
@@ -4024,7 +4028,69 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "{% if field_buy_tickets__uri is not empty and (field_buy_tickets_deadline_1 is empty or field_buy_tickets_deadline_1 > 'now'|date('U')) %}\r\n  <a href=\"{{ field_buy_tickets__uri }}\" class=\"btn btn-primary\">Buy Tickets</a>\r\n{% endif %}"
+            text: "{% if body__summary %}\r\n<div class=\"event__summary\">{{ body__summary|raw }}</div>\r\n{% endif %}\r\n\r\n{% if body__summary %}\r\n<div class=\"event__summary\">{{ body__summary|raw }}</div>\r\n{% endif %}\r\n{{ field_buy_tickets }}\r\n{{ field_register  }}\r\n\r\n<div class=\"event__body\">{{ body__value|raw }}</div>"
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: ''
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: false
+          element_wrapper_type: ''
+          element_wrapper_class: ''
+          element_default_classes: false
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: true
+          click_sort_column: value
+          type: text_default
+          settings: {  }
+          group_column: value
+          group_columns: {  }
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
+        field_more_information_link:
+          id: field_more_information_link
+          table: node__field_more_information_link
+          field: field_more_information_link
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: ''
+          exclude: false
+          alter:
+            alter_text: true
+            text: "{% if field_more_information_link is not empty %}\r\n  <a href=\"{{ field_more_information_link__uri }}\" class=\"btn btn-secondary btn-more-info\">{{ 'More Information'|t }}</a>\r\n{% endif %}"
             make_link: false
             path: ''
             absolute: false
@@ -4068,7 +4134,7 @@ display:
             url_only: false
             url_plain: false
             rel: '0'
-            target: _blank
+            target: '0'
           group_column: ''
           group_columns: {  }
           group_rows: true
@@ -4216,7 +4282,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "{% if field_on_campus_location_1 or field_geolocation %}\r\n<div class=\"event__location\">\r\n  <div class=\"row\">\r\n    <div class=\"event__location__address col-xs-12 col-md-4\">\r\n      <h3>Address</h3>\r\n      {% if field_places %}\r\n      <a href=\"/node/{{ field_places }}\">{{ field_on_campus_location_1 }}</a>\r\n      {% else %}\r\n        {{ field_on_campus_location_1 }}\r\n      {% endif %}\r\n      {{ field_address }}\r\n    </div>\r\n    <div class=\"event__location__map col-xs-12 col-md-8\">\r\n      {{ field_geolocation }}\r\n    </div>\r\n  </div>\r\n</div>\r\n{% endif %}"
+            text: "{% if field_on_campus_location_1 or field_geolocation %}\r\n<div class=\"event__location\">\r\n  <div class=\"row\">\r\n    {% if field_geolocation is not empty %}\r\n    <div class=\"event__location__address col-xs-12 col-md-4\">\r\n      <h3>Address</h3>\r\n      {% if field_places %}\r\n      <a href=\"/node/{{ field_places }}\">{{ field_on_campus_location_1 }}</a>\r\n      {% else %}\r\n        {{ field_on_campus_location_1 }}\r\n      {% endif %}\r\n      {{ field_address }}\r\n    </div>\r\n    <div class=\"event__location__map col-xs-12 col-md-8\">\r\n      {{ field_geolocation }}\r\n    </div>\r\n    {% endif %}\r\n  </div>\r\n</div>\r\n{% endif %}"
             make_link: false
             path: ''
             absolute: false
@@ -4318,6 +4384,7 @@ display:
         - 'config:field.storage.node.field_buy_tickets_deadline'
         - 'config:field.storage.node.field_event_type'
         - 'config:field.storage.node.field_geolocation'
+        - 'config:field.storage.node.field_more_information_link'
         - 'config:field.storage.node.field_on_campus_location'
         - 'config:field.storage.node.field_places'
         - 'config:field.storage.node.field_price'
@@ -4422,7 +4489,7 @@ display:
           admin_label: ''
           plugin_id: text_custom
           empty: false
-          content: '<h4 class="sidebar-presenters__heading">Questions:</h4>'
+          content: '<h3 class="sidebar-presenters__heading">Contact:</h3>'
           tokenize: false
       display_extenders: {  }
       block_description: 'Event Presenters'

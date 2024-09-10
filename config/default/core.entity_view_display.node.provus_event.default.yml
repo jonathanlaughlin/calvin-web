@@ -22,6 +22,7 @@ dependencies:
     - field.field.node.provus_event.field_identifier
     - field.field.node.provus_event.field_metatag
     - field.field.node.provus_event.field_metatags
+    - field.field.node.provus_event.field_more_information_link
     - field.field.node.provus_event.field_on_campus_location
     - field.field.node.provus_event.field_partnership_with
     - field.field.node.provus_event.field_places
@@ -203,6 +204,18 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 119
+    region: content
+  field_more_information_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 147
     region: content
   field_on_campus_location:
     type: string

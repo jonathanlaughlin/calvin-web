@@ -95,7 +95,6 @@
         &:last-child {
           order: 2;
           flex: 0 0 100%;
-          text-transform: uppercase;
           @include media-breakpoint-up(md) {
             order: 1;
             flex: 1;
@@ -107,6 +106,15 @@
 
       .item-list {
         order: 1;
+
+        .list-group {
+          padding-left: 0 !important;
+        }
+        
+      }
+
+      .event__date-time__item {
+        order: 2;
       }
 
       li {
@@ -143,8 +151,7 @@
 
     &__off-campus {
       @include p-large;
-      margin: 0 0 rem-calc(30);
-      padding: 0 0 rem-calc(30);
+      margin: 0 0 rem-calc(15);
       display: flex;
       align-items: center;
 
@@ -186,9 +193,7 @@
       margin-bottom: rem-calc(30);
       position: relative;
       img {
-        height: rem-calc(450);
-        width: 100%;
-        object-fit: cover;
+        aspect-ratio: 3/2;
         margin: 0;
       }
       .january-series-image-overlay {
@@ -215,8 +220,6 @@
 
     &__body {
       margin: rem-calc(40) 0;
-      padding: 0 0 rem-calc(40);
-      border-bottom: rem-calc(1) solid $gray-lightest2;
     }
 
     &__location {
@@ -262,6 +265,16 @@
 
   .views-field-field-register {
     margin-bottom: rem-calc(16);
+  }
+}
+
+.node--view-mode-sidebar-presenters {
+  .card-subheader {
+    margin-bottom: 0 !important;
+  }
+
+  .card-contact__email {
+    margin-top: 0 !important;
   }
 }
 
