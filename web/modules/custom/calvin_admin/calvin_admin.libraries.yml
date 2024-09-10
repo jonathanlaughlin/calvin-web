@@ -1,6 +1,7 @@
 custom_js:
   version: 1.x
   js:
+    'https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/js/select2.min.js': {}
     js/custom_script.js: {}
   dependencies:
     - core/jquery
@@ -9,4 +10,5 @@ custom_css:
   version: 1.x
   css:
     theme:
+      'https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/css/select2.min.css': {}
       css/admin.css: {}
