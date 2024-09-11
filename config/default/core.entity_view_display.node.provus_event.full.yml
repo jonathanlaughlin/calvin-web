@@ -23,6 +23,7 @@ dependencies:
     - field.field.node.provus_event.field_identifier
     - field.field.node.provus_event.field_metatag
     - field.field.node.provus_event.field_metatags
+    - field.field.node.provus_event.field_more_information_link
     - field.field.node.provus_event.field_on_campus_location
     - field.field.node.provus_event.field_partnership_with
     - field.field.node.provus_event.field_places
@@ -66,19 +67,6 @@ third_party_settings:
           context_mapping: {  }
           column_widths: 33-67
         components:
-          -
-            uuid: 9e7cfa53-d018-4fa3-ba92-7b64011bcaac
-            region: first
-            configuration:
-              id: 'views_block:provus_events-event_presenters'
-              label: ''
-              label_display: '0'
-              provider: views
-              context_mapping: {  }
-              views_label: ''
-              items_per_page: none
-            weight: 1
-            additional: {  }
           -
             uuid: ca04489f-40a0-432b-8438-5ab37a9a5e64
             region: second
@@ -146,6 +134,19 @@ third_party_settings:
                   link: true
                 third_party_settings: {  }
             weight: 0
+            additional: {  }
+          -
+            uuid: 9e7cfa53-d018-4fa3-ba92-7b64011bcaac
+            region: second
+            configuration:
+              id: 'views_block:provus_events-event_presenters'
+              label: ''
+              label_display: '0'
+              provider: views
+              context_mapping: {  }
+              views_label: ''
+              items_per_page: none
+            weight: 1
             additional: {  }
         third_party_settings: {  }
 _core:
@@ -382,6 +383,7 @@ hidden:
   field_event_semester: true
   field_featured: true
   field_hide_from_calendar: true
+  field_more_information_link: true
   field_provus_speaker: true
   field_school_year: true
   field_slate_events: true
