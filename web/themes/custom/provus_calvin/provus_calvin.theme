@@ -165,6 +165,7 @@ function provus_calvin_preprocess_block(&$variables) {
           $variables['content']['#data']['subtitle'] = $node->get('field_banner_subtitle')->value;
         }
       }
+      $variables['#cache']['tags'][] = 'node:' . $node->id();
     }
     $variables['#cache']['contexts'][] = 'url.path';
     $variables['#cache']['contexts'][] = 'url.query_args';
