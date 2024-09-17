@@ -4028,7 +4028,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "{% if body__summary %}\r\n<div class=\"event__summary\">{{ body__summary|raw }}</div>\r\n{% endif %}\r\n\r\n{% if body__summary %}\r\n<div class=\"event__summary\">{{ body__summary|raw }}</div>\r\n{% endif %}\r\n{{ field_buy_tickets }}\r\n{{ field_register  }}\r\n\r\n<div class=\"event__body\">{{ body__value|raw }}</div>"
+            text: "{% if body__summary %}\r\n<div class=\"event__summary\">{{ body__summary|raw }}</div>\r\n{% endif %}\r\n{{ field_buy_tickets }}\r\n{{ field_register  }}\r\n\r\n<div class=\"event__body\">{{ body__value|raw }}</div>"
             make_link: false
             path: ''
             absolute: false
