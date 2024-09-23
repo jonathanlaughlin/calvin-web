@@ -19697,7 +19697,8 @@ main ul li, main ol li {
 .node--type-student-organization .page-title-block,
 .node--type-issue .page-title-block,
 .path-academic-calendar .page-title-block,
-.path-people .page-title-block {
+.path-people .page-title-block,
+.path-taxonomy .page-title-block {
   margin-bottom: 0; }
 
 .node--type-provus-event .page-title-block {
