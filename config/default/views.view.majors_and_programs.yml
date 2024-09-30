@@ -2681,7 +2681,7 @@ display:
           admin_label: ''
           plugin_id: text_custom
           empty: false
-          content: "<div class=\"more-link\">\r\n   <a href=\"/majors-programs\">View the Full course catalog</a>\r\n</div>"
+          content: "<div class=\"more-link\">\r\n   <a href=\"/majors-programs\">View all degrees and programs</a>\r\n</div>"
           tokenize: false
       display_extenders: {  }
       block_hide_empty: true
