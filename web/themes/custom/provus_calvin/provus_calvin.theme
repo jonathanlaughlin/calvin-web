@@ -822,7 +822,7 @@ function provus_calvin_preprocess_node__provus_news(&$variables) {
   }
   // Pass the URL.
   if (!empty($variables['elements']['#node']) && $variables['elements']['#node']->id()) {
-    $variables['url'] = $variables['elements']['#node']->toUrl()->toString();
+    $variables['url'] = $variables['elements']['#node']->toUrl('canonical', ['absolute' => TRUE])->toString();
   }
 
   if ($variables['view_mode'] == 'directors_desk') {
