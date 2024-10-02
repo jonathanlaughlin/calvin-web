@@ -70,7 +70,7 @@
   <h3>{{ 'Share This'|t }}:</h3>
   <a href="https://www.facebook.com/sharer/sharer.php?u={{ url }}" aria-label="{{ 'Share on Facebook'|t }}"><i class="fa-brands fa-facebook-f"></i></a>
   <a href="https://twitter.com/share?url={{ url }}" aria-label="{{ 'Share on X'|t }}">{% include '@provus_calvin/images/twitter-x.svg' %}</a>
-  <a href="mailto:?subject={{ node.title.value }}%20body=Hi%20there,%0A%0ACheck%20out%20this%20link%0A%0A" aria-label="{{ 'Share via Email'|t }}">
+  <a href="mailto:?subject={{ node.title.value }}&body=Hi%20there,%0A%0ACheck%20out%20this%20link%0A%0A{{ url }}" aria-label="{{ 'Share via Email'|t }}">
     {% include '@provus_calvin/images/envelop.svg' %}
   </a>
 </div>
