@@ -241,7 +241,6 @@
       
       img {
         width: 100%;
-        aspect-ratio: 1 / 1;
 
         @include media-breakpoint-up(md) {
           width: rem-calc(302);
