@@ -7,6 +7,8 @@ _core:
 id: node
 label: Content
 tags:
-  title: '[node:title] | [site:name]'
-  description: '[node:summary]'
   canonical_url: '[node:url]'
+  description: '[node:summary]'
+  rights: 'Copyright [current-date:html_year] [site:name]'
+  robots: 'max-image-preview:standard'
+  title: '[current-page:title] [node:menu-link:root:title] | [site:name]'

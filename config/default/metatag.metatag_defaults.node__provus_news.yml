@@ -1,0 +1,25 @@
+uuid: a6597105-4c8d-490e-9675-2bc89508ff0c
+langcode: en
+status: true
+dependencies: {  }
+id: node__provus_news
+label: 'Content: News Article'
+tags:
+  article_published_time: '[node:created:html_datetime]'
+  article_publisher: 'https://www.facebook.com/calvinuniversity'
+  article_tag: '[node:field_provus_tags]'
+  description: '[node:summary]'
+  facebook_domain_verification: 77haa1r2ulwqwg408g78bo80j4fvjl
+  image_src: 'https://calvin.edu/sites/default/files/styles/share_og_image/public/[node:created:html_month]/[node:field_feature_image:entity]'
+  og_image: 'https://calvin.edu/sites/default/files/styles/share_og_image/public/[node:created:html_month]/[node:field_feature_image:entity]'
+  og_image_height: '630'
+  og_image_type: image/jpg
+  og_image_width: '1200'
+  og_title: '[current-page:title]'
+  og_type: News
+  rights: 'Copyright [current-date:html_year] [site:name]'
+  robots: 'max-image-preview:standard'
+  title: '[current-page:title] - News & Stories | [site:name]'
+  twitter_cards_image: 'https://calvin.edu/sites/default/files/styles/share_og_image/public/[node:created:html_month]/[node:field_feature_image:entity]'
+  twitter_cards_title: '[current-page:title]'
+  twitter_cards_type: summary
