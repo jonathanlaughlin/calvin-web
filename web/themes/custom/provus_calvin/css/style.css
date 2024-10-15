@@ -15999,12 +15999,13 @@ body.js-off-canvas-dialog-open::after {
       min-width: 16.25rem;
       max-width: 16.25rem; } }
   .event-calendar__left {
-    width: 100%; }
+    width: 100%;
+    padding-right: 0.625rem; }
   .event-calendar__date, .event-calendar__january-series {
     padding: 0.25rem 1.25rem;
     display: inline-block;
-    background-color: #3b8081;
-    font-size: 0.75rem;
+    background-color: #3B7E97;
+    font-size: 1rem;
     line-height: 1.6875rem;
     font-family: "Montserrat", sans-serif;
     color: white;
@@ -16027,6 +16028,13 @@ body.js-off-canvas-dialog-open::after {
     -webkit-align-items: flex-start;
         -ms-flex-align: start;
             align-items: flex-start;
+    -webkit-box-flex: 1;
+    -webkit-flex-grow: 1;
+        -ms-flex-positive: 1;
+            flex-grow: 1;
+    -webkit-flex-basis: 0;
+        -ms-flex-preferred-size: 0;
+            flex-basis: 0;
     margin-bottom: 0.9375rem;
     -webkit-box-orient: vertical;
     -webkit-box-direction: normal;
@@ -16140,25 +16148,43 @@ body.js-off-canvas-dialog-open::after {
       text-align: center;
       letter-spacing: 0.0625rem;
       color: #000000; }
-  .mini-date-right .mini-date-title h3, .mini-date-right .mini-date-title .h3, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title h2, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title .h2 {
-    margin-top: 0;
-    margin-bottom: 0.5rem; }
-    .mini-date-right .mini-date-title h3 a, .mini-date-right .mini-date-title .h3 a, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2 a, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title h2 a, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2 a, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title .h2 a {
-      color: #000000;
-      text-decoration: none; }
-      .mini-date-right .mini-date-title h3 a:hover, .mini-date-right .mini-date-title .h3 a:hover, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2 a:hover, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title h2 a:hover, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2 a:hover, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title .h2 a:hover, .mini-date-right .mini-date-title h3 a:focus, .mini-date-right .mini-date-title .h3 a:focus, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2 a:focus, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title h2 a:focus, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2 a:focus, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title .h2 a:focus {
-        text-decoration: underline;
-        color: #8C2131; }
-  .mini-date-right .mini-date-fulldate {
-    font-size: 1rem;
-    line-height: 1.4375rem;
-    color: #222222; }
-    .mini-date-right .mini-date-fulldate svg {
-      color: #C2002F; }
-    .mini-date-right .mini-date-fulldate .location {
-      margin-top: 0.625rem; }
-  .mini-date-right .mini-date-text {
-    margin-top: 0.5rem; }
+  .mini-date-right {
+    -webkit-box-flex: 1;
+    -webkit-flex: 1;
+        -ms-flex: 1;
+            flex: 1; }
+    .mini-date-right .mini-date-title h3, .mini-date-right .mini-date-title .h3, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title h2, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title .h2 {
+      margin-top: 0;
+      margin-bottom: 0.5rem; }
+      .mini-date-right .mini-date-title h3 a, .mini-date-right .mini-date-title .h3 a, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2 a, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title h2 a, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2 a, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title .h2 a {
+        color: #000000;
+        text-decoration: none; }
+        .mini-date-right .mini-date-title h3 a:hover, .mini-date-right .mini-date-title .h3 a:hover, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2 a:hover, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title h2 a:hover, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2 a:hover, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title .h2 a:hover, .mini-date-right .mini-date-title h3 a:focus, .mini-date-right .mini-date-title .h3 a:focus, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs h2 a:focus, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title h2 a:focus, .mini-date-right .mini-date-title .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .h2 a:focus, .node--type-majors-and-programs .layout .layout__region .views-blockprograms-related-programs .mini-date-right .mini-date-title .h2 a:focus {
+          text-decoration: underline;
+          color: #8C2131; }
+    .mini-date-right .mini-date-fulldate {
+      font-size: 1rem;
+      line-height: 1.4375rem;
+      color: #222222;
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -ms-flexbox;
+      display: flex; }
+      .mini-date-right .mini-date-fulldate > div:not(:first-child)::before {
+        content: "|";
+        margin: 0 0.3125rem; }
+      .mini-date-right .mini-date-fulldate .day-time {
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex; }
+        .mini-date-right .mini-date-fulldate .day-time > div:not(:first-child)::before {
+          content: "|";
+          margin: 0 0.3125rem; }
+      .mini-date-right .mini-date-fulldate svg {
+        color: #C2002F; }
+    .mini-date-right .mini-date-text {
+      margin-top: 0.5rem; }
 
 .card.card-event-mini {
   border-radius: 0.25rem;
