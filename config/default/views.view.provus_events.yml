@@ -3127,7 +3127,7 @@ display:
           exclude: true
           alter:
             alter_text: true
-            text: "<div class=\"event__date-time__item event__date-time__item-orig\">\r\n<i class=\"fa-solid fa-calendar-days\"></i>{{ field_provus_smartdate  }}\r\n</div>"
+            text: "<div class=\"event__date-time__item event__date-time__item-orig\">\r\n<i class=\"fa-solid fa-calendar-days\"></i>\r\n{% set start_time = field_provus_smartdate__value |format_date(\"custom\", \"D, M d, Y\") %}\r\n{% set end_time = field_provus_smartdate__end_value |format_date(\"custom\", \"D, M d, Y\") %}\r\n{% if start_time == end_time %}\r\n  {{ start_time }}\r\n{% else %}\r\n{% set start_time = field_provus_smartdate__value |format_date(\"custom\", \"D, M d\") %}\r\n{{ start_time }}–{{ end_time }}\r\n{% endif  %}\r\n</div>"
             make_link: false
             path: ''
             absolute: false
