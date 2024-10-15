@@ -22723,8 +22723,6 @@ body.node--type-provus-page .background-transparent #navbar-main {
   padding-bottom: 1.875rem; }
 
 .view-provus-events.view-display-id-event_presenters {
-  padding: 0 0 1.25rem;
-  border-bottom: 0.0625rem solid #DCDCDC;
   margin: 0 0 2.5rem; }
   .view-provus-events.view-display-id-event_presenters .card-title {
     font-size: 1rem; }
@@ -22778,21 +22776,13 @@ body.node--type-provus-page .background-transparent #navbar-main {
         -webkit-box-ordinal-group: 3;
         -webkit-order: 2;
             -ms-flex-order: 2;
-                order: 2;
-        -webkit-box-flex: 0;
-        -webkit-flex: 0 0 100%;
-            -ms-flex: 0 0 100%;
-                flex: 0 0 100%; }
+                order: 2; }
         @media (min-width: 48rem) {
           .view-provus-events.view-display-id-event_content .event__date-time > div:last-child {
             -webkit-box-ordinal-group: 2;
             -webkit-order: 1;
                 -ms-flex-order: 1;
                     order: 1;
-            -webkit-box-flex: 1;
-            -webkit-flex: 1;
-                -ms-flex: 1;
-                    flex: 1;
             border-left: 0.0625rem solid #DCDCDC;
             padding: 0.9375rem 1.25rem; } }
     .view-provus-events.view-display-id-event_content .event__date-time .item-list {
@@ -22885,7 +22875,8 @@ body.node--type-provus-page .background-transparent #navbar-main {
     margin-bottom: 1.875rem;
     position: relative; }
     .view-provus-events.view-display-id-event_content .event__image img {
-      aspect-ratio: 3/2;
+      max-width: 100%;
+      height: auto;
       margin: 0; }
     .view-provus-events.view-display-id-event_content .event__image .january-series-image-overlay {
       position: absolute;
