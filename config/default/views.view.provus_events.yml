@@ -1311,6 +1311,52 @@ display:
           expose:
             operator_limit_selection: false
             operator_list: {  }
+        field_provus_smartdate_value:
+          id: field_provus_smartdate_value
+          table: node__field_provus_smartdate
+          field: field_provus_smartdate_value
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: date
+          operator: '>='
+          value:
+            min: ''
+            max: ''
+            value: now
+            type: offset
+            granularity: second
+          group: 1
+          exposed: false
+          expose:
+            operator_id: ''
+            label: ''
+            description: ''
+            use_operator: false
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: ''
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            min_placeholder: ''
+            max_placeholder: ''
+            placeholder: ''
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
       filter_groups:
         operator: AND
         groups:
@@ -1538,7 +1584,7 @@ display:
           empty_zero: false
           hide_alter_empty: true
           date_format: custom
-          custom_date_format: 'g:i A'
+          custom_date_format: 'g:i a'
           timezone: ''
         field_provus_smartdate_value:
           id: field_provus_smartdate_value
@@ -1694,7 +1740,7 @@ display:
           empty_zero: false
           hide_alter_empty: true
           date_format: custom
-          custom_date_format: 'g:i A'
+          custom_date_format: 'g:i a'
           timezone: ''
         field_provus_smartdate:
           id: field_provus_smartdate
@@ -1746,23 +1792,29 @@ display:
           empty_zero: false
           hide_alter_empty: true
           click_sort_column: value
-          type: smartdate_default
+          type: smartdate_custom
           settings:
-            timezone_override: ''
-            format: date_only
-            force_chronological: false
-            add_classes: false
-            time_wrapper: true
-            localize: false
-            parts:
-              start: start
-              end: end
-              duration: '0'
-            duration:
-              separator: ' | '
-              unit: ''
-              decimals: 2
-              suffix: h
+            separator: '&#8211;'
+            time_diff:
+              enabled: 0
+              future_format: '@interval hence'
+              past_format: '@interval ago'
+              granularity: '2'
+              refresh: '60'
+              description: ''
+            date_format: 'D, M j, Y'
+            custom_date_format: ''
+            timezone: ''
+            tooltip:
+              date_format: long
+              custom_date_format: ''
+            join: ''
+            time_format: ''
+            time_hour_format: ''
+            allday_label: 'All day'
+            date_first: '1'
+            ampm_reduce: 0
+            site_time_toggle: 0
           group_column: value
           group_columns: {  }
           group_rows: true
@@ -1836,6 +1888,185 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
+        field_alternate_title:
+          id: field_alternate_title
+          table: node__field_alternate_title
+          field: field_alternate_title
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: ''
+          exclude: true
+          alter:
+            alter_text: false
+            text: ''
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: ''
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: false
+          element_wrapper_type: ''
+          element_wrapper_class: ''
+          element_default_classes: true
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: true
+          click_sort_column: value
+          type: string
+          settings:
+            link_to_entity: false
+          group_column: value
+          group_columns: {  }
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
+        view_node:
+          id: view_node
+          table: node
+          field: view_node
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: node
+          plugin_id: entity_link
+          label: ''
+          exclude: true
+          alter:
+            alter_text: false
+            text: ''
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: ''
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: false
+          element_wrapper_type: ''
+          element_wrapper_class: ''
+          element_default_classes: true
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: true
+          text: view
+          output_url_as_text: true
+          absolute: false
+        field_price:
+          id: field_price
+          table: node__field_price
+          field: field_price
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: ''
+          exclude: true
+          alter:
+            alter_text: false
+            text: ''
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: ''
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: false
+          element_wrapper_type: ''
+          element_wrapper_class: ''
+          element_default_classes: true
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: true
+          click_sort_column: value
+          type: string
+          settings:
+            link_to_entity: false
+          group_column: value
+          group_columns: {  }
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
         nothing:
           id: nothing
           table: views
@@ -1848,7 +2079,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<article>\r\n <div class=\"mini-date\">\r\n <div class=\"mini-date-left\">\r\n <div class=\"mini-date-top\">\r\n {{ field_provus_smartdate_value }}\r\n </div>\r\n <div class=\"mini-date-bottom\">\r\n {{ field_provus_smartdate_value_1 }}\r\n </div>\r\n </div>\r\n <div class=\"mini-date-right\">\r\n <div class=\"mini-date-title\">\r\n <h3>\r\n {{ title }} \r\n </h3>\r\n </div>\r\n <div class=\"mini-date-fulldate\">\r\n <div class=\"day-time\">{{ field_provus_smartdate }}\r\n {% if field_provus_smartdate_value_2 != '12:00 AM' and field_provus_smartdate_end_value != '11:59 PM' %}\r\n | {{ field_provus_smartdate_value_2 }} - {{ field_provus_smartdate_end_value }} \r\n {% else %}\r\n | <i class=\"fa-solid fa-clock\"></i> all day\r\n {% endif %}\r\n </div>\r\n <div class=\"location\">{{ field_on_campus_location }}</div>\r\n </div>\r\n </div>\r\n </div>\r\n</article>"
+            text: "<article>\r\n <div class=\"mini-date\">\r\n <div class=\"mini-date-left\">\r\n <div class=\"mini-date-top\">\r\n {{ field_provus_smartdate_value }}\r\n </div>\r\n <div class=\"mini-date-bottom\">\r\n {{ field_provus_smartdate_value_1 }}\r\n </div>\r\n </div>\r\n <div class=\"mini-date-right\">\r\n <div class=\"mini-date-title\">\r\n <h3>\r\n         {% if field_alternate_title != \"\" %}\r\n           <a href=\"{{ view_node }}\">{{ field_alternate_title }}</a>\r\n         {% else %}\r\n           {{ title }}\r\n         {% endif %} \r\n </h3>\r\n </div>\r\n <div class=\"mini-date-fulldate\">\r\n <div class=\"day-time\">\r\n<div>{{ field_provus_smartdate }}</div>\r\n {% if field_provus_smartdate_value_2 != '12:00am' and field_provus_smartdate_end_value != '11:59 pm' %}\r\n<div>\r\n   {{ field_provus_smartdate_value_2 }}&#8211;{{ field_provus_smartdate_end_value }} \r\n</div>\r\n {% endif %}\r\n </div>\r\n{% if field_on_campus_location %}\r\n <div class=\"location\">{{ field_on_campus_location }}</div>\r\n{% endif %}\r\n{% if field_price %}\r\n  <div class=\"price\">\r\n<i class=\"fa-sharp fa-solid fa-dollar-sign\"></i> {{ field_price }} \r\n</div>\r\n{% endif %}\r\n </div>\r\n </div>\r\n </div>\r\n</article>"
             make_link: false
             path: ''
             absolute: false
@@ -2076,7 +2307,9 @@ display:
         - user.permissions
       tags:
         - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_alternate_title'
         - 'config:field.storage.node.field_on_campus_location'
+        - 'config:field.storage.node.field_price'
         - 'config:field.storage.node.field_provus_smartdate'
   block_events_upcoming:
     id: block_events_upcoming
@@ -2421,6 +2654,69 @@ display:
           date_format: custom
           custom_date_format: 'g:ia'
           timezone: ''
+        field_alternate_title:
+          id: field_alternate_title
+          table: node__field_alternate_title
+          field: field_alternate_title
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: ''
+          exclude: true
+          alter:
+            alter_text: false
+            text: ''
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: ''
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: false
+          element_wrapper_type: ''
+          element_wrapper_class: ''
+          element_default_classes: true
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: true
+          click_sort_column: value
+          type: string
+          settings:
+            link_to_entity: false
+          group_column: value
+          group_columns: {  }
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
         nothing:
           id: nothing
           table: views
@@ -2433,7 +2729,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<article>\r\n  <div class=\"mini-date\">\r\n    <div class=\"mini-date-left\">\r\n      <div class=\"mini-date-top\">\r\n        {{ field_provus_smartdate_value }}\r\n      </div>\r\n      <div class=\"mini-date-bottom\">\r\n        {{ field_provus_smartdate_value_1 }}\r\n      </div>\r\n    </div>\r\n    <div class=\"mini-date-right\">\r\n      <div class=\"mini-date-title\">\r\n        <h3>\r\n         {{ title }} \r\n        </h3>\r\n      </div>\r\n      <div class=\"mini-date-fulldate\">\r\n        {{ field_provus_smartdate_value_2 }} - {{ field_provus_smartdate_end_value }}    \r\n      </div>\r\n    </div>\r\n  </div>\r\n</article>"
+            text: "<article>\r\n  <div class=\"mini-date\">\r\n    <div class=\"mini-date-left\">\r\n      <div class=\"mini-date-top\">\r\n        {{ field_provus_smartdate_value }}\r\n      </div>\r\n      <div class=\"mini-date-bottom\">\r\n        {{ field_provus_smartdate_value_1 }}\r\n      </div>\r\n    </div>\r\n    <div class=\"mini-date-right\">\r\n      <div class=\"mini-date-title\">\r\n        <h3>\r\n          {% if field_alternate_title != \"\" %}\r\n           <a href=\"{{ view_node }}\">{{ field_alternate_title }}</a>\r\n         {% else %}\r\n           {{ title }}\r\n         {% endif %} \r\n        </h3>\r\n      </div>\r\n      <div class=\"mini-date-fulldate\">\r\n        {{ field_provus_smartdate_value_2 }} - {{ field_provus_smartdate_end_value }}    \r\n      </div>\r\n    </div>\r\n  </div>\r\n</article>"
             make_link: false
             path: ''
             absolute: false
@@ -2599,6 +2895,7 @@ display:
         - user.permissions
       tags:
         - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_alternate_title'
   event_content:
     id: event_content
     display_title: 'Event Content'
