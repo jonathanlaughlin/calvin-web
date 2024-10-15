@@ -34,10 +34,7 @@
 }
 
 .view-provus-events.view-display-id-event_presenters {
-  padding: 0 0 rem-calc(20);
-  border-bottom: rem-calc(1) solid $gray-lightest2;
   margin: 0 0 rem-calc(40);
-
   .card {
     &-title {
       font-size: rem-calc(16);
@@ -94,10 +91,8 @@
 
         &:last-child {
           order: 2;
-          flex: 0 0 100%;
           @include media-breakpoint-up(md) {
             order: 1;
-            flex: 1;
             border-left: rem-calc(1) solid $gray-lightest2;
             padding: rem-calc(15) rem-calc(20);
           }
@@ -194,7 +189,8 @@
       margin-bottom: rem-calc(30);
       position: relative;
       img {
-        aspect-ratio: 3/2;
+        max-width: 100%;
+        height: auto;
         margin: 0;
       }
       .january-series-image-overlay {
