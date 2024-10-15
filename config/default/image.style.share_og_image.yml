@@ -1,0 +1,23 @@
+uuid: 8895d765-bec6-43af-8ee5-15fb925af203
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: share_og_image
+label: 'Share: OG Image'
+effects:
+  138e3f51-9399-4bb2-97e4-6e8056bdea35:
+    uuid: 138e3f51-9399-4bb2-97e4-6e8056bdea35
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 1200
+      height: 630
+      crop_type: focal_point
+  a007df55-f8e3-4de3-a632-9d1cd87df696:
+    uuid: a007df55-f8e3-4de3-a632-9d1cd87df696
+    id: image_convert
+    weight: 2
+    data:
+      extension: jpg
