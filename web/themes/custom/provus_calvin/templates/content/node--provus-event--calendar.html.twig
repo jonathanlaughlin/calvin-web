@@ -83,14 +83,14 @@
   content.field_provus_smartdate.0['#value']|date('M d, Y') : '' 
 %}
 {% set start_time = (content.field_provus_smartdate.0['#value'] is not empty) ? 
-  content.field_provus_smartdate.0['#value']|date('g:ia') : '' %}
+  content.field_provus_smartdate.0['#value']|date('g:i a') : '' %}
 
 {% set end_date = 
   (content.field_provus_smartdate.0['#end_value'] is not empty) ? 
   content.field_provus_smartdate.0['#end_value']|date('M d, Y') : ''
 %}
 {% set end_time = (content.field_provus_smartdate.0['#end_value'] is not empty) ? 
-  content.field_provus_smartdate.0['#end_value']|date('g:ia') : '' %}
+  content.field_provus_smartdate.0['#end_value']|date('g:i a') : '' %}
 
 
 {% set calendar_date = "" %}
