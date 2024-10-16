@@ -1,0 +1,9 @@
+uuid: f999c9ed-ce86-4c59-9383-240fe47685f5
+langcode: en
+status: true
+dependencies: {  }
+id: media
+label: Media
+tags:
+  robots: 'max-image-preview:standard'
+  title: '[media:name]'

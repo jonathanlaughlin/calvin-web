@@ -8,4 +8,25 @@ id: global
 label: Global
 tags:
   canonical_url: '[current-page:url]'
-  title: '[current-page:title] | [site:name]'
+  description: '[node:summary]'
+  geo_region: US-MI
+  image_src: 'https://calvin.edu/sites/default/files/2024-10/og-image_calvin-university-1876.png'
+  og_description: '[current-page:metatag:description]'
+  og_image: 'https://calvin.edu/sites/default/files/2024-10/og-image_calvin-university-1876.png'
+  og_image_alt: 'Calvin University 1876'
+  og_image_height: '316'
+  og_image_type: image/jpeg
+  og_image_width: '600'
+  og_site_name: '[site:name]'
+  og_title: '[current-page:title] [node:menu-link:root:title] | [site:name]'
+  og_type: website
+  og_url: '[current-page:url]'
+  rights: 'Copyright [current-date:html_year] [site:name]'
+  robots: 'max-image-preview:standard'
+  title: '[current-page:title] [node:menu-link:root:title] | [site:name]'
+  twitter_cards_description: '[current-page:metatag:description]'
+  twitter_cards_image: 'https://calvin.edu/sites/default/files/styles/provus_square_medium/public/2024-10/calvin-university-1876-vertical.png'
+  twitter_cards_image_alt: 'Calvin University 1876'
+  twitter_cards_site: '@Calvin_Uni'
+  twitter_cards_title: '[current-page:title] [node:menu-link:root:title] | [site:name]'
+  twitter_cards_type: summary
