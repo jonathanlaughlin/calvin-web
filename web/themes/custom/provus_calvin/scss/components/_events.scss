@@ -43,6 +43,7 @@
     }
   }
   &-right {
+    flex: 1;
     .mini-date {
       &-title {
         h3 {
@@ -63,13 +64,27 @@
         font-size: rem-calc(16);
         line-height: rem-calc(23);
         color: $text-secondary;
+        display: flex;
+
+        & > div:not(:first-child) {
+          &::before {
+            content: "|";
+            margin: 0 rem-calc(5);
+          }
+        }
+
+        .day-time {
+          display: flex;
+          & > div:not(:first-child) {
+            &::before {
+              content: "|";
+              margin: 0 rem-calc(5);
+            }
+          }
+        }
 
         svg {
           color: $secondary-shade;
-        }
-
-        .location {
-          margin-top: rem-calc(10);
         }
       }
       &-text {

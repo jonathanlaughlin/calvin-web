@@ -40,7 +40,7 @@ dependencies:
     - field.field.node.provus_event.field_underwriters
     - field.field.node.provus_event.field_video_expires
     - field.field.node.provus_event.layout_builder__layout
-    - image.style.provus_landscape_medium
+    - image.style.large
     - node.type.provus_event
   module:
     - address
@@ -96,7 +96,7 @@ content:
     label: hidden
     settings:
       image_link: content
-      image_style: provus_landscape_medium
+      image_style: large
       image_loading:
         attribute: lazy
     third_party_settings: {  }
@@ -184,7 +184,7 @@ content:
     region: content
   field_price:
     type: string
-    label: above
+    label: hidden
     settings:
       link_to_entity: false
     third_party_settings: {  }

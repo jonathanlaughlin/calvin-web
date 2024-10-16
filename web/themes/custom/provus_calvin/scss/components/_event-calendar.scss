@@ -22,14 +22,15 @@
 
   &__left {
     width: 100%;
+    padding-right: rem-calc(10);
   }
 
   &__date,
   &__january-series  {
     padding: rem-calc(4) rem-calc(20);
     display: inline-block;
-    background-color: $background-greenish-blue;
-    font-size: rem-calc(12);
+    background-color: $secondary-blue-dart-frog;
+    font-size: rem-calc(16);
     line-height: rem-calc(27);
     font-family: $font-body;
     color: $white;
@@ -51,6 +52,8 @@
   &__date-location {
     display: flex;
     align-items: flex-start;
+    flex-grow: 1;
+    flex-basis: 0;
     margin-bottom: rem-calc(15);
     flex-direction: column;
 

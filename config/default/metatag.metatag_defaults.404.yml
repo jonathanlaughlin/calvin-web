@@ -8,4 +8,6 @@ id: '404'
 label: '404 page not found'
 tags:
   canonical_url: '[site:url]'
+  description: '404 Page Not Found :( '
   shortlink: '[site:url]'
+  title: '404 Page Not Found :( | [site:name]'

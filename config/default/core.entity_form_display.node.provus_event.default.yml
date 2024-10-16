@@ -69,7 +69,7 @@ third_party_settings:
       label: 'January Series'
       region: content
       parent_name: ''
-      weight: 24
+      weight: 25
       format_type: tab
       format_settings:
         classes: ''
@@ -103,7 +103,7 @@ third_party_settings:
       label: 'Academic Calendar Fields'
       region: content
       parent_name: ''
-      weight: 23
+      weight: 24
       format_type: tab
       format_settings:
         classes: ''
@@ -122,7 +122,7 @@ third_party_settings:
       label: 'Tickets and Registration'
       region: content
       parent_name: ''
-      weight: 22
+      weight: 23
       format_type: tab
       format_settings:
         classes: ''
@@ -209,7 +209,7 @@ content:
     third_party_settings: {  }
   field_content_manager:
     type: entity_reference_autocomplete
-    weight: 26
+    weight: 27
     region: content
     settings:
       match_operator: CONTAINS
@@ -609,7 +609,7 @@ content:
     third_party_settings: {  }
   field_more_information_link:
     type: link_default
-    weight: 35
+    weight: 21
     region: content
     settings:
       placeholder_url: ''
@@ -676,7 +676,7 @@ content:
     third_party_settings: {  }
   field_presenters:
     type: inline_entity_form_complex
-    weight: 21
+    weight: 22
     region: content
     settings:
       form_mode: default
@@ -950,7 +950,7 @@ content:
       placeholder: ''
     third_party_settings: {  }
   url_redirects:
-    weight: 25
+    weight: 26
     region: content
     settings: {  }
     third_party_settings: {  }
