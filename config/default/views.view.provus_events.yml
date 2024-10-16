@@ -3127,7 +3127,7 @@ display:
           exclude: true
           alter:
             alter_text: true
-            text: "<div class=\"event__date-time__item event__date-time__item-orig\">\r\n<i class=\"fa-solid fa-calendar-days\"></i>{{ field_provus_smartdate  }}\r\n</div>"
+            text: "<div class=\"event__date-time__item event__date-time__item-orig\">\r\n<i class=\"fa-solid fa-calendar-days\"></i>\r\n{% set start_time = field_provus_smartdate__value |format_date(\"custom\", \"D, M d, Y\") %}\r\n{% set end_time = field_provus_smartdate__end_value |format_date(\"custom\", \"D, M d, Y\") %}\r\n{% if start_time == end_time %}\r\n  {{ start_time }}\r\n{% else %}\r\n{% set start_time = field_provus_smartdate__value |format_date(\"custom\", \"D, M d\") %}\r\n{{ start_time }}–{{ end_time }}\r\n{% endif  %}\r\n</div>"
             make_link: false
             path: ''
             absolute: false
@@ -3170,8 +3170,8 @@ display:
             timezone_override: ''
             format: date_only
             force_chronological: false
-            add_classes: true
-            time_wrapper: true
+            add_classes: false
+            time_wrapper: false
             localize: false
             parts:
               start: start
@@ -3204,7 +3204,7 @@ display:
           exclude: true
           alter:
             alter_text: true
-            text: "<div class=\"event__date-time__item\">\r\n<i class=\"fa-solid fa-clock\"></i>{{ field_provus_smartdate_1 }}\r\n</div>"
+            text: "{% if field_provus_smartdate_1 != \"All day\" %}\r\n<div class=\"event__date-time__item\">\r\n<i class=\"fa-solid fa-clock\"></i>{{ field_provus_smartdate_1 }}\r\n</div>\r\n{% endif %}"
             make_link: false
             path: ''
             absolute: false
@@ -3244,7 +3244,7 @@ display:
           click_sort_column: value
           type: smartdate_custom
           settings:
-            separator: ' &#8211; '
+            separator: '&#8211;'
             time_diff:
               enabled: 0
               future_format: '@interval hence'
@@ -3258,9 +3258,9 @@ display:
             tooltip:
               date_format: long
               custom_date_format: ''
-            join: ', '
-            time_format: 'h:i a'
-            time_hour_format: 'h:i a'
+            join: ','
+            time_format: 'g:i a'
+            time_hour_format: 'g:i a'
             allday_label: 'All day'
             date_first: '1'
             ampm_reduce: 0
@@ -4407,7 +4407,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "{% if field_more_information_link is not empty %}\r\n  <a href=\"{{ field_more_information_link__uri }}\" class=\"btn btn-secondary btn-more-info\">{{ 'More Information'|t }}</a>\r\n{% endif %}"
+            text: "{% if field_more_information_link is not empty %}\r\n  <a href=\"{{ field_more_information_link }}\" class=\"btn btn-secondary btn-more-info\">{{ 'More Information'|t }}</a>\r\n{% endif %}"
             make_link: false
             path: ''
             absolute: false
@@ -4447,9 +4447,9 @@ display:
           click_sort_column: uri
           type: link
           settings:
-            trim_length: 80
-            url_only: false
-            url_plain: false
+            trim_length: null
+            url_only: true
+            url_plain: true
             rel: '0'
             target: '0'
           group_column: ''
@@ -4806,7 +4806,7 @@ display:
           admin_label: ''
           plugin_id: text_custom
           empty: false
-          content: '<h3 class="sidebar-presenters__heading">Contact:</h3>'
+          content: '<h3>Contact:</h3>'
           tokenize: false
       display_extenders: {  }
       block_description: 'Event Presenters'
