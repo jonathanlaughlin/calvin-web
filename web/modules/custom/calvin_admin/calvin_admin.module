@@ -475,20 +475,26 @@ function calvin_admin_views_query_alter($view, $query) {
       foreach ($query->where as $group_id => $group) {
         foreach ($group['conditions'] as $index => $condition) {
           if ($condition['operator'] == 'formula') {
-            unset($new_where[$group_id]['conditions'][$index]);
-            $date_str = reset($condition['value']);
-            $start_date = DateTime::createFromFormat(
-              'YmdH:i:s',
-              $date_str . '00:00:00', 
-              new DateTimeZone('America/New_York')
-            );
-            $start_timestamp = $start_date->getTimestamp();
-            $end_date = DateTime::createFromFormat(
-              'YmdH:i:s',
-              $date_str . '23:59:59', 
-              new DateTimeZone('America/New_York')
-            );
-            $end_timestamp = $end_date->getTimestamp();
+            if (array_key_first($condition['value']) == ':node__field_provus_smartdate_field_provus_smartdate_value_fulldate') {
+              $date_str = reset($condition['value']);
+              unset($new_where[$group_id]['conditions'][$index]);
+              $start_date = DateTime::createFromFormat(
+                'YmdH:i:s',
+                $date_str . '00:00:00', 
+                new DateTimeZone('America/New_York')
+              );
+              if ($start_date) {
+                $start_timestamp = $start_date->getTimestamp();
+              }
+              $end_date = DateTime::createFromFormat(
+                'YmdH:i:s',
+                $date_str . '23:59:59', 
+                new DateTimeZone('America/New_York')
+              );
+              if ($end_date) {
+                $end_timestamp = $end_date->getTimestamp();
+              }
+            }
           }
         }
         if (empty($new_where[$group_id]['conditions'])) {
