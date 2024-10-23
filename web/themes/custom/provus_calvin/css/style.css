@@ -20827,8 +20827,7 @@ blockquote,
       -o-object-fit: cover;
          object-fit: cover;
       width: 100%;
-      margin: 0;
-      aspect-ratio: 1 / 1; }
+      margin: 0; }
   .view-display-id-faculty .card-title * {
     color: #000000;
     font-family: "Montserrat", sans-serif;
