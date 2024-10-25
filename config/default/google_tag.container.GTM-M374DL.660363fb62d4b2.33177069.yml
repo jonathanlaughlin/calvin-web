@@ -1,14 +1,17 @@
 uuid: fb7d4e8e-bc9d-4831-9910-515c9665697c
 langcode: en
 status: true
-dependencies: {  }
+dependencies:
+  module:
+    - node
+    - user
 id: GTM-M374DL.660363fb62d4b2.33177069
 label: GTM-M374DL
 weight: 0
 tag_container_ids:
   - GTM-M374DL
 advanced_settings:
-  consent_mode: true
+  consent_mode: false
   gtm:
     GTM-M374DL:
       data_layer: dataLayer
@@ -19,15 +22,50 @@ advanced_settings:
       environment_id: ''
       environment_token: ''
 dimensions_metrics: {  }
-conditions: {  }
+conditions:
+  response_code:
+    id: response_code
+    negate: true
+    response_codes: |-
+      400 Bad Request
+      401 Unauthorized
+      403 Forbidden
+      404 Not Found
+      405 Method Not Allowed
+      408 Request Timeout
+  user_role:
+    id: user_role
+    negate: false
+    context_mapping:
+      user: '@user.current_user_context:current_user'
+    roles:
+      anonymous: anonymous
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'
+    bundles:
+      department: department
+      live_streams: live_streams
+      majors_and_programs: majors_and_programs
+      off_campus_programs: off_campus_programs
+      place: place
+      policies: policies
+      provus_event: provus_event
+      provus_landing_page: provus_landing_page
+      provus_news: provus_news
+      provus_page: provus_page
+      provus_person: provus_person
+      research_scholarship: research_scholarship
+      student_organization: student_organization
 events:
   generate_lead:
     value: ''
     currency: ''
-  webform_purchase: {  }
-  custom: {  }
   search: {  }
-  sign_up:
-    method: CMS
+  custom: {  }
   login:
+    method: CMS
+  sign_up:
     method: CMS
