@@ -3800,18 +3800,7 @@ display:
       use_more_text: 'See all Publications'
       link_display: custom_url
       link_url: /publications
-      header:
-        area_text_custom:
-          id: area_text_custom
-          table: views
-          field: area_text_custom
-          relationship: none
-          group_type: group
-          admin_label: ''
-          plugin_id: text_custom
-          empty: false
-          content: "<h2 class=\"card-title text-center\">Recent Publications</h2>\r\n<p class=\"text-center\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam vel sodales odio. Phasellus vestibulum luctus massa a condimentum. </p>"
-          tokenize: false
+      header: {  }
       footer:
         area_text_custom:
           id: area_text_custom
