@@ -110,13 +110,6 @@
     <div class="event-calendar__right">
       <div class="event-calendar__image">
         {{ content.field_banner_image }}
-        {% if content.field_series.0 and content.field_series.0['#title'] == 'January Series' %}
-          <div class="event-calendar-january-series-overlay">
-            <a href="{{ content.field_banner_image.0['#url'] }}" tabindex="-1">
-              {% include '@provus_calvin/images/january-series-bg-overlay.svg' %}
-            </a>
-          </div>
-        {% endif %}
       </div>
     </div>
     {% endif %}
