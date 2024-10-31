@@ -3,7 +3,6 @@ langcode: en
 status: true
 dependencies:
   config:
-    - core.entity_view_mode.node.faculty
     - core.entity_view_mode.node.provus_card_tall
     - field.storage.node.field_faculty
     - node.type.majors_and_programs
@@ -362,15 +361,26 @@ display:
         options:
           offset: 0
       sorts:
-        title:
-          id: title
-          table: node_field_data
-          field: title
+        field_name_family:
+          id: field_name_family
+          table: node__field_name
+          field: field_name_family
           relationship: none
           group_type: group
           admin_label: ''
-          entity_type: node
-          entity_field: title
+          plugin_id: standard
+          order: ASC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
+        field_name_given:
+          id: field_name_given
+          table: node__field_name
+          field: field_name_given
+          relationship: none
+          group_type: group
+          admin_label: ''
           plugin_id: standard
           order: ASC
           expose:
@@ -453,9 +463,6 @@ display:
             'Central Office': 'Central Office'
             'Continuing Education': 'Continuing Education'
             Program: Program
-            Staff: Staff
-            Student: Student
-            Guest: Guest
           group: 1
           exposed: false
           expose:
@@ -505,7 +512,7 @@ display:
         type: 'entity:node'
         options:
           relationship: none
-          view_mode: faculty
+          view_mode: provus_card_tall
       defaults:
         title: false
         pager: false

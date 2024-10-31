@@ -34,7 +34,7 @@
   'mb-4',
 ]
 %}
-
+{% set placeholder_image = '/sites/default/files/2024-10/Person_Placeholder.png' %}
 <div{{ attributes.addClass(classes) }}>
   {% block content %}
     <div{{ content_attributes.addClass('card card-tall') }}>
@@ -42,6 +42,10 @@
         <div class="card-img-top">
           {{ content.image }}
         </div>
+      {% else %}
+        <div class="card-img-top">
+          <img src= {{ placeholder_image }} />
+        </div>  
       {% endif %}
       <div class="card-body">
         <h3 class="card-title"><a href="{{ url }}">{{ label }}</a></h3>

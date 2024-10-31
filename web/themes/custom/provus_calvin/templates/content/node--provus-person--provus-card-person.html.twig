@@ -78,6 +78,7 @@
   'provus-card',
 ]
 %}
+{% set placeholder_image = '/sites/default/files/2024-10/Person_Placeholder.png' %}
 <div{{ attributes.addClass(classes) }}>
   {% block content %}
     <div{{ content_attributes.addClass('card') }}>
@@ -88,6 +89,13 @@
             <div class="card-img-top__help-text">{{ "Questions? Contact me."|t }}</div>
           </a>
         </div>
+      {% else %}
+        <div class="card-img-top">
+          <a href="{{ url }}">
+            <img src={{ placeholder_image }} />
+            <div class="card-img-top__help-text">{{ "Questions? Contact me."|t }}</div>
+          </a>
+        </div>   
       {% endif %}
       <div class="card-body">
         {% if label is not empty %}
