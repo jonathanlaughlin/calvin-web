@@ -6,6 +6,7 @@ dependencies:
     - system.menu.social-media
   module:
     - menu_block
+    - system
   theme:
     - provus_calvin
 id: provus_calvin_socialmedia
@@ -28,4 +29,8 @@ settings:
   expand_all_items: false
   parent: 'social-media:'
   suggestion: social_media
-visibility: {  }
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: "/van-lunen-center\r\n/van-lunen-center/*"
