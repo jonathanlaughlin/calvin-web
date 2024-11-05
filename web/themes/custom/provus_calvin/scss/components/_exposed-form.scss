@@ -52,7 +52,9 @@
       clip: rect(0, 0, 0, 0);
       border: 0;
     }
-    .js-form-item-title {
+    .js-form-item-title,
+    .js-form-item-field-provus-tags-target-id,
+    .js-form-item-field-event-news-category-target-id {
       position: relative;
       margin-top: rem-calc(15);
       padding: rem-calc(15) 0;
@@ -63,7 +65,7 @@
       }
 
       @include media-breakpoint-up(xl) {
-        width: 62.4%;
+        width: 30%;
       }
 
       .search-icon {

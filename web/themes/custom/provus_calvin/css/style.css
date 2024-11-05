@@ -16291,18 +16291,26 @@ body.js-off-canvas-dialog-open::after {
       overflow: hidden;
       clip: rect(0, 0, 0, 0);
       border: 0; }
-    .views-exposed-form .d-flex.flex-wrap .js-form-item-title {
+    .views-exposed-form .d-flex.flex-wrap .js-form-item-title,
+    .views-exposed-form .d-flex.flex-wrap .js-form-item-field-provus-tags-target-id,
+    .views-exposed-form .d-flex.flex-wrap .js-form-item-field-event-news-category-target-id {
       position: relative;
       margin-top: 0.9375rem;
       padding: 0.9375rem 0; }
       @media (min-width: 48rem) {
-        .views-exposed-form .d-flex.flex-wrap .js-form-item-title {
+        .views-exposed-form .d-flex.flex-wrap .js-form-item-title,
+        .views-exposed-form .d-flex.flex-wrap .js-form-item-field-provus-tags-target-id,
+        .views-exposed-form .d-flex.flex-wrap .js-form-item-field-event-news-category-target-id {
           width: 50%;
           padding: 2.5rem 2.5rem 2.5rem 0; } }
       @media (min-width: 75rem) {
-        .views-exposed-form .d-flex.flex-wrap .js-form-item-title {
-          width: 62.4%; } }
-      .views-exposed-form .d-flex.flex-wrap .js-form-item-title .search-icon {
+        .views-exposed-form .d-flex.flex-wrap .js-form-item-title,
+        .views-exposed-form .d-flex.flex-wrap .js-form-item-field-provus-tags-target-id,
+        .views-exposed-form .d-flex.flex-wrap .js-form-item-field-event-news-category-target-id {
+          width: 30%; } }
+      .views-exposed-form .d-flex.flex-wrap .js-form-item-title .search-icon,
+      .views-exposed-form .d-flex.flex-wrap .js-form-item-field-provus-tags-target-id .search-icon,
+      .views-exposed-form .d-flex.flex-wrap .js-form-item-field-event-news-category-target-id .search-icon {
         position: absolute;
         top: 50%;
         -webkit-transform: translateY(-50%);
@@ -16313,9 +16321,13 @@ body.js-off-canvas-dialog-open::after {
         pointer-events: all;
         cursor: pointer; }
         @media (min-width: 48rem) {
-          .views-exposed-form .d-flex.flex-wrap .js-form-item-title .search-icon {
+          .views-exposed-form .d-flex.flex-wrap .js-form-item-title .search-icon,
+          .views-exposed-form .d-flex.flex-wrap .js-form-item-field-provus-tags-target-id .search-icon,
+          .views-exposed-form .d-flex.flex-wrap .js-form-item-field-event-news-category-target-id .search-icon {
             right: 3.75rem; } }
-        .views-exposed-form .d-flex.flex-wrap .js-form-item-title .search-icon::before {
+        .views-exposed-form .d-flex.flex-wrap .js-form-item-title .search-icon::before,
+        .views-exposed-form .d-flex.flex-wrap .js-form-item-field-provus-tags-target-id .search-icon::before,
+        .views-exposed-form .d-flex.flex-wrap .js-form-item-field-event-news-category-target-id .search-icon::before {
           content: "\f002";
           font-family: "Font Awesome 5 Free";
           font-weight: 900;
@@ -18362,6 +18374,9 @@ body.lg-on {
     @media (min-width: 62rem) {
       .calendar-events-page .content-wrapper #block-provus-calvin-content {
         width: 70%; } }
+
+.calendar-events-page.all-events-page .content-wrapper {
+  display: block; }
 
 .calendar-events-page .featured-top {
   -webkit-box-orient: horizontal;

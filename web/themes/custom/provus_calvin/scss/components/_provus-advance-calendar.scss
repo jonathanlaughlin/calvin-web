@@ -32,6 +32,12 @@
     }
   }
 
+  &.all-events-page {
+    .content-wrapper {
+      display: block;
+    }
+  }
+
   // Filters.
   .featured-top {
     flex-direction: row;
