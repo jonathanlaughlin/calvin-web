@@ -67,7 +67,12 @@
  * @see html.html.twig
  */
 #}
-<div id="page-wrapper" class="calendar-events-page">
+{% set all_events_page = '' %}
+{# Exposed filter for all events is available, add the class #}
+{% if page.content.provus_calvin_exposedformprovus_advanced_calendarpage_1|render %}
+  {% set all_events_page = 'all-events-page' %}
+{% endif %}
+<div id="page-wrapper" class="calendar-events-page {{ all_events_page }}">
   <div id="page">
     {% if page.alert_banner %}
       <div class="alert-banner">

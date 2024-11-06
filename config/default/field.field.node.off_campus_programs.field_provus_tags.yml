@@ -1,16 +1,16 @@
-uuid: 3c058553-2a87-47b5-bbe2-2d891f8e0592
+uuid: f2c27678-15e6-42a2-8566-df94e4e2a70d
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_event_news_category
-    - node.type.provus_news
-    - taxonomy.vocabulary.event_news_category
-id: node.provus_news.field_event_news_category
-field_name: field_event_news_category
+    - field.storage.node.field_provus_tags
+    - node.type.off_campus_programs
+    - taxonomy.vocabulary.provus_tags
+id: node.off_campus_programs.field_provus_tags
+field_name: field_provus_tags
 entity_type: node
-bundle: provus_news
-label: 'Event/News Category'
+bundle: off_campus_programs
+label: Tags
 description: ''
 required: false
 translatable: false
@@ -20,7 +20,7 @@ settings:
   handler: 'default:taxonomy_term'
   handler_settings:
     target_bundles:
-      event_news_category: event_news_category
+      provus_tags: provus_tags
     sort:
       field: name
       direction: asc

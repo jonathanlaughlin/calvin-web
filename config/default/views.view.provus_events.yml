@@ -1250,6 +1250,11 @@ display:
     position: 8
     display_options:
       title: 'Related Events'
+      pager:
+        type: some
+        options:
+          offset: 0
+          items_per_page: 3
       sorts:
         field_provus_smartdate_value:
           id: field_provus_smartdate_value
@@ -1399,6 +1404,7 @@ display:
           view_mode: provus_card_news
       defaults:
         title: false
+        pager: false
         style: false
         row: false
         relationships: false

@@ -9,7 +9,7 @@ dependencies:
 id: provus_calvin_pagetitle_2
 theme: provus_calvin
 region: title
-weight: 0
+weight: -16
 provider: null
 plugin: page_title_block
 settings:

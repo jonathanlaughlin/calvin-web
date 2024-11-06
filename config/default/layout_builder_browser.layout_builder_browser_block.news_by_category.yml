@@ -5,7 +5,7 @@ dependencies: {  }
 id: news_by_category
 block_id: 'views_block:provus_news-block_1'
 category: provus_views
-label: 'News by Category'
+label: 'News by Tags'
 image_path: ''
 image_alt: ''
 weight: -100

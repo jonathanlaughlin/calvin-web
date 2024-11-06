@@ -1,0 +1,29 @@
+uuid: d123e6fa-8e39-42a9-beb3-4fd07205477d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_provus_tags
+    - node.type.provus_landing_page
+    - taxonomy.vocabulary.provus_tags
+id: node.provus_landing_page.field_provus_tags
+field_name: field_provus_tags
+entity_type: node
+bundle: provus_landing_page
+label: Tags
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      provus_tags: provus_tags
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -8,6 +8,7 @@
 use Drupal\calvin_admin\Form\LiveEventSettings;
 use Drupal\Core\Form\FormStateInterface;
 use Drupal\node\NodeInterface;
+use Drupal\Core\Render\Markup;
 use Drupal\Core\Url;
 
 /**
@@ -570,6 +571,75 @@ function provus_calvin_preprocess_views_view(&$variables) {
       $variables['rows'][0]['#rows'][0]['#view_mode'] = 'card_news_wide';
     }
   }
+  elseif ($view->storage->id() === 'provus_events' &&
+    $view->current_display == 'block_1') {
+    $events_link = '/events/all';
+    $url_query = '?field_event_news_category_target_id=';
+    if (empty($view->result)) {
+      return;
+    }
+    // Get the entity or node object of the current page if available.
+    $node = \Drupal::routeMatch()->getParameter('entity');
+    if (\Drupal::routeMatch()->getParameter('node')) {
+      $node = \Drupal::routeMatch()->getParameter('node');
+    }
+    elseif (\Drupal::routeMatch()->getParameter('node_preview')) {
+      $node = \Drupal::routeMatch()->getParameter('node_preview');
+    }
+    if ($node) {
+      if ($node->hasField('field_event_news_category') && 
+      !$node->get('field_event_news_category')->isEmpty()) {
+        $event_tid = $node->field_event_news_category->target_id;
+        $events_link .= $url_query . $event_tid;
+      }
+    }
+    
+    $cta = '<div class="text-center">' .
+      '<a href="' . 
+      $events_link .
+      '" class="btn btn-primary">' .
+      t('See All Events') .
+      '</a></div>';
+    $variables['footer'] = [
+      '#type' => 'markup',
+      '#markup' => Markup::create($cta),
+    ];
+  }
+  elseif ($view->storage->id() === 'provus_news' &&
+    $view->current_display == 'block_1') {
+    if (empty($view->result)) {
+      return;
+    }
+    $tags_link = '/news/all';
+    $url_query = '?field_provus_tags_target_id=';
+    // Get the entity or node object of the current page if available.
+    $node = \Drupal::routeMatch()->getParameter('entity');
+    if (\Drupal::routeMatch()->getParameter('node')) {
+      $node = \Drupal::routeMatch()->getParameter('node');
+    }
+    elseif (\Drupal::routeMatch()->getParameter('node_preview')) {
+      $node = \Drupal::routeMatch()->getParameter('node_preview');
+    }
+    if ($node) {
+      if ($node->hasField('field_provus_tags') && 
+      !$node->get('field_provus_tags')->isEmpty()) {
+        $tag_tid = $node->field_provus_tags->target_id;
+        $tags_link .= $url_query . $tag_tid;
+      }
+    }
+    
+    $cta = '<div class="text-center">' .
+      '<a href="' . 
+      $tags_link .
+      '" class="btn btn-primary">' .
+      t('See All News') .
+      '</a></div>';
+    $variables['footer'] = [
+      '#type' => 'markup',
+      '#markup' => Markup::create($cta),
+    ];
+  }
+
 }
 
 /**

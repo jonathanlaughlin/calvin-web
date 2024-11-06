@@ -7,11 +7,13 @@ dependencies:
     - field.field.node.student_organization.body
     - field.field.node.student_organization.field_banner_image
     - field.field.node.student_organization.field_content_manager
+    - field.field.node.student_organization.field_event_news_category
     - field.field.node.student_organization.field_facebook_link
     - field.field.node.student_organization.field_faculty_staff
     - field.field.node.student_organization.field_identifier
     - field.field.node.student_organization.field_instagram_link
     - field.field.node.student_organization.field_provus_email
+    - field.field.node.student_organization.field_provus_tags
     - field.field.node.student_organization.field_student_leadership
     - field.field.node.student_organization.field_twitter_link
     - field.field.node.student_organization.field_website
@@ -47,10 +49,12 @@ hidden:
   body: true
   field_banner_image: true
   field_content_manager: true
+  field_event_news_category: true
   field_facebook_link: true
   field_faculty_staff: true
   field_identifier: true
   field_instagram_link: true
+  field_provus_tags: true
   field_student_leadership: true
   field_twitter_link: true
   field_website: true

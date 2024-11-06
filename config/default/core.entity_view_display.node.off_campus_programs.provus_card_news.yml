@@ -13,8 +13,10 @@ dependencies:
     - field.field.node.off_campus_programs.field_cost
     - field.field.node.off_campus_programs.field_cost_description
     - field.field.node.off_campus_programs.field_cost_estimate_or_exact
+    - field.field.node.off_campus_programs.field_event_news_category
     - field.field.node.off_campus_programs.field_feature_image
     - field.field.node.off_campus_programs.field_gpa
+    - field.field.node.off_campus_programs.field_identifier
     - field.field.node.off_campus_programs.field_min_gpa_requirement
     - field.field.node.off_campus_programs.field_off_campus_dates
     - field.field.node.off_campus_programs.field_off_campus_location
@@ -25,6 +27,7 @@ dependencies:
     - field.field.node.off_campus_programs.field_program_region
     - field.field.node.off_campus_programs.field_program_type
     - field.field.node.off_campus_programs.field_programs_departments
+    - field.field.node.off_campus_programs.field_provus_tags
     - field.field.node.off_campus_programs.layout_builder__layout
     - node.type.off_campus_programs
   module:
@@ -48,6 +51,14 @@ content:
     third_party_settings: {  }
     weight: 2
     region: content
+  field_provus_tags:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
   links:
     settings: {  }
     third_party_settings: {  }
@@ -64,6 +75,7 @@ hidden:
   field_cost: true
   field_cost_description: true
   field_cost_estimate_or_exact: true
+  field_event_news_category: true
   field_gpa: true
   field_identifier: true
   field_min_gpa_requirement: true
