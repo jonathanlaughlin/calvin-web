@@ -226,7 +226,8 @@
             },
             "drupal/calendar": {
                 "3177761": "https://www.drupal.org/files/issues/2022-06-13/3177761-6.calendar.Support-for-Smart-Date.patch",
-                "#3396700: Creation of dynamic properties is deprecated": "https://www.drupal.org/files/issues/2023-10-26/calendar-dynamic-properties-3396700-5.patch"
+                "#3396700: Creation of dynamic properties is deprecated": "https://www.drupal.org/files/issues/2023-10-26/calendar-dynamic-properties-3396700-5.patch",
+                "3197276: Check argument validity when using getDisplayForGranularity": "https://www.drupal.org/files/issues/2022-10-06/calendar-getDisplayForGranularity_argument_empty-3197276-5-d8.patch"
             },
             "drupal/smart_date": {
                 "3177760: Smart Date patch to work with calendar.": "https://www.drupal.org/files/issues/2023-09-30/smart_date-support_calendar_module-3177760-13.patch"
