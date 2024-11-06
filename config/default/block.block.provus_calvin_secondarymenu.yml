@@ -6,6 +6,7 @@ dependencies:
     - system.menu.secondary-menu
   module:
     - menu_block
+    - system
   theme:
     - provus_calvin
 id: provus_calvin_secondarymenu
@@ -28,4 +29,8 @@ settings:
   expand_all_items: false
   parent: 'secondary-menu:'
   suggestion: secondary_menu
-visibility: {  }
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: "/van-lunen-center\r\n/van-lunen-center/*"

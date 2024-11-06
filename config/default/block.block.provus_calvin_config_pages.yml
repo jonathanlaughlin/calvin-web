@@ -4,6 +4,7 @@ status: true
 dependencies:
   module:
     - config_pages
+    - system
   theme:
     - provus_calvin
 id: provus_calvin_config_pages
@@ -19,4 +20,8 @@ settings:
   provider: config_pages
   config_page_type: contact_information
   config_page_view_mode: full
-visibility: {  }
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: "/van-lunen-center\r\n/van-lunen-center/*"

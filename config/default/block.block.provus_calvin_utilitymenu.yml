@@ -6,6 +6,7 @@ dependencies:
     - system.menu.utility-menu
   module:
     - menu_block
+    - system
   theme:
     - provus_calvin
 _core:
@@ -30,4 +31,8 @@ settings:
   expand_all_items: false
   parent: 'utility-menu:'
   suggestion: utility_menu
-visibility: {  }
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: "/van-lunen-center\r\n/van-lunen-center/*"
