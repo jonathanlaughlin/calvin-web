@@ -1029,7 +1029,7 @@ display:
         - 'config:field.storage.node.field_story_type'
   block_1:
     id: block_1
-    display_title: 'News by Category'
+    display_title: 'News by Tags'
     display_plugin: block
     position: 13
     display_options:
@@ -1066,10 +1066,10 @@ display:
           exposed: false
           granularity: second
       arguments:
-        field_event_news_category_target_id:
-          id: field_event_news_category_target_id
-          table: node__field_event_news_category
-          field: field_event_news_category_target_id
+        field_provus_tags_target_id:
+          id: field_provus_tags_target_id
+          table: node__field_provus_tags
+          field: field_provus_tags_target_id
           relationship: none
           group_type: group
           admin_label: ''

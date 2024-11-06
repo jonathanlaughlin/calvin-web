@@ -1,0 +1,64 @@
+uuid: 22030c69-07ce-498d-9982-7875132d41e3
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.card_news_wide
+    - field.field.node.student_organization.body
+    - field.field.node.student_organization.field_banner_image
+    - field.field.node.student_organization.field_content_manager
+    - field.field.node.student_organization.field_event_news_category
+    - field.field.node.student_organization.field_facebook_link
+    - field.field.node.student_organization.field_faculty_staff
+    - field.field.node.student_organization.field_identifier
+    - field.field.node.student_organization.field_instagram_link
+    - field.field.node.student_organization.field_provus_email
+    - field.field.node.student_organization.field_provus_tags
+    - field.field.node.student_organization.field_student_leadership
+    - field.field.node.student_organization.field_twitter_link
+    - field.field.node.student_organization.field_website
+    - field.field.node.student_organization.field_youtube_channel
+    - field.field.node.student_organization.layout_builder__layout
+    - node.type.student_organization
+  module:
+    - user
+id: node.student_organization.card_news_wide
+targetEntityType: node
+bundle: student_organization
+mode: card_news_wide
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
+  field_provus_tags:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  addtoany: true
+  body: true
+  field_banner_image: true
+  field_content_manager: true
+  field_event_news_category: true
+  field_facebook_link: true
+  field_faculty_staff: true
+  field_identifier: true
+  field_instagram_link: true
+  field_provus_email: true
+  field_student_leadership: true
+  field_twitter_link: true
+  field_website: true
+  field_youtube_channel: true
+  layout_builder__layout: true
+  search_api_excerpt: true

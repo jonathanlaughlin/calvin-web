@@ -3065,7 +3065,7 @@ display:
           plugin_id: text
           empty: true
           content:
-            value: 'There are no events on this day'
+            value: 'No Events Found'
             format: basic_html
           tokenize: false
       sorts:

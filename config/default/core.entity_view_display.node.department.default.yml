@@ -13,6 +13,7 @@ dependencies:
     - field.field.node.department.field_department_email
     - field.field.node.department.field_department_fax
     - field.field.node.department.field_department_phone
+    - field.field.node.department.field_event_news_category
     - field.field.node.department.field_facebook_page
     - field.field.node.department.field_faculty_view_description
     - field.field.node.department.field_identifier
@@ -20,6 +21,7 @@ dependencies:
     - field.field.node.department.field_provus_banner_cta1_ovr
     - field.field.node.department.field_provus_banner_cta2_ovr
     - field.field.node.department.field_provus_banner_cta3_ovr
+    - field.field.node.department.field_provus_tags
     - field.field.node.department.field_questions_contact
     - field.field.node.department.field_twitter_page
     - field.field.node.department.layout_builder__layout
@@ -115,6 +117,14 @@ content:
     third_party_settings: {  }
     weight: 104
     region: content
+  field_event_news_category:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 145
+    region: content
   field_facebook_page:
     type: link
     label: above
@@ -189,6 +199,14 @@ content:
       target: ''
     third_party_settings: {  }
     weight: 145
+    region: content
+  field_provus_tags:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 5
     region: content
   field_questions_contact:
     type: entity_reference_label

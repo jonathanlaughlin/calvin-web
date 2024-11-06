@@ -12,6 +12,7 @@ dependencies:
     - field.field.node.off_campus_programs.field_cost
     - field.field.node.off_campus_programs.field_cost_description
     - field.field.node.off_campus_programs.field_cost_estimate_or_exact
+    - field.field.node.off_campus_programs.field_event_news_category
     - field.field.node.off_campus_programs.field_feature_image
     - field.field.node.off_campus_programs.field_gpa
     - field.field.node.off_campus_programs.field_identifier
@@ -25,6 +26,7 @@ dependencies:
     - field.field.node.off_campus_programs.field_program_region
     - field.field.node.off_campus_programs.field_program_type
     - field.field.node.off_campus_programs.field_programs_departments
+    - field.field.node.off_campus_programs.field_provus_tags
     - field.field.node.off_campus_programs.layout_builder__layout
     - node.type.off_campus_programs
     - workflows.workflow.basic
@@ -36,6 +38,7 @@ dependencies:
     - inline_entity_form
     - media_library
     - path
+    - select2
     - text
 third_party_settings:
   field_group:
@@ -44,7 +47,7 @@ third_party_settings:
       label: Profile
       region: content
       parent_name: ''
-      weight: 22
+      weight: 24
       format_type: details
       format_settings:
         classes: ''
@@ -62,7 +65,7 @@ third_party_settings:
       label: 'Program Details'
       region: content
       parent_name: ''
-      weight: 27
+      weight: 29
       format_type: fieldset
       format_settings:
         classes: ''
@@ -77,7 +80,7 @@ mode: default
 content:
   body:
     type: text_textarea_with_summary
-    weight: 10
+    weight: 12
     region: content
     settings:
       rows: 9
@@ -93,13 +96,13 @@ content:
     third_party_settings: {  }
   field_application_deadline:
     type: datetime_default
-    weight: 18
+    weight: 20
     region: content
     settings: {  }
     third_party_settings: {  }
   field_application_link:
     type: ala_field_widget
-    weight: 17
+    weight: 19
     region: content
     settings:
       placeholder_url: ''
@@ -114,20 +117,20 @@ content:
     third_party_settings: {  }
   field_banner_image:
     type: media_library_widget
-    weight: 6
+    weight: 8
     region: content
     settings:
       media_types: {  }
     third_party_settings: {  }
   field_class_level:
     type: options_select
-    weight: 15
+    weight: 17
     region: content
     settings: {  }
     third_party_settings: {  }
   field_content_manager:
     type: entity_reference_autocomplete
-    weight: 28
+    weight: 30
     region: content
     settings:
       match_operator: CONTAINS
@@ -137,7 +140,7 @@ content:
     third_party_settings: {  }
   field_cost:
     type: string_textfield
-    weight: 19
+    weight: 21
     region: content
     settings:
       size: 60
@@ -145,7 +148,7 @@ content:
     third_party_settings: {  }
   field_cost_description:
     type: text_textarea
-    weight: 20
+    weight: 22
     region: content
     settings:
       rows: 5
@@ -153,21 +156,31 @@ content:
     third_party_settings: {  }
   field_cost_estimate_or_exact:
     type: boolean_checkbox
-    weight: 21
+    weight: 23
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
+  field_event_news_category:
+    type: select2_entity_reference
+    weight: 7
+    region: content
+    settings:
+      width: 100%
+      autocomplete: false
+      match_operator: CONTAINS
+      match_limit: 10
+    third_party_settings: {  }
   field_feature_image:
     type: media_library_widget
-    weight: 26
+    weight: 28
     region: content
     settings:
       media_types: {  }
     third_party_settings: {  }
   field_gpa:
     type: string_textfield
-    weight: 16
+    weight: 18
     region: content
     settings:
       size: 60
@@ -175,7 +188,7 @@ content:
     third_party_settings: {  }
   field_min_gpa_requirement:
     type: string_textfield
-    weight: 24
+    weight: 26
     region: content
     settings:
       size: 60
@@ -183,7 +196,7 @@ content:
     third_party_settings: {  }
   field_off_campus_dates:
     type: string_textfield
-    weight: 13
+    weight: 15
     region: content
     settings:
       size: 60
@@ -191,7 +204,7 @@ content:
     third_party_settings: {  }
   field_off_campus_location:
     type: text_textarea
-    weight: 12
+    weight: 14
     region: content
     settings:
       rows: 5
@@ -233,7 +246,7 @@ content:
     third_party_settings: {  }
   field_program_directors:
     type: entity_reference_autocomplete
-    weight: 25
+    weight: 27
     region: content
     settings:
       match_operator: CONTAINS
@@ -243,19 +256,19 @@ content:
     third_party_settings: {  }
   field_program_region:
     type: options_select
-    weight: 14
+    weight: 16
     region: content
     settings: {  }
     third_party_settings: {  }
   field_program_type:
     type: options_select
-    weight: 11
+    weight: 13
     region: content
     settings: {  }
     third_party_settings: {  }
   field_programs_departments:
     type: entity_reference_autocomplete
-    weight: 36
+    weight: 31
     region: content
     settings:
       match_operator: CONTAINS
@@ -263,15 +276,25 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
+  field_provus_tags:
+    type: select2_entity_reference
+    weight: 6
+    region: content
+    settings:
+      width: 100%
+      autocomplete: true
+      match_operator: CONTAINS
+      match_limit: 10
+    third_party_settings: {  }
   moderation_state:
     type: moderation_state_default
-    weight: 8
+    weight: 10
     region: content
     settings: {  }
     third_party_settings: {  }
   path:
     type: path
-    weight: 7
+    weight: 9
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -289,7 +312,7 @@ content:
     third_party_settings: {  }
   status:
     type: boolean_checkbox
-    weight: 9
+    weight: 11
     region: content
     settings:
       display_label: true
@@ -320,7 +343,7 @@ content:
       placeholder: ''
     third_party_settings: {  }
   url_redirects:
-    weight: 23
+    weight: 25
     region: content
     settings: {  }
     third_party_settings: {  }
