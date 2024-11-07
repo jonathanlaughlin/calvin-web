@@ -1,0 +1,28 @@
+{
+  "name": "drupal/avif",
+  "type": "drupal-module",
+  "description": "Generates Avif copies of image style derivatives.",
+  "keywords": ["Drupal"],
+  "license": "GPL-2.0+",
+  "homepage": "https://www.drupal.org/project/avif",
+  "support": {
+    "issues": "https://www.drupal.org/project/issues/avif",
+    "source": "http://cgit.drupalcode.org/avif"
+  },
+  "authors": [
+    {
+      "name": "Mickaël Silvert",
+      "email": "digital@happycoding.ch",
+      "homepage": "https://www.happycoding.ch",
+      "role": "Maintainer"
+    },
+    {
+      "name": "Bart Vanhoutte",
+      "email": "bart@croquemonsieur.be",
+      "role": "We forked his famous WebP module"
+    }
+  ],
+  "require-dev": {
+    "drupal/imagemagick": "^3.4"
+  }
+}

@@ -1,0 +1,9 @@
+avif.settings_form:
+  path: '/admin/config/media/avif'
+  defaults:
+    _form: '\Drupal\avif\Form\SettingsForm'
+    _title: 'Avif settings'
+  requirements:
+    _permission: 'administer site configuration'
+  options:
+    _admin_route: TRUE

@@ -1,0 +1,7 @@
+avif.settings_form:
+  title: 'Avif'
+  route_name: avif.settings_form
+  description: 'Configure Avif module.'
+  parent: system.admin_config_media
+  weight: 69
+

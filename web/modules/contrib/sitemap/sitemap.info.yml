@@ -1,0 +1,5 @@
+name: 'Sitemap'
+type: module
+description: 'Display a sitemap.'
+core_version_requirement: ^9.1 || ^10
+configure: sitemap.settings
