@@ -593,12 +593,15 @@ function provus_calvin_preprocess_views_view(&$variables) {
         $events_link .= $url_query . $event_tid;
       }
     }
+
+    $term_storage =  \Drupal::entityTypeManager()->getStorage('taxonomy_term');
+    $term = $term_storage->load($event_tid);
     
     $cta = '<div class="text-center">' .
       '<a href="' . 
       $events_link .
       '" class="btn btn-primary">' .
-      t('See All Events') .
+      t('See all @category events',['@category' => $term->label()]) .
       '</a></div>';
     $variables['footer'] = [
       '#type' => 'markup',
@@ -627,12 +630,15 @@ function provus_calvin_preprocess_views_view(&$variables) {
         $tags_link .= $url_query . $tag_tid;
       }
     }
+
+    $term_storage =  \Drupal::entityTypeManager()->getStorage('taxonomy_term');
+    $term = $term_storage->load($tag_tid);
     
     $cta = '<div class="text-center">' .
       '<a href="' . 
       $tags_link .
       '" class="btn btn-primary">' .
-      t('See All News') .
+      t('See all @tags news',['@tags' => $term->label()]) .
       '</a></div>';
     $variables['footer'] = [
       '#type' => 'markup',
