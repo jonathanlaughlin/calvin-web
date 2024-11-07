@@ -1090,9 +1090,10 @@ display:
           default_argument_options:
             term_page: '0'
             node: true
-            limit: false
-            vids: {  }
-            anyall: +
+            limit: true
+            vids:
+              provus_tags: provus_tags
+            anyall: ','
           default_argument_skip_url: false
           summary_options:
             base_path: ''

@@ -573,6 +573,7 @@ function provus_calvin_preprocess_views_view(&$variables) {
   }
   elseif ($view->storage->id() === 'provus_events' &&
     $view->current_display == 'block_1') {
+      // dump($view);
     $events_link = '/events/all';
     $url_query = '?field_event_news_category_target_id=';
     if (empty($view->result)) {
@@ -593,12 +594,15 @@ function provus_calvin_preprocess_views_view(&$variables) {
         $events_link .= $url_query . $event_tid;
       }
     }
+
+    $term_storage =  \Drupal::entityTypeManager()->getStorage('taxonomy_term');
+    $term = $term_storage->load($event_tid);
     
     $cta = '<div class="text-center">' .
       '<a href="' . 
       $events_link .
       '" class="btn btn-primary">' .
-      t('See All Events') .
+      t('See all @category events',['@category' => $term->label()]) .
       '</a></div>';
     $variables['footer'] = [
       '#type' => 'markup',
@@ -627,12 +631,15 @@ function provus_calvin_preprocess_views_view(&$variables) {
         $tags_link .= $url_query . $tag_tid;
       }
     }
+
+    $term_storage =  \Drupal::entityTypeManager()->getStorage('taxonomy_term');
+    $term = $term_storage->load($tag_tid);
     
     $cta = '<div class="text-center">' .
       '<a href="' . 
       $tags_link .
       '" class="btn btn-primary">' .
-      t('See All News') .
+      t('See all @tags news',['@tags' => $term->label()]) .
       '</a></div>';
     $variables['footer'] = [
       '#type' => 'markup',
