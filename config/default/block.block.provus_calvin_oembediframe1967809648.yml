@@ -1,0 +1,48 @@
+uuid: 50f28e2c-3923-4203-ad67-61c39df4b2a2
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:oembed_iframe:60f25aac-a3d9-4efb-91b0-ae7e5096d6d0'
+  module:
+    - block_content
+    - node
+    - system
+  theme:
+    - provus_calvin
+id: provus_calvin_oembediframe1967809648
+theme: provus_calvin
+region: featured_bottom_third
+weight: 0
+provider: null
+plugin: 'block_content:60f25aac-a3d9-4efb-91b0-ae7e5096d6d0'
+settings:
+  id: 'block_content:60f25aac-a3d9-4efb-91b0-ae7e5096d6d0'
+  label: 'Request more info form'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: "/kuyers-institute\r\n/kuyers-institute/*\r\n/de-vries-institute\r\n/de-vries-institute/*\r\n/van-lunen-center\r\n/van-lunen-center/*"
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'
+    bundles:
+      bootstrap_site_alert: bootstrap_site_alert
+      department: department
+      issue: issue
+      majors_and_programs: majors_and_programs
+      off_campus_programs: off_campus_programs
+      provus_event: provus_event
+      provus_landing_page: provus_landing_page
+      provus_news: provus_news
+      provus_page: provus_page
+      provus_person: provus_person
+      research_scholarship: research_scholarship

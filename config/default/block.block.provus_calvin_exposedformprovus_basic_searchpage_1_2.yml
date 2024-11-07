@@ -5,6 +5,7 @@ dependencies:
   config:
     - views.view.provus_basic_search
   module:
+    - system
     - views
   theme:
     - provus_calvin
@@ -22,4 +23,8 @@ settings:
   label_display: '0'
   provider: views
   views_label: ''
-visibility: {  }
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: "/van-lunen-center\r\n/van-lunen-center/*"

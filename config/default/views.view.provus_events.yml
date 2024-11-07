@@ -23,6 +23,7 @@ dependencies:
     - field.storage.node.field_register
     - field.storage.node.field_register_deadline
     - field.storage.node.field_school_year
+    - field.storage.node.field_underwriters
     - filter.format.plain_text
     - node.type.provus_event
     - taxonomy.vocabulary.event_course_type
@@ -4642,6 +4643,68 @@ display:
           hide_empty: false
           empty_zero: false
           hide_alter_empty: false
+        field_underwriters:
+          id: field_underwriters
+          table: node__field_underwriters
+          field: field_underwriters
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: "With appreciation for today's underwriter"
+          exclude: false
+          alter:
+            alter_text: false
+            text: ''
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: ''
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: true
+          element_wrapper_type: ''
+          element_wrapper_class: ''
+          element_default_classes: true
+          empty: ''
+          hide_empty: true
+          empty_zero: false
+          hide_alter_empty: true
+          click_sort_column: value
+          type: text_default
+          settings: {  }
+          group_column: value
+          group_columns: {  }
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
       sorts: {  }
       arguments:
         nid:
@@ -4714,6 +4777,7 @@ display:
         - 'config:field.storage.node.field_provus_smartdate'
         - 'config:field.storage.node.field_register'
         - 'config:field.storage.node.field_register_deadline'
+        - 'config:field.storage.node.field_underwriters'
   event_presenters:
     id: event_presenters
     display_title: 'Event Presenters'

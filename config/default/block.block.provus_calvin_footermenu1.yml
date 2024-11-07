@@ -6,6 +6,7 @@ dependencies:
     - system.menu.provus-footer-menu-1
   module:
     - menu_block
+    - system
   theme:
     - provus_calvin
 _core:
@@ -30,4 +31,8 @@ settings:
   expand_all_items: false
   parent: 'provus-footer-menu-1:'
   suggestion: provus_footer_menu_1
-visibility: {  }
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: "/van-lunen-center\r\n/van-lunen-center/*"
