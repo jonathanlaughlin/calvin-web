@@ -573,6 +573,7 @@ function provus_calvin_preprocess_views_view(&$variables) {
   }
   elseif ($view->storage->id() === 'provus_events' &&
     $view->current_display == 'block_1') {
+      // dump($view);
     $events_link = '/events/all';
     $url_query = '?field_event_news_category_target_id=';
     if (empty($view->result)) {

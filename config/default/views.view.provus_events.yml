@@ -27,6 +27,7 @@ dependencies:
     - filter.format.plain_text
     - node.type.provus_event
     - taxonomy.vocabulary.event_course_type
+    - taxonomy.vocabulary.event_news_category
     - taxonomy.vocabulary.event_school_year
     - taxonomy.vocabulary.event_type
   content:
@@ -1291,9 +1292,10 @@ display:
           default_argument_options:
             term_page: '0'
             node: true
-            limit: false
-            vids: {  }
-            anyall: +
+            limit: true
+            vids:
+              event_news_category: event_news_category
+            anyall: ','
           default_argument_skip_url: false
           summary_options:
             base_path: ''
