@@ -8,6 +8,7 @@ module:
   ala: 0
   auto_entitylabel: 0
   avif: 0
+  ban: 0
   better_exposed_filters: 0
   better_normalizers: 0
   blazy: 0
