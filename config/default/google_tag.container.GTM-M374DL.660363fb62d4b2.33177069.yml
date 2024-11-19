@@ -23,16 +23,6 @@ advanced_settings:
       environment_token: ''
 dimensions_metrics: {  }
 conditions:
-  response_code:
-    id: response_code
-    negate: true
-    response_codes: |-
-      400 Bad Request
-      401 Unauthorized
-      403 Forbidden
-      404 Not Found
-      405 Method Not Allowed
-      408 Request Timeout
   user_role:
     id: user_role
     negate: false
@@ -59,6 +49,16 @@ conditions:
       provus_person: provus_person
       research_scholarship: research_scholarship
       student_organization: student_organization
+  response_code:
+    id: response_code
+    negate: true
+    response_codes: |-
+      400 Bad Request
+      401 Unauthorized
+      403 Forbidden
+      404 Not Found
+      405 Method Not Allowed
+      408 Request Timeout
 events:
   generate_lead:
     value: ''
