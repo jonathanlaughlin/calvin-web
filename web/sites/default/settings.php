@@ -18,37 +18,8 @@ include __DIR__ . "/settings.pantheon.php";
 
 $settings['config_sync_directory'] = '../config/default';
 
-// IP BANNINATOR
-// if ($_SERVER['REMOTE_ADDR'] == '192.168.1.111') {
-//   header('HTTP/1.0 403 Forbidden');
-//   exit;
-// }
-// IPv4: Single IPs and CIDR.
-// See https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing
-$request_ip_blocklist = [
-  '192.168.1.111',
-  '192.168.1.254',
-];
-
-$request_remote_addr = $_SERVER['REMOTE_ADDR'];
-// Check if this IP is in blocklist.
-if (!$request_ip_forbidden = in_array($request_remote_addr, $request_ip_blocklist)) {
-  // Check if this IP is in CIDR block list.
-  foreach ($request_ip_blocklist as $_cidr) {
-    if (strpos($_cidr, '/') !== FALSE) {
-      $_ip = ip2long($request_remote_addr);
-      list ($_net, $_mask) = explode('/', $_cidr, 2);
-      $_ip_net = ip2long($_net);
-      $_ip_mask = ~((1 << (32 - $_mask)) - 1);
-
-      if ($request_ip_forbidden = ($_ip & $_ip_mask) == ($_ip_net & $_ip_mask)) {
-        break;
-      }
-    }
-  }
-}
-
-if ($request_ip_forbidden) {
+// IP Baninator
+if ($_SERVER['REMOTE_ADDR'] == '76.255.147.129') {
   header('HTTP/1.0 403 Forbidden');
   exit;
 }
