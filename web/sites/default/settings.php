@@ -18,6 +18,12 @@ include __DIR__ . "/settings.pantheon.php";
 
 $settings['config_sync_directory'] = '../config/default';
 
+// IP BANNINATOR
+if ($_SERVER['REMOTE_ADDR'] == '192.161.1.111') {
+  header('HTTP/1.0 403 Forbidden');
+  exit;
+}
+
 /**
  * Skipping permissions hardening will make scaffolding
  * work better, but will also raise a warning when you
