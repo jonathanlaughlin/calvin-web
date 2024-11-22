@@ -18,12 +18,6 @@ include __DIR__ . "/settings.pantheon.php";
 
 $settings['config_sync_directory'] = '../config/default';
 
-// IP Baninator
-if ($_SERVER['REMOTE_ADDR'] == '76.255.147.129') {
-  header('HTTP/1.0 403 Forbidden');
-  exit;
-}
-
 /**
  * Skipping permissions hardening will make scaffolding
  * work better, but will also raise a warning when you
@@ -54,11 +48,12 @@ $request_ip_blocklist = [
   '156.245.238.130',
   '156.253.88.50',
   '216.244.66.196',
-  '34.213.65.175',
   '44.210.200.165',
   '54.81.21.179',
   '65.21.35.181',
   '8.222.220.181',
+  '153.106.54.80',
+  '66.249.79.206'
 ];
 
 $request_remote_addr = $_SERVER['REMOTE_ADDR'];
