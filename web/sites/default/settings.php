@@ -35,13 +35,10 @@ if (file_exists($local_settings)) {
   include $local_settings;
 }
 
+/* BEGIN IP BAN BLOCK */
 // IPv4: Single IPs and CIDR.
 // See https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing
 $request_ip_blocklist = [
-  '192.0.2.38',
-  '192.0.3.125',
-  '192.0.67.0/30',
-  '192.0.78.0/24',
   '141.98.10.150',
   '144.91.88.201',
   '153.106.50.68',
@@ -55,7 +52,6 @@ $request_ip_blocklist = [
   '153.106.54.80',
   '66.249.79.206'
 ];
-
 $request_remote_addr = $_SERVER['REMOTE_ADDR'];
 // Check if this IP is in blocklist.
 if (!$request_ip_forbidden = in_array($request_remote_addr, $request_ip_blocklist)) {
@@ -73,11 +69,11 @@ if (!$request_ip_forbidden = in_array($request_remote_addr, $request_ip_blocklis
     }
   }
 }
-
 if ($request_ip_forbidden) {
   header('HTTP/1.0 403 Forbidden');
   exit;
 }
+/* END IP BAN BLOCK */
 
 // Automatically generated include for settings managed by ddev.
 $ddev_settings = dirname(__FILE__) . '/settings.ddev.php';
