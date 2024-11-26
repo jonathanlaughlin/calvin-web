@@ -30,7 +30,6 @@ dependencies:
     - media_library
     - metatag
     - path
-    - select2
     - text
 _core:
   default_config_hash: JaAWUGEnfmf-Mzj57o0HAV_ShPfTChjWB0XPcDC9ii4
@@ -163,14 +162,14 @@ content:
     settings: {  }
     third_party_settings: {  }
   field_provus_tags:
-    type: select2_entity_reference
-    weight: 4
+    type: entity_reference_autocomplete
+    weight: 28
     region: content
     settings:
-      width: 100%
-      autocomplete: true
       match_operator: CONTAINS
       match_limit: 10
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   field_related_issue:
     type: entity_reference_autocomplete

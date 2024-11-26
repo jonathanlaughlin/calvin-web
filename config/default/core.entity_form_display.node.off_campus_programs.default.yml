@@ -38,7 +38,6 @@ dependencies:
     - inline_entity_form
     - media_library
     - path
-    - select2
     - text
 third_party_settings:
   field_group:
@@ -162,14 +161,14 @@ content:
       display_label: true
     third_party_settings: {  }
   field_event_news_category:
-    type: select2_entity_reference
-    weight: 7
+    type: entity_reference_autocomplete
+    weight: 36
     region: content
     settings:
-      width: 100%
-      autocomplete: false
       match_operator: CONTAINS
       match_limit: 10
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   field_feature_image:
     type: media_library_widget
@@ -277,14 +276,14 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_provus_tags:
-    type: select2_entity_reference
-    weight: 6
+    type: entity_reference_autocomplete
+    weight: 37
     region: content
     settings:
-      width: 100%
-      autocomplete: true
       match_operator: CONTAINS
       match_limit: 10
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   moderation_state:
     type: moderation_state_default

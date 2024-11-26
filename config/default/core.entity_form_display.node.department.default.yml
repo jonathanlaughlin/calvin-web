@@ -33,7 +33,6 @@ dependencies:
     - link
     - media_library
     - path
-    - select2
     - telephone
     - text
 third_party_settings:
@@ -152,14 +151,14 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_event_news_category:
-    type: select2_entity_reference
-    weight: 6
+    type: entity_reference_autocomplete
+    weight: 26
     region: content
     settings:
-      width: 100%
-      autocomplete: false
       match_operator: CONTAINS
       match_limit: 10
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   field_facebook_page:
     type: link_default
@@ -210,14 +209,14 @@ content:
       placeholder_title: ''
     third_party_settings: {  }
   field_provus_tags:
-    type: select2_entity_reference
-    weight: 5
+    type: entity_reference_autocomplete
+    weight: 27
     region: content
     settings:
-      width: 100%
-      autocomplete: true
       match_operator: CONTAINS
       match_limit: 10
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   field_questions_contact:
     type: entity_reference_autocomplete

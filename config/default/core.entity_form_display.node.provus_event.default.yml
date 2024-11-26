@@ -54,7 +54,6 @@ dependencies:
     - media_library
     - metatag
     - path
-    - select2
     - smart_date
     - smart_date_recur
     - text
@@ -235,14 +234,14 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_event_news_category:
-    type: select2_entity_reference
-    weight: 30
+    type: entity_reference_autocomplete
+    weight: 35
     region: content
     settings:
-      width: 100%
-      autocomplete: false
       match_operator: CONTAINS
       match_limit: 10
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   field_event_semester:
     type: options_select
