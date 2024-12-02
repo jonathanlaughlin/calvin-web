@@ -1,0 +1,21 @@
+uuid: 1240e0f0-b92e-4481-b763-bb3562490d46
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_water
+    - node.type.collection
+  module:
+    - options
+id: node.collection.field_water
+field_name: field_water
+entity_type: node
+bundle: collection
+label: Water
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

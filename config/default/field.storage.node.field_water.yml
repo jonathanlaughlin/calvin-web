@@ -1,0 +1,30 @@
+uuid: 58e9fb2b-a91d-4031-81a6-b56e041d5f34
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_water
+field_name: field_water
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: dry
+      label: dry
+    -
+      value: average
+      label: average
+    -
+      value: wet
+      label: wet
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

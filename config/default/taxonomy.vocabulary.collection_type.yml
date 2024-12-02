@@ -1,0 +1,8 @@
+uuid: 7dc2fde0-4a57-456d-9692-f542d35e388e
+langcode: en
+status: true
+dependencies: {  }
+name: 'Collection type'
+vid: collection_type
+description: ''
+weight: 0

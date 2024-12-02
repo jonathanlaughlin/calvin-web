@@ -1,0 +1,21 @@
+uuid: 16d810e9-db76-4953-9011-1f9ef7c618fe
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_bloom
+    - node.type.collection
+  module:
+    - options
+id: node.collection.field_bloom
+field_name: field_bloom
+entity_type: node
+bundle: collection
+label: Bloom
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

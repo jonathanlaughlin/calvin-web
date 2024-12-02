@@ -1,0 +1,21 @@
+uuid: 48221e4f-097e-4c68-b268-d1a86337b994
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_resists
+    - node.type.collection
+  module:
+    - options
+id: node.collection.field_resists
+field_name: field_resists
+entity_type: node
+bundle: collection
+label: Resists
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

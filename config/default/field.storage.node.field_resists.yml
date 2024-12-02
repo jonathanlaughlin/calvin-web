@@ -1,0 +1,27 @@
+uuid: 2f7a71de-10b2-41e3-9882-8562a5d05790
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_resists
+field_name: field_resists
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: deer
+      label: deer
+    -
+      value: rabbits
+      label: rabbits
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

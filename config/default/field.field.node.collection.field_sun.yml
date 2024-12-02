@@ -1,0 +1,21 @@
+uuid: 48b95f27-9e68-45de-aebc-65ab88b8b9a3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sun
+    - node.type.collection
+  module:
+    - options
+id: node.collection.field_sun
+field_name: field_sun
+entity_type: node
+bundle: collection
+label: Sun
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

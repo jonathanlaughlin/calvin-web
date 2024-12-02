@@ -1,0 +1,21 @@
+uuid: 88ade507-fae9-4d1a-9f00-5cf6af42d0b3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_current
+    - node.type.collection
+id: node.collection.field_current
+field_name: field_current
+entity_type: node
+bundle: collection
+label: Current
+description: 'in bloom for plants, currently on display for museum'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

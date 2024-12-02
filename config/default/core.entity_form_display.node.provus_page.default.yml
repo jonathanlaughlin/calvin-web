@@ -22,6 +22,7 @@ dependencies:
     - content_moderation
     - media_library
     - path
+    - select2
     - text
 id: node.provus_page.default
 targetEntityType: node
@@ -62,24 +63,24 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_event_news_category:
-    type: entity_reference_autocomplete
-    weight: 52
+    type: select2_entity_reference
+    weight: 38
     region: content
     settings:
+      width: 100%
+      autocomplete: false
       match_operator: CONTAINS
       match_limit: 10
-      size: 60
-      placeholder: ''
     third_party_settings: {  }
   field_provus_tags:
-    type: entity_reference_autocomplete
-    weight: 53
+    type: select2_entity_reference
+    weight: 4
     region: content
     settings:
+      width: 100%
+      autocomplete: true
       match_operator: CONTAINS
       match_limit: 10
-      size: 60
-      placeholder: ''
     third_party_settings: {  }
   moderation_state:
     type: moderation_state_default
