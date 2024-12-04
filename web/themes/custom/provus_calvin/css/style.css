@@ -12249,7 +12249,8 @@ h1 .title,
   line-height: 3.75rem;
   margin: 1rem 0;
   width: auto;
-  letter-spacing: -0.111rem; }
+  letter-spacing: normal;
+  text-wrap: pretty; }
   h1__link,
   .h1__link,
   h1 .title__link,
@@ -12275,7 +12276,8 @@ h2, .h2, .text-long h2,
   font-size: 2.25rem;
   line-height: 2.875rem;
   margin: 1rem 0;
-  width: auto; }
+  width: auto;
+  text-wrap: pretty; }
   h2__link,
   .h2__link {
     color: inherit; }
@@ -12295,7 +12297,8 @@ h3, .h3, .text-long h3, .node--type-majors-and-programs .layout .layout__region 
   font-size: 1.75rem;
   line-height: 2.375rem;
   margin: 1rem 0;
-  width: auto; }
+  width: auto;
+  text-wrap: pretty; }
   h3__link,
   .h3__link {
     color: inherit; }
@@ -12313,7 +12316,8 @@ h4, .h4, .text-long h4,
   font-size: 1.3125rem;
   line-height: 1.938rem;
   margin: 1rem 0;
-  width: auto; }
+  width: auto;
+  text-wrap: pretty; }
   h4__link,
   .h4__link {
     color: inherit; }
@@ -12332,7 +12336,8 @@ h5, .h5, .text-long h5,
   line-height: 1.688rem;
   margin: 0;
   margin-bottom: 1.1875rem;
-  width: auto; }
+  width: auto;
+  text-wrap: pretty; }
   h5__link,
   .h5__link {
     color: inherit; }
@@ -12351,7 +12356,8 @@ h6, .h6, .text-long h6,
   line-height: 1.625rem;
   margin: 0;
   margin-bottom: 1rem;
-  width: auto; }
+  width: auto;
+  text-wrap: pretty; }
   h6__link,
   .h6__link {
     color: inherit; }
@@ -13855,6 +13861,7 @@ body.js-off-canvas-dialog-open::after {
       line-height: 1.938rem;
       margin: 1rem 0;
       width: auto;
+      text-wrap: pretty;
       color: #8C2131;
       margin: 0 !important;
       display: block !important;
@@ -13895,7 +13902,8 @@ body.js-off-canvas-dialog-open::after {
         font-size: 1.3125rem;
         line-height: 1.938rem;
         margin: 1rem 0;
-        width: auto; }
+        width: auto;
+        text-wrap: pretty; }
         .acalog-program.acalog-program-open .acalog-program-container h2__link {
           color: inherit; }
           .acalog-program.acalog-program-open .acalog-program-container h2__link:hover {
@@ -13909,7 +13917,8 @@ body.js-off-canvas-dialog-open::after {
         line-height: 1.688rem;
         margin: 0;
         margin-bottom: 1.1875rem;
-        width: auto; }
+        width: auto;
+        text-wrap: pretty; }
         .acalog-program.acalog-program-open .acalog-program-container h3__link {
           color: inherit; }
           .acalog-program.acalog-program-open .acalog-program-container h3__link:hover {
@@ -13948,7 +13957,8 @@ body.js-off-canvas-dialog-open::after {
         line-height: 1.688rem;
         margin: 0;
         margin-bottom: 1.1875rem;
-        width: auto; }
+        width: auto;
+        text-wrap: pretty; }
         .acalog-permalink-tooltip .acalog-permalink-container .acalog-course-title__link {
           color: inherit; }
           .acalog-permalink-tooltip .acalog-permalink-container .acalog-course-title__link:hover {
@@ -14371,6 +14381,7 @@ body.js-off-canvas-dialog-open::after {
       line-height: 2.875rem;
       margin: 1rem 0;
       width: auto;
+      text-wrap: pretty;
       font-size: 2rem;
       line-height: 2.5rem;
       margin-top: 0.625rem;
@@ -14792,6 +14803,7 @@ body.js-off-canvas-dialog-open::after {
     margin: 0;
     margin-bottom: 1.1875rem;
     width: auto;
+    text-wrap: pretty;
     font-family: "Montserrat", sans-serif;
     color: white;
     line-height: 1.4375rem;
@@ -15255,6 +15267,7 @@ body.js-off-canvas-dialog-open::after {
       margin: 0;
       margin-bottom: 1.1875rem;
       width: auto;
+      text-wrap: pretty;
       font-weight: 600;
       line-height: 1.75rem;
       margin: 0 0 0.5rem;
@@ -18199,7 +18212,8 @@ main ul li, main ol li {
       line-height: 3.75rem;
       margin: 1rem 0;
       width: auto;
-      letter-spacing: -0.111rem;
+      letter-spacing: normal;
+      text-wrap: pretty;
       color: white;
       margin: 0 0 1.875rem; }
       .page-title-block > .container *__link,
@@ -19569,6 +19583,7 @@ body.lg-on {
             line-height: 1.938rem;
             margin: 1rem 0;
             width: auto;
+            text-wrap: pretty;
             color: white; }
             .slide-show-with-items-container .slide-show-item-content .text-container .slide-subtitle__link {
               color: inherit; }
@@ -19591,6 +19606,7 @@ body.lg-on {
             line-height: 2.875rem;
             margin: 1rem 0;
             width: auto;
+            text-wrap: pretty;
             color: white;
             margin: 0 0 1.875rem;
             text-decoration: none; }
@@ -19620,6 +19636,7 @@ body.lg-on {
           margin: 0;
           margin-bottom: 1rem;
           width: auto;
+          text-wrap: pretty;
           margin-bottom: 1rem;
           max-width: 22.25rem;
           color: #222222; }
@@ -19986,7 +20003,8 @@ body.lg-on {
     font-size: 1.3125rem;
     line-height: 1.938rem;
     margin: 1rem 0;
-    width: auto; }
+    width: auto;
+    text-wrap: pretty; }
     .social-links h3__link {
       color: inherit; }
       .social-links h3__link:hover {
@@ -20476,6 +20494,7 @@ blockquote,
       line-height: 2.875rem;
       margin: 1rem 0;
       width: auto;
+      text-wrap: pretty;
       margin: 0 0 1.25rem; }
       .this-or-that__item__title *__link {
         color: inherit; }
@@ -20853,6 +20872,7 @@ blockquote,
     margin: 0;
     margin-bottom: 1.1875rem;
     width: auto;
+    text-wrap: pretty;
     font-weight: 600;
     line-height: 1.75rem;
     margin: 0 0 0.5rem;
