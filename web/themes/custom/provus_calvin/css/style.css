@@ -15463,6 +15463,9 @@ body.js-off-canvas-dialog-open::after {
       background: #757575;
       position: absolute; }
 
+.node--view-mode-featured-news .card-img-top {
+  height: auto; }
+
 .node--view-mode-card-news-first .field--name-field-provus-publish-date {
   margin-bottom: 0.9375rem; }
 

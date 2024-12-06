@@ -77,4 +77,11 @@
 # IDE config
 .idea
 .vscode
+*.code-workspace
 /.drush-lock-update
+
+# Ignore tarballs, SQL files, and archives
+*.tar.gz
+*.sql.gz
+*.sql
+*.zip

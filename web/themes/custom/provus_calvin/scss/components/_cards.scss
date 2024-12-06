@@ -920,7 +920,12 @@
     }
   }
 }
-
+// Make the top Calvin News headline and image full height.
+.node--view-mode-featured-news {
+    .card-img-top {
+      height: auto;
+    }
+}
 .node--view-mode-card-news-first {
   .field--name-field-provus-publish-date {
     margin-bottom: rem-calc(15);
