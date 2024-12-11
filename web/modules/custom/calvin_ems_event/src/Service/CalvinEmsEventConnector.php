@@ -180,7 +180,7 @@ class CalvinEmsEventConnector {
       $node = $this->entityTypeManager
         ->getStorage('node')
         ->loadByProperties([
-          'title' => $event['eventName'],
+          //'title' => $event['eventName'],
           'field_identifier' => $event['id'],
           'type' => 'provus_event',
         ]);
