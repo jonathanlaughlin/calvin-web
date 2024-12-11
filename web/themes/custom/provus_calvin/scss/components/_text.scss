@@ -1,14 +1,14 @@
 main ul:not(.nav):not(.menu):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline):not(.events__container) {
-  list-style: none;
+//  list-style: none;
   padding-left: 0;
 
   li {
     position: relative;
-    padding-left: rem-calc(15);
+    // padding-left: rem-calc(15);
     line-height: rem-calc(25);
     margin-bottom: rem-calc(5);
 
-    &:before {
+    /* &:before {
       content: '';
       position: absolute;
       top: rem-calc(10);
@@ -16,7 +16,7 @@ main ul:not(.nav):not(.menu):not(.contextual-links):not(.list-group):not(.styled
       width: rem-calc(3);
       height: rem-calc(3);
       background-color: $gray;
-    }
+    } */
   }
 }
 
@@ -44,6 +44,15 @@ li {
 main {
   ol, ul, ul:not(.nav):not(.contextual-links) {
     padding-left: rem-calc(20) !important;
+  }
+}
+main ol { 
+  list-style: decimal;
+  ol {
+    list-style: lower-alpha;
+    ol {
+      list-style: lower-roman;
+    }
   }
 }
 

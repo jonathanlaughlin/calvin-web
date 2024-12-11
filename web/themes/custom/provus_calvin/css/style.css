@@ -20228,21 +20228,20 @@ nav.tabs ul li.nav-item.active a {
     border: 0.0625rem solid #F3CD01; }
 
 main ul:not(.nav):not(.menu):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline):not(.events__container) {
-  list-style: none;
   padding-left: 0; }
   main ul:not(.nav):not(.menu):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline):not(.events__container) li {
     position: relative;
-    padding-left: 0.9375rem;
     line-height: 1.5625rem;
-    margin-bottom: 0.3125rem; }
-    main ul:not(.nav):not(.menu):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline):not(.events__container) li:before {
+    margin-bottom: 0.3125rem;
+    /* &:before {
       content: '';
       position: absolute;
-      top: 0.625rem;
-      left: 0.1875rem;
-      width: 0.1875rem;
-      height: 0.1875rem;
-      background-color: #222222; }
+      top: rem-calc(10);
+      left: rem-calc(3);
+      width: rem-calc(3);
+      height: rem-calc(3);
+      background-color: $gray;
+    } */ }
 
 li {
   font-family: "Montserrat", sans-serif;
@@ -20262,6 +20261,13 @@ li {
 
 main ol, main ul, main ul:not(.nav):not(.contextual-links) {
   padding-left: 1.25rem !important; }
+
+main ol {
+  list-style: decimal; }
+  main ol ol {
+    list-style: lower-alpha; }
+    main ol ol ol {
+      list-style: lower-roman; }
 
 ol.styled, ul.styled {
   padding-left: 0 !important; }
