@@ -20126,11 +20126,15 @@ nav.tabs ul li.nav-item.active a {
     -webkit-flex-direction: row;
         -ms-flex-direction: row;
             flex-direction: row;
-    -webkit-box-pack: center;
-    -webkit-justify-content: center;
-        -ms-flex-pack: center;
-            justify-content: center;
-    width: 100%; }
+    -webkit-box-pack: start;
+    -webkit-justify-content: flex-start;
+        -ms-flex-pack: start;
+            justify-content: flex-start;
+    width: 100%;
+    -webkit-flex-wrap: wrap;
+        -ms-flex-wrap: wrap;
+            flex-wrap: wrap;
+    /*! WRAPLUKE */ }
     @media (min-width: 62rem) {
       .vertical-tabs__menu {
         -webkit-box-orient: vertical;
@@ -20142,6 +20146,7 @@ nav.tabs ul li.nav-item.active a {
     .vertical-tabs__menu-item {
       background: none;
       border: none;
+      margin-right: 0.5rem;
       margin-bottom: 0.9375rem; }
   @media (min-width: 62rem) {
     .vertical-tabs .btn-secondary, .vertical-tabs .layout-builder-active #edit-discard-changes, .layout-builder-active .vertical-tabs #edit-discard-changes {
