@@ -307,6 +307,11 @@ display:
           replica: false
           query_tags: {  }
       relationships: {  }
+      use_more: true
+      use_more_always: true
+      use_more_text: 'See all news'
+      link_display: custom_url
+      link_url: /news
       header: {  }
       footer: {  }
       display_extenders: {  }
@@ -2075,18 +2080,15 @@ display:
       defaults:
         title: false
         pager: false
-        use_more: false
-        use_more_always: false
-        use_more_text: false
+        use_more: true
+        use_more_always: true
+        use_more_text: true
         style: false
         row: false
         sorts: false
         filters: false
         filter_groups: false
       display_description: ''
-      use_more: true
-      use_more_always: true
-      use_more_text: more
       display_extenders: {  }
       block_hide_empty: true
       allow:

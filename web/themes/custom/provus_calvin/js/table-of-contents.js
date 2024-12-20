@@ -18,7 +18,7 @@
         // Check if source content exists and contains more than one heading
         if (sourceContent && sourceContent.find('h2, h3, h4, h5').length > 1) {
           $(this).parents('.tbm-row').addClass('has-block'); // Add a class to indicate that there's content
-          var toc = $('<ul class="toc"></ul>'); // Create the Table of Contents
+          var toc = $('<ul class="toc list-unstyled"></ul>'); // Create the Table of Contents
           var parentListItems = [toc]; // Array to store parent list items
 
           sourceContent.find('h2, h3, h4, h5').each(function (index, heading) {

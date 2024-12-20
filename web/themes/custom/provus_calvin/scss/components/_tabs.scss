@@ -49,9 +49,8 @@ nav.tabs ul {
 
   &__menu {
     flex-direction: row;
-    justify-content: flex-start;
+    justify-content: center;
     width: 100%;
-    flex-wrap: wrap; /*! WRAPLUKE */
     @include media-breakpoint-up(lg) {
       flex-direction: column;
       max-width: rem-calc(240);
@@ -59,7 +58,6 @@ nav.tabs ul {
     &-item {
       background: none;
       border: none;
-      margin-right: rem-calc(8);
       margin-bottom: rem-calc(15);
     }
   }

@@ -20126,15 +20126,11 @@ nav.tabs ul li.nav-item.active a {
     -webkit-flex-direction: row;
         -ms-flex-direction: row;
             flex-direction: row;
-    -webkit-box-pack: start;
-    -webkit-justify-content: flex-start;
-        -ms-flex-pack: start;
-            justify-content: flex-start;
-    width: 100%;
-    -webkit-flex-wrap: wrap;
-        -ms-flex-wrap: wrap;
-            flex-wrap: wrap;
-    /*! WRAPLUKE */ }
+    -webkit-box-pack: center;
+    -webkit-justify-content: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    width: 100%; }
     @media (min-width: 62rem) {
       .vertical-tabs__menu {
         -webkit-box-orient: vertical;
@@ -20146,7 +20142,6 @@ nav.tabs ul li.nav-item.active a {
     .vertical-tabs__menu-item {
       background: none;
       border: none;
-      margin-right: 0.5rem;
       margin-bottom: 0.9375rem; }
   @media (min-width: 62rem) {
     .vertical-tabs .btn-secondary, .vertical-tabs .layout-builder-active #edit-discard-changes, .layout-builder-active .vertical-tabs #edit-discard-changes {
@@ -20233,20 +20228,21 @@ nav.tabs ul li.nav-item.active a {
     border: 0.0625rem solid #F3CD01; }
 
 main ul:not(.nav):not(.menu):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline):not(.events__container) {
+  list-style: none;
   padding-left: 0; }
   main ul:not(.nav):not(.menu):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline):not(.events__container) li {
     position: relative;
+    padding-left: 0.9375rem;
     line-height: 1.5625rem;
-    margin-bottom: 0.3125rem;
-    /* &:before {
+    margin-bottom: 0.3125rem; }
+    main ul:not(.nav):not(.menu):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline):not(.events__container) li:before {
       content: '';
       position: absolute;
-      top: rem-calc(10);
-      left: rem-calc(3);
-      width: rem-calc(3);
-      height: rem-calc(3);
-      background-color: $gray;
-    } */ }
+      top: 0.625rem;
+      left: 0.1875rem;
+      width: 0.1875rem;
+      height: 0.1875rem;
+      background-color: #222222; }
 
 li {
   font-family: "Montserrat", sans-serif;
@@ -20266,13 +20262,6 @@ li {
 
 main ol, main ul, main ul:not(.nav):not(.contextual-links) {
   padding-left: 1.25rem !important; }
-
-main ol {
-  list-style: decimal; }
-  main ol ol {
-    list-style: lower-alpha; }
-    main ol ol ol {
-      list-style: lower-roman; }
 
 ol.styled, ul.styled {
   padding-left: 0 !important; }
