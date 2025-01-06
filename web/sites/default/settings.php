@@ -38,7 +38,12 @@ if (file_exists($local_settings)) {
 /* BEGIN IP BAN BLOCK */
 // IPv4: Single IPs and CIDR.
 // See https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing
+//
+// Don't ban the following IPs, they're Dubbot:
+// 34.213.65.175 
+// 52.36.131.191
 $request_ip_blocklist = [
+  '178.128.99.4',
   '141.98.10.150',
   '144.91.88.201',
   '153.106.50.68',
