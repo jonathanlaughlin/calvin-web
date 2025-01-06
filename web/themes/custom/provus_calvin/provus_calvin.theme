@@ -942,7 +942,11 @@ function provus_calvin_preprocess_node__live_streams(&$variables) {
   // Event start time.
   $start_time = $event_node->field_provus_smartdate->value ?? '';
   $live_stream_message = FALSE;
-  if (date('U') < $start_time) {
+
+  if (date('U') <= ($start_time - 1200)) {
+  // JDL fix 12/16/2024. The if-line commented out just below this was catching EVERY pre-show
+  // request which made it impossible for the elseif-20-minutes-before option to run 
+  //if (date('U') < $start_time) { }
     $variables['streaming'] = FALSE;
     $pre_live_start_date_time = \Drupal::service('date.formatter')->format(($start_time - 1200), 'custom', 'h:i A');
     $live_start_date_time = \Drupal::service('date.formatter')->format($start_time, 'custom', 'h:i A');
