@@ -49,8 +49,9 @@ nav.tabs ul {
 
   &__menu {
     flex-direction: row;
-    justify-content: center;
+    justify-content: flex-start;
     width: 100%;
+    flex-wrap: wrap;
     @include media-breakpoint-up(lg) {
       flex-direction: column;
       max-width: rem-calc(240);
@@ -58,6 +59,7 @@ nav.tabs ul {
     &-item {
       background: none;
       border: none;
+      margin-right: rem-calc(8);
       margin-bottom: rem-calc(15);
     }
   }
@@ -71,6 +73,7 @@ nav.tabs ul {
   }
 }
 
+// Horizontal Tabs
 
 .horizontal-tabs {
   display: block;

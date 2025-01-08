@@ -307,8 +307,6 @@ display:
           replica: false
           query_tags: {  }
       relationships: {  }
-      link_display: custom_url
-      link_url: /news/all
       header: {  }
       footer: {  }
       display_extenders: {  }
