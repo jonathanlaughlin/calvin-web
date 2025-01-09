@@ -83,6 +83,8 @@ module:
   link_description: 0
   linkit: 0
   media: 0
+  media_alias_display: 0
+  media_entity_file_replace: 0
   media_library: 0
   media_library_form_element: 0
   media_library_theme_reset: 0
