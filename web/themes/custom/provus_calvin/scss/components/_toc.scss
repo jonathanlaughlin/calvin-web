@@ -2,15 +2,19 @@
   margin-top: rem-calc(50);
   #toc-component {
     /* Resetting all counters */
+    /* Change padding-left to zero and hide ::marker content */
     .toc {
       counter-reset: section;
       
       li {
-        padding-left: rem-calc(30);
+        padding-left: 0;
         &::before {
           content: none ;
           background: none;
           top: 0;
+        }
+        &::marker {
+          content: none ;
         }
       }
     }

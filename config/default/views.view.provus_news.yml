@@ -307,8 +307,6 @@ display:
           replica: false
           query_tags: {  }
       relationships: {  }
-      link_display: custom_url
-      link_url: /news/all
       header: {  }
       footer: {  }
       display_extenders: {  }
@@ -2080,6 +2078,8 @@ display:
         use_more: false
         use_more_always: false
         use_more_text: false
+        link_display: false
+        link_url: false
         style: false
         row: false
         sorts: false
@@ -2088,7 +2088,9 @@ display:
       display_description: ''
       use_more: true
       use_more_always: true
-      use_more_text: more
+      use_more_text: 'See all news'
+      link_display: custom_url
+      link_url: /news/all
       display_extenders: {  }
       block_hide_empty: true
       allow:
