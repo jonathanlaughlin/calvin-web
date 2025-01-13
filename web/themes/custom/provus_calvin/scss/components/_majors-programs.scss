@@ -283,6 +283,9 @@
               &:last-child {
                 padding: 0;
               }
+              &::marker {
+                content: none;
+              }
 
               a {
                 @media (max-width: 375px) {
@@ -317,10 +320,12 @@
             margin: 0 rem-calc(10) 0 0;
             text-align: center;
             width: 100%;
+            text-wrap-mode: nowrap;
 
             @include media-breakpoint-up(md) {
               width: auto;
               display: contents;
+
             }
 
             * {
@@ -331,6 +336,8 @@
           .form-radios {
             > .js-form-item {
               justify-content: center;
+              /* Remove min-width while avoiding text wrapping */
+              min-width: fit-content;
 
               @include media-breakpoint-up(md) {
                 justify-content: flex-start;
