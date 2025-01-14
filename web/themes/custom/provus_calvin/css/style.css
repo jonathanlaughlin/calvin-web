@@ -16291,7 +16291,8 @@ body.js-off-canvas-dialog-open::after {
       font-weight: 400;
       line-height: 1.0625rem;
       color: #767676;
-      border-radius: 0; }
+      border-radius: 0;
+      text-transform: capitalize; }
     .views-exposed-form .d-flex.flex-wrap input[type="text"] {
       padding-right: 3.125rem; }
     .views-exposed-form .d-flex.flex-wrap .js-form-item {

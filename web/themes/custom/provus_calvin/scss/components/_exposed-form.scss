@@ -30,6 +30,7 @@
       line-height: rem-calc(17);
       color: $text-contrast-for-white;
       border-radius: 0;
+      text-transform: capitalize;
     }
     input[type="text"] {
       padding-right: rem-calc(50);
