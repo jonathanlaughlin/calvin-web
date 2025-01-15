@@ -17410,7 +17410,7 @@ main ul li, main ol li {
         -webkit-justify-content: center;
             -ms-flex-pack: center;
                 justify-content: center;
-        /* Remove min-width while avoiding text wrapping */
+        /* Remove min-width:8.125rem while avoiding text wrapping */
         min-width: -webkit-fit-content;
         min-width: -moz-fit-content;
         min-width: fit-content; }
@@ -17424,6 +17424,8 @@ main ul li, main ol li {
           position: relative;
           height: auto;
           width: auto; }
+        .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .form-composite .form-radios > .js-form-item input.form-check-input {
+          margin-right: 0.3125rem; }
 
 .view-display-id-majors_and_programs .field--type-entity-reference {
   margin: 0; }

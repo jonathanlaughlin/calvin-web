@@ -336,7 +336,7 @@
           .form-radios {
             > .js-form-item {
               justify-content: center;
-              /* Remove min-width while avoiding text wrapping */
+              /* Remove min-width:8.125rem while avoiding text wrapping */
               min-width: fit-content;
 
               @include media-breakpoint-up(md) {
@@ -347,6 +347,9 @@
                 position: relative;
                 height: auto;
                 width: auto;
+              }
+              input.form-check-input {
+                margin-right: rem-calc(5);
               }
             }
           }
