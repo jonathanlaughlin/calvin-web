@@ -2,20 +2,20 @@ _core:
   default_config_hash: jdY7AU0tU-QsjmiOw3W8vwpYMb-By--_MSFgbqKUTYM
 definitions:
   user__page:
-    menu_name: account
-    parent: ''
     weight: -49
-    expanded: false
-    enabled: false
-  samlauth__saml_controller_logout__logout:
     menu_name: account
     parent: ''
+    enabled: false
+    expanded: false
+  samlauth__saml_controller_logout__logout:
     weight: -50
+    menu_name: account
+    parent: ''
     expanded: false
     enabled: true
   user__logout:
+    weight: -48
     menu_name: account
     parent: ''
-    weight: -48
     expanded: false
     enabled: false
