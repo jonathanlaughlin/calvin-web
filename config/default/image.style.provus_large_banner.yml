@@ -17,8 +17,8 @@ effects:
       width: 1440
       height: 680
       crop_type: focal_point
-  dd461941-6146-4713-a3f4-810008339be8:
-    uuid: dd461941-6146-4713-a3f4-810008339be8
+  070fed21-cfb4-4ade-a305-f8ee8de28730:
+    uuid: 070fed21-cfb4-4ade-a305-f8ee8de28730
     id: image_convert
     weight: 2
     data:
