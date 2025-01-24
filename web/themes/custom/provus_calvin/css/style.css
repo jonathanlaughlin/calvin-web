@@ -13852,6 +13852,8 @@ body.js-off-canvas-dialog-open::after {
     margin: 0 !important; }
     .acalog > li::before {
       display: none; }
+    .acalog > li::marker {
+      content: none; }
   .acalog-program {
     padding-left: 0 !important; }
     .acalog-program > a {

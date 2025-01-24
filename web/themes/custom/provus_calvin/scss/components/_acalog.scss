@@ -15,6 +15,9 @@
     &::before {
       display: none;
     }
+    &::marker {
+      content: none;
+    }
   }
   // Program.
   &-program {
