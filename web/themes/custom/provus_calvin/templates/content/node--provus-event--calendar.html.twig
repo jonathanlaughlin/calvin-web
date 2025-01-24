@@ -127,10 +127,10 @@
 
       <h4 class="event-calendar__title"><a href="{{ url }}">{{ card_title }}</a></h4>
       <div class="event-calendar__date-location">
-        {% if start_time != '12:00am' and end_time != '11:59pm' %}
+        {% if start_time != '12:00 am' and end_time != '11:59 pm' %}
           <div class="event-calendar__date-location__date">
             <i class="fa-solid fa-clock"></i>
-              {{ start_time }}&#8211;{{ end_time }}
+              {{ start_time }}{% if start_time != end_time %}&#8211;{{ end_time }}{% endif %}
           </div>
         {% endif %}
         {% if content.field_on_campus_location|render %}
