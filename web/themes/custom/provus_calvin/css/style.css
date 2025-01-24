@@ -12491,8 +12491,11 @@ a:hover h2, a:hover .h2, a:hover h3, a:hover .h3, a:hover .node--type-majors-and
   line-height: 1rem;
   font-weight: 400;
   text-decoration: none;
-  min-width: 12.5rem;
+  min-width: 9rem;
   border-radius: 0; }
+  @media (min-width: 62rem) {
+    .btn:not(.glb-button), .layout-builder-active .button--primary:not(.glb-button), .layout-builder-active #edit-discard-changes:not(.glb-button), .layout-builder-active #edit-revert:not(.glb-button), .view-footer .more-link a:not(.glb-button), .horizontal-tabs ul.nav.nav-tabs li.nav-item a.nav-link:not(.glb-button), .btn.form-control, .layout-builder-active .form-control.button--primary, .layout-builder-active .form-control#edit-discard-changes, .layout-builder-active .form-control#edit-revert, .view-footer .more-link a.form-control, .horizontal-tabs ul.nav.nav-tabs li.nav-item a.form-control.nav-link {
+      min-width: 12.5rem; } }
   .btn:not(.glb-button).form-control, .layout-builder-active .button--primary:not(.glb-button).form-control, .layout-builder-active #edit-discard-changes:not(.glb-button).form-control, .layout-builder-active #edit-revert:not(.glb-button).form-control, .view-footer .more-link a:not(.glb-button).form-control, .horizontal-tabs ul.nav.nav-tabs li.nav-item a.nav-link:not(.glb-button).form-control, .btn.form-control.form-control, .layout-builder-active .form-control.form-control.button--primary, .layout-builder-active .form-control.form-control#edit-discard-changes, .layout-builder-active .form-control.form-control#edit-revert, .view-footer .more-link a.form-control.form-control, .horizontal-tabs ul.nav.nav-tabs li.nav-item a.form-control.form-control.nav-link {
     width: auto;
     display: inline-block;
