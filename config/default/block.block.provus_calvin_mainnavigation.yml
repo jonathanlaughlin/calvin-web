@@ -10,7 +10,7 @@ dependencies:
 id: provus_calvin_mainnavigation
 theme: provus_calvin
 region: primary_menu
-weight: -22
+weight: -24
 provider: null
 plugin: 'tb_megamenu_menu_block:main'
 settings:
@@ -22,4 +22,4 @@ visibility:
   request_path:
     id: request_path
     negate: true
-    pages: "/kuyers-institute\r\n/kuyers-institute/*\r\n/de-vries-institute\r\n/de-vries-institute/*\r\n/van-lunen-center\r\n/van-lunen-center/*"
+    pages: "/kuyers-institute\r\n/kuyers-institute/*\r\n/de-vries-institute\r\n/de-vries-institute/*\r\n/van-lunen-center\r\n/van-lunen-center/*\r\n/150\r\n/150/*\r\n/everyday-christian-teaching\r\n/everyday-christian-teaching/*"

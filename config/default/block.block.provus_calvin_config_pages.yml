@@ -24,4 +24,4 @@ visibility:
   request_path:
     id: request_path
     negate: true
-    pages: "/van-lunen-center\r\n/van-lunen-center/*"
+    pages: "/van-lunen-center\r\n/van-lunen-center/*\r\n/150\r\n/150/*\r\n/everyday-christian-teaching\r\n/everyday-christian-teaching/*"

@@ -1,0 +1,8 @@
+uuid: afc499b7-8198-4bc2-a3bf-a52ee8216ed3
+langcode: en
+status: true
+dependencies: {  }
+id: everyday-christian-teaching-main
+label: 'Everyday Christian Teaching Main Menu'
+description: ''
+locked: false
