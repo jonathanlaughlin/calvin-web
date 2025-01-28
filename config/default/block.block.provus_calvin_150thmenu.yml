@@ -1,0 +1,25 @@
+uuid: 71a9edc2-b086-4311-98dc-084583897b20
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+    - tb_megamenu
+  theme:
+    - provus_calvin
+id: provus_calvin_150thmenu
+theme: provus_calvin
+region: primary_menu
+weight: 0
+provider: null
+plugin: 'tb_megamenu_menu_block:150th-menu'
+settings:
+  id: 'tb_megamenu_menu_block:150th-menu'
+  label: '150th Menu'
+  label_display: '0'
+  provider: tb_megamenu
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/150\r\n/150/*"

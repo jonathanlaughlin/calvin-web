@@ -9,5 +9,71 @@ dependencies:
 id: everyday-christian-teaching-main__provus_calvin
 menu: everyday-christian-teaching-main
 theme: provus_calvin
-block_config: '{"animation":"none","duration":400,"delay":200,"breakpoint":1200,"hide-mobile-menu":"","auto-arrow":"","always-show-submenu":"","number-columns":null}'
-menu_config: '{"menu_link_content:4af46af0-0c21-46e5-be8d-8207e0e97781":{"rows_content":[],"submenu_config":{"width":"","class":"","group":"0"},"item_config":{"class":"","xicon":"","caption":"","alignsub":"","group":"0","hidewcol":"0","hidesub":"0","label":""}},"menu_link_content:72e59c3b-6096-4867-b40f-635f0d9cf437":{"rows_content":[],"submenu_config":{"width":"","class":"","group":"0"},"item_config":{"class":"","xicon":"","caption":"","alignsub":"","group":"0","hidewcol":"0","hidesub":"0","label":""}},"menu_link_content:138bcf40-bfa4-44e9-84cd-e0d0a66abee5":{"rows_content":[],"submenu_config":{"width":"","class":"","group":"0"},"item_config":{"class":"","xicon":"","caption":"","alignsub":"","group":"0","hidewcol":"0","hidesub":"0","label":""}}}'
+block_config: |-
+  {
+      "animation": "none",
+      "duration": 400,
+      "delay": 200,
+      "breakpoint": 1200,
+      "hide-mobile-menu": "",
+      "auto-arrow": "",
+      "always-show-submenu": "",
+      "number-columns": null
+  }
+menu_config: |-
+  {
+      "menu_link_content:4af46af0-0c21-46e5-be8d-8207e0e97781": {
+          "rows_content": [],
+          "submenu_config": {
+              "width": "",
+              "class": "",
+              "group": "0"
+          },
+          "item_config": {
+              "class": "",
+              "xicon": "",
+              "caption": "",
+              "alignsub": "",
+              "group": "0",
+              "hidewcol": "0",
+              "hidesub": "0",
+              "label": ""
+          }
+      },
+      "menu_link_content:72e59c3b-6096-4867-b40f-635f0d9cf437": {
+          "rows_content": [],
+          "submenu_config": {
+              "width": "",
+              "class": "",
+              "group": "0"
+          },
+          "item_config": {
+              "class": "",
+              "xicon": "",
+              "caption": "",
+              "alignsub": "",
+              "group": "0",
+              "hidewcol": "0",
+              "hidesub": "0",
+              "label": ""
+          }
+      },
+      "menu_link_content:138bcf40-bfa4-44e9-84cd-e0d0a66abee5": {
+          "rows_content": [],
+          "submenu_config": {
+              "width": "",
+              "class": "",
+              "group": "0"
+          },
+          "item_config": {
+              "class": "",
+              "xicon": "",
+              "caption": "",
+              "alignsub": "",
+              "group": "0",
+              "hidewcol": "0",
+              "hidesub": "0",
+              "label": ""
+          }
+      }
+  }
