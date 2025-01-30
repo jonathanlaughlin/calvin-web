@@ -13,6 +13,7 @@ dependencies:
     - field.storage.node.field_feature_image
     - field.storage.node.field_story_type
     - image.style.latest_news_sidebar
+    - node.type.department
     - node.type.provus_news
     - taxonomy.vocabulary.news_type
     - taxonomy.vocabulary.provus_tags
@@ -23,7 +24,9 @@ dependencies:
     - 'taxonomy_term:level_of_study:f2b3cc5b-1491-45e0-a7fe-503ef53c4e2d'
     - 'taxonomy_term:news_type:01fda8b3-b604-41f2-985e-79fd6a54534d'
     - 'taxonomy_term:news_type:3178c7c4-5210-433d-aebe-6d9336cae594'
+    - 'taxonomy_term:news_type:359abc8b-c236-4a2e-94a7-6678827bfbf2'
     - 'taxonomy_term:news_type:4d4d5bc9-4434-4ada-8f2e-621244fe4da2'
+    - 'taxonomy_term:news_type:b78f9ec1-7b6b-4b5c-aa20-ab3f99d5eba7'
   module:
     - better_exposed_filters
     - datetime
@@ -2676,15 +2679,45 @@ display:
           id: type
           table: node_field_data
           field: type
+          relationship: none
+          group_type: group
+          admin_label: ''
           entity_type: node
           entity_field: type
           plugin_id: bundle
+          operator: in
           value:
+            department: department
             provus_news: provus_news
           group: 1
+          exposed: false
           expose:
+            operator_id: ''
+            label: ''
+            description: ''
+            use_operator: false
+            operator: ''
             operator_limit_selection: false
             operator_list: {  }
+            identifier: ''
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
         title:
           id: title
           table: node_field_data
@@ -2740,7 +2773,9 @@ display:
           plugin_id: taxonomy_index_tid
           operator: or
           value:
+            117: 117
             116: 116
+            7: 7
           group: 1
           exposed: false
           expose:
@@ -2773,7 +2808,7 @@ display:
           reduce_duplicates: false
           vid: news_type
           type: select
-          hierarchy: false
+          hierarchy: true
           limit: true
           error_message: true
         field_provus_tags_target_id:
