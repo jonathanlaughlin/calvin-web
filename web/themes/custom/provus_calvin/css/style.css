@@ -13847,12 +13847,15 @@ body.js-off-canvas-dialog-open::after {
 .calvin-acalog-integration {
   margin: 1.875rem 0; }
 
+.calvin-acalog-integration .acalog > ul {
+  list-style-type: none !important; }
+
 .acalog {
   margin: 0; }
   .acalog:first-of-type > li > a {
     border-top: 0.0625rem solid #DCDCDC; }
   .acalog > li {
-    margin: 0 !important; }
+    display: block; }
     .acalog > li::before {
       display: none; }
     .acalog > li::marker {
@@ -13899,7 +13902,7 @@ body.js-off-canvas-dialog-open::after {
         content: '\f068'; }
     .acalog-program.acalog-program-open .acalog-program-container {
       display: block;
-      padding: 1rem;
+      padding: 1.25rem;
       border: 0.0625rem solid #DCDCDC; }
       .acalog-program.acalog-program-open .acalog-program-container h2, .acalog-program.acalog-program-open .acalog-program-container .h2 {
         color: #000000;
@@ -14045,7 +14048,7 @@ body.js-off-canvas-dialog-open::after {
         .accordion-item .accordion-header .accordion-button:not(.collapsed) .open-close {
           margin-right: 3.375rem; }
   .accordion-item .accordion-collapse {
-    padding: 1.25rem 10.625rem 1.25rem 6.875rem; }
+    padding: 1.25rem 0 1.25rem 6.875rem; }
     @media (max-width: 47.99875rem) {
       .accordion-item .accordion-collapse {
         padding: 1.25rem 2.25rem 1.25rem 2.25rem; } }
@@ -17350,7 +17353,8 @@ main ul li, main ol li {
         -webkit-box-pack: justify;
         -webkit-justify-content: space-between;
             -ms-flex-pack: justify;
-                justify-content: space-between; }
+                justify-content: space-between;
+        list-style-type: none; }
         @media (min-width: 48rem) {
           .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .bef-links ul {
             -webkit-box-pack: start;
