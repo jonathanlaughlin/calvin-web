@@ -62,11 +62,7 @@
     }
   }
   .accordion-collapse {
-    // padding-right 170 to 0
-    padding: rem-calc(20 0 20 110);
-    @include media-breakpoint-down(md) {
-      padding: rem-calc(20 36 20 36);
-    }
+    padding: rem-calc(20);
   }
 }
 

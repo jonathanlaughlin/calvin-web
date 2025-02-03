@@ -13975,6 +13975,7 @@ body.js-off-canvas-dialog-open::after {
             color: inherit; }
     .acalog-permalink-tooltip.acalog-permalink-open .acalog-permalink-container {
       display: block;
+      z-index: 3 !important;
       border-color: #DCDCDC !important; }
     .acalog-permalink-tooltip.acalog-permalink-open .acalog-close {
       bottom: -2rem; }
@@ -14048,10 +14049,7 @@ body.js-off-canvas-dialog-open::after {
         .accordion-item .accordion-header .accordion-button:not(.collapsed) .open-close {
           margin-right: 3.375rem; }
   .accordion-item .accordion-collapse {
-    padding: 1.25rem 0 1.25rem 6.875rem; }
-    @media (max-width: 47.99875rem) {
-      .accordion-item .accordion-collapse {
-        padding: 1.25rem 2.25rem 1.25rem 2.25rem; } }
+    padding: 1.25rem; }
 
 .block-provus-accordion {
   margin-bottom: 1.875rem; }
@@ -16135,23 +16133,24 @@ body.js-off-canvas-dialog-open::after {
   display: -webkit-flex;
   display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: center;
-  -webkit-align-items: center;
-      -ms-flex-align: center;
-          align-items: center;
+  -webkit-box-align: start;
+  -webkit-align-items: flex-start;
+      -ms-flex-align: start;
+          align-items: flex-start;
   margin-bottom: 2rem; }
   .mini-date-left {
     background: white;
     overflow: hidden;
-    padding: 2.25rem 2.5rem 2rem 2.5rem;
+    padding-top: 1.5rem;
     position: relative;
     margin-right: 1.625rem;
     border-radius: 0.25rem;
     border: 1px solid #E7E8E9;
-    width: 8rem;
-    min-width: 8rem;
+    width: 7rem;
+    min-width: 7rem;
     text-align: center;
-    height: 140px; }
+    height: auto;
+    aspect-ratio: 1; }
     .mini-date-left:before {
       content: '';
       position: absolute;
@@ -16195,18 +16194,42 @@ body.js-off-canvas-dialog-open::after {
       display: -webkit-box;
       display: -webkit-flex;
       display: -ms-flexbox;
-      display: flex; }
-      .mini-date-right .mini-date-fulldate > div:not(:first-child)::before {
-        content: "|";
-        margin: 0 0.3125rem; }
+      display: flex;
+      -webkit-box-orient: vertical;
+      -webkit-box-direction: normal;
+      -webkit-flex-direction: column;
+          -ms-flex-direction: column;
+              flex-direction: column; }
+      @media (min-width: 62rem) {
+        .mini-date-right .mini-date-fulldate {
+          -webkit-box-orient: horizontal;
+          -webkit-box-direction: normal;
+          -webkit-flex-direction: row;
+              -ms-flex-direction: row;
+                  flex-direction: row; }
+          .mini-date-right .mini-date-fulldate > div:not(:first-child)::before {
+            content: "|";
+            margin: 0 0.3125rem; } }
       .mini-date-right .mini-date-fulldate .day-time {
         display: -webkit-box;
         display: -webkit-flex;
         display: -ms-flexbox;
-        display: flex; }
-        .mini-date-right .mini-date-fulldate .day-time > div:not(:first-child)::before {
-          content: "|";
-          margin: 0 0.3125rem; }
+        display: flex;
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+        -webkit-flex-direction: column;
+            -ms-flex-direction: column;
+                flex-direction: column; }
+        @media (min-width: 62rem) {
+          .mini-date-right .mini-date-fulldate .day-time {
+            -webkit-box-orient: horizontal;
+            -webkit-box-direction: normal;
+            -webkit-flex-direction: row;
+                -ms-flex-direction: row;
+                    flex-direction: row; }
+            .mini-date-right .mini-date-fulldate .day-time > div:not(:first-child)::before {
+              content: "|";
+              margin: 0 0.3125rem; } }
       .mini-date-right .mini-date-fulldate svg {
         color: #C2002F; }
     .mini-date-right .mini-date-text {

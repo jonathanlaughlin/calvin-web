@@ -137,6 +137,8 @@
       &.acalog-permalink-open {
         .acalog-permalink-container {
           display: block;
+          // Fix overlapping 'Close' links.
+          z-index: 3 !important;
           border-color: $hr-color !important;
         }
         .acalog-close {

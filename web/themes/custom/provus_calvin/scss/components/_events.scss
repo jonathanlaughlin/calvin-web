@@ -1,19 +1,20 @@
 .mini-date {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   margin-bottom: rem-calc(32);
   &-left {
     background: $white;
     overflow: hidden;
-    padding: rem-calc(36 40 32 40);
+    padding-top: rem-calc(24);
     position: relative;
     margin-right: rem-calc(26);
     border-radius: $card-border-radius;
     border: 1px solid $card-border-color;
-    width: rem-calc(128);
-    min-width: rem-calc(128);
+    width: rem-calc(112);
+    min-width: rem-calc(112);
     text-align: center;
-    height: 140px;
+    height: auto;
+    aspect-ratio: 1;
     &:before {
       content: '';
       position: absolute;
@@ -65,20 +66,31 @@
         line-height: rem-calc(23);
         color: $text-secondary;
         display: flex;
+        flex-direction: column;
 
-        & > div:not(:first-child) {
-          &::before {
-            content: "|";
-            margin: 0 rem-calc(5);
+        // Medium screen only media-query
+        @include media-breakpoint-up(lg) {
+          flex-direction: row;
+          & > div:not(:first-child) {
+            &::before {
+              content: "|";
+              margin: 0 rem-calc(5);
+            }
           }
         }
 
         .day-time {
           display: flex;
-          & > div:not(:first-child) {
-            &::before {
-              content: "|";
-              margin: 0 rem-calc(5);
+          flex-direction: column;
+
+          // Medium screen only media-query
+          @include media-breakpoint-up(lg) {
+            flex-direction: row;
+            & > div:not(:first-child) {
+              &::before {
+                content: "|";
+                margin: 0 rem-calc(5);
+              }
             }
           }
         }
