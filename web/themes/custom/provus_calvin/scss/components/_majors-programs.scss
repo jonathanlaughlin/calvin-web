@@ -269,6 +269,8 @@
           }
           ul {
             justify-content: space-between;
+            // Hide bullet points in iOS
+            list-style-type: none;
             @include media-breakpoint-up(md) {
               justify-content: flex-start;
             }
