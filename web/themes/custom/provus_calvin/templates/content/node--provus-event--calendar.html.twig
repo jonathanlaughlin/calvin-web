@@ -133,12 +133,18 @@
               {{ start_time }}{% if start_time != end_time %}&#8211;{{ end_time }}{% endif %}
           </div>
         {% endif %}
-        {% if content.field_on_campus_location|render %}
+
+        {% if content.field_on_campus_location|render or content.field_places|render %}
           <div class="event-calendar__date-location__location">
             <i class="fa-solid fa-location-dot"></i>
-            {{ content.field_on_campus_location }}
+              {% if content.field_on_campus_location|render %}    
+                  {{ content.field_on_campus_location }}
+              {% elseif content.field_places|render %} 
+                  {{ content.field_places }}                  
+              {% endif %}
           </div>
         {% endif %}
+
         {% if content.field_price|render %}
           <div class="event-calendar__date-location__location">
             <i class="fa-sharp fa-solid fa-dollar-sign"></i>
