@@ -1,6 +1,6 @@
 uuid: 16bbe57a-6801-4d20-b8bd-f7505bf10d94
 langcode: en
-status: true
+status: true 
 dependencies:
   config:
     - core.entity_view_mode.node.provus_card_news
