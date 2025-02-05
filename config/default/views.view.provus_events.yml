@@ -31,7 +31,7 @@ dependencies:
     - taxonomy.vocabulary.event_school_year
     - taxonomy.vocabulary.event_type
   content:
-    - 'taxonomy_term:event_type:3687cd12-9fdd-4f06-ac2e-0c0947218704'
+    - 'taxonomy_term:event_type:fed097cb-c19e-4942-81c7-d870b531bcb5'
     - 'taxonomy_term:level_of_study:f2b3cc5b-1491-45e0-a7fe-503ef53c4e2d'
   module:
     - address
@@ -690,7 +690,7 @@ display:
           plugin_id: taxonomy_index_tid
           operator: or
           value:
-            - 462
+            - 605
           group: 1
           exposed: false
           expose:
