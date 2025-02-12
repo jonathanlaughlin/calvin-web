@@ -162,6 +162,7 @@ permissions:
   - 'create student_organization content'
   - 'create video block content'
   - 'delete any collection content'
+  - 'delete any provus_person content'
   - 'delete collection revisions'
   - 'delete own collection content'
   - 'edit any app_checklist_item block content'
