@@ -60,6 +60,7 @@ dependencies:
     - media.type.image
     - media.type.remote_video
     - node.type.bootstrap_site_alert
+    - node.type.collection
     - node.type.department
     - node.type.issue
     - node.type.live_streams
@@ -119,6 +120,7 @@ permissions:
   - 'create body_with_sidebar_menu block content'
   - 'create bootstrap_site_alert content'
   - 'create call_out block content'
+  - 'create collection content'
   - 'create image media'
   - 'create issue content'
   - 'create live_streams content'
@@ -159,6 +161,9 @@ permissions:
   - 'create student_leadership_item block content'
   - 'create student_organization content'
   - 'create video block content'
+  - 'delete any collection content'
+  - 'delete collection revisions'
+  - 'delete own collection content'
   - 'edit any app_checklist_item block content'
   - 'edit any app_checklist_other_info_item block content'
   - 'edit any app_checklist_step_item block content'
@@ -166,6 +171,7 @@ permissions:
   - 'edit any body_with_sidebar_menu block content'
   - 'edit any bootstrap_site_alert content'
   - 'edit any call_out block content'
+  - 'edit any collection content'
   - 'edit any department content'
   - 'edit any image media'
   - 'edit any issue content'
@@ -219,6 +225,7 @@ permissions:
   - 'edit any this_or_that_item block content'
   - 'edit any video block content'
   - 'edit own bootstrap_site_alert content'
+  - 'edit own collection content'
   - 'edit own department content'
   - 'edit own image media'
   - 'edit own issue content'
