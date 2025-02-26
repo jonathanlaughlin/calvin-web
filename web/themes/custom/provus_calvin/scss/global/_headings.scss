@@ -270,6 +270,13 @@ a {
       &:before {
         left: 0;
       }
+      @media screen and (max-width: 48rem) {
+        /* Remove decorative line from centered headings on small screens */
+        &:before {
+          content: unset;
+          background: none;
+        }
+      }
       div.field {
         padding-left: rem-calc(60);
         padding-right: rem-calc(60);
