@@ -217,23 +217,26 @@ a {
       z-index: 2;
     }
   }
-  .line-on {
-    h1,h2,h3,h4,h5,h6 {
-      background: $white;
-      &:before {
-        width: 100%;
-        height: rem-calc(2);
-        top: 50%;
-        content: '';
-        background: $accent-shade;
-        z-index: 1;
-        position: absolute;
-      }
-      div.field {
+  /* Add accent line to headings on larger displays */
+  @media screen and (min-width: 48rem) {
+    .line-on {
+      h1,h2,h3,h4,h5,h6 {
         background: $white;
+        &:before {
+          width: 100%;
+          height: rem-calc(2);
+          top: 50%;
+          content: '';
+          background: $accent-shade;
+          z-index: 1;
+          position: absolute;
+        }
+      }
+        div.field {
+          background: $white;
+        }
       }
     }
-  }
   .header-align-left {
     text-align: left;
     h1,h2,h3,h4,h5,h6 {
@@ -269,13 +272,6 @@ a {
       text-align: center;
       &:before {
         left: 0;
-      }
-      @media screen and (max-width: 48rem) {
-        /* Remove decorative line from centered headings on small screens */
-        &:before {
-          content: unset;
-          background: none;
-        }
       }
       div.field {
         padding-left: rem-calc(60);
