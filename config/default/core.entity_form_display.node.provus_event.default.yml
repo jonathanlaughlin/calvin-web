@@ -622,11 +622,11 @@ content:
     third_party_settings: {  }
   field_on_campus_location:
     type: string_textfield
-    weight: 17
+    weight: 16
     region: content
     settings:
       size: 60
-      placeholder: 'Used in place of or in addition to the Places field above.'
+      placeholder: 'Full location/building name including room number, if applicable'
     third_party_settings: {  }
   field_partnership_with:
     type: text_textarea
@@ -671,7 +671,7 @@ content:
             selector: ''
   field_places:
     type: entity_reference_autocomplete
-    weight: 16
+    weight: 17
     region: content
     settings:
       match_operator: CONTAINS

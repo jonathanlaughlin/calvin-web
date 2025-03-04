@@ -137,10 +137,10 @@
         {% if content.field_on_campus_location|render or content.field_places|render %}
           <div class="event-calendar__date-location__location">
             <i class="fa-solid fa-location-dot"></i>
-              {% if content.field_on_campus_location|render %}    
-                  {{ content.field_on_campus_location }}
+              {% if content.field_on_campus_location|render %} 
+                  {{ content.field_on_campus_location }}            
               {% elseif content.field_places|render %} 
-                  {{ content.field_places }}                  
+                  {{ content.field_places }}                     
               {% endif %}
           </div>
         {% endif %}
