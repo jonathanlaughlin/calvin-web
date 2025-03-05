@@ -1,0 +1,35 @@
+uuid: 02ade2e1-3b92-4c3a-b02c-397764238459
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.timeline_of_events_item
+    - core.entity_view_mode.block_content.provus_card
+    - field.field.block_content.timeline_of_events_item.body
+    - field.field.block_content.timeline_of_events_item.field_provus_link
+    - field.field.block_content.timeline_of_events_item.field_provus_media_image
+    - field.field.block_content.timeline_of_events_item.field_provus_title
+    - image.style.provus_landscape_medium
+  module:
+    - media
+id: block_content.timeline_of_events_item.provus_card
+targetEntityType: block_content
+bundle: timeline_of_events_item
+mode: provus_card
+content:
+  field_provus_media_image:
+    type: media_thumbnail
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: provus_landscape_medium
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  body: true
+  field_provus_link: true
+  field_provus_title: true
+  search_api_excerpt: true

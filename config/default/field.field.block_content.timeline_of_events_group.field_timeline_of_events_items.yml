@@ -1,0 +1,29 @@
+uuid: daa245d7-d601-4fec-9837-315d5f8d9890
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.timeline_of_events_group
+    - block_content.type.timeline_of_events_item
+    - field.storage.block_content.field_timeline_of_events_items
+id: block_content.timeline_of_events_group.field_timeline_of_events_items
+field_name: field_timeline_of_events_items
+entity_type: block_content
+bundle: timeline_of_events_group
+label: 'Timeline of Events Items'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      timeline_of_events_item: timeline_of_events_item
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

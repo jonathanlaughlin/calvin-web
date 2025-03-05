@@ -1,0 +1,23 @@
+uuid: 3dc1c6fa-39aa-4bbf-bcf2-898538895207
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.timeline_of_events
+    - field.field.block_content.timeline_of_events.field_timeline_of_events_groups
+id: block_content.timeline_of_events.default
+targetEntityType: block_content
+bundle: timeline_of_events
+mode: default
+content:
+  field_timeline_of_events_groups:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: true
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  search_api_excerpt: true
