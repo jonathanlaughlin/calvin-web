@@ -1,0 +1,11 @@
+uuid: 6b1cad50-9bb0-40c6-b8da-7cb4aa489bad
+langcode: en
+status: true
+dependencies: {  }
+id: timeline_of_events
+block_id: 'inline_block:timeline_of_events'
+category: provus_complex_content
+label: 'Timeline of Events'
+image_path: /themes/custom/provus_calvin/images/components/card.svg
+image_alt: ''
+weight: -100

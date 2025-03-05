@@ -261,6 +261,7 @@ third_party_settings:
           - schedule_events
           - sidebar_custom_menu
           - this_or_that
+          - timeline_of_events
           - video
         'Inline blocks':
           - 'inline_block:provus_accordion'
@@ -293,6 +294,7 @@ third_party_settings:
           - 'inline_block:provus_testimonial'
           - 'inline_block:this_or_that'
           - 'inline_block:provus_timeline'
+          - 'inline_block:timeline_of_events'
           - 'inline_block:video'
       restricted_categories:
         - 'Content fields'

@@ -29,6 +29,7 @@ dependencies:
     - block_content.type.provus_testimonial
     - block_content.type.provus_timeline
     - block_content.type.this_or_that
+    - block_content.type.timeline_of_events
     - block_content.type.video
     - field.storage.block_content.field_provus_items
 _core:
@@ -72,6 +73,7 @@ settings:
       provus_testimonial: provus_testimonial
       this_or_that: this_or_that
       provus_timeline: provus_timeline
+      timeline_of_events: timeline_of_events
       video: video
     sort:
       field: _none

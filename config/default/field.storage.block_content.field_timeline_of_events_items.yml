@@ -1,0 +1,19 @@
+uuid: c21674de-6ac5-491b-aaeb-f5f2f395f390
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+id: block_content.field_timeline_of_events_items
+field_name: field_timeline_of_events_items
+entity_type: block_content
+type: entity_reference
+settings:
+  target_type: block_content
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false
