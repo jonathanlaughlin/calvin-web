@@ -2,3 +2,19 @@
 .ck.ck-balloon-panel {
   z-index: 10000 !important;
 }
+
+#layout-builder-modal .fieldset__wrapper > fieldset {
+  background-color: #FFFFFF !important;
+}
+#layout-builder-modal .ief-form {
+  padding: 5px !important;
+}
+#layout-builder-modal .fieldset__wrapper {
+  margin: 0 10px 20px !important;
+}
+#layout-builder-modal .glb-fieldset__legend {
+  padding: 0 5px !important;
+}
+#layout-builder-modal fieldset:not(.fieldgroup) {
+  padding: 10px !important;
+}
