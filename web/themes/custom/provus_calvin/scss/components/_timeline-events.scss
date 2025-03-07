@@ -13,3 +13,14 @@
     }
   }
 }
+
+.horizontal-tabs {
+  &.sticky {
+    .nav-tabs {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      left: 0;
+    }
+  }
+}
