@@ -20520,6 +20520,12 @@ blockquote,
   font-weight: 600;
   color: #000000; }
 
+.horizontal-tabs.sticky .nav-tabs {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  left: 0; }
+
 .timeline {
   position: relative;
   margin-bottom: 3.75rem; }

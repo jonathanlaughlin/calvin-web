@@ -147,3 +147,7 @@ jquery_match_height:
   dependencies:
     - core/drupal
     - core/jquery
+
+timeline-of-events:
+  js:
+    js/timeline-of-events.js : { minified: true }
