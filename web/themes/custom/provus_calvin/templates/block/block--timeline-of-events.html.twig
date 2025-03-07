@@ -1,0 +1,52 @@
+<div {{ attributes.addClass(classes) }}>
+  {{ title_prefix }}
+  {% if label %}
+    <h2{{ title_attributes }}>{{ label }}</h2>
+  {% endif %}
+  {{ title_suffix }}
+  {% block content %}
+    <div class="container timeline-of-events">
+      {# Timeline of Event Groups. #}
+      {% if content.timeline_event_groups is not empty %}
+        {% for group in content.timeline_event_groups %}
+          <div class="timeline-of-events__group">
+            <div class="timeline-of-events__group__title">{{ group.title.0 }}</div>
+            {# Timeline of Event Items. #}
+            {% for item in group.timeline_event_items %}
+              <div class="timeline-of-events__item event-calendar">
+                {# Image. #}
+                {% if item.image is not empty %}
+                  <div class="timeline-of-events__item__image event-calendar__right">
+                    <div class="event-calendar__image">
+                      {{ item.image }}
+                    </div>
+                  </div>
+                {% endif %}
+                {# Content #}
+                <div class="timeline-of-events__item__image event-calendar__left">
+                  {# Title. #}
+                  <div class="event-calendar__title">
+                    {{ item.title }}
+                  </div>
+                  {# Body. #}
+                  {% if item.body is not empty %}
+                  <div class="event-calendar__summary">
+                    {{ item.body }}
+                  </div>
+                  {% endif %}
+                  {# Link. #}
+                  {% if item.link.0 is not empty %}
+                  <div class="event-calendar__link">
+                    <a href="{{ item.link.0['#url_title'] }}">{{ item.link.0['#title']|default('Read More'|t) }}</a>
+                    <i class="fa-solid fa-arrow-right-long"></i>
+                  </div>
+                  {% endif %}
+                </div>
+              </div>
+            {% endfor %}
+          </div>
+        {% endfor %}
+      {% endif %}
+    </div>
+  {% endblock %}
+</div>

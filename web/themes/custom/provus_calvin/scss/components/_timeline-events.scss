@@ -1,0 +1,15 @@
+.timeline-of-events {
+  // Card wrapper.
+  .event-calendar {
+    // Title.
+    &__title {
+      * {
+        font-size: rem-calc(19);
+        font-family: $font-body;
+        line-height: rem-calc(28);
+        font-weight: 600;
+        color: $black;
+      }
+    }
+  }
+}

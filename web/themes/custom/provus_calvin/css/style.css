@@ -20513,6 +20513,13 @@ blockquote,
         padding: 0.9375rem;
         height: auto; }
 
+.timeline-of-events .event-calendar__title * {
+  font-size: 1.1875rem;
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.75rem;
+  font-weight: 600;
+  color: #000000; }
+
 .timeline {
   position: relative;
   margin-bottom: 3.75rem; }
