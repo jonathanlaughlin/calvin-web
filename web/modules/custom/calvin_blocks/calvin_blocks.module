@@ -1,0 +1,104 @@
+<?php
+
+/**
+ * @file
+ * Contains calvin_blocks.module.
+ */
+
+use Drupal\Component\Utility\Html;
+use Drupal\Core\Block\BlockPluginInterface;
+
+/**
+ * Implements hook_preprocess_block().
+ */
+function calvin_blocks_preprocess_block(&$vars) {
+  $storage = \Drupal::entityTypeManager()->getStorage('block_content');
+  $view_builder = \Drupal::entityTypeManager()->getViewBuilder('block_content');
+  // Add plugin info into block class.
+  $vars['attributes']['class'][] = Html::cleanCssIdentifier($vars['plugin_id']);
+  // Preprocess custom blocks.
+  if (!empty($vars['elements']['content']['#block_content'])) {
+    $block = $vars['elements']['content']['#block_content'];
+    $block_type = $block->bundle();
+    // Add block type to class.
+    $vars['attributes']['class'][] = Html::cleanCssIdentifier('block-' . $block_type);
+    // Blocks.
+    // Timeline of Events.
+    if ($block_type == 'timeline_of_events') {
+      _calvin_blocks_preprocess_blocks($vars, $block, 'field_timeline_of_events_groups');
+      if (!empty($vars['blocks'])) {
+        $timeline_of_events = $vars['blocks'];
+        $vars['content']['timeline_event_groups'] = [];
+        // Loop through Timeline of Events.
+        foreach($timeline_of_events as $block) {
+          // Process Timeline of Events Item.
+          $items = [];
+          $referenced_blocks = $block['content']['#block_content']->get('field_timeline_of_events_items')->getValue();
+          foreach ($referenced_blocks as $referenced_block) {
+            $entity = $storage->load($referenced_block['target_id']);
+            if ($entity) {
+              // Get block items inside of block item.
+              $block_build['content'] = $view_builder->view($entity, 'default');
+              _calvin_blocks_get_block($block_build, $entity);
+              $items[] = [
+                'title' => $block_build['content']['field_provus_title'] ?? '',
+                'body' => $block_build['content']['body'] ?? '',
+                'image' => $block_build['content']['field_provus_media_image'] ?? [],
+                'link' => $block_build['content']['field_provus_link'] ?? [],
+              ];
+            }
+          }
+          // Process Timeline of Events Group
+          $vars['content']['timeline_event_groups'][] = [
+            'title' => $block['content']['field_provus_title'],
+            'timeline_event_items' => $items,
+          ];
+        }
+      }
+    }
+  }
+}
+
+/**
+ * Preprocess function for getting entity reference rendered blocks.
+ */
+function _calvin_blocks_preprocess_blocks(&$vars, $block, $fieldname) {
+  $storage = \Drupal::entityTypeManager()->getStorage('block_content');
+  $view_builder = \Drupal::entityTypeManager()->getViewBuilder('block_content');
+  // Loop through the block items.
+  $id_array = $block->get($fieldname)->getValue();
+  if (!empty($id_array)) {
+    foreach ($id_array as $key => $id) {
+      $entity = $storage->load($id['target_id']);
+      if ($entity) {
+        // Get block items inside of block item.
+        $block_build['content'] = $view_builder->view($entity, 'default');
+        _calvin_blocks_get_block($block_build, $entity);
+        $vars['blocks'][] = $block_build;
+      }
+    }
+  }
+}
+
+/**
+ * Get block build.
+ */
+function _calvin_blocks_get_block(&$block_build, $entity) {
+  $configuration = [
+    'label' => '',
+    'label_display' => BlockPluginInterface::BLOCK_LABEL_VISIBLE
+  ];
+  $block_uuid = 'block_content:' . $entity->uuid();
+  $block_plugin = \Drupal::service('plugin.manager.block')
+    ->createInstance($block_uuid, $configuration);
+  $block_build += [
+    '#theme' => 'block',
+    '#attributes' => [],
+    '#contextual_links' => [],
+    '#configuration' => $block_plugin->getConfiguration(),
+    '#plugin_id' => $block_uuid,
+    '#base_plugin_id' => 'block_content',
+    '#derivative_plugin_id' => $entity->uuid(),
+  ];
+  $block_build['content']['#ischild'] = TRUE;
+}
