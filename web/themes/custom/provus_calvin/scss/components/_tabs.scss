@@ -54,7 +54,6 @@ nav.tabs ul {
     height: max-content;
     padding-left: 0 !important;
     @include media-breakpoint-up(lg) {
-      padding-left: rem-calc(20) !important;
       flex-direction: column;
       max-width: rem-calc(240);
     }
@@ -84,6 +83,7 @@ nav.tabs ul {
 
   .nav-tabs {
     justify-content: center;
+    padding-left: 0 !important;
   }
 }
 
@@ -136,9 +136,6 @@ nav.tabs ul {
 .tab {
   &-description {
     margin: 0 auto rem-calc(32) auto;
-    max-width: rem-calc(750);
-    text-align: center;
-
     * {
       @include p-large;
     }

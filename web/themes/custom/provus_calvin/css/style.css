@@ -20119,7 +20119,6 @@ nav.tabs ul li.nav-item.active a {
     padding-left: 0 !important; }
     @media (min-width: 62rem) {
       .vertical-tabs__menu {
-        padding-left: 1.25rem !important;
         -webkit-box-orient: vertical;
         -webkit-box-direction: normal;
         -webkit-flex-direction: column;
@@ -20143,7 +20142,8 @@ nav.tabs ul li.nav-item.active a {
     -webkit-box-pack: center;
     -webkit-justify-content: center;
         -ms-flex-pack: center;
-            justify-content: center; }
+            justify-content: center;
+    padding-left: 0 !important; }
 
 > h2, > .h2, > .text-long h2 {
   margin: 0 auto 0.6875rem auto;
@@ -20180,9 +20180,7 @@ nav.tabs ul li.nav-item.active a {
         -webkit-text-stroke: 0.0625rem #FFE141; }
 
 .tab-description {
-  margin: 0 auto 2rem auto;
-  max-width: 46.875rem;
-  text-align: center; }
+  margin: 0 auto 2rem auto; }
   .tab-description * {
     font-family: "Montserrat", sans-serif;
     font-weight: 400;
