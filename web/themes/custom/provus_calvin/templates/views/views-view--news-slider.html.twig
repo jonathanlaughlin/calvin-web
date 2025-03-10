@@ -28,8 +28,8 @@
   </div>
   {% if more %}
     {% set more_url = more['#url'] %}
-    <div class="more-link">
-      <a href="{{ more_url }}">{{ 'See All News'|t }}</a>
+    <div class="text-align-center">
+      <a href="{{ more_url }}" class="btn btn-primary">{{ 'See All News'|t }}</a>
     </div>
   {% endif %}
 </div>

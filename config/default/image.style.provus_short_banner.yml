@@ -15,3 +15,9 @@ effects:
       width: 1440
       height: 535
       crop_type: focal_point
+  68b48ca6-b970-4fb0-a994-3c134a412854:
+    uuid: 68b48ca6-b970-4fb0-a994-3c134a412854
+    id: image_convert
+    weight: 2
+    data:
+      extension: webp

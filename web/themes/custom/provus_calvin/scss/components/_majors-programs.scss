@@ -269,6 +269,8 @@
           }
           ul {
             justify-content: space-between;
+            // Hide bullet points in iOS
+            list-style-type: none;
             @include media-breakpoint-up(md) {
               justify-content: flex-start;
             }
@@ -282,6 +284,9 @@
               }
               &:last-child {
                 padding: 0;
+              }
+              &::marker {
+                content: none;
               }
 
               a {
@@ -317,10 +322,12 @@
             margin: 0 rem-calc(10) 0 0;
             text-align: center;
             width: 100%;
+            text-wrap-mode: nowrap;
 
             @include media-breakpoint-up(md) {
               width: auto;
               display: contents;
+
             }
 
             * {
@@ -331,6 +338,8 @@
           .form-radios {
             > .js-form-item {
               justify-content: center;
+              /* Remove min-width:8.125rem while avoiding text wrapping */
+              min-width: fit-content;
 
               @include media-breakpoint-up(md) {
                 justify-content: flex-start;
@@ -340,6 +349,9 @@
                 position: relative;
                 height: auto;
                 width: auto;
+              }
+              input.form-check-input {
+                margin-right: rem-calc(5);
               }
             }
           }

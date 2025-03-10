@@ -10,7 +10,7 @@ dependencies:
 id: provus_calvin_vanlunencentermainmenu
 theme: provus_calvin
 region: primary_menu
-weight: 0
+weight: -22
 provider: null
 plugin: 'tb_megamenu_menu_block:van-lunen-center-main-menu'
 settings:

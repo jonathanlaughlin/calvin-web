@@ -63,6 +63,10 @@
           padding-left: rem-calc(30);
         }
 
+        &::marker {
+          content: none;
+        }
+
         a {
           border-color: $gray;
           color: $black;

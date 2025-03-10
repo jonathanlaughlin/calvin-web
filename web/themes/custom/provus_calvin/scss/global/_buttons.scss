@@ -61,9 +61,13 @@
   line-height: rem-calc(16);
   font-weight: 400;
   text-decoration: none;
-  min-width: rem-calc(200);
+  // Decreased min-width from 200 to accommodate side-by-side button display on mobile.
+  min-width: rem-calc(144);
   border-radius: 0;
 
+  @include media-breakpoint-up(lg) {
+    min-width: rem-calc(200);
+  }
   &.form-control {
     width: auto;
     display: inline-block;

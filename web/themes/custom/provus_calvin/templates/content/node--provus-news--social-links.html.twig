@@ -67,11 +67,12 @@
  */
 #}
 <div class="social-links">
-  <h3>{{ 'Share This'|t }}:</h3>
-  <a href="https://www.facebook.com/sharer/sharer.php?u={{ url }}" aria-label="{{ 'Share on Facebook'|t }}"><i class="fa-brands fa-facebook-f"></i></a>
-  <a href="https://twitter.com/share?url={{ url }}" aria-label="{{ 'Share on X'|t }}">{% include '@provus_calvin/images/twitter-x.svg' %}</a>
-  <a href="mailto:?subject={{ node.title.value }}&body=Hi%20there,%0A%0ACheck%20out%20this%20link%0A%0A{{ url }}" aria-label="{{ 'Share via Email'|t }}">
-    {% include '@provus_calvin/images/envelop.svg' %}
-  </a>
+  <h3>{{ 'Share'|t }}:</h3>
+  <div class="a2a_kit">
+    <a class="a2a_button_facebook" aria-label="{{ 'Share on Facebook'|t }}"><i class="fa-brands fa-facebook"></i></a>
+    <a class="a2a_button_linkedin" aria-label="{{ 'Share on LinkedIn'|t }}"><i class="fa-brands fa-linkedin"></i></a>
+    <a class="a2a_button_twitter" aria-label="{{ 'Share on Twitter'|t }}"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Copyright 2025 Fonticons, Inc.--><path fill="currentColor" d="M64 32C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64H64zm297.1 84L257.3 234.6 379.4 396H283.8L209 298.1 123.3 396H75.8l111-126.9L69.7 116h98l67.7 89.5L313.6 116h47.5zM323.3 367.6L153.4 142.9H125.1L296.9 367.6h26.3z"/></svg></a>
+    <a class="a2a_button_email" aria-label="{{ 'Share via email'|t }}"><i class="fa-solid fa-envelope"></i></a>
+  </div>
 </div>
 <hr>

@@ -53,6 +53,7 @@ nav.tabs ul {
     width: 100%;
     height: max-content;
     padding-left: 0 !important;
+    flex-wrap: wrap;
     @include media-breakpoint-up(lg) {
       flex-direction: column;
       max-width: rem-calc(240);

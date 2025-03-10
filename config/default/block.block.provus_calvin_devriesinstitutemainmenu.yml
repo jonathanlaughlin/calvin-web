@@ -10,7 +10,7 @@ dependencies:
 id: provus_calvin_devriesinstitutemainmenu
 theme: provus_calvin
 region: primary_menu
-weight: 0
+weight: -23
 provider: null
 plugin: 'tb_megamenu_menu_block:de-vries-institute-main-menu'
 settings:

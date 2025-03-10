@@ -501,7 +501,7 @@ display:
           admin_label: ''
           plugin_id: text_custom
           empty: false
-          content: '<a href="/admissions/apply" class="btn btn-primary">Apply Today</a>'
+          content: ''
           tokenize: false
       display_extenders: {  }
     cache_metadata:

@@ -1,6 +1,10 @@
 .calvin-acalog-integration {
   margin: rem-calc(30) 0;
 }
+.calvin-acalog-integration .acalog > ul {
+  // Hide bullet points in iOS
+  list-style-type: none !important;
+}
 .acalog {
   margin: 0;
   &:first-of-type {
@@ -11,9 +15,13 @@
     }
   }
   > li {
-    margin: 0 !important;
+    // Override 'display: list-item' in iOS.
+    display: block;
     &::before {
       display: none;
+    }
+    &::marker {
+      content: none;
     }
   }
   // Program.
@@ -53,7 +61,7 @@
       }
       .acalog-program-container {
         display: block;
-        padding: rem-calc(16);
+        padding: rem-calc(20);
         border: rem-calc(1) solid $hr-color;
         h2 {
           @include heading-small;
@@ -129,6 +137,8 @@
       &.acalog-permalink-open {
         .acalog-permalink-container {
           display: block;
+          // Fix overlapping 'Close' links.
+          z-index: 3 !important;
           border-color: $hr-color !important;
         }
         .acalog-close {

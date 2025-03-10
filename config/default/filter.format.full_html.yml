@@ -43,7 +43,7 @@ filters:
     status: false
     weight: -10
     settings:
-      allowed_html: '<a class="btn btn-primary btn-secondary btn-tertiary cta-link"> <ol class="styled"> <ul class="styled"> <p class="blockquote-author blockquote-position">'
+      allowed_html: '<a class="btn btn-primary btn-secondary btn-tertiary cta-link"> <ol class="styled"> <ul class="styled">'
       filter_html_help: true
       filter_html_nofollow: false
   slick_filter:

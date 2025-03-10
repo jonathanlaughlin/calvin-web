@@ -1,0 +1,21 @@
+uuid: e2699ff9-193f-4a27-b455-a118d6901c76
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_soil
+    - node.type.collection
+  module:
+    - options
+id: node.collection.field_soil
+field_name: field_soil
+entity_type: node
+bundle: collection
+label: Soil
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

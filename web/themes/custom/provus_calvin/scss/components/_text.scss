@@ -1,13 +1,13 @@
 main ul:not(.nav):not(.menu):not(.contextual-links):not(.list-group):not(.styled):not(.nav-timeline):not(.events__container) {
-  list-style: none;
+  // list-style: none; Removed list style, lrobinso
   padding-left: 0;
 
   li {
     position: relative;
-    padding-left: rem-calc(15);
+    padding-left: 0;
     line-height: rem-calc(25);
     margin-bottom: rem-calc(5);
-
+    /*
     &:before {
       content: '';
       position: absolute;
@@ -16,7 +16,7 @@ main ul:not(.nav):not(.menu):not(.contextual-links):not(.list-group):not(.styled
       width: rem-calc(3);
       height: rem-calc(3);
       background-color: $gray;
-    }
+    } */
   }
 }
 
@@ -44,6 +44,17 @@ li {
 main {
   ol, ul, ul:not(.nav):not(.contextual-links) {
     padding-left: rem-calc(20) !important;
+  }
+}
+
+// New addition, lrobinso
+main ol { 
+  list-style: decimal;
+  ol {
+    list-style: lower-alpha;
+    ol {
+      list-style: lower-roman;
+    }
   }
 }
 
@@ -121,76 +132,22 @@ body, p {
 blockquote,
 .blockquote {
   position: relative;
-  padding-left: rem-calc(14);
+  // padding-left: rem-calc(14);
   padding-top: rem-calc(26);
+  margin-bottom: rem-calc(40);
   border-top: rem-calc(2) solid $primary !important;
   border-left: none;
   font-style: normal !important;
+  color: $black;
+  font-weight: 500;
   width: 85%;
-  margin: 2.5rem auto;
+  margin: rem-calc(40) auto;
 
   &::before {
-    content: none !important;
+    content: no-open-quote;
   }
-
-  p {
-    &:first-child {
-      font-family: $font-heading;
-      position: relative;
-      display: inline;
-      font-weight: 500;
-      font-size: rem-calc(21);
-      line-height: rem-calc(31);
-      margin-bottom: rem-calc(40);
-      color: $black;
-
-      @include media-breakpoint-up(md) {
-        font-size: rem-calc(28);
-        line-height: rem-calc(38);
-      }
-
-      &:before,
-      &:after {
-        display: inline-block;
-        line-height: 35px;
-        width: 24px;
-
-      }
-
-      &:before {
-        content: open-quote;
-        position: absolute;
-        left: rem-calc(-16);
-      }
-
-      &:after {
-        content: close-quote;
-        right: rem-calc(-22);
-      }
-    }
-
-    &.blockquote-author {
-      font-family: $font-body-secondary;
-      font-size: rem-calc(18);
-      line-height: rem-calc(27);
-      font-weight: 600;
-      margin-bottom: 0;
-      margin-top: rem-calc(15);
-
-      @include media-breakpoint-up (lg) {
-        font-size: rem-calc(19);
-        line-height: rem-calc(28);
-      }
-    }
-
-    &.blockquote-position {
-      font-family: $font-body-secondary;
-      font-weight: 400;
-      font-size: rem-calc(14);
-      line-height: rem-calc(24);
-      margin-bottom: rem-calc(30);
-      margin-top: 0;
-    }
+  &::after {
+    content: no-close-quote;
   }
 }
 

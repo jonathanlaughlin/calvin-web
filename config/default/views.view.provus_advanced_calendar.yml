@@ -6,6 +6,7 @@ dependencies:
     - core.entity_view_mode.node.calendar
     - field.storage.node.body
     - field.storage.node.field_on_campus_location
+    - field.storage.node.field_places
     - field.storage.node.field_provus_media_image
     - node.type.provus_event
     - taxonomy.vocabulary.event_news_category
@@ -13,6 +14,14 @@ dependencies:
     - taxonomy.vocabulary.event_type
   content:
     - 'taxonomy_term:event_series:05209f2d-80fd-4fbc-8029-d94556303aa3'
+    - 'taxonomy_term:event_type:10c04381-3ecb-4390-b201-1c5cfa8b7686'
+    - 'taxonomy_term:event_type:560ff15c-a19f-4881-a7f5-faf48c3e7bdf'
+    - 'taxonomy_term:event_type:6167ce66-7d2c-4f91-9475-f52469fc3293'
+    - 'taxonomy_term:event_type:64652448-4330-460b-ad57-a032916e1f68'
+    - 'taxonomy_term:event_type:7fc3d3cb-4e95-4183-961b-33798699a89b'
+    - 'taxonomy_term:event_type:b15ba91d-6edd-4fdb-a534-fdd462f2bf0a'
+    - 'taxonomy_term:event_type:ded167ce-e6a4-41f7-821c-3f6d79eee8c1'
+    - 'taxonomy_term:event_type:fffbf2cc-274c-437e-bb9f-fc493be3fef8'
   module:
     - better_exposed_filters
     - calendar
@@ -1411,6 +1420,131 @@ display:
           date_format: custom
           custom_date_format: 'g:i a'
           timezone: ''
+        field_places:
+          id: field_places
+          table: node__field_places
+          field: field_places
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: ''
+          exclude: true
+          alter:
+            alter_text: false
+            text: ''
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: ''
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: false
+          element_wrapper_type: ''
+          element_wrapper_class: ''
+          element_default_classes: false
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: false
+          click_sort_column: target_id
+          type: entity_reference_entity_id
+          settings: {  }
+          group_column: target_id
+          group_columns: {  }
+          group_rows: true
+          delta_limit: 1
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
+        field_on_campus_location:
+          id: field_on_campus_location
+          table: node__field_on_campus_location
+          field: field_on_campus_location
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: 'Location Campus'
+          exclude: true
+          alter:
+            alter_text: true
+            text: '<b>{{ field_on_campus_location_1__value }}</b>'
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: ''
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: true
+          element_wrapper_type: ''
+          element_wrapper_class: ''
+          element_default_classes: true
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: true
+          click_sort_column: value
+          type: string
+          settings:
+            link_to_entity: false
+          group_column: value
+          group_columns: {  }
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
       pager:
         type: calendar
         options:
@@ -1613,7 +1747,15 @@ display:
           admin_label: ''
           plugin_id: taxonomy_index_tid
           operator: or
-          value: {  }
+          value:
+            13: 13
+            15: 15
+            463: 463
+            19: 19
+            604: 604
+            466: 466
+            470: 470
+            469: 469
           group: 1
           exposed: true
           expose:
@@ -1632,9 +1774,12 @@ display:
               authenticated: authenticated
               anonymous: '0'
               administrator: '0'
-              content_writer: '0'
-              content_approver: '0'
-            reduce: false
+              event_editor: '0'
+              news_author: '0'
+              contributor: '0'
+              manager: '0'
+              azure_administrator: '0'
+            reduce: true
           is_grouped: false
           group_info:
             label: ''
@@ -1748,6 +1893,8 @@ display:
         - user.permissions
       tags:
         - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_on_campus_location'
+        - 'config:field.storage.node.field_places'
         - 'config:field.storage.node.field_provus_media_image'
   events_week:
     id: events_week

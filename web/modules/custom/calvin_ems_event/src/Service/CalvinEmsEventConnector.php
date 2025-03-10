@@ -180,7 +180,7 @@ class CalvinEmsEventConnector {
       $node = $this->entityTypeManager
         ->getStorage('node')
         ->loadByProperties([
-          'title' => $event['eventName'],
+          //'title' => $event['eventName'],
           'field_identifier' => $event['id'],
           'type' => 'provus_event',
         ]);
@@ -200,23 +200,23 @@ class CalvinEmsEventConnector {
       $ems_type_id = $event['eventTypeId'] ?? '';
       // Event type mapping.
       $event_type = 'Other campus events';
-      if (($ems_type_id == 4) || ($ems_type_id == 9) || ($ems_type_id == 10) || ($ems_type_id == 20) || ($ems_type_id == 25)) {
-        $event_type = 'Arts & Entertainment';
+      if (($ems_type_id == 3) || ($ems_type_id == 29)) {
+        $event_type = 'Alumni & Community';
       }
-      elseif (($ems_type_id == 1) || ($ems_type_id == 8) || ($ems_type_id == 39) || ($ems_type_id == 40) || ($ems_type_id == 41)) {
-        $event_type = 'Academic Calendar';
+      elseif (($ems_type_id == 4) || ($ems_type_id == 9) || ($ems_type_id == 10) || ($ems_type_id == 20) || ($ems_type_id == 25)) {
+        $event_type = 'Arts & Culture';
       }
-      elseif ($ems_type_id == 5) {
-        $event_type = 'Conferences';
+      elseif ($ems_type_id == 11) {
+        $event_type = 'Athletics';
       }
-      elseif ($ems_type_id == 37) {
+      elseif ($ems_type_id == 27) {
+        $event_type = 'Campus Life';
+      }
+      elseif ($ems_type_id == 37) { 
         $event_type = 'Faith & Worship';
       }
-      elseif (($ems_type_id == 7) ||($ems_type_id == 12) || ($ems_type_id == 13) || ($ems_type_id == 23)) {
-        $event_type = 'Lectures & Seminars';
-      }
-      elseif (($ems_type_id == 11) || ($ems_type_id == 27)) {
-        $event_type = 'Sports';
+      elseif (($ems_type_id == 1) ||($ems_type_id == 5) || ($ems_type_id == 6) || ($ems_type_id == 7) || ($ems_type_id == 12) || ($ems_type_id == 13) || ($ems_type_id == 23) || ($ems_type_id == 38)) {
+        $event_type = 'Learning';
       }
       // Load term name.
       if (!empty($event_type)) {

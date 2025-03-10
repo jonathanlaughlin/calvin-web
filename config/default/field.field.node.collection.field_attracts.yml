@@ -1,0 +1,21 @@
+uuid: 9e1639b9-acf5-486b-9780-3f0f7650eaff
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_attracts
+    - node.type.collection
+  module:
+    - options
+id: node.collection.field_attracts
+field_name: field_attracts
+entity_type: node
+bundle: collection
+label: Attracts
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,6 @@
+kill_switch: false
+media_bundles:
+  document: document
+  image: image
+  remote_video: remote_video
+  local_video: '0'

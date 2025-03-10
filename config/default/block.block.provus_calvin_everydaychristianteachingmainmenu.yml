@@ -1,0 +1,25 @@
+uuid: 10700969-c3bb-45c0-8b58-a237f13dcf98
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+    - tb_megamenu
+  theme:
+    - provus_calvin
+id: provus_calvin_everydaychristianteachingmainmenu
+theme: provus_calvin
+region: primary_menu
+weight: 0
+provider: null
+plugin: 'tb_megamenu_menu_block:everyday-christian-teaching-main'
+settings:
+  id: 'tb_megamenu_menu_block:everyday-christian-teaching-main'
+  label: 'Everyday Christian Teaching Main Menu'
+  label_display: '0'
+  provider: tb_megamenu
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/everyday-christian-teaching\r\n/everyday-christian-teaching/*"

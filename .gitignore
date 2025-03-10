@@ -7,7 +7,7 @@
 
 # Ignore configuration files that may contain sensitive information
 /web/sites/*/*settings*.php
-/web/sites/*/*services*.yml
+#/web/sites/*/*services*.yml
 
 # Ignore paths that may contain user-generated content
 /web/sites/*/files
@@ -77,4 +77,11 @@
 # IDE config
 .idea
 .vscode
+*.code-workspace
 /.drush-lock-update
+
+# Ignore tarballs, SQL files, and archives
+*.tar.gz
+*.sql.gz
+*.sql
+*.zip

@@ -1,0 +1,19 @@
+uuid: b84e2cb1-1a70-458b-8703-7644e632384c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_cc
+    - node.type.collection
+id: node.collection.field_cc
+field_name: field_cc
+entity_type: node
+bundle: collection
+label: CC
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

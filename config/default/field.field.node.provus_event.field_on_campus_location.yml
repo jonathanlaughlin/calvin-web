@@ -9,7 +9,7 @@ id: node.provus_event.field_on_campus_location
 field_name: field_on_campus_location
 entity_type: node
 bundle: provus_event
-label: 'Location name or room number'
+label: Location
 description: ''
 required: false
 translatable: false

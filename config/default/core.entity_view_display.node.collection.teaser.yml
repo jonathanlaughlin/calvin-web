@@ -1,0 +1,64 @@
+uuid: c7f56c17-565c-4a11-b0b6-aad923295504
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.collection.body
+    - field.field.node.collection.field_attracts
+    - field.field.node.collection.field_bloom
+    - field.field.node.collection.field_cc
+    - field.field.node.collection.field_collection
+    - field.field.node.collection.field_collection_geolocation
+    - field.field.node.collection.field_collection_id
+    - field.field.node.collection.field_collection_image
+    - field.field.node.collection.field_collection_type
+    - field.field.node.collection.field_current
+    - field.field.node.collection.field_cw
+    - field.field.node.collection.field_height
+    - field.field.node.collection.field_more_information
+    - field.field.node.collection.field_resists
+    - field.field.node.collection.field_soil
+    - field.field.node.collection.field_sun
+    - field.field.node.collection.field_water
+    - node.type.collection
+  module:
+    - text
+    - user
+id: node.collection.teaser
+targetEntityType: node
+bundle: collection
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  addtoany: true
+  field_attracts: true
+  field_bloom: true
+  field_cc: true
+  field_collection: true
+  field_collection_geolocation: true
+  field_collection_id: true
+  field_collection_image: true
+  field_collection_type: true
+  field_current: true
+  field_cw: true
+  field_height: true
+  field_more_information: true
+  field_resists: true
+  field_soil: true
+  field_sun: true
+  field_water: true
+  search_api_excerpt: true

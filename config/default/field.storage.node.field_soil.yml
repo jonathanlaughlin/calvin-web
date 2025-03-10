@@ -1,0 +1,33 @@
+uuid: eed03a19-95f5-4766-b8b6-6302c682c945
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_soil
+field_name: field_soil
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: sand
+      label: sand
+    -
+      value: loam
+      label: loam
+    -
+      value: clay
+      label: clay
+    -
+      value: muck
+      label: muck
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false
