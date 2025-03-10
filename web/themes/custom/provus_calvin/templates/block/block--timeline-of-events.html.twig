@@ -16,7 +16,7 @@
             {% for item in group.timeline_event_items %}
               <div class="timeline-of-events__item event-calendar">
                 {# Image. #}
-                {% if item.image is not empty %}
+                {% if item.image|render %}
                   <div class="timeline-of-events__item__image event-calendar__right">
                     <div class="event-calendar__image">
                       {{ item.image }}

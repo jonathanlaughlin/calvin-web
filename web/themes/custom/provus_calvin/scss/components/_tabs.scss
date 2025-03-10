@@ -39,19 +39,22 @@ nav.tabs ul {
     display: flex;
     flex-wrap: nowrap;
     flex-direction: column;
+    margin-left: auto;
 
     @include media-breakpoint-up(lg) {
       padding-left: rem-calc(30);
-      width: calc(100% - 150px);
-
+      width: calc(100% - 240px);
     }
   }
 
   &__menu {
+    justify-content: flex-start;
     flex-direction: row;
-    justify-content: center;
     width: 100%;
+    height: max-content;
+    padding-left: 0 !important;
     @include media-breakpoint-up(lg) {
+      padding-left: rem-calc(20) !important;
       flex-direction: column;
       max-width: rem-calc(240);
     }
@@ -145,6 +148,8 @@ nav.tabs ul {
 .nav-tabs {
   border: none;
   margin-bottom: rem-calc(32);
+  display: flex;
+  flex-wrap: wrap;
   .region-alert-banner & {
     margin-bottom: 0;
   }

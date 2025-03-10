@@ -12,8 +12,15 @@
       }
     }
   }
+  // Group.
+  &__group {
+    &:not(:first-child) {
+      margin-top: rem-calc(25);
+    }
+  }
 }
 
+.vertical-tabs,
 .horizontal-tabs {
   &.sticky {
     .nav-tabs {
@@ -21,6 +28,31 @@
       top: 0;
       width: 100%;
       left: 0;
+      z-index: 11;
+    }
+  }
+}
+
+.vertical-tabs {
+  &.sticky {
+    @include media-breakpoint-up(lg) {
+      padding-top: 0 !important;
+    }
+    .nav-tabs {
+      left: initial;
+    }
+  }
+}
+
+.toolbar-horizontal {
+  .horizontal-tabs {
+    &.sticky {
+      .nav-tabs {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        left: 33px;
+      }
     }
   }
 }
