@@ -20103,10 +20103,10 @@ nav.tabs ul li.nav-item.active a {
         padding-left: 1.875rem;
         width: calc(100% - 240px); } }
   .vertical-tabs__menu {
-    -webkit-box-pack: start;
-    -webkit-justify-content: flex-start;
-        -ms-flex-pack: start;
-            justify-content: flex-start;
+    -webkit-box-pack: center;
+    -webkit-justify-content: center;
+        -ms-flex-pack: center;
+            justify-content: center;
     -webkit-box-orient: horizontal;
     -webkit-box-direction: normal;
     -webkit-flex-direction: row;
@@ -20124,7 +20124,11 @@ nav.tabs ul li.nav-item.active a {
         -webkit-flex-direction: column;
             -ms-flex-direction: column;
                 flex-direction: column;
-        max-width: 15rem; } }
+        max-width: 15rem;
+        -webkit-box-pack: start;
+        -webkit-justify-content: flex-start;
+            -ms-flex-pack: start;
+                justify-content: flex-start; } }
     .vertical-tabs__menu-item {
       background: none;
       border: none;
