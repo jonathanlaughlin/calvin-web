@@ -2,15 +2,16 @@
   Drupal.behaviors.timelineEvents = {
     attach: function (context, settings) {
       // Check for Timeline of Events in Tabs.
-      if ($('.horizontal-tabs .timeline-of-events', context).length > 0) {
-        $('.horizontal-tabs .timeline-of-events', context).each(function () {
-          const tabSection = $(this).parents('.horizontal-tabs');
+      if ($('.block-provus-tabs .timeline-of-events', context).length > 0) {
+        $('.block-provus-tabs .timeline-of-events', context).each(function () {
+          const tabSection = $(this).parents('div[class$="-tabs"]');
           const tabNav = tabSection.find('.nav-tabs');
           // Sticky scroll function.
           $(window).scroll(function() {
             const top = $(window).scrollTop();
             const sectionHeight = tabSection.height();
-            const sectionOffset = tabSection.offset().top + sectionHeight;
+            const tabNavHeight = tabNav.height();
+            const sectionOffset = tabSection.offset().top + sectionHeight - tabNavHeight;
             // Apply sticky class when section is in view.
             if (top >= tabSection.offset().top && top <= sectionOffset && $(window).width() > 767) {
               tabSection.css({ paddingTop: tabNav.outerHeight(true) });
@@ -33,7 +34,7 @@
         // Check for tab item reference in URL.
         const hash = window.location.hash;
         if (hash.indexOf('#tab-') >= 0 && $(hash).length > 0) {
-          const tabSection = $(hash).parents('.horizontal-tabs');
+          const tabSection = $(hash).parents('div[class$="-tabs"]');
           const tabPanes = tabSection.find('.tab-pane');
           const tabNavs = tabSection.find('.nav-tabs .nav-item .btn');
           // Set URL referenced tab as active.

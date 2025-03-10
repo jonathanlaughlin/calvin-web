@@ -15987,17 +15987,19 @@ body.js-off-canvas-dialog-open::after {
   margin-bottom: 1.4375rem;
   -webkit-box-shadow: 0 0.1875rem 0.5rem 0 rgba(0, 0, 0, 0.1);
           box-shadow: 0 0.1875rem 0.5rem 0 rgba(0, 0, 0, 0.1); }
-  @media only screen and (min-width: 26.625rem) {
+  @media only screen and (min-width: 47.9375rem) {
     .event-calendar {
       -webkit-box-orient: horizontal;
       -webkit-box-direction: reverse;
       -webkit-flex-direction: row-reverse;
           -ms-flex-direction: row-reverse;
               flex-direction: row-reverse; } }
-  @media only screen and (min-width: 26.625rem) {
-    .event-calendar__right {
-      min-width: 16.25rem;
-      max-width: 16.25rem; } }
+  .event-calendar__right {
+    width: 100%; }
+    @media only screen and (min-width: 47.9375rem) {
+      .event-calendar__right {
+        min-width: 16.25rem;
+        max-width: 16.25rem; } }
   .event-calendar__left {
     width: 100%;
     padding-right: 0.625rem; }
@@ -20094,24 +20096,30 @@ nav.tabs ul li.nav-item.active a {
     -webkit-box-direction: normal;
     -webkit-flex-direction: column;
         -ms-flex-direction: column;
-            flex-direction: column; }
+            flex-direction: column;
+    margin-left: auto; }
     @media (min-width: 62rem) {
       .vertical-tabs__content {
         padding-left: 1.875rem;
-        width: calc(100% - 150px); } }
+        width: calc(100% - 240px); } }
   .vertical-tabs__menu {
+    -webkit-box-pack: start;
+    -webkit-justify-content: flex-start;
+        -ms-flex-pack: start;
+            justify-content: flex-start;
     -webkit-box-orient: horizontal;
     -webkit-box-direction: normal;
     -webkit-flex-direction: row;
         -ms-flex-direction: row;
             flex-direction: row;
-    -webkit-box-pack: center;
-    -webkit-justify-content: center;
-        -ms-flex-pack: center;
-            justify-content: center;
-    width: 100%; }
+    width: 100%;
+    height: -webkit-max-content;
+    height: -moz-max-content;
+    height: max-content;
+    padding-left: 0 !important; }
     @media (min-width: 62rem) {
       .vertical-tabs__menu {
+        padding-left: 1.25rem !important;
         -webkit-box-orient: vertical;
         -webkit-box-direction: normal;
         -webkit-flex-direction: column;
@@ -20183,7 +20191,14 @@ nav.tabs ul li.nav-item.active a {
 
 .nav-tabs {
   border: none;
-  margin-bottom: 2rem; }
+  margin-bottom: 2rem;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-wrap: wrap;
+      -ms-flex-wrap: wrap;
+          flex-wrap: wrap; }
   .region-alert-banner .nav-tabs {
     margin-bottom: 0; }
 
@@ -20520,11 +20535,29 @@ blockquote,
   font-weight: 600;
   color: #000000; }
 
+.timeline-of-events__group:not(:first-child) {
+  margin-top: 1.5625rem; }
+
+.vertical-tabs.sticky .nav-tabs,
 .horizontal-tabs.sticky .nav-tabs {
   position: fixed;
   top: 0;
   width: 100%;
-  left: 0; }
+  left: 0;
+  z-index: 11; }
+
+@media (min-width: 62rem) {
+  .vertical-tabs.sticky {
+    padding-top: 0 !important; } }
+
+.vertical-tabs.sticky .nav-tabs {
+  left: initial; }
+
+.toolbar-horizontal .horizontal-tabs.sticky .nav-tabs {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  left: 33px; }
 
 .timeline {
   position: relative;
