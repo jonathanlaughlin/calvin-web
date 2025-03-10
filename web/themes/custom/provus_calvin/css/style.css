@@ -20103,10 +20103,10 @@ nav.tabs ul li.nav-item.active a {
         padding-left: 1.875rem;
         width: calc(100% - 240px); } }
   .vertical-tabs__menu {
-    -webkit-box-pack: start;
-    -webkit-justify-content: flex-start;
-        -ms-flex-pack: start;
-            justify-content: flex-start;
+    -webkit-box-pack: center;
+    -webkit-justify-content: center;
+        -ms-flex-pack: center;
+            justify-content: center;
     -webkit-box-orient: horizontal;
     -webkit-box-direction: normal;
     -webkit-flex-direction: row;
@@ -20124,7 +20124,11 @@ nav.tabs ul li.nav-item.active a {
         -webkit-flex-direction: column;
             -ms-flex-direction: column;
                 flex-direction: column;
-        max-width: 15rem; } }
+        max-width: 15rem;
+        -webkit-box-pack: start;
+        -webkit-justify-content: flex-start;
+            -ms-flex-pack: start;
+                justify-content: flex-start; } }
     .vertical-tabs__menu-item {
       background: none;
       border: none;
@@ -20526,6 +20530,9 @@ blockquote,
         padding: 0.9375rem;
         height: auto; }
 
+.timeline-of-events .event-calendar:last-child {
+  margin-bottom: 0; }
+
 .timeline-of-events .event-calendar__title * {
   font-size: 1.1875rem;
   font-family: "Montserrat", sans-serif;
@@ -20533,8 +20540,33 @@ blockquote,
   font-weight: 600;
   color: #000000; }
 
-.timeline-of-events__group:not(:first-child) {
-  margin-top: 1.5625rem; }
+.timeline-of-events__group {
+  position: relative;
+  border-left: 0.0625rem solid #F3CD01;
+  padding: 0 0 3.75rem 1.25rem; }
+  .timeline-of-events__group:before {
+    content: '';
+    width: 0.75rem;
+    height: 0.75rem;
+    background: #F3CD01;
+    border: 0.0625rem solid #F3CD01;
+    border-radius: 50%;
+    position: absolute;
+    left: -0.4375rem;
+    top: 0; }
+  .timeline-of-events__group:last-child {
+    padding-bottom: 0; }
+  .timeline-of-events__group__title {
+    padding: 0.25rem 1.25rem;
+    display: inline-block;
+    background-color: #3B7E97;
+    font-size: 1rem;
+    line-height: 1.6875rem;
+    font-family: "Montserrat", sans-serif;
+    color: white;
+    margin-bottom: 0.3125rem;
+    position: relative;
+    top: -0.625rem; }
 
 .vertical-tabs.sticky .nav-tabs,
 .horizontal-tabs.sticky .nav-tabs {
