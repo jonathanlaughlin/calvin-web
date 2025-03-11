@@ -1,9 +1,6 @@
 .timeline-of-events {
   // Card wrapper.
   .event-calendar {
-    &:last-child {
-      margin-bottom: 0;
-    }
     // Title.
     &__title {
       * {
@@ -18,20 +15,11 @@
   // Group.
   &__group {
     position: relative;
-    border-left: rem-calc(1) solid $button-primary;
-    padding: 0 0 rem-calc(60) rem-calc(20);
-    &:before{
-      content: '';
-      width: rem-calc(12);
-      height: rem-calc(12);
-      background: $button-primary;
-      border: rem-calc(1) solid $button-primary;
-      border-radius: 50%;
-      position: absolute;
-      left: rem-calc(-7);
-      top: 0;
-    }
+    border-left: rem-calc(1) solid $gray-lightest3;
+    padding: 0 0 rem-calc(20) rem-calc(20);
+    margin-bottom: rem-calc(20);
     &:last-child {
+      margin-bottom: 0;
       padding-bottom: 0;
     }
     &__title {
@@ -42,10 +30,31 @@
       line-height: rem-calc(27);
       font-family: $font-body;
       color: $white;
-      margin-bottom: rem-calc(5);
+      margin-bottom: rem-calc(10);
       position: relative;
-      top: rem-calc(-10);
-
+      &:before {
+        content: '';
+        width: rem-calc(12);
+        height: rem-calc(12);
+        background: $button-primary;
+        border: rem-calc(1) solid $button-primary;
+        border-radius: 50%;
+        position: absolute;
+        left: rem-calc(-27);
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 2;
+      }
+      &:after {
+        content: '';
+        left: rem-calc(-27);
+        position: absolute;
+        background: $white;
+        width: 12px;
+        height: calc(100% - (50% - 6px));
+        top: 0;
+        z-index: 1;
+      }
     }
   }
 }

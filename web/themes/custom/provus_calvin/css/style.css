@@ -20559,9 +20559,6 @@ blockquote,
         padding: 0.9375rem;
         height: auto; }
 
-.timeline-of-events .event-calendar:last-child {
-  margin-bottom: 0; }
-
 .timeline-of-events .event-calendar__title * {
   font-size: 1.1875rem;
   font-family: "Montserrat", sans-serif;
@@ -20571,19 +20568,11 @@ blockquote,
 
 .timeline-of-events__group {
   position: relative;
-  border-left: 0.0625rem solid #F3CD01;
-  padding: 0 0 3.75rem 1.25rem; }
-  .timeline-of-events__group:before {
-    content: '';
-    width: 0.75rem;
-    height: 0.75rem;
-    background: #F3CD01;
-    border: 0.0625rem solid #F3CD01;
-    border-radius: 50%;
-    position: absolute;
-    left: -0.4375rem;
-    top: 0; }
+  border-left: 0.0625rem solid #EDEDED;
+  padding: 0 0 1.25rem 1.25rem;
+  margin-bottom: 1.25rem; }
   .timeline-of-events__group:last-child {
+    margin-bottom: 0;
     padding-bottom: 0; }
   .timeline-of-events__group__title {
     padding: 0.25rem 1.25rem;
@@ -20593,9 +20582,31 @@ blockquote,
     line-height: 1.6875rem;
     font-family: "Montserrat", sans-serif;
     color: white;
-    margin-bottom: 0.3125rem;
-    position: relative;
-    top: -0.625rem; }
+    margin-bottom: 0.625rem;
+    position: relative; }
+    .timeline-of-events__group__title:before {
+      content: '';
+      width: 0.75rem;
+      height: 0.75rem;
+      background: #F3CD01;
+      border: 0.0625rem solid #F3CD01;
+      border-radius: 50%;
+      position: absolute;
+      left: -1.6875rem;
+      top: 50%;
+      -webkit-transform: translateY(-50%);
+           -o-transform: translateY(-50%);
+              transform: translateY(-50%);
+      z-index: 2; }
+    .timeline-of-events__group__title:after {
+      content: '';
+      left: -1.6875rem;
+      position: absolute;
+      background: white;
+      width: 12px;
+      height: calc(100% - (50% - 6px));
+      top: 0;
+      z-index: 1; }
 
 .vertical-tabs.sticky .nav-tabs,
 .horizontal-tabs.sticky .nav-tabs {
