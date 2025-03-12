@@ -20571,9 +20571,6 @@ blockquote,
   border-left: 0.0625rem solid #EDEDED;
   padding: 0 0 1.25rem 1.25rem;
   margin-bottom: 1.25rem; }
-  .timeline-of-events__group:last-child {
-    margin-bottom: 0;
-    padding-bottom: 0; }
   .timeline-of-events__group__title {
     padding: 0.25rem 1.25rem;
     display: inline-block;
@@ -20607,6 +20604,9 @@ blockquote,
       height: calc(100% - (50% - 6px));
       top: 0;
       z-index: 1; }
+
+.inline-blocktimeline-of-events {
+  padding: 0 0.9375rem; }
 
 .vertical-tabs.sticky .nav-tabs,
 .horizontal-tabs.sticky .nav-tabs {
