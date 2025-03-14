@@ -18280,11 +18280,6 @@ main ul li, main ol li {
 .path-taxonomy .page-title-block {
   margin-bottom: 0; }
 
-.node--type-provus-event .page-title-block {
-  margin-bottom: 0; }
-  .node--type-provus-event .page-title-block .title {
-    display: none; }
-
 .pagination .page-link {
   border: none;
   color: #000000;

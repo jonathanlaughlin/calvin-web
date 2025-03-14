@@ -6,6 +6,7 @@ dependencies:
     - core.entity_view_mode.node.calendar
     - field.field.node.provus_event.body
     - field.field.node.provus_event.feeds_item
+    - field.field.node.provus_event.field_150th_header
     - field.field.node.provus_event.field_address
     - field.field.node.provus_event.field_alternate_title
     - field.field.node.provus_event.field_banner_image
@@ -287,6 +288,7 @@ content:
 hidden:
   addtoany: true
   feeds_item: true
+  field_150th_header: true
   field_buy_tickets_deadline: true
   field_content_manager: true
   field_course_type: true

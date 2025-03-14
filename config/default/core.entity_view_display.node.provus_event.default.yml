@@ -5,6 +5,7 @@ dependencies:
   config:
     - field.field.node.provus_event.body
     - field.field.node.provus_event.feeds_item
+    - field.field.node.provus_event.field_150th_header
     - field.field.node.provus_event.field_address
     - field.field.node.provus_event.field_alternate_title
     - field.field.node.provus_event.field_banner_image
@@ -66,19 +67,19 @@ content:
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 1
+    weight: 2
     region: content
   content_moderation_control:
     settings: {  }
     third_party_settings: {  }
-    weight: -20
+    weight: 0
     region: content
   field_address:
     type: address_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 104
+    weight: 13
     region: content
   field_alternate_title:
     type: string
@@ -86,7 +87,7 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 7
+    weight: 5
     region: content
   field_banner_image:
     type: entity_reference_entity_view
@@ -95,7 +96,7 @@ content:
       view_mode: default
       link: false
     third_party_settings: {  }
-    weight: 12
+    weight: 11
     region: content
   field_buy_tickets:
     type: link
@@ -107,7 +108,7 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    weight: 8
+    weight: 7
     region: content
   field_buy_tickets_deadline:
     type: datetime_default
@@ -116,7 +117,7 @@ content:
       timezone_override: ''
       format_type: medium
     third_party_settings: {  }
-    weight: 138
+    weight: 26
     region: content
   field_content_manager:
     type: entity_reference_label
@@ -124,7 +125,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 7
+    weight: 6
     region: content
   field_course_type:
     type: entity_reference_label
@@ -132,7 +133,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 142
+    weight: 29
     region: content
   field_departments:
     type: entity_reference_label
@@ -140,7 +141,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 111
+    weight: 17
     region: content
   field_event_news_category:
     type: entity_reference_label
@@ -148,7 +149,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 145
+    weight: 32
     region: content
   field_event_semester:
     type: entity_reference_label
@@ -156,7 +157,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 146
+    weight: 33
     region: content
   field_event_type:
     type: entity_reference_label
@@ -164,14 +165,14 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 103
+    weight: 12
     region: content
   field_geolocation:
     type: geolocation_latlng
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 105
+    weight: 14
     region: content
   field_hide_from_calendar:
     type: boolean
@@ -181,7 +182,7 @@ content:
       format_custom_false: ''
       format_custom_true: ''
     third_party_settings: {  }
-    weight: 144
+    weight: 31
     region: content
   field_identifier:
     type: string
@@ -189,21 +190,21 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 137
+    weight: 25
     region: content
   field_metatag:
     type: metatag_empty_formatter
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 6
+    weight: 4
     region: content
   field_metatags:
     type: metatag_empty_formatter
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 119
+    weight: 22
     region: content
   field_more_information_link:
     type: link
@@ -215,7 +216,7 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    weight: 147
+    weight: 34
     region: content
   field_on_campus_location:
     type: string
@@ -223,14 +224,14 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 120
+    weight: 23
     region: content
   field_partnership_with:
     type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 113
+    weight: 19
     region: content
   field_places:
     type: entity_reference_label
@@ -238,7 +239,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 127
+    weight: 24
     region: content
   field_presenters:
     type: entity_reference_label
@@ -246,7 +247,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 116
+    weight: 20
     region: content
   field_price:
     type: string
@@ -254,7 +255,7 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 11
+    weight: 10
     region: content
   field_provus_smartdate:
     type: smartdate_recurring
@@ -281,7 +282,7 @@ content:
       show_next: false
       current_upcoming: true
     third_party_settings: {  }
-    weight: 2
+    weight: 3
     region: content
   field_provus_speaker:
     type: entity_reference_label
@@ -289,7 +290,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 140
+    weight: 28
     region: content
   field_register:
     type: link
@@ -301,7 +302,7 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    weight: 9
+    weight: 8
     region: content
   field_register_deadline:
     type: datetime_default
@@ -310,7 +311,7 @@ content:
       timezone_override: ''
       format_type: medium
     third_party_settings: {  }
-    weight: 10
+    weight: 9
     region: content
   field_school_year:
     type: entity_reference_label
@@ -318,7 +319,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 143
+    weight: 30
     region: content
   field_series:
     type: entity_reference_label
@@ -326,7 +327,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 106
+    weight: 15
     region: content
   field_slate_events:
     type: boolean
@@ -336,7 +337,7 @@ content:
       format_custom_false: ''
       format_custom_true: ''
     third_party_settings: {  }
-    weight: 139
+    weight: 27
     region: content
   field_student_organization:
     type: entity_reference_label
@@ -344,14 +345,14 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 118
+    weight: 21
     region: content
   field_underwriters:
     type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 112
+    weight: 18
     region: content
   field_video_expires:
     type: datetime_default
@@ -360,16 +361,17 @@ content:
       timezone_override: ''
       format_type: medium
     third_party_settings: {  }
-    weight: 107
+    weight: 16
     region: content
   links:
     settings: {  }
     third_party_settings: {  }
-    weight: 0
+    weight: 1
     region: content
 hidden:
   addtoany: true
   feeds_item: true
+  field_150th_header: true
   field_featured: true
   layout_builder__layout: true
   search_api_excerpt: true

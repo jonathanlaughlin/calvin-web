@@ -468,6 +468,19 @@ function provus_calvin_preprocess_block__page_title_block(&$variables) {
         if ($news_type == 'Spark') {
           $variables['content']['#title'] = t('Spark');
         }
+        // Alter page title for 150th Anniversary content.
+        if ($node->field_150th_header->value) {
+          $variables['content']['#title'] = t('150th Anniversary');
+        }
+      }
+      break;
+    case 'provus_event':
+      // Alter page title for 150th Anniversary content.
+      if ($node->field_150th_header->value) {
+        $variables['content']['#title'] = t('150th Anniversary');
+      }
+      else {
+        $variables['content']['#title'] = t('Events Calendar');
       }
       break;
   }
@@ -588,7 +601,7 @@ function provus_calvin_preprocess_views_view(&$variables) {
       $node = \Drupal::routeMatch()->getParameter('node_preview');
     }
     if ($node) {
-      if ($node->hasField('field_event_news_category') && 
+      if ($node->hasField('field_event_news_category') &&
       !$node->get('field_event_news_category')->isEmpty()) {
         $event_tid = $node->field_event_news_category->target_id;
         $events_link .= $url_query . $event_tid;
@@ -597,9 +610,9 @@ function provus_calvin_preprocess_views_view(&$variables) {
 
     $term_storage =  \Drupal::entityTypeManager()->getStorage('taxonomy_term');
     $term = $term_storage->load($event_tid);
-    
+
     $cta = '<div class="text-center">' .
-      '<a href="' . 
+      '<a href="' .
       $events_link .
       '" class="btn btn-primary">' .
       t('See all @category events',['@category' => $term->label()]) .
@@ -625,7 +638,7 @@ function provus_calvin_preprocess_views_view(&$variables) {
       $node = \Drupal::routeMatch()->getParameter('node_preview');
     }
     if ($node) {
-      if ($node->hasField('field_provus_tags') && 
+      if ($node->hasField('field_provus_tags') &&
       !$node->get('field_provus_tags')->isEmpty()) {
         $tag_tid = $node->field_provus_tags->target_id;
         $tags_link .= $url_query . $tag_tid;
@@ -634,9 +647,9 @@ function provus_calvin_preprocess_views_view(&$variables) {
 
     $term_storage =  \Drupal::entityTypeManager()->getStorage('taxonomy_term');
     $term = $term_storage->load($tag_tid);
-    
+
     $cta = '<div class="text-center">' .
-      '<a href="' . 
+      '<a href="' .
       $tags_link .
       '" class="btn btn-primary">' .
       t('See all @tags news',['@tags' => $term->label()]) .
