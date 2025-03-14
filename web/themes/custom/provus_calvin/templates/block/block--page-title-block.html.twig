@@ -37,10 +37,6 @@
     'component',
   ]
 %}
-{# Event page override #}
-{% if type == 'provus_event' %}
-  {% set label = 'Events Calendar'|trans %}
-{% endif %}
 <div{{ attributes.addClass(classes) }}>
   <div class="container">
     {{ title_prefix }}
