@@ -1,0 +1,30 @@
+uuid: 10a18066-e1f5-4a50-a7e5-972011e50c1a
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:oembed_iframe:0d433343-12bb-4ca7-b244-480ba8374755'
+  module:
+    - block_content
+    - system
+  theme:
+    - provus_calvin
+id: provus_calvin_150thlogobadgeoembediframe825262637
+theme: provus_calvin
+region: header
+weight: 0
+provider: null
+plugin: 'block_content:0d433343-12bb-4ca7-b244-480ba8374755'
+settings:
+  id: 'block_content:0d433343-12bb-4ca7-b244-480ba8374755'
+  label: '150th logo badge (oEmbed iframe) - 825262637'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/150\r\n/150/*"
