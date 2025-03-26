@@ -1,0 +1,16 @@
+services:
+  avif.route_subscriber:
+    class: Drupal\avif\Routing\RouteSubscriber
+    arguments: ['@module_handler']
+    tags:
+      - { name: event_subscriber }
+  avif.avif:
+    class: Drupal\avif\Avif
+    arguments: ['@image.factory', '@logger.factory', '@string_translation', '@config.factory', '@file_system', '@http_client', '@plugin.manager.avif_processor', '@lock']
+  plugin.manager.avif_processor:
+    class: Drupal\avif\Plugin\AvifProcessorManager
+    parent: default_plugin_manager
+  logger.channel.avif:
+    parent: logger.channel_base
+    arguments: ['avif']
+

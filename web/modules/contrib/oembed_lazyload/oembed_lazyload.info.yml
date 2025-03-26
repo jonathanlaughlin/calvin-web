@@ -1,0 +1,12 @@
+name: oEmbed lazy load
+description: Facilitates the lazy loading of oembed resources.
+type: module
+core_version_requirement: ^9 || ^10
+package: Media
+dependencies:
+  - drupal:media
+
+# Information added by Drupal.org packaging script on 2023-10-09
+version: '2.0.4'
+project: 'oembed_lazyload'
+datestamp: 1696865653

@@ -1,0 +1,6 @@
+name: Menu Block
+description: Provides configurable blocks of menu links.
+core_version_requirement: ^9.1 || ^10
+type: module
+dependencies:
+  - drupal:menu_ui

@@ -1,0 +1,11 @@
+name: 'Avif test'
+type: module
+description: 'Support module for the Avif module tests.'
+package: Testing
+dependencies:
+   - avif:avif
+
+# Information added by Drupal.org packaging script on 2023-11-11
+version: '1.0.0-rc1'
+project: 'avif'
+datestamp: 1699678926

@@ -62,6 +62,7 @@ nav.tabs ul {
     &-item {
       background: none;
       border: none;
+      margin-right: rem-calc(8);
       margin-bottom: rem-calc(15);
     }
   }
@@ -75,6 +76,7 @@ nav.tabs ul {
   }
 }
 
+// Horizontal Tabs
 
 .horizontal-tabs {
   display: block;

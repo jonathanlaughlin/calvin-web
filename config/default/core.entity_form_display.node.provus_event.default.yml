@@ -630,7 +630,7 @@ content:
     third_party_settings: {  }
   field_on_campus_location:
     type: string_textfield
-    weight: 17
+    weight: 16
     region: content
     settings:
       size: 60
@@ -679,7 +679,7 @@ content:
             selector: ''
   field_places:
     type: entity_reference_autocomplete
-    weight: 18
+    weight: 17
     region: content
     settings:
       match_operator: CONTAINS

@@ -1,0 +1,7 @@
+name: 'Sitemap custom plugin test'
+type: module
+description: 'Testing module to verify other modules can provide custom plugins'
+core_version_requirement: ^9.1 || ^10
+package: Testing
+dependencies:
+  - sitemap:sitemap

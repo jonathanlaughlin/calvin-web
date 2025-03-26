@@ -1808,6 +1808,58 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
+        field_provus_smartdate_value_3:
+          id: field_provus_smartdate_value_3
+          table: node__field_provus_smartdate
+          field: field_provus_smartdate_value
+          relationship: none
+          group_type: group
+          admin_label: 'DateStart HTML Date'
+          plugin_id: date
+          label: ''
+          exclude: true
+          alter:
+            alter_text: false
+            text: ''
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: ''
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: false
+          element_wrapper_type: ''
+          element_wrapper_class: ''
+          element_default_classes: false
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: true
+          date_format: html_date
+          custom_date_format: ''
+          timezone: ''
         field_on_campus_location:
           id: field_on_campus_location
           table: node__field_on_campus_location
@@ -2062,7 +2114,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<article itemscope itemtype=\"https://schema.org/Event\">\r\n <div class=\"mini-date\">\r\n   <div class=\"mini-date-left\">\r\n     <div class=\"mini-date-top\">\r\n       {{ field_provus_smartdate_value }}\r\n     </div>\r\n     <div class=\"mini-date-bottom\">\r\n       {{ field_provus_smartdate_value_1 }}\r\n     </div>\r\n   </div>\r\n   <div class=\"mini-date-right\">\r\n     <div class=\"mini-date-title\">\r\n       <h3>\r\n         {% if field_alternate_title != \"\" %}\r\n           <a href=\"{{ view_node }}\" itemprop=\"url\">{{ field_alternate_title }}</a>\r\n         {% else %}\r\n           {{ title }}\r\n         {% endif %} \r\n       </h3>\r\n     </div>\r\n     <div class=\"mini-date-fulldate\">\r\n       <div class=\"day-time\">\r\n         <div itemprop=\"startDate\">{{ field_provus_smartdate }}</div>\r\n         {% if field_provus_smartdate_value_2 != '12:00am' and field_provus_smartdate_end_value != '11:59 pm' %}\r\n           <div itemprop=\"startTime\">\r\n             {{ field_provus_smartdate_value_2 }}&#8211;{{ field_provus_smartdate_end_value }} \r\n           </div>\r\n         {% endif %}\r\n       </div>\r\n       {% if field_on_campus_location %}\r\n         <div class=\"location\" itemprop=\"location\">{{ field_on_campus_location }}</div>\r\n       {% endif %}\r\n       {% if field_price %}\r\n         <div class=\"price\" itemprop=\"offers\" itemscope itemtype=\"https://schema.org/Offer\">\r\n           <i class=\"fa-sharp fa-solid fa-dollar-sign\"></i> <span itemprop=\"price\">{{ field_price }}</span>\r\n         </div>\r\n       {% endif %}\r\n     </div>\r\n   </div>\r\n </div>\r\n</article>"
+            text: "<article itemscope itemtype=\"https://schema.org/Event\">\r\n <div class=\"mini-date\">\r\n   <div class=\"mini-date-left\">\r\n     <div class=\"mini-date-top\">\r\n       {{ field_provus_smartdate_value }}\r\n     </div>\r\n     <div class=\"mini-date-bottom\">\r\n       {{ field_provus_smartdate_value_1 }}\r\n     </div>\r\n   </div>\r\n   <div class=\"mini-date-right\">\r\n     <div class=\"mini-date-title\">\r\n       <h3>\r\n         {% if field_alternate_title != \"\" %}\r\n           <a href=\"{{ view_node }}\" itemprop=\"url\"><span itemprop=\"name\">{{ field_alternate_title }}</span></a>\r\n         {% else %}\r\n           <span itemprop=\"name\">{{ title }}</span>\r\n         {% endif %} \r\n       </h3>\r\n     </div>\r\n     <div class=\"mini-date-fulldate\">\r\n       <div class=\"day-time\">\r\n         <div itemprop=\"startDate\" content=\"{{ field_provus_smartdate_value_3 }}\">{{ field_provus_smartdate }}</div>\r\n         {% if field_provus_smartdate_value_2 != '12:00am' and field_provus_smartdate_end_value != '11:59 pm' %}\r\n           <div>\r\n             {{ field_provus_smartdate_value_2 }}&#8211;{{ field_provus_smartdate_end_value }} \r\n           </div>\r\n         {% endif %}\r\n       </div>\r\n       {% if field_on_campus_location %}\r\n         <div class=\"location\" itemprop=\"location\" itemscope itemtype=\"https://schema.org/Place\"><span itemprop=\"name\">{{ field_on_campus_location }}</span></div>\r\n       {% endif %}\r\n       {% if field_price %}\r\n         <div class=\"price\" itemprop=\"offers\" itemscope itemtype=\"https://schema.org/Offer\">\r\n           <i class=\"fa-sharp fa-solid fa-dollar-sign\"></i> <span itemprop=\"price\">{{ field_price }}</span>\r\n         </div>\r\n       {% endif %}\r\n     </div>\r\n   </div>\r\n </div>\r\n</article>"
             make_link: false
             path: ''
             absolute: false

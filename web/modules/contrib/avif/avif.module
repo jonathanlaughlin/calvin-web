@@ -1,0 +1,69 @@
+<?php
+
+/**
+ * @file
+ * Contains avif.module.
+ */
+
+use Drupal\avif\Avif;
+use Drupal\Core\Routing\RouteMatchInterface;
+
+/**
+ * Implements hook_help().
+ */
+function avif_help($route_name, RouteMatchInterface $route_match) {
+  switch ($route_name) {
+    // Main module help for the avif module.
+    case 'help.page.avif':
+      $output = '';
+      $output .= '<h3>' . t('About') . '</h3>';
+      $output .= '<p>' . t('Generates Avif copies of image style derivatives.') . '</p>';
+      return $output;
+
+    default:
+      return '';
+  }
+}
+
+/**
+ * Implements template_preprocess_responsive_image().
+ */
+function avif_preprocess_responsive_image(&$variables) {
+  $avif_sources = [];
+
+  if (!isset($variables['sources'])) {
+    return;
+  }
+
+  /** @var \Drupal\Core\Template\Attribute $source */
+  foreach ($variables['sources'] as $source) {
+    // Blazy module is using another srcset attribute.
+    $srcset_attribute_key = FALSE;
+    if ($source->offsetExists('data-srcset')) {
+      $srcset_attribute_key = 'data-srcset';
+    }
+    elseif ($source->offsetExists('srcset')) {
+      $srcset_attribute_key = 'srcset';
+    }
+
+    if ($srcset_attribute_key === FALSE) {
+      continue;
+    }
+
+    $srcset_orig = $source->offsetGet($srcset_attribute_key)->value();
+    $avif_srcset = Avif::getAvifSrcset($srcset_orig);
+
+    // Create a new source pointing to the avif URL.
+    $avif_source = clone $source;
+    $avif_source->offsetSet($srcset_attribute_key, $avif_srcset);
+    $avif_source->offsetSet('type', 'image/avif');
+    $avif_sources[] = $avif_source;
+  }
+
+  // Add the new sources at the top of the list.
+  $variables['sources'] = array_merge($avif_sources, $variables['sources']);
+
+  // Never output a single image tag, because
+  // we will always have at least two sources.
+  $variables['output_image_tag'] = FALSE;
+}

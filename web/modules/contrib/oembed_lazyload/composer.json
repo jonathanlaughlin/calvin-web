@@ -1,0 +1,11 @@
+{
+    "name": "drupal/oembed_lazyload",
+    "type": "drupal-module",
+    "authors": [
+        {
+            "name": "Luke Leber",
+            "email": "lukeleber@gmail.com"
+        }
+    ],
+    "require": {}
+}
