@@ -170,19 +170,19 @@ function calvin_admin_tokens($type, $tokens, array $data = [], array $options = 
     foreach ($tokens as $name => $original) {
       switch ($name) {
         case 'field_faculty_view_description':
-          $node = \Drupal::routeMatch()->getParameter('node');
+          $node = $data['node'];
           if (!empty($node) && $node->hasField('field_faculty_view_description')) {
             $replacements[$original] = $node->field_faculty_view_description->value;
           }
           break;
         case 'field_event_start_date':
-          $node = \Drupal::routeMatch()->getParameter('node');
+          $node = $data['node'];
           if (!empty($node) && $node->hasField('field_provus_smartdate')) {
             $replacements[$original] = date('mdY', $node->field_provus_smartdate->value);
           }
           break;
         case 'news_custom_pattern':
-          $node = \Drupal::routeMatch()->getParameter('node');
+          $node = $data['node'];
           $pattern = "news-stories";
           if (!empty($node) && $node->bundle() == 'provus_news' && $node->field_news_type->entity) {
             $news_type = strtolower($node->field_news_type->entity->getName());
@@ -208,7 +208,7 @@ function calvin_admin_tokens($type, $tokens, array $data = [], array $options = 
           $replacements[$original] = $pattern;
           break;
         case 'events_custom_pattern':
-          $node = \Drupal::routeMatch()->getParameter('node');
+          $node = $data['node'];
           $pattern = 'events';
           // 150th anniversary override.
           if (!empty($node->field_150th_header->value) && $node->field_150th_header->value) {
@@ -217,7 +217,7 @@ function calvin_admin_tokens($type, $tokens, array $data = [], array $options = 
           $replacements[$original] = $pattern;
           break;
         case 'current_page_node_id':
-          $node = \Drupal::routeMatch()->getParameter('node');
+          $node = $data['node'];
           if (!empty($node)) {
             $replacements[$original] = $node->id();
           }
