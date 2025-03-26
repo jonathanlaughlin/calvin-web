@@ -148,6 +148,9 @@ function calvin_admin_token_info() {
   $node['news_custom_pattern'] = [
     'name' => t("News Custom Pattern"),
   ];
+  $node['events_custom_pattern'] = [
+    'name' => t("Events Custom Pattern"),
+  ];
   $node['current_page_node_id'] = [
     'name' => t("Current Page Node ID"),
   ];
@@ -197,6 +200,19 @@ function calvin_admin_tokens($type, $tokens, array $data = [], array $options = 
               default:
                 $pattern = "news";
             }
+            // 150th anniversary override.
+            if (!empty($node->field_150th_header->value) && $node->field_150th_header->value) {
+              $pattern = '150/stories';
+            }
+          }
+          $replacements[$original] = $pattern;
+          break;
+        case 'events_custom_pattern':
+          $node = \Drupal::routeMatch()->getParameter('node');
+          $pattern = 'events';
+          // 150th anniversary override.
+          if (!empty($node->field_150th_header->value) && $node->field_150th_header->value) {
+            $pattern = '150/stories';
           }
           $replacements[$original] = $pattern;
           break;
