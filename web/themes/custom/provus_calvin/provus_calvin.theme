@@ -324,6 +324,9 @@ function provus_calvin_preprocess_breadcrumb(&$variables) {
     $breadcrumbs = array_filter($variables['breadcrumb'], function($breadcrumb) {
       return !empty($breadcrumb['text']);
     });
+    if (!empty($node->field_150th_header->value) && $node->field_150th_header->value) {
+      $breadcrumbs = [];
+    }
     $variables['breadcrumb'] = $breadcrumbs;
     $variables['#cache']['contexts'][] = 'url.path';
   }
@@ -470,14 +473,14 @@ function provus_calvin_preprocess_block__page_title_block(&$variables) {
         }
         // Alter page title for 150th Anniversary content.
         if ($node->field_150th_header->value) {
-          $variables['content']['#title'] = t('150th Anniversary');
+          $variables['content']['#title'] = t('150th Anniversary Stories');
         }
       }
       break;
     case 'provus_event':
       // Alter page title for 150th Anniversary content.
       if ($node->field_150th_header->value) {
-        $variables['content']['#title'] = t('150th Anniversary');
+        $variables['content']['#title'] = t('150th Anniversary Stories');
       }
       else {
         $variables['content']['#title'] = t('Events Calendar');
