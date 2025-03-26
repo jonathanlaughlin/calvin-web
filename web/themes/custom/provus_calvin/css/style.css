@@ -20575,6 +20575,7 @@ blockquote,
     font-family: "Montserrat", sans-serif;
     color: white;
     margin-bottom: 0.625rem;
+    margin-top: 0;
     position: relative; }
     .timeline-of-events__group__title:before {
       content: '';

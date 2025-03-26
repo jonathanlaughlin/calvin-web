@@ -11,7 +11,7 @@
       {% if content.timeline_event_groups is not empty %}
         {% for group in content.timeline_event_groups %}
           <div class="timeline-of-events__group">
-            <div class="timeline-of-events__group__title">{{ group.title.0 }}</div>
+            <h3 class="timeline-of-events__group__title">{{ group.title.0 }}</h3>
             {# Timeline of Event Items. #}
             {% for item in group.timeline_event_items %}
               <div class="timeline-of-events__item event-calendar">
@@ -26,9 +26,9 @@
                 {# Content #}
                 <div class="timeline-of-events__item__image event-calendar__left">
                   {# Title. #}
-                  <div class="event-calendar__title">
+                  <h4 class="event-calendar__title">
                     {{ item.title }}
-                  </div>
+                  </h4>
                   {# Body. #}
                   {% if item.body is not empty %}
                   <div class="event-calendar__summary">
@@ -38,8 +38,7 @@
                   {# Link. #}
                   {% if item.link.0 is not empty %}
                   <div class="event-calendar__link">
-                    <a href="{{ item.link.0['#url_title'] }}">{{ item.link.0['#title']|default('Read More'|t) }}</a>
-                    <i class="fa-solid fa-arrow-right-long"></i>
+                    <a href="{{ item.link.0['#url_title'] }}" class="cta-link">{{ item.link.0['#title']|default('Read More'|t) }}</a>
                   </div>
                   {% endif %}
                 </div>
