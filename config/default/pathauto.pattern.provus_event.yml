@@ -9,12 +9,12 @@ _core:
 id: provus_event
 label: Event
 type: 'canonical_entities:node'
-pattern: '[custom:events_custom_pattern]/[node:title]-[node:field_provus_smartdate:value]'
+pattern: 'events/[node:title]-[node:field_provus_smartdate:value]'
 selection_criteria:
-  2f46d916-43cb-4897-bf44-974f11448324:
+  8856aa7f-01a9-49b8-baec-21d8293875b7:
     id: 'entity_bundle:node'
     negate: false
-    uuid: 2f46d916-43cb-4897-bf44-974f11448324
+    uuid: 8856aa7f-01a9-49b8-baec-21d8293875b7
     context_mapping:
       node: node
     bundles:

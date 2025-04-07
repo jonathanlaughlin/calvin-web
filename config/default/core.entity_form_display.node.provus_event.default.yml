@@ -5,7 +5,6 @@ dependencies:
   config:
     - field.field.node.provus_event.body
     - field.field.node.provus_event.feeds_item
-    - field.field.node.provus_event.field_150th_header
     - field.field.node.provus_event.field_address
     - field.field.node.provus_event.field_alternate_title
     - field.field.node.provus_event.field_banner_image
@@ -172,13 +171,6 @@ content:
     weight: 6
     region: content
     settings: {  }
-    third_party_settings: {  }
-  field_150th_header:
-    type: boolean_checkbox
-    weight: 4
-    region: content
-    settings:
-      display_label: true
     third_party_settings: {  }
   field_address:
     type: address_default

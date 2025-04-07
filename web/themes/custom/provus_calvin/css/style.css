@@ -22838,6 +22838,9 @@ body.node--type-provus-page .background-transparent #navbar-main {
   position: relative;
   text-decoration: none; }
 
+.node--type-provus-event .page-title-block {
+  margin-bottom: 0; }
+
 .node--type-provus-event .layout {
   -webkit-flex-wrap: nowrap;
       -ms-flex-wrap: nowrap;

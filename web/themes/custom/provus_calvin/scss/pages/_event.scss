@@ -1,4 +1,7 @@
 .node--type-provus-event {
+  .page-title-block {
+    margin-bottom: 0;
+  }
   .layout {
     flex-wrap: nowrap;
     &--twocol-section {
@@ -105,7 +108,7 @@
         .list-group {
           padding-left: 0 !important;
         }
-        
+
       }
 
       .event__date-time__item {
