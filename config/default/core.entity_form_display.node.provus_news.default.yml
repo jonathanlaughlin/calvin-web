@@ -4,7 +4,6 @@ status: true
 dependencies:
   config:
     - field.field.node.provus_news.body
-    - field.field.node.provus_news.field_150th_header
     - field.field.node.provus_news.field_content_manager
     - field.field.node.provus_news.field_departments
     - field.field.node.provus_news.field_feature_image
@@ -55,13 +54,6 @@ content:
     weight: 6
     region: content
     settings: {  }
-    third_party_settings: {  }
-  field_150th_header:
-    type: boolean_checkbox
-    weight: 2
-    region: content
-    settings:
-      display_label: true
     third_party_settings: {  }
   field_content_manager:
     type: entity_reference_autocomplete

@@ -200,19 +200,6 @@ function calvin_admin_tokens($type, $tokens, array $data = [], array $options = 
               default:
                 $pattern = "news";
             }
-            // 150th anniversary override.
-            if (!empty($node->field_150th_header->value) && $node->field_150th_header->value) {
-              $pattern = '150/stories';
-            }
-          }
-          $replacements[$original] = $pattern;
-          break;
-        case 'events_custom_pattern':
-          $node = $data['node'];
-          $pattern = 'events';
-          // 150th anniversary override.
-          if (!empty($node->field_150th_header->value) && $node->field_150th_header->value) {
-            $pattern = '150/stories';
           }
           $replacements[$original] = $pattern;
           break;
