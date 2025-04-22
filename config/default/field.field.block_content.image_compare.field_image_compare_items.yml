@@ -1,0 +1,29 @@
+uuid: 4af5e3ba-6711-4dce-8e95-4c6393607d31
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.image_compare
+    - block_content.type.image_compare_item
+    - field.storage.block_content.field_image_compare_items
+id: block_content.image_compare.field_image_compare_items
+field_name: field_image_compare_items
+entity_type: block_content
+bundle: image_compare
+label: 'Image Compare Items'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      image_compare_item: image_compare_item
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -1,0 +1,11 @@
+uuid: 4afdea74-acfc-46af-be57-0f8799b5ec4f
+langcode: en
+status: true
+dependencies: {  }
+id: image_compare_block
+block_id: 'inline_block:image_compare'
+category: provus_grouped_content
+label: 'Image Compare Block'
+image_path: /themes/custom/provus_bootstrap/images/components/slideshow.svg
+image_alt: ''
+weight: -100

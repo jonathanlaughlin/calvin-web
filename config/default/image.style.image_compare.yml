@@ -1,0 +1,15 @@
+uuid: 65fa8698-28d9-4a1c-aa5d-d6150331751c
+langcode: en
+status: true
+dependencies: {  }
+name: image_compare
+label: 'Image Compare'
+effects:
+  aedc2cae-d7c2-4536-89f9-0cc4cc0df951:
+    uuid: aedc2cae-d7c2-4536-89f9-0cc4cc0df951
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 1100
+      height: 684
+      anchor: center-center

@@ -234,6 +234,7 @@ third_party_settings:
         'Custom block types':
           - application_checklist
           - call_out
+          - image_compare
           - oembed_iframe
           - provus_accordion
           - provus_basic_text
@@ -277,6 +278,7 @@ third_party_settings:
           - 'inline_block:provus_group'
           - 'inline_block:provus_group_automatic'
           - 'inline_block:provus_heading'
+          - 'inline_block:image_compare'
           - 'inline_block:provus_inline_anchor_menu'
           - 'inline_block:provus_large_banner'
           - 'inline_block:provus_list'

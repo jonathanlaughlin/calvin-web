@@ -1,0 +1,8 @@
+uuid: dce40ef9-433c-4ead-ab3f-a864db0c1fc7
+langcode: en
+status: true
+dependencies: {  }
+id: image_compare_item
+label: 'Image Compare Item'
+revision: 0
+description: ''
