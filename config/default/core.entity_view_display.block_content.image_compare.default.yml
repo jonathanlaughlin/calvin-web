@@ -1,0 +1,23 @@
+uuid: 7e596ae2-2687-437a-b870-437a854016f1
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.image_compare
+    - field.field.block_content.image_compare.field_image_compare_items
+id: block_content.image_compare.default
+targetEntityType: block_content
+bundle: image_compare
+mode: default
+content:
+  field_image_compare_items:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: true
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  search_api_excerpt: true

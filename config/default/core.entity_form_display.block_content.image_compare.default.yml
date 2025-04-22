@@ -1,0 +1,34 @@
+uuid: 03b34e22-5752-47f3-abdb-3a4f1e9de905
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.image_compare
+    - field.field.block_content.image_compare.field_image_compare_items
+  module:
+    - inline_entity_form
+id: block_content.image_compare.default
+targetEntityType: block_content
+bundle: image_compare
+mode: default
+content:
+  field_image_compare_items:
+    type: inline_entity_form_complex
+    weight: 0
+    region: content
+    settings:
+      form_mode: default
+      override_labels: false
+      label_singular: ''
+      label_plural: ''
+      allow_new: true
+      allow_existing: false
+      match_operator: CONTAINS
+      allow_duplicate: false
+      collapsible: false
+      collapsed: false
+      revision: false
+      removed_reference: optional
+    third_party_settings: {  }
+hidden:
+  info: true

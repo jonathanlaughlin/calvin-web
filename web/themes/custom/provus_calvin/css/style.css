@@ -16902,6 +16902,117 @@ body.js-off-canvas-dialog-open::after {
     .block-provus-stat-group .column_4 .col {
       width: 25%; } }
 
+.image-compare-slider {
+  margin: 1.875rem 0 3.75rem 0; }
+  @media (min-width: 48rem) {
+    .image-compare-slider {
+      padding: 0 1.875rem; } }
+  @media only screen and (min-width: 61.9375rem) and (max-width: 76.25rem) {
+    .image-compare-slider {
+      width: calc(100% + 24px);
+      margin-left: -0.75rem; } }
+  .image-compare-slider .slick-list {
+    padding: 0 !important; }
+  .image-compare-slider ul.slick-dots {
+    display: block;
+    margin: 0.625rem 0 0 0;
+    list-style: none;
+    text-align: center;
+    padding-right: 1.25rem;
+    left: 0; }
+    .image-compare-slider ul.slick-dots li {
+      position: relative;
+      cursor: pointer;
+      display: inline-block;
+      vertical-align: top;
+      padding: 0 !important;
+      width: auto;
+      height: auto; }
+      .image-compare-slider ul.slick-dots li::before {
+        display: none; }
+      .image-compare-slider ul.slick-dots li button {
+        padding: 0;
+        height: 0.5rem;
+        width: 0.5rem; }
+        .image-compare-slider ul.slick-dots li button::before {
+          font-size: 0.5rem;
+          height: 0.5rem;
+          width: 0.5rem;
+          left: 50%;
+          top: 50%;
+          -webkit-transform: translate(-50%, -50%);
+               -o-transform: translate(-50%, -50%);
+                  transform: translate(-50%, -50%);
+          -webkit-transition: all 0.3s;
+          -o-transition: all 0.3s;
+          transition: all 0.3s; }
+        .image-compare-slider ul.slick-dots li button:focus::before, .image-compare-slider ul.slick-dots li button:hover::before {
+          color: rgba(0, 0, 0, 0.25); }
+      .image-compare-slider ul.slick-dots li.slick-active button::before {
+        color: #8C2131; }
+  .image-compare-slider .slick-arrow {
+    position: absolute;
+    top: calc(50% + 55px);
+    -webkit-transform: translateY(-50%);
+         -o-transform: translateY(-50%);
+            transform: translateY(-50%);
+    background: #8C2131;
+    padding: 0.8125rem 1.0625rem;
+    width: 3.4375rem;
+    height: 3.4375rem;
+    z-index: 3;
+    -webkit-transition: all 0.3s;
+    -o-transition: all 0.3s;
+    transition: all 0.3s; }
+    .image-compare-slider .slick-arrow::before {
+      color: white;
+      font-family: 'Font Awesome\ 5 Free';
+      font-weight: 900;
+      -webkit-text-stroke: 0.0625rem #8C2131;
+      position: relative;
+      opacity: 1; }
+    .image-compare-slider .slick-arrow.slick-prev::before {
+      content: '\f060'; }
+    .image-compare-slider .slick-arrow.slick-next::before {
+      content: '\f061'; }
+    .image-compare-slider .slick-arrow:focus, .image-compare-slider .slick-arrow:hover {
+      background: #C2002F; }
+      .image-compare-slider .slick-arrow:focus::before, .image-compare-slider .slick-arrow:hover::before {
+        -webkit-text-stroke: 0.0625rem #C2002F; }
+  .image-compare-slider .slick-slide {
+    padding: 0 0.75rem; }
+
+.cocoen > div img {
+  max-width: initial !important; }
+
+.cocoen img {
+  -o-object-fit: cover;
+     object-fit: cover;
+  height: 18.75rem; }
+  @media (min-width: 48rem) {
+    .cocoen img {
+      height: 28.125rem; } }
+  @media (min-width: 48rem) {
+    .cocoen img {
+      height: 37.5rem; } }
+
+.cocoen-drag::before {
+  content: '';
+  border: 0.0625rem solid white;
+  height: 2.5rem;
+  width: 2.5rem;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  -webkit-transform: translate(-50%, -50%);
+       -o-transform: translate(-50%, -50%);
+          transform: translate(-50%, -50%);
+  background: url('data:image/svg+xml,<svg width="800px" height="800px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><defs><style>.cls-1{fill:none;stroke:%23FFFFFF;stroke-linecap:round;stroke-linejoin:bevel;stroke-width:1.5px;}</style></defs><g id="ic-chevron-left-right"><path class="cls-1" d="M15.3,16.78l4.11-4.11a1,1,0,0,0,0-1.41l-4-4"/><path class="cls-1" d="M8.7,7.22,4.59,11.33a1,1,0,0,0,0,1.41l4,4"/></g></svg>');
+  -webkit-background-size: contain;
+          background-size: contain;
+  border-radius: 50%;
+  margin: 0 !important; }
+
 .inline-anchor-menu {
   background-color: #F6F6F6;
   padding: 0.9375rem 3.125rem;

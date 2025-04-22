@@ -1,0 +1,19 @@
+uuid: a9138ef6-0dfb-4839-8880-35cc86ce5624
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.image_compare_item
+    - field.storage.block_content.field_provus_title
+id: block_content.image_compare_item.field_provus_title
+field_name: field_provus_title
+entity_type: block_content
+bundle: image_compare_item
+label: Title
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,44 @@
+uuid: f4dd2360-45cb-4753-9f45-279f6a3b579b
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.image_compare_item
+    - field.field.block_content.image_compare_item.body
+    - field.field.block_content.image_compare_item.field_image_compare
+    - field.field.block_content.image_compare_item.field_provus_title
+  module:
+    - media_library
+    - text
+id: block_content.image_compare_item.default
+targetEntityType: block_content
+bundle: image_compare_item
+mode: default
+content:
+  body:
+    type: text_textarea_with_summary
+    weight: 1
+    region: content
+    settings:
+      rows: 9
+      summary_rows: 3
+      placeholder: ''
+      show_summary: false
+    third_party_settings: {  }
+  field_image_compare:
+    type: media_library_widget
+    weight: 2
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_provus_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  info: true

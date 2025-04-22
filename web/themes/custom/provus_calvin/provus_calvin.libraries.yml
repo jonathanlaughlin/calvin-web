@@ -151,3 +151,9 @@ jquery_match_height:
 timeline-of-events:
   js:
     js/timeline-of-events.js : { minified: true }
+
+image-compare:
+  js:
+    js/image-compare.js : { minified: true }
+  dependencies:
+    - provus_calvin/slick
