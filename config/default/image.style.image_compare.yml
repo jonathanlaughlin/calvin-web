@@ -10,6 +10,6 @@ effects:
     id: image_scale_and_crop
     weight: 1
     data:
-      width: 1100
-      height: 684
+      width: 1400
+      height: 699
       anchor: center-center
