@@ -37,6 +37,8 @@
             autoplay: false,
             speed: 1000,
             draggable: false,
+            adaptiveHeight: true,
+            swipe: false,
             accessibility: false
           });
         });
