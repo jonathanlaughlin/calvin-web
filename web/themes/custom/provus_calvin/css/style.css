@@ -13202,9 +13202,9 @@ a > .layout-builder__link-wrapped {
           flex-wrap: wrap;
   padding: 0 !important; }
   .layout-builder-active #drupal-off-canvas .block-categories details .details-wrapper a {
-    -webkit-flex-basis: 33%;
-        -ms-flex-preferred-size: 33%;
-            flex-basis: 33%;
+    -webkit-flex-basis: calc(33% - 16px);
+        -ms-flex-preferred-size: calc(33% - 16px);
+            flex-basis: calc(33% - 16px);
     padding: 1rem 0;
     font-size: 0.75rem;
     -webkit-box-shadow: 0 0 0 1px #D0D5DD;
@@ -13213,7 +13213,8 @@ a > .layout-builder__link-wrapped {
     text-decoration: none;
     color: black;
     text-align: center;
-    margin: 0 !important; }
+    margin: 0 !important;
+    padding: 1rem 0.5rem; }
     .layout-builder-active #drupal-off-canvas .block-categories details .details-wrapper a:hover, .layout-builder-active #drupal-off-canvas .block-categories details .details-wrapper a:focus {
       -webkit-box-shadow: 0 0 0 1px #F9F5FF;
               box-shadow: 0 0 0 1px #F9F5FF;

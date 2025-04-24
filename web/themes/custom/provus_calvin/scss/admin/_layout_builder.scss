@@ -482,7 +482,7 @@ a > .layout-builder__link-wrapped {
         left: 76px !important;
       }
     }
-    
+
   }
 
   .layout-builder-block {
@@ -775,7 +775,7 @@ a > .layout-builder__link-wrapped {
       padding: 0 !important;
 
       a {
-        flex-basis: 33%;
+        flex-basis: calc(33% - 16px);
         padding: 1rem 0;
         font-size: rem-calc(12);
         box-shadow: 0 0 0 1px $lb-border-color;
@@ -784,6 +784,7 @@ a > .layout-builder__link-wrapped {
         color: black;
         text-align: center;
         margin: 0 !important;
+        padding: rem-calc(16 8);
 
         &:hover, &:focus {
           box-shadow: 0 0 0 1px $lb-window-summary;
