@@ -16953,7 +16953,7 @@ body.js-off-canvas-dialog-open::after {
         color: #8C2131; }
   .image-compare-slider .slick-arrow {
     position: absolute;
-    top: calc(50% + 55px);
+    top: initial;
     -webkit-transform: translateY(-50%);
          -o-transform: translateY(-50%);
             transform: translateY(-50%);
@@ -16964,7 +16964,14 @@ body.js-off-canvas-dialog-open::after {
     z-index: 3;
     -webkit-transition: all 0.3s;
     -o-transition: all 0.3s;
-    transition: all 0.3s; }
+    transition: all 0.3s;
+    bottom: 5.9375rem; }
+    @media (min-width: 48rem) {
+      .image-compare-slider .slick-arrow {
+        bottom: 10.625rem; } }
+    @media (min-width: 48rem) {
+      .image-compare-slider .slick-arrow {
+        bottom: 15.3125rem; } }
     .image-compare-slider .slick-arrow::before {
       color: white;
       font-family: 'Font Awesome\ 5 Free';

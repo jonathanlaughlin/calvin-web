@@ -68,7 +68,7 @@
   // Arrows.
   .slick-arrow {
     position: absolute;
-    top: calc(50% + 55px);
+    top: initial;
     transform: translateY(-50%);
     background: $primary;
     padding: rem-calc(13) rem-calc(17);
@@ -76,6 +76,13 @@
     height: rem-calc(55);
     z-index: 3;
     transition: all 0.3s;
+    bottom: rem-calc(95);
+    @include media-breakpoint-up(md) {
+      bottom: rem-calc(170)
+    }
+    @include media-breakpoint-up(md) {
+      bottom: rem-calc(245);
+    }
 
     &::before {
       color: $white;
