@@ -118,6 +118,12 @@
   .slick-slide {
     padding: rem-calc(0 12);
   }
+  &__slide {
+    margin-bottom: rem-calc(45);
+    @include media-breakpoint-up(md) {
+      margin-bottom: 0;
+    }
+  }
 }
 
 .cocoen {

@@ -26,21 +26,23 @@
       if ($('.image-compare-slider__slider').length > 0) {
         // Initialize slick.
         $('.image-compare-slider__slider').each(function() {
-          $(this).slick({
-            dots: true,
-            arrows: true,
-            slidesToShow: 1,
-            infinite: true,
-            variableWidth: true,
-            centerMode: true,
-            fade: false,
-            autoplay: false,
-            speed: 1000,
-            draggable: false,
-            adaptiveHeight: true,
-            swipe: false,
-            accessibility: false
-          });
+          if (!window.matchMedia("(max-width: 767px)").matches) {
+            $(this).slick({
+              dots: true,
+              arrows: true,
+              slidesToShow: 1,
+              infinite: true,
+              variableWidth: true,
+              centerMode: true,
+              fade: false,
+              autoplay: false,
+              speed: 1000,
+              draggable: false,
+              adaptiveHeight: true,
+              swipe: false,
+              accessibility: false
+            });
+          }
         });
         // Add adjustments on initial load.
         responsiveAdjustments();
@@ -51,9 +53,11 @@
         // Check if only the width is resizing.
         if (currentWindowWidth !== prevWidth) {
           setTimeout(function() {
-            // Refresh slick on resize.
-            $('.image-compare-slider__slider').slick('refresh');
-            responsiveAdjustments();
+            if (!window.matchMedia("(max-width: 767px)").matches) {
+              // Refresh slick on resize.
+              $('.image-compare-slider__slider').slick('refresh');
+              responsiveAdjustments();
+            }
           }, 1000 );
         }
       });
