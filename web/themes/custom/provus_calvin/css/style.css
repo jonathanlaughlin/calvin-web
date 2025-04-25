@@ -16989,6 +16989,11 @@ body.js-off-canvas-dialog-open::after {
         -webkit-text-stroke: 0.0625rem #C2002F; }
   .image-compare-slider .slick-slide {
     padding: 0 0.75rem; }
+  .image-compare-slider__slide {
+    margin-bottom: 2.8125rem; }
+    @media (min-width: 48rem) {
+      .image-compare-slider__slide {
+        margin-bottom: 0; } }
 
 .cocoen > div img {
   max-width: initial !important; }
