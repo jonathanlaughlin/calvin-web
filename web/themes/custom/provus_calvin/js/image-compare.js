@@ -26,7 +26,7 @@
       if ($('.image-compare-slider__slider').length > 0) {
         // Initialize slick.
         $('.image-compare-slider__slider').each(function() {
-          if (!window.matchMedia("(max-width: 767px)").matches) {
+          if (!window.matchMedia("(max-width: 1023px)").matches) {
             $(this).slick({
               dots: true,
               arrows: true,
@@ -53,7 +53,7 @@
         // Check if only the width is resizing.
         if (currentWindowWidth !== prevWidth) {
           setTimeout(function() {
-            if (!window.matchMedia("(max-width: 767px)").matches) {
+            if (!window.matchMedia("(max-width: 1023px)").matches) {
               // Refresh slick on resize.
               $('.image-compare-slider__slider').slick('refresh');
               responsiveAdjustments();

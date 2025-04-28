@@ -120,7 +120,7 @@
   }
   &__slide {
     margin-bottom: rem-calc(45);
-    @include media-breakpoint-up(md) {
+    @include media-breakpoint-up(xl) {
       margin-bottom: 0;
     }
   }
