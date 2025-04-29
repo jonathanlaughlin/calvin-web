@@ -120,7 +120,7 @@
   }
   &__slide {
     margin-bottom: rem-calc(45);
-    @include media-breakpoint-up(xl) {
+    @media only screen and (min-width: 1367px) {
       margin-bottom: 0;
     }
   }
