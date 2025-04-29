@@ -16991,7 +16991,7 @@ body.js-off-canvas-dialog-open::after {
     padding: 0 0.75rem; }
   .image-compare-slider__slide {
     margin-bottom: 2.8125rem; }
-    @media (min-width: 75rem) {
+    @media only screen and (min-width: 85.4375rem) {
       .image-compare-slider__slide {
         margin-bottom: 0; } }
 
