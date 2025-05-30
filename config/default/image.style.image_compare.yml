@@ -1,15 +1,17 @@
 uuid: 65fa8698-28d9-4a1c-aa5d-d6150331751c
 langcode: en
 status: true
-dependencies: {  }
+dependencies:
+  module:
+    - focal_point
 name: image_compare
 label: 'Image Compare'
 effects:
-  aedc2cae-d7c2-4536-89f9-0cc4cc0df951:
-    uuid: aedc2cae-d7c2-4536-89f9-0cc4cc0df951
-    id: image_scale_and_crop
-    weight: 1
+  9c7d36f9-984d-40d1-b9d0-302db7ed100a:
+    uuid: 9c7d36f9-984d-40d1-b9d0-302db7ed100a
+    id: focal_point_scale_and_crop
+    weight: 2
     data:
       width: 1400
       height: 699
-      anchor: center-center
+      crop_type: focal_point
