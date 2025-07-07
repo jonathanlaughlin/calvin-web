@@ -1,0 +1,19 @@
+uuid: b9c9d0d4-41dd-45ae-be01-05c09eaf869d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_time_zone
+    - node.type.provus_event
+id: node.provus_event.field_time_zone
+field_name: field_time_zone
+entity_type: node
+bundle: provus_event
+label: 'Time zone'
+description: 'Fill in only if the event is not in the Eastern Time Zone. Please type the full time zone definition. No abbreviations, model it after "Pacific Standard Time."'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

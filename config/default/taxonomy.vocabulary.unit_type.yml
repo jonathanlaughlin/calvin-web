@@ -1,0 +1,8 @@
+uuid: 7b845bc5-4787-4cdf-84ef-0ef6dc15e6f9
+langcode: en
+status: true
+dependencies: {  }
+name: 'Unit Type'
+vid: unit_type
+description: ''
+weight: 0

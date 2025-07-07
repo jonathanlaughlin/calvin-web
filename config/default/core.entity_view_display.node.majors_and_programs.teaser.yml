@@ -65,6 +65,7 @@ content:
 hidden:
   addtoany: true
   field_academic_division: true
+  field_area_of_interest: true
   field_banner_image: true
   field_catalog_code_api: true
   field_content_manager: true

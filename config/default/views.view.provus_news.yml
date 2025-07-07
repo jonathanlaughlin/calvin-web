@@ -236,7 +236,7 @@ display:
           group_type: group
           admin_label: ''
           plugin_id: datetime
-          order: ASC
+          order: DESC
           expose:
             label: ''
             field_identifier: ''
@@ -1900,19 +1900,6 @@ display:
           offset: 0
           items_per_page: 9
       sorts:
-        field_featured_value:
-          id: field_featured_value
-          table: node__field_featured
-          field: field_featured_value
-          relationship: none
-          group_type: group
-          admin_label: ''
-          plugin_id: standard
-          order: DESC
-          expose:
-            label: ''
-            field_identifier: ''
-          exposed: false
         field_provus_publish_date_value:
           id: field_provus_publish_date_value
           table: node__field_provus_publish_date

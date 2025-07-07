@@ -364,6 +364,7 @@ content:
     region: content
 hidden:
   addtoany: true
+  field_area_of_interest: true
   field_banner_image: true
   field_content_manager: true
   field_external_url: true

@@ -1,0 +1,23 @@
+uuid: e014c2cf-95e2-4288-956d-b393f714fce0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sharepoint_internal_link
+    - node.type.department
+  module:
+    - link
+id: node.department.field_sharepoint_internal_link
+field_name: field_sharepoint_internal_link
+entity_type: node
+bundle: department
+label: 'Sharepoint/Internal link'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

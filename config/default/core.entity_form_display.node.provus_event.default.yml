@@ -36,6 +36,7 @@ dependencies:
     - field.field.node.provus_event.field_series
     - field.field.node.provus_event.field_slate_events
     - field.field.node.provus_event.field_student_organization
+    - field.field.node.provus_event.field_time_zone
     - field.field.node.provus_event.field_underwriters
     - field.field.node.provus_event.field_video_expires
     - field.field.node.provus_event.layout_builder__layout
@@ -49,7 +50,6 @@ dependencies:
     - field_group
     - geolocation_address
     - geolocation_google_maps
-    - inline_entity_form
     - link
     - media_library
     - metatag
@@ -70,7 +70,7 @@ third_party_settings:
       label: 'January Series'
       region: content
       parent_name: ''
-      weight: 26
+      weight: 28
       format_type: tab
       format_settings:
         classes: ''
@@ -104,7 +104,7 @@ third_party_settings:
       label: 'Academic Calendar Fields'
       region: content
       parent_name: ''
-      weight: 25
+      weight: 27
       format_type: tab
       format_settings:
         classes: ''
@@ -123,7 +123,7 @@ third_party_settings:
       label: 'Tickets and Registration'
       region: content
       parent_name: ''
-      weight: 24
+      weight: 26
       format_type: tab
       format_settings:
         classes: ''
@@ -136,11 +136,10 @@ third_party_settings:
       children:
         - field_event_news_category
         - field_departments
-        - field_student_organization
       label: 'Event Lists'
       region: content
       parent_name: ''
-      weight: 15
+      weight: 14
       format_type: tab
       format_settings:
         classes: ''
@@ -149,6 +148,23 @@ third_party_settings:
         formatter: closed
         description: ''
         required_fields: true
+    group_contact:
+      children:
+        - field_presenters
+        - field_student_organization
+      label: Contact
+      region: content
+      parent_name: ''
+      weight: 20
+      format_type: tab
+      format_settings:
+        classes: ''
+        show_empty_fields: true
+        id: ''
+        formatter: closed
+        description: ''
+        required_fields: true
+        effect: none
 _core:
   default_config_hash: HiW_NLBPYTwQQakQpp_NBlGdPKpa9JrOBVdj_45BIac
 id: node.provus_event.default
@@ -158,7 +174,7 @@ mode: default
 content:
   body:
     type: text_textarea_with_summary
-    weight: 21
+    weight: 23
     region: content
     settings:
       rows: 9
@@ -168,7 +184,7 @@ content:
     third_party_settings: {  }
   created:
     type: datetime_timestamp
-    weight: 6
+    weight: 5
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -189,14 +205,14 @@ content:
     third_party_settings: {  }
   field_banner_image:
     type: media_library_widget
-    weight: 20
+    weight: 22
     region: content
     settings:
       media_types: {  }
     third_party_settings: {  }
   field_buy_tickets:
     type: link_default
-    weight: 23
+    weight: 22
     region: content
     settings:
       placeholder_url: ''
@@ -204,13 +220,13 @@ content:
     third_party_settings: {  }
   field_buy_tickets_deadline:
     type: datetime_default
-    weight: 24
+    weight: 23
     region: content
     settings: {  }
     third_party_settings: {  }
   field_content_manager:
     type: entity_reference_autocomplete
-    weight: 28
+    weight: 30
     region: content
     settings:
       match_operator: CONTAINS
@@ -252,7 +268,7 @@ content:
     third_party_settings: {  }
   field_event_type:
     type: options_select
-    weight: 14
+    weight: 13
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -606,7 +622,7 @@ content:
     third_party_settings: {  }
   field_metatag:
     type: metatag_firehose
-    weight: 10
+    weight: 9
     region: content
     settings:
       sidebar: true
@@ -614,7 +630,7 @@ content:
     third_party_settings: {  }
   field_more_information_link:
     type: link_default
-    weight: 22
+    weight: 24
     region: content
     settings:
       placeholder_url: ''
@@ -622,7 +638,7 @@ content:
     third_party_settings: {  }
   field_on_campus_location:
     type: string_textfield
-    weight: 16
+    weight: 15
     region: content
     settings:
       size: 60
@@ -630,7 +646,7 @@ content:
     third_party_settings: {  }
   field_partnership_with:
     type: text_textarea
-    weight: 26
+    weight: 32
     region: content
     settings:
       rows: 5
@@ -671,7 +687,7 @@ content:
             selector: ''
   field_places:
     type: entity_reference_autocomplete
-    weight: 17
+    weight: 18
     region: content
     settings:
       match_operator: CONTAINS
@@ -680,22 +696,14 @@ content:
       placeholder: 'Start typing the name of the on-campus building or location.'
     third_party_settings: {  }
   field_presenters:
-    type: inline_entity_form_complex
-    weight: 23
+    type: entity_reference_autocomplete
+    weight: 25
     region: content
     settings:
-      form_mode: default
-      override_labels: false
-      label_singular: ''
-      label_plural: ''
-      allow_new: true
-      allow_existing: true
       match_operator: CONTAINS
-      allow_duplicate: false
-      collapsible: true
-      collapsed: true
-      revision: false
-      removed_reference: optional
+      match_limit: 10
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   field_price:
     type: string_textfield
@@ -734,7 +742,7 @@ content:
           YEARLY: YEARLY
   field_provus_speaker:
     type: entity_reference_autocomplete
-    weight: 28
+    weight: 33
     region: content
     settings:
       match_operator: CONTAINS
@@ -777,7 +785,7 @@ content:
             selector: ''
   field_register:
     type: link_default
-    weight: 25
+    weight: 24
     region: content
     settings:
       placeholder_url: ''
@@ -785,7 +793,7 @@ content:
     third_party_settings: {  }
   field_register_deadline:
     type: datetime_default
-    weight: 26
+    weight: 25
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -797,7 +805,7 @@ content:
     third_party_settings: {  }
   field_series:
     type: options_select
-    weight: 23
+    weight: 28
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -810,7 +818,7 @@ content:
     third_party_settings: {  }
   field_student_organization:
     type: entity_reference_autocomplete
-    weight: 33
+    weight: 26
     region: content
     settings:
       match_operator: CONTAINS
@@ -818,9 +826,17 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
+  field_time_zone:
+    type: string_textfield
+    weight: 17
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
   field_underwriters:
     type: text_textarea
-    weight: 25
+    weight: 30
     region: content
     settings:
       rows: 5
@@ -861,7 +877,7 @@ content:
             selector: ''
   field_video_expires:
     type: datetime_default
-    weight: 24
+    weight: 29
     region: content
     settings: {  }
     third_party_settings:
@@ -900,38 +916,38 @@ content:
             selector: ''
   moderation_state:
     type: moderation_state_default
-    weight: 12
+    weight: 11
     region: content
     settings: {  }
     third_party_settings: {  }
   path:
     type: path
-    weight: 11
+    weight: 10
     region: content
     settings: {  }
     third_party_settings: {  }
   promote:
     type: boolean_checkbox
-    weight: 8
+    weight: 7
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   simple_sitemap:
-    weight: 7
+    weight: 6
     region: content
     settings: {  }
     third_party_settings: {  }
   status:
     type: boolean_checkbox
-    weight: 13
+    weight: 12
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   sticky:
     type: boolean_checkbox
-    weight: 9
+    weight: 8
     region: content
     settings:
       display_label: true
@@ -946,7 +962,7 @@ content:
     third_party_settings: {  }
   uid:
     type: entity_reference_autocomplete
-    weight: 5
+    weight: 4
     region: content
     settings:
       match_operator: CONTAINS
@@ -955,7 +971,7 @@ content:
       placeholder: ''
     third_party_settings: {  }
   url_redirects:
-    weight: 27
+    weight: 29
     region: content
     settings: {  }
     third_party_settings: {  }

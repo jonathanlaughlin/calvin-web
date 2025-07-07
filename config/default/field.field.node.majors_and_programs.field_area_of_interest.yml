@@ -1,0 +1,29 @@
+uuid: dd409c5d-a116-414f-805f-e34c327df893
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_area_of_interest
+    - node.type.majors_and_programs
+    - taxonomy.vocabulary.area_of_interest
+id: node.majors_and_programs.field_area_of_interest
+field_name: field_area_of_interest
+entity_type: node
+bundle: majors_and_programs
+label: 'Area of Interest'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      area_of_interest: area_of_interest
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

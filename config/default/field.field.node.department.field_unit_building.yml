@@ -1,0 +1,29 @@
+uuid: 3fa066c8-de11-47d2-8cb4-43fad527668d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_unit_building
+    - node.type.department
+    - node.type.place
+id: node.department.field_unit_building
+field_name: field_unit_building
+entity_type: node
+bundle: department
+label: Building
+description: '(for linking to building page)'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      place: place
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

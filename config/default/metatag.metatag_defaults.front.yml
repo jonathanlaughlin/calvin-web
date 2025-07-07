@@ -8,4 +8,8 @@ id: front
 label: 'Front page'
 tags:
   canonical_url: '[site:url]'
+  og_image: 'http://calvin-university.docksal.site/sites/default/files/styles/provus_large_banner/public/2024-08/home-banner-08-24.jpg.webp'
+  og_image_height: '680'
+  og_image_type: image/webp
+  og_image_width: '1440'
   shortlink: '[site:url]'

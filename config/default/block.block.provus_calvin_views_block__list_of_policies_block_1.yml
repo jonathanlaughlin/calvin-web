@@ -1,0 +1,29 @@
+uuid: e660bbde-7f7e-44bf-96e7-de90f5a66bc7
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.list_of_policies
+  module:
+    - system
+    - views
+  theme:
+    - provus_calvin
+id: provus_calvin_views_block__list_of_policies_block_1
+theme: provus_calvin
+region: content
+weight: 0
+provider: null
+plugin: 'views_block:list_of_policies-block_1'
+settings:
+  id: 'views_block:list_of_policies-block_1'
+  label: ''
+  label_display: visible
+  provider: views
+  views_label: ''
+  items_per_page: none
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/policies\r\n/policies/"

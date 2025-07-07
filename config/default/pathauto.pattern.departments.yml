@@ -5,14 +5,14 @@ dependencies:
   module:
     - node
 id: departments
-label: Departments
+label: Unit
 type: 'canonical_entities:node'
-pattern: 'academics/[node:field_academic_division:0:entity]/[node:title]'
+pattern: '[node:title]'
 selection_criteria:
-  9c04dd30-0886-4b8e-8b56-c18093588e46:
+  956442d5-5a35-42fe-a09d-9c664873fb9d:
     id: 'entity_bundle:node'
     negate: false
-    uuid: 9c04dd30-0886-4b8e-8b56-c18093588e46
+    uuid: 956442d5-5a35-42fe-a09d-9c664873fb9d
     context_mapping:
       node: node
     bundles:

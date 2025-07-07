@@ -24,7 +24,11 @@ dependencies:
     - field.field.node.department.field_provus_banner_cta3_ovr
     - field.field.node.department.field_provus_tags
     - field.field.node.department.field_questions_contact
+    - field.field.node.department.field_ro
+    - field.field.node.department.field_sharepoint_internal_link
     - field.field.node.department.field_twitter_page
+    - field.field.node.department.field_unit_building
+    - field.field.node.department.field_unit_type
     - field.field.node.department.layout_builder__layout
     - node.type.department
     - system.menu.basic-page-menu
@@ -540,6 +544,10 @@ hidden:
   field_provus_banner_cta1_ovr: true
   field_provus_banner_cta2_ovr: true
   field_provus_banner_cta3_ovr: true
+  field_ro: true
+  field_sharepoint_internal_link: true
   field_twitter_page: true
+  field_unit_building: true
+  field_unit_type: true
   layout_builder__layout: true
   search_api_excerpt: true

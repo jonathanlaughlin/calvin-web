@@ -8,6 +8,7 @@ dependencies:
     - field.storage.node.field_level_of_study
     - node.type.majors_and_programs
     - taxonomy.vocabulary.academic_division
+    - taxonomy.vocabulary.area_of_interest
     - taxonomy.vocabulary.degree_options
     - taxonomy.vocabulary.delivery_mode
     - taxonomy.vocabulary.level_of_study
@@ -166,10 +167,10 @@ display:
                     filter_rewrite_values: '- Any -|Program Type'
                   collapsible: false
                   is_secondary: false
-              field_department_target_id:
+              field_area_of_interest_target_id:
                 plugin_id: default
                 advanced:
-                  placeholder_text: ''
+                  sort_options: false
                   rewrite:
                     filter_rewrite_values: '- Any -|Area of Interest'
                   collapsible: false
@@ -2929,30 +2930,27 @@ display:
           hierarchy: false
           limit: true
           error_message: true
-        field_department_target_id:
-          id: field_department_target_id
-          table: node__field_department
-          field: field_department_target_id
+        field_area_of_interest_target_id:
+          id: field_area_of_interest_target_id
+          table: node__field_area_of_interest
+          field: field_area_of_interest_target_id
           relationship: none
           group_type: group
           admin_label: ''
-          plugin_id: numeric
-          operator: '='
-          value:
-            min: ''
-            max: ''
-            value: ''
+          plugin_id: taxonomy_index_tid
+          operator: or
+          value: {  }
           group: 2
           exposed: true
           expose:
-            operator_id: field_department_target_id_op
+            operator_id: field_area_of_interest_target_id_op
             label: ''
             description: ''
             use_operator: false
-            operator: field_department_target_id_op
+            operator: field_area_of_interest_target_id_op
             operator_limit_selection: false
             operator_list: {  }
-            identifier: area_of_study
+            identifier: field_area_of_interest_target_id
             required: false
             remember: false
             multiple: false
@@ -2960,44 +2958,30 @@ display:
               authenticated: authenticated
               anonymous: '0'
               administrator: '0'
-              content_writer: '0'
-              content_approver: '0'
-            min_placeholder: ''
-            max_placeholder: ''
-            placeholder: ''
-          is_grouped: true
+              event_editor: '0'
+              news_author: '0'
+              contributor: '0'
+              manager: '0'
+              azure_administrator: '0'
+            reduce: false
+          is_grouped: false
           group_info:
             label: ''
             description: ''
-            identifier: area_of_study
+            identifier: ''
             optional: true
             widget: select
             multiple: false
             remember: false
             default_group: All
             default_group_multiple: {  }
-            group_items:
-              1:
-                title: ''
-                operator: '='
-                value:
-                  min: ''
-                  max: ''
-                  value: ''
-              2:
-                title: ''
-                operator: '='
-                value:
-                  min: ''
-                  max: ''
-                  value: ''
-              3:
-                title: ''
-                operator: '='
-                value:
-                  min: ''
-                  max: ''
-                  value: ''
+            group_items: {  }
+          reduce_duplicates: false
+          vid: area_of_interest
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: true
       filter_groups:
         operator: OR
         groups:

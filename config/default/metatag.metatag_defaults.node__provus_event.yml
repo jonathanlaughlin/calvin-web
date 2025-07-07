@@ -1,0 +1,11 @@
+uuid: d63126bc-0013-4d94-9571-5fed7621d05c
+langcode: en
+status: true
+dependencies: {  }
+id: node__provus_event
+label: 'Content: Event'
+tags:
+  og_title: '[current-page:title]: [node:field_provus_smartdate]'
+  robots: 'max-image-preview:standard'
+  title: '[current-page:title]: [node:field_provus_smartdate] | [site:name]'
+  twitter_cards_title: '[current-page:title]: [node:field_provus_smartdate]'

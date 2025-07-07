@@ -1,0 +1,8 @@
+uuid: 5d9eada3-2e07-4ce3-954e-91254484293b
+langcode: en
+status: true
+dependencies: {  }
+id: node__provus_page
+label: 'Content: Basic Page'
+tags:
+  title: '[current-page:title] - [node:menu-link:root:title] | [site:name]'

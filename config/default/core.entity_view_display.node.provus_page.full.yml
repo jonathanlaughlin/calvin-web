@@ -13,6 +13,7 @@ dependencies:
     - field.field.node.provus_page.field_editors
     - field.field.node.provus_page.field_event_news_category
     - field.field.node.provus_page.field_location
+    - field.field.node.provus_page.field_metatag
     - field.field.node.provus_page.field_provus_media_files
     - field.field.node.provus_page.field_provus_tags
     - field.field.node.provus_page.field_questions_contact
@@ -25,6 +26,7 @@ dependencies:
     - layout_builder
     - layout_builder_restrictions
     - menu_block
+    - metatag
     - user
 third_party_settings:
   layout_builder:
@@ -194,6 +196,21 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 6
             additional: {  }
+          -
+            uuid: bf474324-ea09-4a28-8f96-d942c72a7fb9
+            region: content
+            configuration:
+              id: 'field_block:node:provus_page:field_metatag'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: metatag_empty_formatter
+                label: above
+                settings: {  }
+                third_party_settings: {  }
+            weight: 1
+            additional: {  }
         third_party_settings: {  }
       -
         layout_id: 'bootstrap_layout_builder:blb_col_1'
@@ -294,6 +311,13 @@ content:
       link: false
     third_party_settings: {  }
     weight: 12
+    region: content
+  field_metatag:
+    type: metatag_empty_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 6
     region: content
   field_provus_tags:
     type: entity_reference_label

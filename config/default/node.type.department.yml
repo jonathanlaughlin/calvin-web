@@ -11,7 +11,7 @@ third_party_settings:
       - department-menu
       - main
     parent: 'main:'
-name: Department
+name: Unit
 type: department
 description: ''
 help: ''

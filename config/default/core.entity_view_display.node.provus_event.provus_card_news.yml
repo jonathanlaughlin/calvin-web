@@ -144,6 +144,7 @@ hidden:
   field_series: true
   field_slate_events: true
   field_student_organization: true
+  field_time_zone: true
   field_underwriters: true
   field_video_expires: true
   layout_builder__layout: true

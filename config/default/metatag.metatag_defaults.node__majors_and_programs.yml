@@ -1,0 +1,7 @@
+uuid: 3feb6082-0fa1-48e3-bf6b-aa352d0b6bb2
+langcode: en
+status: true
+dependencies: {  }
+id: node__majors_and_programs
+label: 'Content: Majors and Programs'
+tags: {  }

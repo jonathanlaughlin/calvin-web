@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.node.majors_and_programs.field_academic_division
+    - field.field.node.majors_and_programs.field_area_of_interest
     - field.field.node.majors_and_programs.field_banner_image
     - field.field.node.majors_and_programs.field_catalog_code_api
     - field.field.node.majors_and_programs.field_content_manager
@@ -77,16 +78,22 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
+  field_area_of_interest:
+    type: options_buttons
+    weight: 6
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   field_banner_image:
     type: media_library_widget
-    weight: 7
+    weight: 11
     region: content
     settings:
       media_types: {  }
     third_party_settings: {  }
   field_catalog_code_api:
     type: string_textfield
-    weight: 6
+    weight: 7
     region: content
     settings:
       size: 60
@@ -224,7 +231,7 @@ content:
     third_party_settings: {  }
   field_provus_banner_cta1_ovr:
     type: link_default
-    weight: 8
+    weight: 12
     region: content
     settings:
       placeholder_url: ''
@@ -232,7 +239,7 @@ content:
     third_party_settings: {  }
   field_provus_banner_cta2_ovr:
     type: link_default
-    weight: 9
+    weight: 13
     region: content
     settings:
       placeholder_url: ''
@@ -240,7 +247,7 @@ content:
     third_party_settings: {  }
   field_provus_banner_cta3_ovr:
     type: link_default
-    weight: 10
+    weight: 14
     region: content
     settings:
       placeholder_url: ''

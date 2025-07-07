@@ -23,7 +23,11 @@ dependencies:
     - field.field.node.department.field_provus_banner_cta3_ovr
     - field.field.node.department.field_provus_tags
     - field.field.node.department.field_questions_contact
+    - field.field.node.department.field_ro
+    - field.field.node.department.field_sharepoint_internal_link
     - field.field.node.department.field_twitter_page
+    - field.field.node.department.field_unit_building
+    - field.field.node.department.field_unit_type
     - field.field.node.department.layout_builder__layout
     - node.type.department
   module:
@@ -216,6 +220,26 @@ content:
     third_party_settings: {  }
     weight: 112
     region: content
+  field_ro:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 148
+    region: content
+  field_sharepoint_internal_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 147
+    region: content
   field_twitter_page:
     type: link
     label: above
@@ -227,6 +251,22 @@ content:
       target: ''
     third_party_settings: {  }
     weight: 130
+    region: content
+  field_unit_building:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 149
+    region: content
+  field_unit_type:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 146
     region: content
   links:
     settings: {  }

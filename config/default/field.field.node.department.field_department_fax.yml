@@ -11,7 +11,7 @@ id: node.department.field_department_fax
 field_name: field_department_fax
 entity_type: node
 bundle: department
-label: 'Department Fax'
+label: Fax
 description: ''
 required: false
 translatable: false

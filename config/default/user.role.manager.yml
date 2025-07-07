@@ -163,6 +163,7 @@ permissions:
   - 'delete any provus_person content'
   - 'delete collection revisions'
   - 'delete own collection content'
+  - 'delete own provus_person content'
   - 'edit any app_checklist_item block content'
   - 'edit any app_checklist_other_info_item block content'
   - 'edit any app_checklist_step_item block content'

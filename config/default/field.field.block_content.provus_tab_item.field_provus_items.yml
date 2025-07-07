@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - block_content.type.call_out
+    - block_content.type.oembed_iframe
     - block_content.type.provus_accordion
     - block_content.type.provus_basic_text
     - block_content.type.provus_button
@@ -75,6 +76,7 @@ settings:
       provus_timeline: provus_timeline
       timeline_of_events: timeline_of_events
       video: video
+      oembed_iframe: oembed_iframe
     sort:
       field: _none
       direction: ASC

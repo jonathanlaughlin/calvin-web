@@ -1,0 +1,8 @@
+uuid: 6587b5cc-f4c7-4468-8782-82b20e8bd9f1
+langcode: en
+status: true
+dependencies: {  }
+name: 'Area of Interest'
+vid: area_of_interest
+description: ''
+weight: 0

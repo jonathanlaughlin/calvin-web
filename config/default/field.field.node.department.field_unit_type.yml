@@ -1,0 +1,29 @@
+uuid: ed9c8995-323f-4d9a-8758-690245703121
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_unit_type
+    - node.type.department
+    - taxonomy.vocabulary.unit_type
+id: node.department.field_unit_type
+field_name: field_unit_type
+entity_type: node
+bundle: department
+label: 'Unit type'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      unit_type: unit_type
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

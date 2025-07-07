@@ -9,7 +9,7 @@ id: node.department.field_department_email
 field_name: field_department_email
 entity_type: node
 bundle: department
-label: 'Department email'
+label: Email
 description: ''
 required: false
 translatable: false
