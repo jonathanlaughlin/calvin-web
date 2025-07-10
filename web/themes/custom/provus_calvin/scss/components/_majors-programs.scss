@@ -230,35 +230,27 @@
             margin: 0 auto 0 rem-calc(30);
           }
         }
+        .js-form-type-select {
+          &:not(.form-item-level-of-study) {
+            padding: rem-calc(15) 0;
+            flex: 100%;
+            @include media-breakpoint-up(md) {
+              border-top: rem-calc(1) solid $white;
+              padding: rem-calc(40) rem-calc(40) rem-calc(40) 0;
+              flex: 50%;
+            }
+            @include media-breakpoint-up(xl) {
+              flex: 1;
+              border: none;
+              max-width: rem-calc(200);
+              padding: rem-calc(40) rem-calc(15) rem-calc(40) 0;
+            }
+          }
+          &.form-item-field-area-of-interest-target-id {
+            padding-right: 0 !important;
+          }
+        }
 
-        .js-form-item-program-type {
-          padding: rem-calc(15) 0;
-          flex: 100%;
-          @include media-breakpoint-up(md) {
-            border-top: rem-calc(1) solid $white;
-            padding: rem-calc(40) rem-calc(40) rem-calc(40) 0;
-            flex: 50%;
-          }
-          @include media-breakpoint-up(xl) {
-            flex: 1;
-            border: none;
-            padding: rem-calc(40) rem-calc(15) rem-calc(40) 0;
-          }
-        }
-        .js-form-item-area-of-study {
-          padding: rem-calc(15) 0;
-          flex: 100%;
-          @include media-breakpoint-up(md) {
-            border-top: rem-calc(1) solid $white;
-            padding: rem-calc(40) 0 rem-calc(40) rem-calc(40);
-            flex: 50%;
-          }
-          @include media-breakpoint-up(xl) {
-            flex: 1;
-            border: none;
-            padding: rem-calc(40) 0;
-          }
-        }
         .bef-links {
           padding: rem-calc(40) 0 rem-calc(15) 0;
           @include media-breakpoint-up(md) {
@@ -276,7 +268,7 @@
             }
             li {
               padding-left: 0 !important;
-      
+
               &:first-child {
                 @include media-breakpoint-down(md) {
                   padding-left: 0;
