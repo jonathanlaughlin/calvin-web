@@ -17444,14 +17444,14 @@ main ul li, main ol li {
       @media (min-width: 62rem) {
         .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap #majors-programs__reset {
           margin: 0 auto 0 1.875rem; } }
-    .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .js-form-item-program-type {
+    .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .js-form-type-select:not(.form-item-level-of-study) {
       padding: 0.9375rem 0;
       -webkit-box-flex: 100%;
       -webkit-flex: 100%;
           -ms-flex: 100%;
               flex: 100%; }
       @media (min-width: 48rem) {
-        .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .js-form-item-program-type {
+        .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .js-form-type-select:not(.form-item-level-of-study) {
           border-top: 0.0625rem solid white;
           padding: 2.5rem 2.5rem 2.5rem 0;
           -webkit-box-flex: 50%;
@@ -17459,35 +17459,16 @@ main ul li, main ol li {
               -ms-flex: 50%;
                   flex: 50%; } }
       @media (min-width: 75rem) {
-        .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .js-form-item-program-type {
+        .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .js-form-type-select:not(.form-item-level-of-study) {
           -webkit-box-flex: 1;
           -webkit-flex: 1;
               -ms-flex: 1;
                   flex: 1;
           border: none;
+          max-width: 12.5rem;
           padding: 2.5rem 0.9375rem 2.5rem 0; } }
-    .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .js-form-item-area-of-study {
-      padding: 0.9375rem 0;
-      -webkit-box-flex: 100%;
-      -webkit-flex: 100%;
-          -ms-flex: 100%;
-              flex: 100%; }
-      @media (min-width: 48rem) {
-        .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .js-form-item-area-of-study {
-          border-top: 0.0625rem solid white;
-          padding: 2.5rem 0 2.5rem 2.5rem;
-          -webkit-box-flex: 50%;
-          -webkit-flex: 50%;
-              -ms-flex: 50%;
-                  flex: 50%; } }
-      @media (min-width: 75rem) {
-        .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .js-form-item-area-of-study {
-          -webkit-box-flex: 1;
-          -webkit-flex: 1;
-              -ms-flex: 1;
-                  flex: 1;
-          border: none;
-          padding: 2.5rem 0; } }
+    .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .js-form-type-select.form-item-field-area-of-interest-target-id {
+      padding-right: 0 !important; }
     .view-display-id-majors_and_programs .view-filters .views-exposed-form .d-flex.flex-wrap .bef-links {
       padding: 2.5rem 0 0.9375rem 0; }
       @media (min-width: 48rem) {
