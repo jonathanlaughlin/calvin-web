@@ -15,9 +15,12 @@
     max-width: rem-calc(1280);
     width: 100%;
     margin: auto;
+    align-items: center;
+    justify-content: center;
 
     @include media-breakpoint-up(lg) {
       padding: 0 rem-calc(30);
+      justify-content: flex-start;
     }
 
     select,
@@ -42,8 +45,10 @@
         width: 100%;
       }
     }
-    .js-form-item label,
-    .form-actions {
+    .js-hide {
+      display: none !important;
+    }
+    .js-form-item label {
       position: absolute;
       width: 1px;
       height: 1px;
@@ -52,6 +57,16 @@
       overflow: hidden;
       clip: rect(0, 0, 0, 0);
       border: 0;
+    }
+    .form-actions {
+      align-self: center;
+      margin: 40px 0 !important;
+      @include media-breakpoint-up(md) {
+        margin: 0 0 40px 40px !important;
+      }
+      @include media-breakpoint-up(lg) {
+        margin-bottom: 0 !important;
+      }
     }
     .js-form-item-title,
     .js-form-item-field-provus-tags-target-id,
@@ -249,7 +264,7 @@
         padding: 0 !important;
       }
 
-      .js-form-item-title { 
+      .js-form-item-title {
         width: 100% !important;
         position: relative;
 
@@ -279,10 +294,10 @@
         padding-left: 0 !important;
         border-left: none !important;
 
-        width: auto !important; 
+        width: auto !important;
 
         @include media-breakpoint-up(lg) {
-          
+
           padding-left: rem-calc(60) !important;
           &::after {
             content: "";
@@ -290,7 +305,7 @@
             left: rem-calc(30);
             width: rem-calc(1);
             height: rem-calc(120);
-            border: solid rem-calc(1) $gray-lightest2; 
+            border: solid rem-calc(1) $gray-lightest2;
           }
         }
       }
@@ -307,8 +322,8 @@
           padding-left: rem-calc(15) !important;
         }
       }
-    } 
-  }  
+    }
+  }
 }
 
 .view {
