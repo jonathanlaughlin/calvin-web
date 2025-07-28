@@ -27,3 +27,14 @@ body.node--type-provus-blog {
 .node--unpublished {
   padding: 0;
 }
+
+.node--view-mode-teaser {
+  h4 {
+    a {
+      font-family: $font-body;
+      font-size: 1.1875rem;
+      font-weight: 600;
+      color: #000000;
+    }
+  }
+}
