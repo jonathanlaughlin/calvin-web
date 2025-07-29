@@ -1,0 +1,9 @@
+.block-views > h2 {
+  padding: rem-calc(0 30);
+  @include media-breakpoint-up(md) {
+    padding: rem-calc(0 15);
+  }
+  @include media-breakpoint-up(xl) {
+    padding: 0;
+  }
+}

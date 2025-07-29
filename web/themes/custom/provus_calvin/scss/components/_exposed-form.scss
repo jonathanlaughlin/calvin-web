@@ -18,7 +18,7 @@
     align-items: center;
     justify-content: center;
 
-    @include media-breakpoint-up(lg) {
+    @include media-breakpoint-up(xl) {
       padding: 0 rem-calc(30);
       justify-content: flex-start;
     }
@@ -60,12 +60,15 @@
     }
     .form-actions {
       align-self: center;
+      text-align: center;
       margin: 40px 0 !important;
+      flex: 100%;
       @include media-breakpoint-up(md) {
         margin: 0 0 40px 40px !important;
       }
-      @include media-breakpoint-up(lg) {
+      @include media-breakpoint-up(xl) {
         margin-bottom: 0 !important;
+        flex: none;
       }
     }
     .js-form-item-title,
