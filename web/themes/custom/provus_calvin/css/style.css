@@ -16319,7 +16319,7 @@ body.js-off-canvas-dialog-open::after {
     -webkit-justify-content: center;
         -ms-flex-pack: center;
             justify-content: center; }
-    @media (min-width: 62rem) {
+    @media (min-width: 75rem) {
       .views-exposed-form .d-flex.flex-wrap {
         padding: 0 1.875rem;
         -webkit-box-pack: start;
@@ -16359,13 +16359,22 @@ body.js-off-canvas-dialog-open::after {
       -webkit-align-self: center;
           -ms-flex-item-align: center;
               align-self: center;
-      margin: 2.5rem 0 !important; }
+      text-align: center;
+      margin: 2.5rem 0 !important;
+      -webkit-box-flex: 100%;
+      -webkit-flex: 100%;
+          -ms-flex: 100%;
+              flex: 100%; }
       @media (min-width: 48rem) {
         .views-exposed-form .d-flex.flex-wrap .form-actions {
           margin: 0 0 2.5rem 2.5rem !important; } }
-      @media (min-width: 62rem) {
+      @media (min-width: 75rem) {
         .views-exposed-form .d-flex.flex-wrap .form-actions {
-          margin-bottom: 0 !important; } }
+          margin-bottom: 0 !important;
+          -webkit-box-flex: 0;
+          -webkit-flex: none;
+              -ms-flex: none;
+                  flex: none; } }
     .views-exposed-form .d-flex.flex-wrap .js-form-item-title,
     .views-exposed-form .d-flex.flex-wrap .js-form-item-field-provus-tags-target-id,
     .views-exposed-form .d-flex.flex-wrap .js-form-item-field-event-news-category-target-id {
@@ -21172,6 +21181,15 @@ blockquote,
     .view-id-provus_news.view-display-id-most_read .most-read__title a:hover {
       color: #8C2131; }
 
+.view-id-offices_and_departments.view-display-id-page_1 .view-content {
+  overflow-x: auto;
+  padding: 0 1.875rem; }
+  @media (min-width: 75rem) {
+    .view-id-offices_and_departments.view-display-id-page_1 .view-content {
+      padding: 0; } }
+  .view-id-offices_and_departments.view-display-id-page_1 .view-content table th {
+    min-width: 6.5625rem; }
+
 .view-id-provus_news.view-display-id-recent_news {
   margin-bottom: 3.75rem; }
   .view-id-provus_news.view-display-id-recent_news .card-img-top img {
@@ -21448,6 +21466,15 @@ blockquote,
     margin: 0;
     text-transform: uppercase;
     text-decoration: none; }
+
+.block-views > h2, .block-views > .h2, .text-long .block-views > h2 {
+  padding: 0 1.875rem; }
+  @media (min-width: 48rem) {
+    .block-views > h2, .block-views > .h2, .text-long .block-views > h2 {
+      padding: 0 0.9375rem; } }
+  @media (min-width: 75rem) {
+    .block-views > h2, .block-views > .h2, .text-long .block-views > h2 {
+      padding: 0; } }
 
 .alert-banner .alert {
   margin-bottom: 0;
