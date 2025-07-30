@@ -35,6 +35,11 @@ body.node--type-provus-blog {
       font-size: 1.1875rem;
       font-weight: 600;
       color: #000000;
+      &:hover {
+        span {
+          color: $primary;
+        }
+      }
     }
   }
 }
