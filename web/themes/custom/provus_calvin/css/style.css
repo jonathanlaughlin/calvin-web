@@ -14533,14 +14533,16 @@ body.js-off-canvas-dialog-open::after {
 
 .breadcrumb {
   margin: 0 !important;
-  padding: 0 !important;
   margin: 1.25rem 0 2.8125rem 0 !important;
   padding: 0 1.875rem !important;
   -webkit-box-align: center;
   -webkit-align-items: center;
       -ms-flex-align: center;
           align-items: center; }
-  @media (min-width: 62rem) {
+  @media only screen and (min-width: 48rem) and (max-width: 87.5rem) {
+    .breadcrumb {
+      padding: 0 0.9375rem !important; } }
+  @media only screen and (min-width: 87.5625rem) {
     .breadcrumb {
       padding: 0 !important; } }
   .breadcrumb .breadcrumb-item {
