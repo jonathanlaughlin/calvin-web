@@ -18353,6 +18353,8 @@ main ul li, main ol li {
   font-size: 1.1875rem;
   font-weight: 600;
   color: #000000; }
+  .node--view-mode-teaser h4 a:hover span, .node--view-mode-teaser .h4 a:hover span {
+    color: #8C2131; }
 
 .page-title-block {
   position: relative;
@@ -21183,10 +21185,11 @@ blockquote,
 
 .view-id-offices_and_departments.view-display-id-page_1 .view-content {
   overflow-x: auto;
-  padding: 0 1.875rem; }
+  margin: 0 0.9375rem;
+  display: block; }
   @media (min-width: 75rem) {
     .view-id-offices_and_departments.view-display-id-page_1 .view-content {
-      padding: 0; } }
+      margin: 0; } }
   .view-id-offices_and_departments.view-display-id-page_1 .view-content table th {
     min-width: 6.5625rem; }
 
@@ -21469,9 +21472,9 @@ blockquote,
 
 .block-views > h2, .block-views > .h2, .text-long .block-views > h2 {
   padding: 0 1.875rem; }
-  @media (min-width: 48rem) {
+  @media only screen and (min-width: 48rem) and (max-width: 87.5rem) {
     .block-views > h2, .block-views > .h2, .text-long .block-views > h2 {
-      padding: 0 0.9375rem; } }
+      padding: 0 0.9375rem !important; } }
   @media (min-width: 75rem) {
     .block-views > h2, .block-views > .h2, .text-long .block-views > h2 {
       padding: 0; } }

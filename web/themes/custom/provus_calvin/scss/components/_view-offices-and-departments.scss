@@ -2,9 +2,10 @@
   &.view-display-id-page_1 {
     .view-content {
       overflow-x: auto;
-      padding: rem-calc(0 30);
+      margin: rem-calc(0 15);
+      display: block;
       @include media-breakpoint-up(xl) {
-        padding: 0;
+        margin: 0;
       }
       table {
         th {
