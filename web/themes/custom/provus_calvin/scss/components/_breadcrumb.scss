@@ -1,11 +1,13 @@
 .breadcrumb {
   margin: 0 !important;
-  padding: 0 !important;
   margin: rem-calc(20) 0 rem-calc(45) 0 !important;
   padding: 0 rem-calc(30) !important;
   align-items: center;
+  @media only screen and (min-width: 768px) and (max-width: 1400px) {
+    padding: rem-calc(0 15) !important;
+  }
 
-  @include media-breakpoint-up(lg) {
+  @media only screen and (min-width: 1401px) {
     padding: 0 !important;
   }
 
