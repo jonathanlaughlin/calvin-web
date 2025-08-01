@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'promet/provus-drupal',
-        'pretty_version' => 'dev-develop',
-        'version' => 'dev-develop',
-        'reference' => '66c154266a80b04b9a33e289dc31359b429164f9',
+        'pretty_version' => 'v1.5.8',
+        'version' => '1.5.8.0',
+        'reference' => '9526e79df6dc15cdea31f2d0df5a873823eb839c',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -559,9 +559,9 @@
         'drupal/calendar_datetime' => array(
             'pretty_version' => '1.0.0-beta1',
             'version' => '1.0.0.0-beta1',
-            'reference' => NULL,
+            'reference' => null,
             'type' => 'metapackage',
-            'install_path' => NULL,
+            'install_path' => null,
             'aliases' => array(),
             'dev_requirement' => false,
         ),
@@ -690,7 +690,7 @@
             'version' => '10.0.9.0',
             'reference' => '22a053f9de0ce6ce9db2755693b9c81ddf86b3b7',
             'type' => 'metapackage',
-            'install_path' => NULL,
+            'install_path' => null,
             'aliases' => array(),
             'dev_requirement' => true,
         ),
@@ -1607,7 +1607,7 @@
         'drupaloverride/better_normalizers' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => NULL,
+            'reference' => null,
             'type' => 'drupal-module',
             'install_path' => __DIR__ . '/../../web/modules/contrib/better_normalizers',
             'aliases' => array(),
@@ -1649,7 +1649,7 @@
         'fontawesome/fontawesome' => array(
             'pretty_version' => '6.1.0',
             'version' => '6.1.0.0',
-            'reference' => NULL,
+            'reference' => null,
             'type' => 'drupal-library',
             'install_path' => __DIR__ . '/../../web/libraries/fontawesome',
             'aliases' => array(),
@@ -1658,7 +1658,7 @@
         'fonticonpicker/fonticonpicker--fonticonpicker' => array(
             'pretty_version' => '3.1.1',
             'version' => '3.1.1.0',
-            'reference' => NULL,
+            'reference' => null,
             'type' => 'drupal-library-fonticonpicker',
             'install_path' => __DIR__ . '/../../web/libraries/fonticonpicker--fonticonpicker/dist',
             'aliases' => array(),
@@ -1784,7 +1784,7 @@
         'kenwheeler/slick' => array(
             'pretty_version' => '1.6.0',
             'version' => '1.6.0.0',
-            'reference' => NULL,
+            'reference' => null,
             'type' => 'drupal-library',
             'install_path' => __DIR__ . '/../../web/libraries/slick',
             'aliases' => array(),
@@ -2220,9 +2220,9 @@
             'dev_requirement' => false,
         ),
         'promet/provus-drupal' => array(
-            'pretty_version' => 'dev-develop',
-            'version' => 'dev-develop',
-            'reference' => '66c154266a80b04b9a33e289dc31359b429164f9',
+            'pretty_version' => 'v1.5.8',
+            'version' => '1.5.8.0',
+            'reference' => '9526e79df6dc15cdea31f2d0df5a873823eb839c',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
@@ -2249,8 +2249,8 @@
         'psr/container-implementation' => array(
             'dev_requirement' => false,
             'provided' => array(
-                0 => '^1.0',
-                1 => '1.1|2.0',
+                0 => '1.1|2.0',
+                1 => '^1.0',
             ),
         ),
         'psr/event-dispatcher' => array(

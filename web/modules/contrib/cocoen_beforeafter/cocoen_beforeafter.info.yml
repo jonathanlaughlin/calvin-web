@@ -1,0 +1,12 @@
+name: Cocoen Before After Image Formatter
+type: module
+description: Add new before-after formatter to image and media image fields.
+package: Image
+core_version_requirement: ^10 || ^11
+dependencies:
+  - drupal:image
+
+# Information added by Drupal.org packaging script on 2024-05-15
+version: '8.x-1.3'
+project: 'cocoen_beforeafter'
+datestamp: 1715771980
