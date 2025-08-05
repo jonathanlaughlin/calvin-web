@@ -132,6 +132,7 @@
         "drupal/multiple_fields_remove_button": "^2.2",
         "drupal/multivalue_form_element": "^1.0@beta",
         "drupal/name": "^1.0@RC",
+        "drupal/node_title_help_text": "^1.4",
         "drupal/oauth_login_oauth2": "^3.0",
         "drupal/oembed_lazyload": "^2.0",
         "drupal/openapi": "^2.1",
