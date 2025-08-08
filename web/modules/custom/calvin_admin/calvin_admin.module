@@ -13,6 +13,7 @@ use Drupal\Core\Cache\Cache;
  */
 function calvin_admin_form_node_form_alter(&$form, FormStateInterface &$form_state, $form_id) {
   // make sure we are only adding this to news create and edit forms
+  // JDL 8/8/2025
   if (in_array($form_id, ['node_provus_news_form', 'node_provus_news_edit_form'])) {
 
     // Query the  and story id.
