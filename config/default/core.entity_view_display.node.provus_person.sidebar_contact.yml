@@ -17,6 +17,7 @@ dependencies:
     - field.field.node.provus_person.field_identifier
     - field.field.node.provus_person.field_instagram_link
     - field.field.node.provus_person.field_job_function
+    - field.field.node.provus_person.field_linkedin_link
     - field.field.node.provus_person.field_metatag
     - field.field.node.provus_person.field_name
     - field.field.node.provus_person.field_pedagogy
@@ -301,6 +302,7 @@ hidden:
   addtoany: true
   field_building: true
   field_content_manager: true
+  field_linkedin_link: true
   field_person_publications: true
   field_provus_additional_info: true
   field_short_description: true

@@ -17,6 +17,7 @@ dependencies:
     - field.field.node.provus_person.field_identifier
     - field.field.node.provus_person.field_instagram_link
     - field.field.node.provus_person.field_job_function
+    - field.field.node.provus_person.field_linkedin_link
     - field.field.node.provus_person.field_metatag
     - field.field.node.provus_person.field_name
     - field.field.node.provus_person.field_pedagogy
@@ -136,6 +137,18 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 19
+    region: content
+  field_linkedin_link:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 15
     region: content
   field_name:
     type: name_default
@@ -296,7 +309,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 15
+    weight: 16
     region: content
   links:
     settings: {  }
