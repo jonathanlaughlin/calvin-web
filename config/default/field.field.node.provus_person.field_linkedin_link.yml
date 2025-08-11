@@ -1,0 +1,23 @@
+uuid: 27e667cf-0eb9-4c17-aa68-ae3bd89f5432
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_linkedin_link
+    - node.type.provus_person
+  module:
+    - link
+id: node.provus_person.field_linkedin_link
+field_name: field_linkedin_link
+entity_type: node
+bundle: provus_person
+label: 'LinkedIn Link'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 16
+field_type: link

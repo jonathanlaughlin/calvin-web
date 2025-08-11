@@ -107,6 +107,13 @@
           </div>
           <div class="node__content clearfix">
             <div class="content-body">
+
+              {% if content.field_short_description|render %}
+                <div class="biography">
+                {{ content.field_short_description[0]['#text']|raw }}
+                </div>
+              {% endif %}
+
               {% if content.field_biography|render %}
                 <div class="biography">
                   <h2>{{ 'Biography'|t }}</h2>
@@ -271,6 +278,11 @@
                   <a class="twitter-cta" href="{{ content.field_twitter_link[0]['#url'] }}" aria-label="{{ 'Share on X'|t }}">{% include '@provus_calvin/images/twitter-x.svg' %}</a>
                 </li>
                 {% endif %}
+                {% if content.field_linkedin_link|render %}
+                <li>
+                  <a href="{{ content.field_linkedin_link[0]['#url'] }}" aria-label="{{ 'Share on LinkedIn'|t }}"><i class="fa-brands fa-linkedin"></i></a>
+                </li>
+                {% endif %}               
               </ul>
               {% if content.field_personal_website|render %}
                 <a href="{{ content.field_personal_website[0]['#url'] }}" target="_blank" class="btn btn-primary personal-website">{{ 'Visit personal website'|t }}</a>
