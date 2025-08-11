@@ -1,0 +1,33 @@
+uuid: 3549150d-ecc3-4c37-817a-7d709311aa29
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_core_fulfillment
+field_name: field_core_fulfillment
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: 'Diversity and Difference'
+      label: 'Diversity and Difference'
+    -
+      value: 'Environmental Sustainability'
+      label: 'Environmental Sustainability'
+    -
+      value: 'Global Regions and Cultures'
+      label: 'Global Regions and Cultures'
+    -
+      value: 'Contemporary Challenges and Enduring Questions'
+      label: 'Contemporary Challenges and Enduring Questions'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

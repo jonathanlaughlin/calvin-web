@@ -1,0 +1,21 @@
+uuid: 8b8d69af-6745-4c15-a164-2d80f9eb60fb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_generally_offered
+    - node.type.off_campus_programs
+  module:
+    - options
+id: node.off_campus_programs.field_generally_offered
+field_name: field_generally_offered
+entity_type: node
+bundle: off_campus_programs
+label: 'Generally offered'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

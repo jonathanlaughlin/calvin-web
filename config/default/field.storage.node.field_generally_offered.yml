@@ -1,0 +1,30 @@
+uuid: 213264d7-bcdf-4b29-b9ec-3c982936c84b
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_generally_offered
+field_name: field_generally_offered
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: 'Even years'
+      label: 'Even years'
+    -
+      value: 'Odd years'
+      label: 'Odd years'
+    -
+      value: Yearly
+      label: Yearly
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

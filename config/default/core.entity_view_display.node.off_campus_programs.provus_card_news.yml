@@ -10,11 +10,14 @@ dependencies:
     - field.field.node.off_campus_programs.field_banner_image
     - field.field.node.off_campus_programs.field_class_level
     - field.field.node.off_campus_programs.field_content_manager
+    - field.field.node.off_campus_programs.field_core_fulfillment
     - field.field.node.off_campus_programs.field_cost
     - field.field.node.off_campus_programs.field_cost_description
     - field.field.node.off_campus_programs.field_cost_estimate_or_exact
+    - field.field.node.off_campus_programs.field_course_code
     - field.field.node.off_campus_programs.field_event_news_category
     - field.field.node.off_campus_programs.field_feature_image
+    - field.field.node.off_campus_programs.field_generally_offered
     - field.field.node.off_campus_programs.field_gpa
     - field.field.node.off_campus_programs.field_identifier
     - field.field.node.off_campus_programs.field_min_gpa_requirement
@@ -72,10 +75,13 @@ hidden:
   field_banner_image: true
   field_class_level: true
   field_content_manager: true
+  field_core_fulfillment: true
   field_cost: true
   field_cost_description: true
   field_cost_estimate_or_exact: true
+  field_course_code: true
   field_event_news_category: true
+  field_generally_offered: true
   field_gpa: true
   field_identifier: true
   field_min_gpa_requirement: true

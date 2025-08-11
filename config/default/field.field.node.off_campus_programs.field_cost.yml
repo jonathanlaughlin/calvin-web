@@ -11,7 +11,7 @@ entity_type: node
 bundle: off_campus_programs
 label: Cost
 description: ''
-required: false
+required: true
 translatable: false
 default_value: {  }
 default_value_callback: ''

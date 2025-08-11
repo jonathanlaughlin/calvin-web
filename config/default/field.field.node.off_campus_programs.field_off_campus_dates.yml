@@ -9,7 +9,7 @@ id: node.off_campus_programs.field_off_campus_dates
 field_name: field_off_campus_dates
 entity_type: node
 bundle: off_campus_programs
-label: Dates
+label: 'Next offered'
 description: ''
 required: false
 translatable: false

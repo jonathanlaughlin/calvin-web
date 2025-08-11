@@ -13,8 +13,8 @@ field_name: field_off_campus_location
 entity_type: node
 bundle: off_campus_programs
 label: Location
-description: ''
-required: false
+description: 'I.e. Honduras or Arequipa, Peru'
+required: true
 translatable: false
 default_value: {  }
 default_value_callback: ''

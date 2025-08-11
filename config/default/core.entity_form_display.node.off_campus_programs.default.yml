@@ -9,11 +9,14 @@ dependencies:
     - field.field.node.off_campus_programs.field_banner_image
     - field.field.node.off_campus_programs.field_class_level
     - field.field.node.off_campus_programs.field_content_manager
+    - field.field.node.off_campus_programs.field_core_fulfillment
     - field.field.node.off_campus_programs.field_cost
     - field.field.node.off_campus_programs.field_cost_description
     - field.field.node.off_campus_programs.field_cost_estimate_or_exact
+    - field.field.node.off_campus_programs.field_course_code
     - field.field.node.off_campus_programs.field_event_news_category
     - field.field.node.off_campus_programs.field_feature_image
+    - field.field.node.off_campus_programs.field_generally_offered
     - field.field.node.off_campus_programs.field_gpa
     - field.field.node.off_campus_programs.field_identifier
     - field.field.node.off_campus_programs.field_min_gpa_requirement
@@ -31,11 +34,10 @@ dependencies:
     - node.type.off_campus_programs
     - workflows.workflow.basic
   module:
-    - ala
     - content_moderation
-    - datetime
     - field_group
     - inline_entity_form
+    - linkit
     - media_library
     - path
     - select2
@@ -65,7 +67,7 @@ third_party_settings:
       label: 'Program Details'
       region: content
       parent_name: ''
-      weight: 29
+      weight: 26
       format_type: fieldset
       format_settings:
         classes: ''
@@ -80,57 +82,40 @@ mode: default
 content:
   body:
     type: text_textarea_with_summary
-    weight: 12
+    weight: 2
     region: content
     settings:
       rows: 9
       summary_rows: 3
       placeholder: ''
-      show_summary: false
+      show_summary: true
     third_party_settings: {  }
   created:
     type: datetime_timestamp
-    weight: 2
-    region: content
-    settings: {  }
-    third_party_settings: {  }
-  field_application_deadline:
-    type: datetime_default
-    weight: 20
-    region: content
-    settings: {  }
-    third_party_settings: {  }
-  field_application_link:
-    type: ala_field_widget
-    weight: 19
-    region: content
-    settings:
-      placeholder_url: ''
-      placeholder_title: ''
-      ala_link_class_settings: global
-      ala_link_class: ''
-      ala_link_icon: false
-      ala_link_roles: false
-      ala_link_color: false
-      ala_link_extra: false
-      ala_link_target: 0
-    third_party_settings: {  }
-  field_banner_image:
-    type: media_library_widget
-    weight: 8
-    region: content
-    settings:
-      media_types: {  }
-    third_party_settings: {  }
-  field_class_level:
-    type: options_select
     weight: 17
     region: content
     settings: {  }
     third_party_settings: {  }
+  field_application_link:
+    type: linkit
+    weight: 9
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+      linkit_profile: default
+      linkit_auto_link_text: false
+    third_party_settings: {  }
+  field_banner_image:
+    type: media_library_widget
+    weight: 1
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
   field_content_manager:
     type: entity_reference_autocomplete
-    weight: 30
+    weight: 15
     region: content
     settings:
       match_operator: CONTAINS
@@ -138,32 +123,31 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
+  field_core_fulfillment:
+    type: options_buttons
+    weight: 13
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   field_cost:
     type: string_textfield
-    weight: 21
+    weight: 8
     region: content
     settings:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_cost_description:
-    type: text_textarea
-    weight: 22
+  field_course_code:
+    type: string_textfield
+    weight: 12
     region: content
     settings:
-      rows: 5
+      size: 60
       placeholder: ''
-    third_party_settings: {  }
-  field_cost_estimate_or_exact:
-    type: boolean_checkbox
-    weight: 23
-    region: content
-    settings:
-      display_label: true
     third_party_settings: {  }
   field_event_news_category:
     type: select2_entity_reference
-    weight: 7
+    weight: 14
     region: content
     settings:
       width: 100%
@@ -171,32 +155,15 @@ content:
       match_operator: CONTAINS
       match_limit: 10
     third_party_settings: {  }
-  field_feature_image:
-    type: media_library_widget
-    weight: 28
+  field_generally_offered:
+    type: options_select
+    weight: 4
     region: content
-    settings:
-      media_types: {  }
-    third_party_settings: {  }
-  field_gpa:
-    type: string_textfield
-    weight: 18
-    region: content
-    settings:
-      size: 60
-      placeholder: ''
-    third_party_settings: {  }
-  field_min_gpa_requirement:
-    type: string_textfield
-    weight: 26
-    region: content
-    settings:
-      size: 60
-      placeholder: ''
+    settings: {  }
     third_party_settings: {  }
   field_off_campus_dates:
     type: string_textfield
-    weight: 15
+    weight: 5
     region: content
     settings:
       size: 60
@@ -204,7 +171,7 @@ content:
     third_party_settings: {  }
   field_off_campus_location:
     type: text_textarea
-    weight: 14
+    weight: 7
     region: content
     settings:
       rows: 5
@@ -212,7 +179,7 @@ content:
     third_party_settings: {  }
   field_program_details_accordion:
     type: inline_entity_form_complex
-    weight: 35
+    weight: 37
     region: content
     settings:
       form_mode: default
@@ -230,7 +197,7 @@ content:
     third_party_settings: {  }
   field_program_details_descriptio:
     type: string_textarea
-    weight: 34
+    weight: 36
     region: content
     settings:
       rows: 5
@@ -246,7 +213,7 @@ content:
     third_party_settings: {  }
   field_program_directors:
     type: entity_reference_autocomplete
-    weight: 27
+    weight: 10
     region: content
     settings:
       match_operator: CONTAINS
@@ -256,19 +223,19 @@ content:
     third_party_settings: {  }
   field_program_region:
     type: options_select
-    weight: 16
+    weight: 6
     region: content
     settings: {  }
     third_party_settings: {  }
   field_program_type:
     type: options_select
-    weight: 13
+    weight: 3
     region: content
     settings: {  }
     third_party_settings: {  }
   field_programs_departments:
     type: entity_reference_autocomplete
-    weight: 31
+    weight: 11
     region: content
     settings:
       match_operator: CONTAINS
@@ -276,50 +243,40 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_provus_tags:
-    type: select2_entity_reference
-    weight: 6
-    region: content
-    settings:
-      width: 100%
-      autocomplete: true
-      match_operator: CONTAINS
-      match_limit: 10
-    third_party_settings: {  }
   moderation_state:
     type: moderation_state_default
-    weight: 10
+    weight: 22
     region: content
     settings: {  }
     third_party_settings: {  }
   path:
     type: path
-    weight: 9
+    weight: 21
     region: content
     settings: {  }
     third_party_settings: {  }
   promote:
     type: boolean_checkbox
-    weight: 4
+    weight: 19
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   simple_sitemap:
-    weight: 3
+    weight: 18
     region: content
     settings: {  }
     third_party_settings: {  }
   status:
     type: boolean_checkbox
-    weight: 11
+    weight: 23
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   sticky:
     type: boolean_checkbox
-    weight: 5
+    weight: 20
     region: content
     settings:
       display_label: true
@@ -334,7 +291,7 @@ content:
     third_party_settings: {  }
   uid:
     type: entity_reference_autocomplete
-    weight: 1
+    weight: 16
     region: content
     settings:
       match_operator: CONTAINS
@@ -348,5 +305,13 @@ content:
     settings: {  }
     third_party_settings: {  }
 hidden:
+  field_application_deadline: true
+  field_class_level: true
+  field_cost_description: true
+  field_cost_estimate_or_exact: true
+  field_feature_image: true
+  field_gpa: true
   field_identifier: true
+  field_min_gpa_requirement: true
+  field_provus_tags: true
   layout_builder__layout: true
