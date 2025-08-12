@@ -9,7 +9,6 @@ dependencies:
     - field.field.node.collection.field_bloom
     - field.field.node.collection.field_cc
     - field.field.node.collection.field_collection
-    - field.field.node.collection.field_collection_geolocation
     - field.field.node.collection.field_collection_id
     - field.field.node.collection.field_collection_image
     - field.field.node.collection.field_collection_type
@@ -49,7 +48,6 @@ hidden:
   field_bloom: true
   field_cc: true
   field_collection: true
-  field_collection_geolocation: true
   field_collection_id: true
   field_collection_image: true
   field_collection_type: true

@@ -8,7 +8,6 @@ dependencies:
     - field.field.node.collection.field_bloom
     - field.field.node.collection.field_cc
     - field.field.node.collection.field_collection
-    - field.field.node.collection.field_collection_geolocation
     - field.field.node.collection.field_collection_id
     - field.field.node.collection.field_collection_image
     - field.field.node.collection.field_collection_type
@@ -23,52 +22,10 @@ dependencies:
     - node.type.collection
   module:
     - content_moderation
-    - field_group
-    - geolocation_google_maps
     - link
     - media_library
     - path
     - text
-third_party_settings:
-  field_group:
-    group_garden:
-      children:
-        - field_collection_geolocation
-      label: Garden
-      region: content
-      parent_name: ''
-      weight: 17
-      format_type: tab
-      format_settings:
-        classes: ''
-        show_empty_fields: false
-        id: ''
-        formatter: closed
-        description: ''
-        required_fields: true
-    group_plant:
-      children:
-        - field_cc
-        - field_cw
-        - field_height
-        - field_sun
-        - field_water
-        - field_soil
-        - field_bloom
-        - field_attracts
-        - field_resists
-      label: Plant
-      region: content
-      parent_name: ''
-      weight: 18
-      format_type: tab
-      format_settings:
-        classes: ''
-        show_empty_fields: false
-        id: ''
-        formatter: closed
-        description: ''
-        required_fields: true
 id: node.collection.default
 targetEntityType: node
 bundle: collection
@@ -92,19 +49,19 @@ content:
     third_party_settings: {  }
   field_attracts:
     type: options_buttons
-    weight: 26
+    weight: 24
     region: content
     settings: {  }
     third_party_settings: {  }
   field_bloom:
     type: options_buttons
-    weight: 25
+    weight: 23
     region: content
     settings: {  }
     third_party_settings: {  }
   field_cc:
     type: string_textfield
-    weight: 19
+    weight: 17
     region: content
     settings:
       size: 60
@@ -119,41 +76,6 @@ content:
       match_limit: 10
       size: 60
       placeholder: ''
-    third_party_settings: {  }
-  field_collection_geolocation:
-    type: geolocation_googlegeocoder
-    weight: 18
-    region: content
-    settings:
-      auto_client_location: ''
-      auto_client_location_marker: ''
-      allow_override_map_settings: 0
-      hide_textfield_form: false
-      centre:
-        fit_bounds:
-          enable: true
-      google_map_settings:
-        map_features:
-          marker_infowindow:
-            enabled: true
-          control_locate:
-            enabled: true
-          control_zoom:
-            enabled: true
-          control_maptype:
-            enabled: true
-          control_geocoder:
-            weight: -100
-            enabled: true
-          control_recenter:
-            enabled: true
-        type: ROADMAP
-        zoom: 10
-        minZoom: 0
-        maxZoom: 20
-        height: 400px
-        width: 100%
-        gestureHandling: auto
     third_party_settings: {  }
   field_collection_id:
     type: text_textarea
@@ -185,7 +107,7 @@ content:
     third_party_settings: {  }
   field_cw:
     type: string_textfield
-    weight: 20
+    weight: 18
     region: content
     settings:
       size: 60
@@ -193,7 +115,7 @@ content:
     third_party_settings: {  }
   field_height:
     type: string_textfield
-    weight: 21
+    weight: 19
     region: content
     settings:
       size: 60
@@ -209,25 +131,25 @@ content:
     third_party_settings: {  }
   field_resists:
     type: options_buttons
-    weight: 27
+    weight: 25
     region: content
     settings: {  }
     third_party_settings: {  }
   field_soil:
     type: options_buttons
-    weight: 24
+    weight: 22
     region: content
     settings: {  }
     third_party_settings: {  }
   field_sun:
     type: options_buttons
-    weight: 22
+    weight: 20
     region: content
     settings: {  }
     third_party_settings: {  }
   field_water:
     type: options_buttons
-    weight: 23
+    weight: 21
     region: content
     settings: {  }
     third_party_settings: {  }

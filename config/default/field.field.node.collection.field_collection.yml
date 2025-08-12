@@ -5,11 +5,12 @@ dependencies:
   config:
     - field.storage.node.field_collection
     - node.type.collection
+    - node.type.place
 id: node.collection.field_collection
 field_name: field_collection
 entity_type: node
 bundle: collection
-label: Collection
+label: Place
 description: ''
 required: false
 translatable: false
@@ -20,9 +21,10 @@ settings:
   handler_settings:
     target_bundles:
       collection: collection
+      place: place
     sort:
       field: _none
       direction: ASC
     auto_create: false
-    auto_create_bundle: ''
+    auto_create_bundle: collection
 field_type: entity_reference
