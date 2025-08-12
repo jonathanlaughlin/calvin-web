@@ -7,13 +7,11 @@ dependencies:
     - field.field.node.collection.body
     - field.field.node.collection.field_attracts
     - field.field.node.collection.field_bloom
-    - field.field.node.collection.field_cc
-    - field.field.node.collection.field_collection
     - field.field.node.collection.field_collection_id
     - field.field.node.collection.field_collection_image
     - field.field.node.collection.field_collection_type
     - field.field.node.collection.field_current
-    - field.field.node.collection.field_cw
+    - field.field.node.collection.field_gardens
     - field.field.node.collection.field_height
     - field.field.node.collection.field_more_information
     - field.field.node.collection.field_resists
@@ -46,13 +44,11 @@ hidden:
   addtoany: true
   field_attracts: true
   field_bloom: true
-  field_cc: true
-  field_collection: true
   field_collection_id: true
   field_collection_image: true
   field_collection_type: true
   field_current: true
-  field_cw: true
+  field_gardens: true
   field_height: true
   field_more_information: true
   field_resists: true

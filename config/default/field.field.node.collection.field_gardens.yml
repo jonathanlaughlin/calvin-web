@@ -1,0 +1,29 @@
+uuid: 4feab641-a092-4f08-9ef0-b0a72d97f296
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_gardens
+    - node.type.collection
+    - taxonomy.vocabulary.campus_gardens
+id: node.collection.field_gardens
+field_name: field_gardens
+entity_type: node
+bundle: collection
+label: Gardens
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      campus_gardens: campus_gardens
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

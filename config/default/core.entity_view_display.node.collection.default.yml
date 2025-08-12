@@ -6,13 +6,11 @@ dependencies:
     - field.field.node.collection.body
     - field.field.node.collection.field_attracts
     - field.field.node.collection.field_bloom
-    - field.field.node.collection.field_cc
-    - field.field.node.collection.field_collection
     - field.field.node.collection.field_collection_id
     - field.field.node.collection.field_collection_image
     - field.field.node.collection.field_collection_type
     - field.field.node.collection.field_current
-    - field.field.node.collection.field_cw
+    - field.field.node.collection.field_gardens
     - field.field.node.collection.field_height
     - field.field.node.collection.field_more_information
     - field.field.node.collection.field_resists
@@ -51,22 +49,6 @@ content:
     third_party_settings: {  }
     weight: 115
     region: content
-  field_cc:
-    type: string
-    label: above
-    settings:
-      link_to_entity: false
-    third_party_settings: {  }
-    weight: 109
-    region: content
-  field_collection:
-    type: entity_reference_label
-    label: above
-    settings:
-      link: true
-    third_party_settings: {  }
-    weight: 107
-    region: content
   field_collection_id:
     type: text_default
     label: above
@@ -101,13 +83,13 @@ content:
     third_party_settings: {  }
     weight: 105
     region: content
-  field_cw:
-    type: string
+  field_gardens:
+    type: entity_reference_label
     label: above
     settings:
-      link_to_entity: false
+      link: true
     third_party_settings: {  }
-    weight: 110
+    weight: 118
     region: content
   field_height:
     type: string

@@ -1,15 +1,16 @@
-uuid: 81855aee-5575-434c-9321-2dc4438054e8
+uuid: d66d8baf-29d3-474d-ade9-88136400c2ae
 langcode: en
 status: true
 dependencies:
   module:
     - node
-id: node.field_collection
-field_name: field_collection
+    - taxonomy
+id: node.field_gardens
+field_name: field_gardens
 entity_type: node
 type: entity_reference
 settings:
-  target_type: node
+  target_type: taxonomy_term
 module: core
 locked: false
 cardinality: -1

@@ -1,0 +1,8 @@
+uuid: 89193d45-314c-494e-ad98-9acb64334080
+langcode: en
+status: true
+dependencies: {  }
+name: 'Campus gardens'
+vid: campus_gardens
+description: ''
+weight: 0
