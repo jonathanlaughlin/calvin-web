@@ -1,0 +1,29 @@
+uuid: ccc6145a-b748-4a96-bd83-0733f35ca6e4
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.off_campus_program_2025_table
+  module:
+    - system
+    - views
+  theme:
+    - provus_calvin
+id: off_campus_program_2025_table_off_campus_programs_table_2025
+theme: provus_calvin
+region: content
+weight: 0
+provider: null
+plugin: 'views_block:off_campus_program_2025_table-off_campus_programs_table_2025'
+settings:
+  id: 'views_block:off_campus_program_2025_table-off_campus_programs_table_2025'
+  label: ''
+  label_display: visible
+  provider: views
+  views_label: ''
+  items_per_page: none
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /node/36301
