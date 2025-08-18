@@ -34,45 +34,51 @@ dependencies:
     - field.field.node.off_campus_programs.layout_builder__layout
     - node.type.off_campus_programs
   module:
+    - options
     - user
 id: node.off_campus_programs.provus_card_news
 targetEntityType: node
 bundle: off_campus_programs
 mode: provus_card_news
 content:
-  content_moderation_control:
-    settings: {  }
-    third_party_settings: {  }
-    weight: -20
-    region: content
-  field_feature_image:
+  field_banner_image:
     type: entity_reference_entity_view
-    label: hidden
+    label: visually_hidden
     settings:
-      view_mode: card
-      link: false
+      view_mode: default
+      link: true
     third_party_settings: {  }
-    weight: 2
+    weight: 0
     region: content
-  field_provus_tags:
-    type: entity_reference_label
-    label: hidden
-    settings:
-      link: false
+  field_generally_offered:
+    type: list_default
+    label: visually_hidden
+    settings: {  }
     third_party_settings: {  }
     weight: 3
     region: content
-  links:
-    settings: {  }
+  field_off_campus_dates:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
     third_party_settings: {  }
-    weight: 100
+    weight: 2
+    region: content
+  field_program_type:
+    type: entity_reference_label
+    label: visually_hidden
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 1
     region: content
 hidden:
   addtoany: true
   body: true
+  content_moderation_control: true
   field_application_deadline: true
   field_application_link: true
-  field_banner_image: true
   field_class_level: true
   field_content_manager: true
   field_core_fulfillment: true
@@ -81,18 +87,18 @@ hidden:
   field_cost_estimate_or_exact: true
   field_course_code: true
   field_event_news_category: true
-  field_generally_offered: true
+  field_feature_image: true
   field_gpa: true
   field_identifier: true
   field_min_gpa_requirement: true
-  field_off_campus_dates: true
   field_off_campus_location: true
   field_program_details_accordion: true
   field_program_details_descriptio: true
   field_program_details_header: true
   field_program_directors: true
   field_program_region: true
-  field_program_type: true
   field_programs_departments: true
+  field_provus_tags: true
   layout_builder__layout: true
+  links: true
   search_api_excerpt: true
