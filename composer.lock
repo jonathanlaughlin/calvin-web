@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b76f50288cf92ef1dba36e25202ac68b",
+    "content-hash": "ac193d2839fcd01bae50ed529726a39b",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -6535,26 +6535,29 @@
         },
         {
             "name": "drupal/menu_block",
-            "version": "dev-1.x",
+            "version": "1.14.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/menu_block.git",
-                "reference": "217779758c6b6c729155595fc90e86375ca6bc5b"
+                "reference": "8.x-1.14"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/menu_block-8.x-1.14.zip",
+                "reference": "8.x-1.14",
+                "shasum": "c71e60acaba8a7553e8cf423a56328771cbdedf4"
             },
             "require": {
                 "drupal/core": "^10.1 || ^11"
             },
             "type": "drupal-module",
             "extra": {
-                "branch-alias": {
-                    "dev-1.x": "1.x-dev"
-                },
                 "drupal": {
-                    "version": "8.x-1.13+8-dev",
-                    "datestamp": "1740622280",
+                    "version": "8.x-1.14",
+                    "datestamp": "1740624449",
                     "security-coverage": {
-                        "status": "not-covered",
-                        "message": "Dev releases are not covered by Drupal security advisories."
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
                     }
                 }
             },
@@ -21047,7 +21050,6 @@
         "drupal/gin_toolbar": 5,
         "drupal/google_cse": 15,
         "drupal/media_library_theme_reset": 10,
-        "drupal/menu_block": 20,
         "drupal/multivalue_form_element": 10,
         "drupal/name": 5,
         "drupal/phone_number": 15,
