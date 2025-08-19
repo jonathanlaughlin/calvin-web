@@ -6,5 +6,6 @@ dependencies:
     - node
 id: node.sidebar_presenters
 label: 'Sidebar Presenters'
+description: ''
 targetEntityType: node
 cache: true

@@ -8,5 +8,6 @@ _core:
   default_config_hash: cGOPdqB4GbqecZ-b3OQU9S7fyDpl8ESX7PlVAMrnWHs
 id: block_content.provus_card_tall
 label: 'Card Tall'
+description: ''
 targetEntityType: block_content
 cache: true

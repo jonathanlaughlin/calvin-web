@@ -6,3 +6,4 @@ name: 'Academic Year'
 vid: event_school_year
 description: 'Academic school yyyy–yyyy'
 weight: 0
+new_revision: false

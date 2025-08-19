@@ -6,5 +6,5 @@ _core:
   default_config_hash: rh73vh0SvS_yhyQiQspU5ATaFtM2hIxmJI9b-3b2omM
 id: provus_person_list
 label: 'Person List'
-revision: 0
+revision: false
 description: ''

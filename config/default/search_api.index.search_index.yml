@@ -3,12 +3,11 @@ langcode: en
 status: true
 dependencies:
   config:
+    - core.entity_view_mode.node.full
     - field.storage.node.body
     - search_api.server.search_server
-    - core.entity_view_mode.node.full
   module:
     - node
-    - search_api
 _core:
   default_config_hash: wR2Vqmo8UeY_oomCJmuiHKO_zY5R1_cNFhDEGkWfsZw
 id: search_index

@@ -6,5 +6,6 @@ _core:
   default_config_hash: WZo0zIo4rcT3GUJOSQ93u3-K4fVr9TIx-4qoFV98x5k
 name: Tags
 vid: provus_tags
-description: ''
+description: null
 weight: 0
+new_revision: false

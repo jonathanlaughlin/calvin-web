@@ -6,5 +6,6 @@ dependencies:
     - node
 id: node.location_sidebar
 label: 'Location sidebar'
+description: ''
 targetEntityType: node
 cache: true

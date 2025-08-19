@@ -6,5 +6,6 @@ dependencies:
     - node
 id: node.card_news_first
 label: 'Card News first'
+description: ''
 targetEntityType: node
 cache: true

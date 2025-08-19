@@ -6,5 +6,5 @@ _core:
   default_config_hash: tEzVdQfi-C9z2Y7c0LcjRgTrALjXZPZDOKi1-RP-Zpk
 id: provus_faq_item
 label: 'FAQ Item'
-revision: 0
+revision: false
 description: ''

@@ -76,6 +76,7 @@ module:
   jquery_ui_touch_punch: 0
   layout_builder: 0
   layout_builder_browser: 0
+  layout_builder_expose_all_field_blocks: 0
   layout_builder_modal: 0
   layout_builder_restrictions: 0
   layout_builder_styles: 0
@@ -142,7 +143,6 @@ module:
   serialization: 0
   shortcut: 0
   simple_sitemap: 0
-  sitemap: 0
   slick: 0
   slick_ui: 0
   smart_date: 0

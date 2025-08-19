@@ -8,5 +8,6 @@ _core:
   default_config_hash: 8KQ4hQZRIOmw3pgrMkIbqNGmG3uXpBXEh5lUBIdnSpM
 id: block_content.provus_card_left
 label: 'Card Image Left'
+description: ''
 targetEntityType: block_content
 cache: true

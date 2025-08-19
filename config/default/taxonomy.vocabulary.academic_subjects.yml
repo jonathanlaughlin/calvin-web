@@ -4,5 +4,6 @@ status: true
 dependencies: {  }
 name: 'Academic subjects'
 vid: academic_subjects
-description: ''
+description: null
 weight: 0
+new_revision: false

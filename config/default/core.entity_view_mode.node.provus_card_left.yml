@@ -8,5 +8,6 @@ _core:
   default_config_hash: uJi26kG2uiQnnvK9y7GRNettLA7itoIIrjzP-XLMS1w
 id: node.provus_card_left
 label: 'Card Image Left'
+description: ''
 targetEntityType: node
 cache: true

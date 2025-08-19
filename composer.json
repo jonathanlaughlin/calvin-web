@@ -84,8 +84,8 @@
         "drupal/conditional_fields": "^4.0@alpha",
         "drupal/config_ignore": "^3.3",
         "drupal/config_pages": "^2.15",
-        "drupal/core": "10.1.2",
-        "drupal/core-composer-scaffold": "10.1.2",
+        "drupal/core": "10.3.13",
+        "drupal/core-composer-scaffold": "10.3.13",
         "drupal/default_content": "2.0.0-alpha2",
         "drupal/default_content_deploy": "2.0.0",
         "drupal/devel": "5.0.2",
@@ -117,6 +117,7 @@
         "drupal/media_alias_display": "^2.0",
         "drupal/media_entity_file_replace": "^1.3",
         "drupal/media_library_form_element": "^2.0",
+        "drupal/media_library_theme_reset": "^2.0@beta",
         "drupal/menu_block": "dev-1.x",
         "drupal/menu_item_extras": "^3.0",
         "drupal/metatag": "^2.0",
@@ -161,7 +162,7 @@
         "drupal/webform": "^6.2",
         "drupal/webp": "^1.0@RC",
         "drupaloverride/better_normalizers": "dev-master",
-        "drush/drush": "12.1.0",
+        "drush/drush": "^12.4.3",
         "fontawesome/fontawesome": "6.1.0",
         "fonticonpicker/fonticonpicker--fonticonpicker": "3.1.1",
         "kenwheeler/slick": "1.6.0",
@@ -216,9 +217,6 @@
             "drupal/core": "-p2"
         },
         "patches": {
-            "drupal/core": {
-                "2942975: Expose Layout Builder data to REST and JSON:API": "https://www.drupal.org/files/issues/2023-02-08/2942975-230.patch"
-            },
             "drupal/auto_entitylabel": {
                 "3065687: Integration with Layout Builder for custom block types": "https://www.drupal.org/files/issues/2022-12-22/auto_entitylabel-layout_builder_component_title-3065687-17.patch"
             },
@@ -231,7 +229,6 @@
             },
             "drupal/calendar": {
                 "3177761": "https://www.drupal.org/files/issues/2022-06-13/3177761-6.calendar.Support-for-Smart-Date.patch",
-                "#3396700: Creation of dynamic properties is deprecated": "https://www.drupal.org/files/issues/2023-10-26/calendar-dynamic-properties-3396700-5.patch",
                 "3197276: Check argument validity when using getDisplayForGranularity": "https://www.drupal.org/files/issues/2022-10-06/calendar-getDisplayForGranularity_argument_empty-3197276-5-d8.patch"
             },
             "drupal/smart_date": {

@@ -4,5 +4,5 @@ status: true
 dependencies: {  }
 id: schedule_events
 label: 'Schedule of Events'
-revision: 0
+revision: false
 description: ''

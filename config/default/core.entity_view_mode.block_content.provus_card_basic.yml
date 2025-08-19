@@ -8,5 +8,6 @@ _core:
   default_config_hash: VpE9V_L0Ba8Uxz0snd7sevG1vykoTZYfoXq4D_dOJE0
 id: block_content.provus_card_basic
 label: 'Card Basic'
+description: ''
 targetEntityType: block_content
 cache: true

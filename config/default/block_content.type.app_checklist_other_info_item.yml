@@ -4,5 +4,5 @@ status: true
 dependencies: {  }
 id: app_checklist_other_info_item
 label: 'Application checklist Other info item'
-revision: 0
+revision: false
 description: ''

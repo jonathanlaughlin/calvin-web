@@ -6,3 +6,4 @@ name: 'Event Category'
 vid: event_news_category
 description: 'This is used to displayed related events on any given page, depending the the taxonomy the page builder selects.'
 weight: 0
+new_revision: false

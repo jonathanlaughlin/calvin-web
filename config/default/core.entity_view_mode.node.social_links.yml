@@ -6,5 +6,6 @@ dependencies:
     - node
 id: node.social_links
 label: 'Social Links'
+description: ''
 targetEntityType: node
 cache: true

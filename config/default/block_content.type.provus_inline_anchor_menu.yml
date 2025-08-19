@@ -4,5 +4,5 @@ status: true
 dependencies: {  }
 id: provus_inline_anchor_menu
 label: 'Inline anchor menu'
-revision: 0
+revision: false
 description: ''

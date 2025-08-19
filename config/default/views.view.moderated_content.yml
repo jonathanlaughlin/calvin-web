@@ -2,7 +2,10 @@ uuid: 88470bca-e49b-4c50-aa1d-4fe83c46960a
 langcode: en
 status: true
 dependencies:
+  config:
+    - workflows.workflow.basic
   module:
+    - content_moderation
     - node
     - user
   enforced:
@@ -432,6 +435,7 @@ display:
             offset: false
             offset_label: Offset
           quantity: 9
+          pagination_heading_level: h4
       exposed_form:
         type: basic
         options:

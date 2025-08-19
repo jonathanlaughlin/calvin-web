@@ -4,5 +4,5 @@ status: true
 dependencies: {  }
 id: app_checklist_step_item
 label: 'Application checklist Step item'
-revision: 0
+revision: false
 description: ''

@@ -4,5 +4,6 @@ status: true
 dependencies: {  }
 name: 'Academic Department'
 vid: academic_department
-description: ''
+description: null
 weight: 0
+new_revision: false

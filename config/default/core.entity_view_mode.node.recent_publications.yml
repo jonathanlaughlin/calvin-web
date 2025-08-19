@@ -6,5 +6,6 @@ dependencies:
     - node
 id: node.recent_publications
 label: 'Recent Publications'
+description: ''
 targetEntityType: node
 cache: true

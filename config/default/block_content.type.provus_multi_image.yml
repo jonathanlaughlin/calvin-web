@@ -4,5 +4,5 @@ status: true
 dependencies: {  }
 id: provus_multi_image
 label: Multi-image
-revision: 0
+revision: false
 description: ''

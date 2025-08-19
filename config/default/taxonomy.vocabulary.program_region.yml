@@ -6,3 +6,4 @@ name: Region
 vid: program_region
 description: 'Off-Campus Program Region'
 weight: 0
+new_revision: false

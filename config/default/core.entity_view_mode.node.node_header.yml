@@ -6,5 +6,6 @@ dependencies:
     - node
 id: node.node_header
 label: 'Node Header'
+description: ''
 targetEntityType: node
 cache: true

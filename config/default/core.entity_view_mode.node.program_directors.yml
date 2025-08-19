@@ -6,5 +6,6 @@ dependencies:
     - node
 id: node.program_directors
 label: 'Program Directors'
+description: ''
 targetEntityType: node
 cache: true

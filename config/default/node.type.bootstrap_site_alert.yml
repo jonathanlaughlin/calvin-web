@@ -13,7 +13,7 @@ _core:
 name: 'Bootstrap Site Alert'
 type: bootstrap_site_alert
 description: 'Used to create site alerts via Bootstrap.'
-help: ''
+help: null
 new_revision: true
 preview_mode: 1
 display_submitted: true

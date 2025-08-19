@@ -8,5 +8,6 @@ _core:
   default_config_hash: 1ouEqP9Qi6TbZNFLk4q1qnsAWAVVaBNaclWhLUI8CkY
 id: block_content.provus_card_image_circle
 label: 'Card Image Circle'
+description: ''
 targetEntityType: block_content
 cache: true

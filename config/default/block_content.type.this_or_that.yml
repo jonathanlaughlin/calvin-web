@@ -4,5 +4,5 @@ status: true
 dependencies: {  }
 id: this_or_that
 label: 'This or That'
-revision: 0
+revision: false
 description: ''

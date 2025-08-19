@@ -6,5 +6,6 @@ dependencies:
     - media
 id: media.card_news_first
 label: 'Card News first'
+description: ''
 targetEntityType: media
 cache: true
