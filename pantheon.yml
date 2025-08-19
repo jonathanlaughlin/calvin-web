@@ -8,7 +8,7 @@ php_version: 8.2
 database:
   version: 10.4
 drush_version: 10
-build_step: false
+build_step: true
 protected_web_paths:
   - /private/
   - /sites/default/files/private/
