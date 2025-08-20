@@ -1,23 +1,26 @@
 <?php
 
+declare(strict_types=1);
+
 namespace Drupal\Tests\media_alias_display\Functional;
 
+use Drupal\Core\File\FileExists;
 use Drupal\Core\File\FileSystemInterface;
+use Drupal\Tests\TestFileCreationTrait;
+use Drupal\Tests\media\Functional\MediaFunctionalTestBase;
+use Drupal\Tests\system\Functional\Cache\AssertPageCacheContextsAndTagsTrait;
 use Drupal\field\Entity\FieldConfig;
 use Drupal\file\Entity\File;
 use Drupal\file\FileInterface;
 use Drupal\media\Entity\Media;
 use Drupal\media\MediaTypeInterface;
-use Drupal\Tests\media\Functional\MediaFunctionalTestBase;
-use Drupal\Tests\system\Functional\Cache\AssertPageCacheContextsAndTagsTrait;
-use Drupal\Tests\TestFileCreationTrait;
 use Drupal\user\Entity\Role;
 use Symfony\Component\HttpFoundation\ResponseHeaderBag;
 
 /**
  * Simple test to ensure that main page loads with module enabled.
  *
- * @group media_entity_download
+ * @group media_alias_display
  */
 class MediaAliasDisplayControllerTest extends MediaFunctionalTestBase {
 
@@ -25,9 +28,7 @@ class MediaAliasDisplayControllerTest extends MediaFunctionalTestBase {
   use AssertPageCacheContextsAndTagsTrait;
 
   /**
-   * Modules to install.
-   *
-   * @var array
+   * {@inheritdoc}
    */
   protected static $modules = [
     'media_alias_display', 'path',
@@ -41,7 +42,7 @@ class MediaAliasDisplayControllerTest extends MediaFunctionalTestBase {
   /**
    * Store file.
    *
-   * @var \Drupal\file\FileInterface
+   * @var \Drupal\file\FileInterface|null
    */
   protected ?FileInterface $file;
 
@@ -116,7 +117,7 @@ class MediaAliasDisplayControllerTest extends MediaFunctionalTestBase {
       $destination_dir = ($private_file ? 'private://' : 'public://') . 'media_alias_display/';
       $file_system->prepareDirectory($destination_dir, FileSystemInterface::CREATE_DIRECTORY | FileSystemInterface::MODIFY_PERMISSIONS);
       $destination_uri = $destination_dir . '/' . pathinfo($original_uri, PATHINFO_BASENAME);
-      $uri = $file_system->copy($original_uri, $destination_uri, FileSystemInterface::EXISTS_REPLACE);
+      $uri = $file_system->copy($original_uri, $destination_uri, FileExists::Replace);
       $file = File::create([
         // Add a custom file name that might be different to the real internal
         // file.
@@ -146,7 +147,7 @@ class MediaAliasDisplayControllerTest extends MediaFunctionalTestBase {
    *
    * @dataProvider providerDisplayController
    */
-  public function testDisplayController($current_alias, bool $private_file) {
+  public function testDisplayController($current_alias, bool $private_file): void {
     $assert_session = $this->assertSession();
 
     $media = $this->createMedia(TRUE, $current_alias, 0, $private_file);
@@ -187,9 +188,6 @@ class MediaAliasDisplayControllerTest extends MediaFunctionalTestBase {
       ->getEditable('media_alias_display.settings')
       ->set('kill_switch', FALSE)
       ->save(TRUE);
-    // There should be no need to explicitly flush the Drupal cache assuming
-    // we pass in all the relevant cache tags to the original responses.
-    /* $this->resetAll(); */
 
     $this->drupalGet('media/' . $media->id());
     $assert_session->statusCodeEquals(200);
@@ -199,7 +197,7 @@ class MediaAliasDisplayControllerTest extends MediaFunctionalTestBase {
     \Drupal::configFactory()
       ->getEditable('media_alias_display.settings')
       ->set('kill_switch', FALSE)
-      ->set('media_bundles', [$media->id()])
+      ->set('media_bundles', [$this->mediaType->id() => $this->mediaType->id()])
       ->save(TRUE);
 
     $this->drupalGet('media/' . $media->id());
@@ -264,7 +262,7 @@ class MediaAliasDisplayControllerTest extends MediaFunctionalTestBase {
     $this->drupalGet('media/' . $media_no_file->id());
     $assert_session->statusCodeEquals(200);
     $assert_session->responseHeaderContains('Content-Type', 'text/html');
-    // Test disposition behaviour without files.
+    // Test disposition behavior without files.
     $this->drupalGet('media/' . $media_no_file->id(), ['query' => ['download' => '']]);
     $assert_session->statusCodeEquals(200);
     $assert_session->responseHeaderContains('Content-Type', 'text/html');
@@ -276,7 +274,7 @@ class MediaAliasDisplayControllerTest extends MediaFunctionalTestBase {
     $media_with_deleted_file = $this->createMedia(TRUE, $media_with_deleted_file_alias, 2, $private_file);
     $media_with_deleted_file_file = $this->file;
     $this->assertFileExists($media_with_deleted_file_file->getFileUri());
-    // Test disposition behaviour before files were deleted.
+    // Test disposition behavior before files were deleted.
     $this->drupalGet('media/' . $media_with_deleted_file->id(), ['query' => ['download' => '']]);
     $assert_session->statusCodeEquals(200);
     $assert_session->responseHeaderContains('Content-Disposition', ResponseHeaderBag::DISPOSITION_ATTACHMENT);
@@ -287,7 +285,7 @@ class MediaAliasDisplayControllerTest extends MediaFunctionalTestBase {
     $this->drupalGet('media/' . $media_with_deleted_file->id());
     $assert_session->statusCodeEquals(200);
     $assert_session->responseHeaderContains('Content-Type', 'text/html');
-    // Test disposition behaviour after file was deleted.
+    // Test disposition behavior after file was deleted.
     $this->drupalGet('media/' . $media_with_deleted_file->id(), ['query' => ['download' => '']]);
     $assert_session->statusCodeEquals(200);
     $assert_session->responseHeaderContains('Content-Type', 'text/html');
@@ -297,13 +295,44 @@ class MediaAliasDisplayControllerTest extends MediaFunctionalTestBase {
   /**
    * Data provider for testDisplayController().
    */
-  public function providerDisplayController() {
+  public static function providerDisplayController(): array {
     return [
       'media with custom alias' => ['/custom-media-alias', FALSE],
       'media without alias' => [NULL, FALSE],
       'private media with custom alias' => ['/custom-media-alias', TRUE],
       'private media without alias' => [NULL, TRUE],
     ];
+  }
+
+  /**
+   * Tests that page title displays as it should.
+   *
+   * @throws \Drupal\Core\Entity\EntityStorageException
+   * @throws \Behat\Mink\Exception\ExpectationException
+   */
+  public function testBlockTitleDisplay(): void {
+    // Create a few more media types.
+    for ($x = 0; $x <= 3; $x++) {
+      $media_type = $this->createMediaType('image', [
+        'id' => 'image' . $x,
+        'new_revision' => FALSE,
+      ]);
+      $media_type->setFieldMap(['name' => 'name']);
+      $media_type->save();
+    }
+
+    \Drupal::configFactory()
+      ->getEditable('media_alias_display.settings')
+      ->set('kill_switch', FALSE)
+      ->set('media_bundles', ['image1' => 'image1'])
+      ->save(TRUE);
+
+    // This will create a default 'image' type.
+    $media = $this->createMedia();
+    $this->drupalGet('media/' . $media->id());
+
+    $this->assertSession()->statusCodeEquals(200);
+    $this->assertSession()->pageTextContains('Custom name');
   }
 
 }

@@ -1,13 +1,13 @@
 name: Media Alias Display
 type: module
 description: Allows files to be displayed via media alias
-core_version_requirement: ^10
+core_version_requirement: ^10.3 || ^11
 package: Media
 configure: media_alias_display.settings_form
 dependencies:
-  - drupal:media
+  - drupal:media_library
 
-# Information added by Drupal.org packaging script on 2023-12-01
-version: '2.0.1'
+# Information added by Drupal.org packaging script on 2025-04-30
+version: '2.1.1'
 project: 'media_alias_display'
-datestamp: 1701440616
+datestamp: 1746041400

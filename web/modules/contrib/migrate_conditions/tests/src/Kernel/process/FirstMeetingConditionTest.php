@@ -76,7 +76,7 @@ class FirstMeetingConditionTest extends KernelTestBase {
   /**
    * Provides source date for testing mutiples.
    */
-  public function providerTestMultiples() {
+  public static function providerTestMultiples() {
     $tests = [
       'simple_source_scalar_out' => [
         'source_data' => [

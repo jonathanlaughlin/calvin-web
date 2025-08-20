@@ -5,7 +5,6 @@ namespace Drupal\migrate_source_directory\Plugin\migrate\source;
 use Drupal\migrate\MigrateException;
 use Drupal\migrate\Plugin\migrate\source\SourcePluginBase;
 use Drupal\migrate\Plugin\MigrationInterface;
-use Drupal\migrate\Row;
 
 /**
  * Source for a given directory path.
@@ -53,6 +52,7 @@ class Directory extends SourcePluginBase {
 
   /**
    * Regular expresion; Only use files with names matching this expression.
+   *
    * @var string
    */
   protected $fileMask;
@@ -93,7 +93,7 @@ class Directory extends SourcePluginBase {
 
     foreach ($this->configuration['directory'] as $directory) {
       if (!is_dir($directory)) {
-        throw new MigrateException('The "directory" configuration ' . $directory .' is not a valid directory path');
+        throw new MigrateException('The "directory" configuration ' . $directory . ' is not a valid directory path');
       }
     }
 

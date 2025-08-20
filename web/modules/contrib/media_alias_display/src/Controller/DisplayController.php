@@ -19,8 +19,8 @@ use Drupal\Core\StringTranslation\TranslationInterface;
 use Drupal\file\FileInterface;
 use Drupal\media\MediaInterface;
 use Drupal\media\Plugin\media\Source\File as FileMediaSource;
+use Drupal\media_alias_display\Response\CacheableBinaryFileResponse;
 use Symfony\Component\DependencyInjection\ContainerInterface;
-use Symfony\Component\HttpFoundation\BinaryFileResponse;
 use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
@@ -30,48 +30,6 @@ use Symfony\Component\HttpFoundation\ResponseHeaderBag;
  * Defines a controller to render a file with Media Alias being used.
  */
 class DisplayController extends EntityRevisionViewController {
-
-  /**
-   * The current user.
-   *
-   * @var \Drupal\Core\Session\AccountInterface
-   */
-  protected AccountInterface $currentUser;
-
-  /**
-   * The media alias display logger.
-   *
-   * @var \Drupal\Core\Logger\LoggerChannelInterface
-   */
-  protected LoggerChannelInterface $logger;
-
-  /**
-   * The current request.
-   *
-   * @var \Symfony\Component\HttpFoundation\Request
-   */
-  protected Request $request;
-
-  /**
-   * The config factory.
-   *
-   * @var \Drupal\Core\Config\ConfigFactoryInterface
-   */
-  protected ConfigFactoryInterface $configManager;
-
-  /**
-   * The stream wrapper manager.
-   *
-   * @var \Drupal\Core\StreamWrapper\StreamWrapperManagerInterface
-   */
-  protected StreamWrapperManagerInterface $streamWrapperManager;
-
-  /**
-   * The module handler.
-   *
-   * @var \Drupal\Core\Extension\ModuleHandlerInterface
-   */
-  protected ModuleHandlerInterface $moduleHandler;
 
   /**
    * The controller constructor.
@@ -84,43 +42,39 @@ class DisplayController extends EntityRevisionViewController {
    *   The date formatter.
    * @param \Drupal\Core\StringTranslation\TranslationInterface $translation
    *   The string translation manager.
-   * @param \Drupal\Core\Session\AccountInterface $current_user
+   * @param \Drupal\Core\Session\AccountInterface $currentUser
    *   Current user.
    * @param \Drupal\Core\Logger\LoggerChannelInterface $logger
    *   The media alias display logger.
-   * @param \Symfony\Component\HttpFoundation\Request $request_stack
+   * @param \Symfony\Component\HttpFoundation\Request $request
    *   Request stack.
-   * @param \Drupal\Core\Config\ConfigFactoryInterface $config
+   * @param \Drupal\Core\Config\ConfigFactoryInterface $configManager
    *   Configuration Interface.
-   * @param \Drupal\Core\StreamWrapper\StreamWrapperManagerInterface $stream_wrapper_manager
+   * @param \Drupal\Core\StreamWrapper\StreamWrapperManagerInterface $streamWrapperManager
    *   The stream wrapper manager.
-   * @param \Drupal\Core\Extension\ModuleHandlerInterface $module_handler
+   * @param \Drupal\Core\Extension\ModuleHandlerInterface $moduleHandler
    *   The module handler.
    */
-  public function __construct(EntityTypeManagerInterface $entityTypeManager,
-                              EntityRepositoryInterface $entityRepository,
-                              DateFormatterInterface $dateFormatter,
-                              TranslationInterface $translation,
-                              AccountInterface $current_user,
-                              LoggerChannelInterface $logger,
-                              Request $request_stack,
-                              ConfigFactoryInterface $config,
-                              StreamWrapperManagerInterface $stream_wrapper_manager,
-                              ModuleHandlerInterface $module_handler
+  public function __construct(
+    EntityTypeManagerInterface $entityTypeManager,
+    EntityRepositoryInterface $entityRepository,
+    DateFormatterInterface $dateFormatter,
+    TranslationInterface $translation,
+    protected AccountInterface $currentUser,
+    protected LoggerChannelInterface $logger,
+    protected Request $request,
+    protected ConfigFactoryInterface $configManager,
+    protected StreamWrapperManagerInterface $streamWrapperManager,
+    protected ModuleHandlerInterface $moduleHandler,
   ) {
     parent::__construct($entityTypeManager, $entityRepository, $dateFormatter, $translation);
-    $this->currentUser = $current_user;
-    $this->logger = $logger;
-    $this->request = $request_stack;
-    $this->configManager = $config;
-    $this->streamWrapperManager = $stream_wrapper_manager;
-    $this->moduleHandler = $module_handler;
   }
 
   /**
    * {@inheritdoc}
    */
-  public static function create(ContainerInterface $container) {
+  public static function create(ContainerInterface $container): static {
+    // @phpstan-ignore-next-line
     return new static(
       $container->get('entity_type.manager'),
       $container->get('entity.repository'),
@@ -174,7 +128,7 @@ class DisplayController extends EntityRevisionViewController {
         }
       }
 
-      if (!$allow_all_bundles && isset($allowed_bundles[$media_bundle]) && empty($allowed_bundles[$media_bundle])) {
+      if (!$allow_all_bundles && !isset($allowed_bundles[$media_bundle])) {
         return $this->updateRenderCache(parent::__invoke($media, $view_mode), $config);
       }
     }
@@ -233,11 +187,21 @@ class DisplayController extends EntityRevisionViewController {
       return $this->updateRenderCache(parent::__invoke($media, $view_mode), $config);
     }
 
-    $response = new BinaryFileResponse($uri, Response::HTTP_OK, [], $scheme !== 'private');
+    $response = new CacheableBinaryFileResponse($uri, Response::HTTP_OK, [], $scheme !== 'private');
+    $response->addCacheableDependency($media);
+    $response->addCacheableDependency($file);
+    $response->addCacheableDependency($config);
     // Force a direct download if a "dl" or "download" query string is present.
     if ($this->request->query->has('dl') || $this->request->query->has('download')) {
       $response->setContentDisposition(ResponseHeaderBag::DISPOSITION_ATTACHMENT, $file->getFilename());
     }
+    $response->getCacheableMetadata()->addCacheContexts([
+      'media_alias_display_kill_switch_toggle',
+      'url.query_args:edit-media',
+      'user.permissions',
+      'url.query_args:dl',
+      'url.query_args:download',
+    ]);
 
     if (!$response->headers->has('Content-Type')) {
       $response->headers->set('Content-Type', $file->getMimeType() ?: 'application/octet-stream');
@@ -249,13 +213,14 @@ class DisplayController extends EntityRevisionViewController {
   /**
    * Add appropriate cache tags to the render array.
    */
-  protected function updateRenderCache($response, ImmutableConfig $config) {
+  protected function updateRenderCache($response, ImmutableConfig $config): array {
     if (!is_array($response)) {
       return $response;
     }
     CacheableMetadata::createFromRenderArray($response)
       ->addCacheableDependency($config)
       ->addCacheContexts([
+        'media_alias_display_kill_switch_toggle',
         'url.query_args:dl',
         'url.query_args:download',
       ])

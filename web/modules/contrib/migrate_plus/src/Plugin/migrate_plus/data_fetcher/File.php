@@ -1,6 +1,6 @@
 <?php
 
-declare(strict_types = 1);
+declare(strict_types=1);
 
 namespace Drupal\migrate_plus\Plugin\migrate_plus\data_fetcher;
 
@@ -38,7 +38,10 @@ class File extends DataFetcherPluginBase {
    * {@inheritdoc}
    */
   public function getResponse($url): ResponseInterface {
-    $response = @file_get_contents($url);
+    $response = FALSE;
+    if (!empty($url)) {
+      $response = @file_get_contents($url);
+    }
     if ($response === FALSE) {
       throw new MigrateException('file parser plugin: could not retrieve data from ' . $url);
     }

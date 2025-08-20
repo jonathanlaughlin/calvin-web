@@ -40,7 +40,7 @@ class EvaluateConditionTest extends MigrateProcessTestCase {
   /**
    * Data provider for ::testEvaluateCondition().
    */
-  public function providerTestEvaluateCondition() {
+  public static function providerTestEvaluateCondition() {
     return [
       'true' => [
         'evaluate' => TRUE,

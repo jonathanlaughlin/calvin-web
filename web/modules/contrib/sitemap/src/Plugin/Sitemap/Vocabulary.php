@@ -2,37 +2,44 @@
 
 namespace Drupal\sitemap\Plugin\Sitemap;
 
+use Drupal\Core\Config\ConfigFactoryInterface;
+use Drupal\Core\Entity\EntityTypeManagerInterface;
+use Drupal\Core\Extension\ModuleHandlerInterface;
 use Drupal\Core\Form\FormStateInterface;
+use Drupal\Core\Routing\RouteProviderInterface;
+use Drupal\Core\StringTranslation\TranslatableMarkup;
 use Drupal\Core\Url;
+use Drupal\sitemap\Attribute\Sitemap;
+use Drupal\sitemap\Plugin\Derivative\VocabularySitemapDeriver;
 use Drupal\sitemap\SitemapBase;
 use Drupal\taxonomy\VocabularyInterface;
+use Symfony\Component\DependencyInjection\ContainerInterface;
 
 /**
- * Provides a sitemap for an taxonomy vocabulary.
- *
- * @Sitemap(
- *   id = "vocabulary",
- *   title = @Translation("Vocabulary"),
- *   description = @Translation("Vocabulary description"),
- *   settings = {
- *     "title" = NULL,
- *     "show_description" = FALSE,
- *     "show_count" = FALSE,
- *     "display_unpublished" = FALSE,
- *     "term_depth" = 9,
- *     "term_count_threshold" = 0,
- *     "customize_link" = FALSE,
- *     "term_link" = "entity.taxonomy_term.canonical|taxonomy_term",
- *     "always_link" = FALSE,
- *     "enable_rss" = FALSE,
- *     "rss_link" = "view.taxonomy_term.feed_1|arg_0",
- *     "rss_depth" = 9,
- *   },
- *   deriver = "Drupal\sitemap\Plugin\Derivative\VocabularySitemapDeriver",
- *   enabled = FALSE,
- *   vocabulary = "",
- * )
+ * Provides a sitemap for taxonomy vocabulary.
  */
+#[Sitemap(
+  id: 'vocabulary',
+  title: new TranslatableMarkup("Vocabulary"),
+  description: new TranslatableMarkup("Vocabulary description"),
+  enabled: FALSE,
+  settings: [
+    "title" => NULL,
+    "show_description" => FALSE,
+    "show_count" => FALSE,
+    "display_unpublished" => FALSE,
+    "term_depth" => 9,
+    "term_count_threshold" => 0,
+    "customize_link" => FALSE,
+    "term_link" => "entity.taxonomy_term.canonical|taxonomy_term",
+    "always_link" => FALSE,
+    "enable_rss" => FALSE,
+    "rss_link" => "view.taxonomy_term.feed_1|arg_0",
+    "rss_depth" => 9,
+  ],
+  deriver: VocabularySitemapDeriver::class,
+  vocabulary: "",
+)]
 class Vocabulary extends SitemapBase {
 
   /**
@@ -70,7 +77,45 @@ class Vocabulary extends SitemapBase {
    */
   const DEFAULT_TERM_RSS_LINK = 'view.taxonomy_term.feed_1|arg_0';
 
-  /* @todo Possible to set settings as class properties? */
+  /**
+   * A configuration factory.
+   *
+   * @var \Drupal\Core\Config\ConfigFactoryInterface
+   */
+  protected ConfigFactoryInterface $configFactory;
+
+  /**
+   * An entity type manager.
+   *
+   * @var \Drupal\Core\Entity\EntityTypeManagerInterface
+   */
+  protected EntityTypeManagerInterface $entityTypeManager;
+
+  /**
+   * A module handler.
+   *
+   * @var \Drupal\Core\Extension\ModuleHandlerInterface
+   */
+  protected ModuleHandlerInterface $moduleHandler;
+
+  /**
+   * A route provider.
+   *
+   * @var \Drupal\Core\Routing\RouteProviderInterface
+   */
+  protected RouteProviderInterface $routeProvider;
+
+  /**
+   * {@inheritdoc}
+   */
+  public static function create(ContainerInterface $container, array $configuration, $plugin_id, $plugin_definition) {
+    $instance = parent::create($container, $configuration, $plugin_id, $plugin_definition);
+    $instance->configFactory = $container->get('config.factory');
+    $instance->entityTypeManager = $container->get('entity_type.manager');
+    $instance->moduleHandler = $container->get('module_handler');
+    $instance->routeProvider = $container->get('router.route_provider');
+    return $instance;
+  }
 
   /**
    * {@inheritdoc}
@@ -80,7 +125,7 @@ class Vocabulary extends SitemapBase {
 
     // Provide the menu name as the default title.
     $vid = $this->getPluginDefinition()['vocabulary'];
-    $vocab = \Drupal::entityTypeManager()->getStorage('taxonomy_vocabulary')->load($vid);
+    $vocab = $this->entityTypeManager->getStorage('taxonomy_vocabulary')->load($vid);
     $form['title']['#default_value'] = $this->settings['title'] ?? $vocab->label();
 
     $form['show_description'] = [
@@ -209,7 +254,7 @@ class Vocabulary extends SitemapBase {
   public function view() {
     $vid = $this->pluginDefinition['vocabulary'];
     /** @var \Drupal\taxonomy\Entity\Vocabulary $vocabulary */
-    $vocabulary = \Drupal::entityTypeManager()->getStorage('taxonomy_vocabulary')->load($vid);
+    $vocabulary = $this->entityTypeManager->getStorage('taxonomy_vocabulary')->load($vid);
     $content = [];
 
     if (isset($this->settings['show_description']) && $this->settings['show_description']) {
@@ -221,7 +266,7 @@ class Vocabulary extends SitemapBase {
     $list = [];
     if ($maxDepth = $this->settings['term_depth']) {
       /** @var \Drupal\taxonomy\TermStorageInterface $termStorage */
-      $termStorage = \Drupal::entityTypeManager()->getStorage('taxonomy_term');
+      $termStorage = $this->entityTypeManager->getStorage('taxonomy_term');
 
       $hierarchyType = $termStorage->getVocabularyHierarchyType($vid);
       // Fetch the top-level terms.
@@ -254,9 +299,8 @@ class Vocabulary extends SitemapBase {
       }
     }
 
-    // @todo Test & Document
     // Add an alter hook for modules to manipulate the taxonomy term output.
-    \Drupal::moduleHandler()->alter([
+    $this->moduleHandler->alter([
       'sitemap_vocabulary', 'sitemap_vocabulary_' . $vid,
     ], $list, $vid);
 
@@ -340,7 +384,7 @@ class Vocabulary extends SitemapBase {
   protected function buildTermLink($term) {
     $vid = $this->pluginDefinition['vocabulary'];
     // @todo Add and test handling for Forum vs Vocab routes
-    if (\Drupal::service('module_handler')->moduleExists('forum') && $vid == \Drupal::config('forum.settings')->get('vocabulary')) {
+    if ($this->moduleHandler->moduleExists('forum') && $vid == $this->configFactory->get('forum.settings')->get('vocabulary')) {
       return Url::fromRoute('forum.index')->toString();
     }
 
@@ -358,7 +402,7 @@ class Vocabulary extends SitemapBase {
    *   The term object returned by TermStorage::loadTree()
    *
    * @return string|void
-   *   Returns the link builded.
+   *   Returns the built link.
    */
   protected function buildFeedLink($term) {
     $rssDepth = $this->settings['rss_depth'];
@@ -400,8 +444,8 @@ class Vocabulary extends SitemapBase {
 
     // Check for children on the term.
     // @todo Implement $termStorage at the class level.
-    $termStorage = \Drupal::entityTypeManager()->getStorage('taxonomy_term');
-    $children = $termStorage->loadChildren($object->tid);
+    $termStorage = $this->entityTypeManager->getStorage('taxonomy_term');
+    $children = $termStorage->loadTree($vid, $object->tid, 1);
     if (!$children) {
       $object->hasChildren = FALSE;
       if ($element = $this->buildSitemapTerm($object)) {
@@ -421,19 +465,14 @@ class Vocabulary extends SitemapBase {
     $currentDepth++;
 
     if ($maxDepth >= $currentDepth) {
-      $child_objects = $termStorage->loadTree($vid, $object->tid, 1);
-
-      /** @var \Drupal\taxonomy\TermInterface[] $children */
+      /** @var \Drupal\taxonomy\TermInterface $child */
       foreach ($children as $child) {
-        foreach ($child_objects as $child_object) {
-          if (!$display_unpublished && empty($child_object->status)) {
-            continue;
-          }
-          if ($child_object->tid == $child->id()) {
-            $this->buildlist($object_children, $child_object, $vid, $currentDepth, $maxDepth, $display_unpublished);
-          }
+        if (!$display_unpublished && empty($child->status)) {
+          continue;
         }
+        $this->buildList($object_children, $child, $vid, $currentDepth, $maxDepth, $display_unpublished);
       }
+      $currentDepth--;
     }
   }
 
@@ -491,7 +530,7 @@ class Vocabulary extends SitemapBase {
    *   The term id.
    *
    * @return string
-   *   Returns the url builded.
+   *   Returns the built url.
    */
   protected function buildLink($string, $tid) {
     $parts = $this->splitRouteArg($string);
@@ -532,11 +571,8 @@ class Vocabulary extends SitemapBase {
   protected function validateCustomRoute($string) {
     $parts = $this->splitRouteArg($string);
 
-    /** @var \Drupal\Core\Routing\RouteProviderInterface $route_provider */
-    $route_provider = \Drupal::service('router.route_provider');
-
     try {
-      $route = $route_provider->getRouteByName($parts['route']);
+      $this->routeProvider->getRouteByName($parts['route']);
       // @todo Determine if $route has the provided $parts['arg'] parameter.
     }
     catch (\Exception $e) {

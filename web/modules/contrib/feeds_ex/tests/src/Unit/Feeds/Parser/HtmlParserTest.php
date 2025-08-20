@@ -21,7 +21,6 @@ class HtmlParserTest extends ParserTestBase {
 
     $configuration = ['feed_type' => $this->feedType];
     $utility = new XmlUtility();
-    $utility->setStringTranslation($this->getStringTranslationStub());
     $this->parser = new HtmlParser($configuration, 'html', [], $utility);
     $this->parser->setStringTranslation($this->getStringTranslationStub());
     $this->parser->setFeedsExMessenger(new TestMessenger());
@@ -42,7 +41,7 @@ class HtmlParserTest extends ParserTestBase {
 
     $this->feedType->expects($this->any())
       ->method('getCustomSources')
-      ->will($this->returnValue([
+      ->willReturn([
         'title' => [
           'label' => 'Title',
           'value' => 'h3',
@@ -51,7 +50,7 @@ class HtmlParserTest extends ParserTestBase {
           'label' => 'Description',
           'value' => 'p',
         ],
-      ]));
+      ]);
 
     $result = $this->parser->parse($this->feed, $fetcher_result, $this->state);
     $this->assertCount(3, $result);
@@ -79,7 +78,7 @@ class HtmlParserTest extends ParserTestBase {
 
     $this->feedType->expects($this->any())
       ->method('getCustomSources')
-      ->will($this->returnValue([
+      ->willReturn([
         'title' => [
           'label' => 'Title',
           'value' => 'h3',
@@ -89,7 +88,7 @@ class HtmlParserTest extends ParserTestBase {
           'value' => 'p',
           'raw' => TRUE,
         ],
-      ]));
+      ]);
 
     $result = $this->parser->parse($this->feed, $fetcher_result, $this->state);
     $this->assertCount(3, $result);
@@ -117,7 +116,7 @@ class HtmlParserTest extends ParserTestBase {
 
     $this->feedType->expects($this->any())
       ->method('getCustomSources')
-      ->will($this->returnValue([
+      ->willReturn([
         'title' => [
           'label' => 'Title',
           'value' => 'h3',
@@ -128,7 +127,7 @@ class HtmlParserTest extends ParserTestBase {
           'raw' => TRUE,
           'inner' => TRUE,
         ],
-      ]));
+      ]);
 
     $result = $this->parser->parse($this->feed, $fetcher_result, $this->state);
     $this->assertCount(3, $result);
@@ -156,7 +155,7 @@ class HtmlParserTest extends ParserTestBase {
 
     $this->feedType->expects($this->any())
       ->method('getCustomSources')
-      ->will($this->returnValue([
+      ->willReturn([
         'title' => [
           'label' => 'Title',
           'value' => 'h3',
@@ -165,7 +164,7 @@ class HtmlParserTest extends ParserTestBase {
           'label' => 'Description',
           'value' => 'p',
         ],
-      ]));
+      ]);
 
     $result = $this->parser->parse($this->feed, $fetcher_result, $this->state);
     $this->assertCount(3, $result);
@@ -194,7 +193,7 @@ class HtmlParserTest extends ParserTestBase {
 
     $this->feedType->expects($this->any())
       ->method('getCustomSources')
-      ->will($this->returnValue([
+      ->willReturn([
         'title' => [
           'label' => 'Title',
           'value' => 'h3',
@@ -203,7 +202,7 @@ class HtmlParserTest extends ParserTestBase {
           'label' => 'Description',
           'value' => 'p',
         ],
-      ]));
+      ]);
 
     $result = $this->parser->parse($this->feed, $fetcher_result, $this->state);
     $this->assertCount(3, $result);
@@ -219,7 +218,8 @@ class HtmlParserTest extends ParserTestBase {
    *
    * @todo turned off, because unsure if this is still needed.
    */
-  public function _testLinkIsSet() {
+  public function testLinkIsSet() {
+    $this->markTestIncomplete();
     $this->setProperty($this->feed, 'config', [
       'FeedsFileFetcher' => [
         'source' => 'file fetcher source path',
@@ -238,7 +238,7 @@ class HtmlParserTest extends ParserTestBase {
   public function testEmptyFeed() {
     $this->feedType->expects($this->any())
       ->method('getCustomSources')
-      ->will($this->returnValue([]));
+      ->willReturn([]);
     $this->parser->parse($this->feed, new RawFetcherResult(' ', $this->fileSystem), $this->state);
     $this->assertEmptyFeedMessage($this->parser->getMessenger()->getMessages());
   }

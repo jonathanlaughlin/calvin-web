@@ -1,6 +1,6 @@
 <?php
 
-declare(strict_types = 1);
+declare(strict_types=1);
 
 namespace Drupal\Tests\avif\Unit;
 
@@ -25,7 +25,7 @@ class AvifTest extends UnitTestCase {
   /**
    * Data provider for ::testGetAvifSrcset.
    */
-  public function providerGetAvifSrcset(): array {
+  public static function providerGetAvifSrcset(): array {
     return [
       'jpg' => [
         '/test-image.jpg',

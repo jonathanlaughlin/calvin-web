@@ -1,13 +1,13 @@
 <?php
 
-declare(strict_types = 1);
+declare(strict_types=1);
 
 namespace Drupal\Tests\multivalue_form_element\Functional;
 
 use Drupal\Tests\BrowserTestBase;
 
 /**
- * Tests the required property behaviour on multi-value elements.
+ * Tests the required property behavior on multi-value elements.
  *
  * @group multivalue_form_element
  */

@@ -1,14 +1,13 @@
 .glb-claro-details {
-  margin-top: 0!important;
+  margin-top: 0 !important;
   margin-right: -$offcanvasPadding !important;
-  margin-bottom: 0!important;
+  margin-bottom: 0 !important;
   margin-left: -$offcanvasPadding !important;
   border: 0 none !important;
   border-top: 1px solid var(--gin-border-color) !important;
   border-bottom: 1px solid var(--gin-border-color) !important;
   border-radius: 0 !important;
   background-color: transparent !important;
-
 
   & + .glb-claro-details {
     border-top: 0 !important;
@@ -85,10 +84,7 @@
       box-shadow: inset 0 0 0 3px #26a769 !important;
     }
   }
-
-
 }
-
 
 .gin--dark-mode {
   .glb-claro-details__summary {

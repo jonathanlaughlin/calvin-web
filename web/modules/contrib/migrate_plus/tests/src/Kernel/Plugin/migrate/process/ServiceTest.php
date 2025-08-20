@@ -1,6 +1,6 @@
 <?php
 
-declare(strict_types = 1);
+declare(strict_types=1);
 
 namespace Drupal\Tests\migrate_plus\Kernel\Plugin\migrate\process;
 
@@ -89,7 +89,7 @@ final class ServiceTest extends KernelTestBase {
   /**
    * Data provider for testInvalidConfig.
    */
-  public function providerConfig(): array {
+  public static function providerConfig(): array {
     return [
       'missing service name' => [
         'configuration' => [],

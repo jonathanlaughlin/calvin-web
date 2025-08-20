@@ -5,7 +5,7 @@ package: Testing
 dependencies:
   - drupal:media_library_theme_reset
 
-# Information added by Drupal.org packaging script on 2022-12-09
-version: '8.x-1.5'
+# Information added by Drupal.org packaging script on 2024-09-20
+version: '2.0.0-beta1'
 project: 'media_library_theme_reset'
-datestamp: 1670618182
+datestamp: 1726815058

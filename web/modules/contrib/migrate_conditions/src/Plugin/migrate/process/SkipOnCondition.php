@@ -3,7 +3,6 @@
 namespace Drupal\migrate_conditions\Plugin\migrate\process;
 
 use Drupal\Component\Plugin\PluginManagerInterface;
-use Drupal\migrate\MigrateSkipProcessException;
 use Drupal\migrate\MigrateExecutableInterface;
 use Drupal\migrate\Row;
 use Drupal\migrate\MigrateSkipRowException;
@@ -96,7 +95,7 @@ class SkipOnCondition extends ProcessPluginWithConditionBase {
   }
 
   /**
-   * Skips the current row when value is not set.
+   * Skips the current row when condition is met.
    *
    * @param mixed $value
    *   The input value.
@@ -135,7 +134,7 @@ class SkipOnCondition extends ProcessPluginWithConditionBase {
   }
 
   /**
-   * Stops processing the current property when value is not set.
+   * Stops processing the current property when condition is met.
    *
    * @param mixed $value
    *   The input value.
@@ -147,16 +146,13 @@ class SkipOnCondition extends ProcessPluginWithConditionBase {
    *   The destination property currently worked on. This is only used together
    *   with the $row above.
    *
-   * @return mixed
-   *   The input value, $value, if it is not empty.
-   *
-   * @throws \Drupal\migrate\MigrateSkipProcessException
-   *   Thrown if the source property is not set and rest of the process should
-   *   be skipped.
+   * @return mixed|null
+   *   The input value, $value, if condition is not met, null otherwise.
    */
   public function process($value, MigrateExecutableInterface $migrate_executable, Row $row, $destination_property) {
     if ($this->condition->evaluate($value, $row)) {
-      throw new MigrateSkipProcessException();
+      $this->stopPipeline();
+      return NULL;
     }
     $this->multiple = is_array($value);
     return $value;

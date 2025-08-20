@@ -6,7 +6,7 @@ use Drupal\Core\Access\AccessResult;
 use Drupal\KernelTests\KernelTestBase;
 use Drupal\oembed_lazyload\Access\OembedLazyloadIframeAccessCheck;
 use Drupal\oembed_lazyload\IframeUrlHelper;
-use Symfony\Component\DependencyInjection\ParameterBag\ParameterBagInterface;
+use Symfony\Component\HttpFoundation\InputBag;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\RequestStack;
 
@@ -54,7 +54,7 @@ class OEmbedLazyloadIframeAccessCheckTest extends KernelTestBase {
     $request_stack->method('getCurrentRequest')
       ->willReturn($request);
 
-    $this->query = $this->createMock(ParameterBagInterface::class);
+    $this->query = new InputBag();
 
     $request->query = $this->query;
 
@@ -73,10 +73,8 @@ class OEmbedLazyloadIframeAccessCheckTest extends KernelTestBase {
         'url.query_args:oembed_lazyload',
       ]);
 
-    $this->query
-      ->method('has')
-      ->with('oembed_lazyload')
-      ->willReturn(FALSE);
+    $this->query->replace([]);
+
     static::assertEquals($expected, $this->instance->access());
   }
 
@@ -84,28 +82,13 @@ class OEmbedLazyloadIframeAccessCheckTest extends KernelTestBase {
    * Tests that the access check forbids access if there is a hash mismatch.
    */
   public function testForbidden() {
-    $this->query
-      ->method('has')
-      ->with('oembed_lazyload')
-      ->willReturn(TRUE);
 
-    $query = [
+    $this->query->replace([
+      'oembed_lazyload' => '1',
       'oembed_lazyload_hash' => 'some hash',
       'provider' => 'some provider',
       'options' => ['some' => 'options'],
-    ];
-
-    $callback = function($key) use ($query) {
-      return $query[$key];
-    };
-
-    $this->query
-      ->method('get')
-      ->willReturnCallback($callback);
-
-    $this->query
-      ->method('all')
-      ->willReturnCallback($callback);
+    ]);
 
     $this->oembedLazyloadIframeUrlHelper
       ->method('getHash')
@@ -126,28 +109,12 @@ class OEmbedLazyloadIframeAccessCheckTest extends KernelTestBase {
    * Tests that the access check allows access if there is a hash match.
    */
   public function testAllowed() {
-    $this->query
-      ->method('has')
-      ->with('oembed_lazyload')
-      ->willReturn(TRUE);
-
-    $query = [
+    $this->query->replace([
+      'oembed_lazyload' => '1',
       'oembed_lazyload_hash' => 'some hash',
       'provider' => 'some provider',
       'options' => ['some' => 'options'],
-    ];
-
-    $callback = function($key) use ($query) {
-      return $query[$key];
-    };
-
-    $this->query
-      ->method('get')
-      ->willReturnCallback($callback);
-
-    $this->query
-      ->method('all')
-      ->willReturnCallback($callback);
+    ]);
 
     $this->oembedLazyloadIframeUrlHelper
       ->method('getHash')

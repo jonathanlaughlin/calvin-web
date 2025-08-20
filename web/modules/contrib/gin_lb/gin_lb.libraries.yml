@@ -20,6 +20,7 @@ gin_lb_init:
     - core/jquery
     - core/once
     - core/drupal
+    - gin/tooltip
     - gin/sidebar
 
 offcanvas:

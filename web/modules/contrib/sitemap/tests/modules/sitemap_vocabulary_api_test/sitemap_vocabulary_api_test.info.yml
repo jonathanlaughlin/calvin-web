@@ -1,0 +1,7 @@
+name: 'Sitemap vocabulary API test'
+type: module
+core_version_requirement: ^10.2 || ^11
+package: Testing
+dependencies:
+  - drupal:taxonomy
+  - sitemap:sitemap

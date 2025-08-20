@@ -40,7 +40,7 @@ class FirstMeetingConditionTest extends MigrateProcessTestCase {
   /**
    * Data provider for ::testFirstMeetingCondition().
    */
-  public function providerTestFirstMeetingCondition() {
+  public static function providerTestFirstMeetingCondition() {
     return [
       [
         'value' => ['one', 'two', 'three'],

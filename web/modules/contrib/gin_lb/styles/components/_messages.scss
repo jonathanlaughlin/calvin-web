@@ -10,15 +10,26 @@
   padding: 1em !important;
   border: 2px solid transparent !important;
   border-radius: $borderMedium !important;
-  box-shadow: 10px 10px 30px #c1c1d2,
-              -6px -6px 16px scale-color($colorAppBackgroundShadow, $lightness: -2%) !important;
-  font-family: Inter, -apple-system, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  box-shadow:
+    10px 10px 30px #c1c1d2,
+    -6px -6px 16px scale-color($colorAppBackgroundShadow, $lightness: -2%) !important;
+  font-family:
+    Inter,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Oxygen-Sans,
+    Ubuntu,
+    Cantarell,
+    "Helvetica Neue",
+    sans-serif;
 
   .gin--dark-mode & {
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05) !important;
   }
 
-  &, &-list {
+  &,
+  &-list {
     max-width: 960px !important;
     margin: 20px auto !important;
     padding-right: 20px;
@@ -44,7 +55,7 @@
 
   .glb-messages__header {
     position: relative !important;
-    margin-bottom: .5em !important;
+    margin-bottom: 0.5em !important;
     background-image: none !important;
 
     &::before {
@@ -68,7 +79,7 @@
 
       &::before {
         background-color: var(--gin-color-info-light) !important;
-        mask-image: icon('info') !important;
+        mask-image: icon("info") !important;
         mask-repeat: no-repeat !important;
         mask-position: center left !important;
       }
@@ -82,7 +93,7 @@
     .glb-messages__header {
       &::before {
         background-color: var(--gin-color-green-light) !important;
-        mask-image: icon('status');
+        mask-image: icon("status");
         mask-repeat: no-repeat;
         mask-position: center left;
       }
@@ -96,7 +107,7 @@
     .glb-messages__header {
       &::before {
         background-color: var(--gin-color-warning-light) !important;
-        mask-image: icon('warning') !important;
+        mask-image: icon("warning") !important;
         mask-repeat: no-repeat !important;
         mask-position: center left !important;
       }
@@ -113,7 +124,7 @@
     .glb-messages__header {
       &::before {
         background-color: var(--gin-color-danger-light) !important;
-        mask-image: icon('error') !important;
+        mask-image: icon("error") !important;
         mask-repeat: no-repeat !important;
         mask-position: center left !important;
       }

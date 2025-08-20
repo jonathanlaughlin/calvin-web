@@ -1,6 +1,6 @@
 <?php
 
-declare(strict_types = 1);
+declare(strict_types=1);
 
 namespace Drupal\multivalue_form_element\Element;
 
@@ -9,8 +9,9 @@ use Drupal\Component\Utility\NestedArray;
 use Drupal\Component\Utility\SortArray;
 use Drupal\Core\Field\FieldStorageDefinitionInterface;
 use Drupal\Core\Form\FormStateInterface;
+use Drupal\Core\Render\Attribute\FormElement;
 use Drupal\Core\Render\Element;
-use Drupal\Core\Render\Element\FormElement;
+use Drupal\Core\Render\Element\FormElementBase;
 
 /**
  * Provides a multi-value form element.
@@ -23,7 +24,7 @@ use Drupal\Core\Render\Element\FormElement;
  *   value is "Add another item".
  *
  * Use this element as a wrapper for other form elements. They will be repeated
- * based on the cardinality specified, organised under a "delta", similar to
+ * based on the cardinality specified, organized under a "delta", similar to
  * field widgets. Deltas are sortable.
  * Example of an element that allows to specify unlimited job title strings:
  * @code
@@ -40,7 +41,7 @@ use Drupal\Core\Render\Element\FormElement;
  *
  * Example of an element with multiple form elements inside. Each "delta" will
  * contain all the children of the main element. This example allows to specify
- * up to three pairs of name/e-mail values:
+ * up to three pairs of name/email values:
  * @code
  * $form['contacts'] = [
  *   '#type' => 'multivalue',
@@ -88,7 +89,7 @@ use Drupal\Core\Render\Element\FormElement;
  * structure, including the child element name.
  *
  * The element can be marked as required. The required will apply *only* to the
- * first delta. This behaviour is consistent with entity fields.
+ * first delta. This behavior is consistent with entity fields.
  * How child elements are marked as required depends on their own #required
  * property.
  * Given the multi-value element is marked as required:
@@ -121,10 +122,9 @@ use Drupal\Core\Render\Element\FormElement;
  * If you want to have some children required in all the deltas, use #states
  * to mark the wanted elements as required if one of the other children is
  * filled.
- *
- * @FormElement("multivalue")
  */
-class MultiValue extends FormElement {
+#[FormElement('multivalue')]
+class MultiValue extends FormElementBase {
 
   /**
    * Value indicating that an instance of this element accepts unlimited values.

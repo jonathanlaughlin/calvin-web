@@ -23,7 +23,7 @@ class OrConditionTest extends LogicalConditionTestBase {
   /**
    * Data provider for ::testConfigurationValidation().
    */
-  public function providerTestConfigurationValidation() {
+  public static function providerTestConfigurationValidation() {
     return [
       [
         'configuration' => [],
@@ -62,7 +62,7 @@ class OrConditionTest extends LogicalConditionTestBase {
   /**
    * Data provider for ::testEvaluate().
    */
-  public function providerTestEvaluate() {
+  public static function providerTestEvaluate() {
     return [
       [
         'source' => 123,

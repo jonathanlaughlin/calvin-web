@@ -1,10 +1,11 @@
 <?php
 
-declare(strict_types = 1);
+declare(strict_types=1);
 
 namespace Drupal\avif_test\Plugin\AvifProcessor;
 
 use Drupal\avif\Plugin\AvifProcessorBase;
+use Drupal\Core\File\FileExists;
 use Drupal\Core\File\FileSystemInterface;
 use Drupal\Core\Plugin\ContainerFactoryPluginInterface;
 use Drupal\Core\StringTranslation\StringTranslationTrait;
@@ -51,7 +52,7 @@ class AvifTestProcessor extends AvifProcessorBase implements ContainerFactoryPlu
       return FALSE;
     }
     $this->logger->debug(sprintf('Converting %s to %s with quality %d', $image_uri, $destination, $quality));
-    $this->fileSystem->copy($image_uri, $destination, FileSystemInterface::EXISTS_REPLACE);
+    $this->fileSystem->copy($image_uri, $destination, FileExists::Replace);
     return TRUE;
   }
 

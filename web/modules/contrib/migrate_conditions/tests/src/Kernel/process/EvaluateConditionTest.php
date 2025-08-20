@@ -84,7 +84,7 @@ class EvaluateConditionTest extends KernelTestBase {
   /**
    * Provides source date for testing mutiples.
    */
-  public function providerTestMultiples() {
+  public static function providerTestMultiples() {
     $tests = [
       [
         'source_data' => [

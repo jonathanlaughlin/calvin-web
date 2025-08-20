@@ -38,7 +38,7 @@ abstract class LogicalConditionTestBase extends UnitTestCase {
   /**
    * Data provider for ::testConfigurationValidation().
    */
-  public function providerTestConfigurationValidation() {
+  public static function providerTestConfigurationValidation() {
     return [];
   }
 
@@ -95,7 +95,7 @@ abstract class LogicalConditionTestBase extends UnitTestCase {
   /**
    * Data provider for ::testEvaluate().
    */
-  public function providerTestEvaluate() {
+  public static function providerTestEvaluate() {
     return [];
   }
 
@@ -122,7 +122,7 @@ abstract class LogicalConditionTestBase extends UnitTestCase {
   /**
    * Data provider for ::testEvaluateExceptions().
    */
-  public function providerTestEvaluateExceptions() {
+  public static function providerTestEvaluateExceptions() {
     return [
       [
         'source' => 123,

@@ -23,6 +23,6 @@
     }
   ],
   "require-dev": {
-    "drupal/imagemagick": "^3.4"
+    "drupal/imagemagick": "^4.0.2"
   }
 }

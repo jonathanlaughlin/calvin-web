@@ -87,7 +87,7 @@ class ThemeSuggestionsAlter implements ContainerInjectionInterface {
   public function __construct(
     RouteMatchInterface $currentRouteMatch,
     RequestStack $requestStack,
-    ContextValidatorInterface $contextValidator
+    ContextValidatorInterface $contextValidator,
   ) {
     $this->currentRouteMatch = $currentRouteMatch;
     $this->requestStack = $requestStack;

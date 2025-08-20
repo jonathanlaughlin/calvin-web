@@ -1,0 +1,13 @@
+{
+    "name": "drupal/link_description",
+    "type": "drupal-module",
+    "description": "Extends core link field module by adding a link description option.",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://www.drupal.org/project/link_description",
+    "require": {
+        "php": ">=8.1"
+    },
+    "require-dev": {
+        "drupal/core-recommended": "^10 || ^11"
+    }
+}

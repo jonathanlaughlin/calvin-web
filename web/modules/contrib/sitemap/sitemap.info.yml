@@ -1,5 +1,6 @@
 name: 'Sitemap'
 type: module
 description: 'Display a sitemap.'
-core_version_requirement: ^9.1 || ^10
+core_version_requirement: ^10.2 || ^11
+php: 8.1
 configure: sitemap.settings

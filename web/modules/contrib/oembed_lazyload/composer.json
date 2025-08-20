@@ -1,5 +1,6 @@
 {
     "name": "drupal/oembed_lazyload",
+    "description": "Facilitates the lazy loading of oembed resources.",
     "type": "drupal-module",
     "authors": [
         {

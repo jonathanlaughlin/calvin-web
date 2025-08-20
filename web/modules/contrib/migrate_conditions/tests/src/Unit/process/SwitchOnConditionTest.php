@@ -36,7 +36,7 @@ class SwitchOnConditionTest extends MigrateProcessTestCase {
   /**
    * Data provider for ::testSwitchOnCondition().
    */
-  public function providerTestSwitchOnCondition() {
+  public static function providerTestSwitchOnCondition() {
     return [
       [
         'configuration' => [
@@ -87,7 +87,7 @@ class SwitchOnConditionTest extends MigrateProcessTestCase {
   /**
    * Data provider for ::testConstructorValidation().
    */
-  public function providerTestConstructorValidation() {
+  public static function providerTestConstructorValidation() {
     return [
       'no cases' => [
         'configuration' => [

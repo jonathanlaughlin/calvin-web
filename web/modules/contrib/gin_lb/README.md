@@ -46,16 +46,3 @@ function MYTHEME_theme_suggestions_alter(array &$suggestions, array $variables, 
   }
 }
 ```
-
-
-## Maintainers
-
-Current maintainers:
-- Christian Wiedemann - [Christian.wiedemann](https://www.drupal.org/user/861002)
-- Rafael Schally - [sch4lly](https://www.drupal.org/user/856550)
-- Stangl David - [Duwid](https://www.drupal.org/user/2693877)
-- Florent Torregrosa - [Grimreaper](https://www.drupal.org/user/2388214)
-
-Supporting organizations:
-- [keytec GmbH & Co. KG](https://www.drupal.org/keytec-gmbh-co-kg)
-- [Smile](https://www.drupal.org/smile)

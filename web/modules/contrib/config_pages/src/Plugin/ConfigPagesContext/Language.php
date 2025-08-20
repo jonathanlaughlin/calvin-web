@@ -63,7 +63,7 @@ class Language extends ConfigPagesContextBase {
    *   Return the label of the context.
    */
   public function getLabel() {
-    return $this->languageManager->getCurrentLanguage()->getName();
+    return $this->languageManager->getCurrentLanguage(LanguageInterface::TYPE_URL)->getName();
   }
 
   /**

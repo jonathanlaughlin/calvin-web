@@ -2,11 +2,11 @@ name: Link with description
 type: module
 description: Extends core link field module by adding a link description option.
 package: Custom
-core_version_requirement: ^8 || ^9 || ^10
+core_version_requirement: ^10 || ^11
 dependencies:
   - drupal:link
 
-# Information added by Drupal.org packaging script on 2023-06-22
-version: '1.0.2'
+# Information added by Drupal.org packaging script on 2025-01-30
+version: '1.1.0'
 project: 'link_description'
-datestamp: 1687427714
+datestamp: 1738247500

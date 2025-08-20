@@ -5,9 +5,9 @@ package: Entity
 dependencies:
   - drupal:text
 configure: entity.config_pages.collection
-core_version_requirement: ^8 || ^9 || ^10
+core_version_requirement: ^8 || ^9 || ^10 || ^11
 
-# Information added by Drupal.org packaging script on 2023-07-08
-version: '8.x-2.15'
+# Information added by Drupal.org packaging script on 2025-07-30
+version: '8.x-2.18'
 project: 'config_pages'
-datestamp: 1688847931
+datestamp: 1753876821

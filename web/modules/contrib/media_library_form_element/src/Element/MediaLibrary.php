@@ -62,7 +62,9 @@ class MediaLibrary extends FormElement {
       $entity_ids = [$default_value['media_selection_id']];
     }
     else {
-      $entity_ids = array_filter(explode(',', $default_value ?? ''));
+      if (is_string($default_value)) {
+        $entity_ids = array_filter(explode(',', $default_value ?: ''));
+      }
     }
 
     if (!empty($entity_ids)) {
@@ -84,6 +86,7 @@ class MediaLibrary extends FormElement {
     $parents = $element['#parents'];
     $field_name = array_pop($parents);
     $attributes = $element['#attributes'] ?? [];
+    $wrapper_attributes = $element['#wrapper_attributes'] ?? [];
     // Create an ID suffix from the parents to make sure each widget is unique.
     $id_suffix = $parents ? '-' . implode('-', $parents) : '';
     $field_widget_id = implode('', array_filter([$field_name, $id_suffix]));
@@ -95,10 +98,10 @@ class MediaLibrary extends FormElement {
       [
         '#target_bundles' => !empty($allowed_media_type_ids) ? $allowed_media_type_ids : FALSE,
         '#cardinality' => $element['#cardinality'] ?? 1,
-        '#attributes' => [
+        '#attributes' => array_merge_recursive($wrapper_attributes, [
           'id' => $wrapper_id,
           'class' => ['media-library-form-element'],
-        ],
+        ]),
         '#modal_selector' => '#modal-media-library',
         '#attached' => [
           'library' => [

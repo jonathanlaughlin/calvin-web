@@ -5,6 +5,7 @@ namespace Drupal\oauth_login_oauth2\Form;
 use Drupal\Core\Form\FormStateInterface;
 use Drupal\Core\Form\FormBase;
 use Drupal\oauth_login_oauth2\Utilities;
+use Drupal\Core\Url;
 
 /**
  * Class for troubleshooting issues in module.
@@ -22,8 +23,7 @@ class MoOAuthTroubleshoot extends FormBase {
    * Showing Settings form.
    */
   public function buildForm(array $form, FormStateInterface $form_state) {
-    global $base_url;
-
+    $base_url = \Drupal::request()->getSchemeAndHttpHost().\Drupal::request()->getBasePath();
     $form['markup_library'] = [
       '#attached' => [
         'library' => [
@@ -47,7 +47,7 @@ class MoOAuthTroubleshoot extends FormBase {
       '#type' => 'checkbox',
       '#title' => t('Enable Logging'),
       '#default_value' => \Drupal::config('oauth_login_oauth2.settings')->get('miniorange_oauth_client_enable_logging'),
-      '#description' => 'Enabling this checkbox will add loggers under the <a href="' . $base_url . '/admin/reports/dblog?type%5B%5D=oauth_login_oauth2" target="_blank">Reports</a> section',
+      '#description' => t('Enabling this checkbox will add loggers under the ').'<a href="' . Url::fromRoute('dblog.overview', ['type' => 'oauth_login_oauth2'])->toString() . '" target="_blank">'.t('Reports').'</a>'.t(' section'),
       '#suffix' => '<br>',
       '#prefix' => '<hr>',
     ];
@@ -68,7 +68,7 @@ class MoOAuthTroubleshoot extends FormBase {
       '#value' => t('Download Module Logs'),
       '#limit_validation_errors' => [],
       '#submit' => ['::miniorange_module_logs'],
-      '#prefix' => '<hr> Click on the button below to download module related logs.<br><br>',
+      '#prefix' => '<hr> '.t('Click on the button below to download module related logs.').'<br><br>',
     ];
 
     $form['mo_markup_div_imp'] = ['#markup' => '</div>'];
@@ -85,7 +85,6 @@ class MoOAuthTroubleshoot extends FormBase {
    *   The formstate.
    */
   public function submitForm(array &$form, FormStateInterface $form_state) {
-    global $base_url;
     $form_values = $form_state->getValues();
     $enable_logs = $form_values['miniorange_oauth_client_enable_logging'];
     \Drupal::configFactory()->getEditable('oauth_login_oauth2.settings')->set('miniorange_oauth_client_enable_logging', $enable_logs)->save();

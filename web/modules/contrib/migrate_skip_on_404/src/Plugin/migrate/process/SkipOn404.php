@@ -2,7 +2,6 @@
 
 namespace Drupal\migrate_skip_on_404\Plugin\migrate\process;
 
-use Drupal\migrate\MigrateSkipProcessException;
 use Drupal\migrate\ProcessPluginBase;
 use Drupal\migrate\MigrateExecutableInterface;
 use Drupal\migrate\Row;
@@ -82,7 +81,8 @@ class SkipOn404 extends ProcessPluginBase implements ContainerFactoryPluginInter
    */
   public function process($value, MigrateExecutableInterface $migrate_executable, Row $row, $destination_property) {
     if (!$this->checkFile($value)) {
-      throw new MigrateSkipProcessException();
+      $this->stopPipeline();
+      return NULL;
     }
     return $value;
   }

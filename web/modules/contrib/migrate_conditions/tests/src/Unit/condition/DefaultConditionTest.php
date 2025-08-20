@@ -21,7 +21,7 @@ class DefaultConditionTest extends ConditionTestBase {
   /**
    * Data provider for ::testEvaluate().
    */
-  public function providerTestEvaluate() {
+  public static function providerTestEvaluate() {
     return [
       [
         'source' => 123,

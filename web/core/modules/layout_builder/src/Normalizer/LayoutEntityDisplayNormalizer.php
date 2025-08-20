@@ -4,7 +4,6 @@ namespace Drupal\layout_builder\Normalizer;
 
 use Drupal\layout_builder\Entity\LayoutEntityDisplayInterface;
 use Drupal\serialization\Normalizer\ConfigEntityNormalizer;
-use Drupal\layout_builder\Section;
 
 /**
  * Normalizes/denormalizes LayoutEntityDisplay objects into an array structure.
@@ -17,14 +16,11 @@ class LayoutEntityDisplayNormalizer extends ConfigEntityNormalizer {
   /**
    * {@inheritdoc}
    */
-  public function normalize($object, $format = NULL, array $context = []): array|string|int|float|bool|\ArrayObject|NULL {
-    $data = parent::normalize($object, $format, $context);
-    if (!empty($data['third_party_settings']['layout_builder']['sections'])) {
-      $sections = &$data['third_party_settings']['layout_builder']['sections'];
-      $sections = array_map(static function (Section $section) {
-        return $section->toArray();
-      }, $sections);
-    }
+  protected static function getDataWithoutInternals(array $data) {
+    $data = parent::getDataWithoutInternals($data);
+    // Do not expose the actual layout sections in normalization.
+    // @todo Determine what to expose here in
+    //   https://www.drupal.org/node/2942975.
     unset($data['third_party_settings']['layout_builder']['sections']);
     return $data;
   }
@@ -36,17 +32,6 @@ class LayoutEntityDisplayNormalizer extends ConfigEntityNormalizer {
     return [
       LayoutEntityDisplayInterface::class => TRUE,
     ];
-  }
-
-  /**
-   * {@inheritdoc}
-   */
-  public function denormalize($data, $class, $format = NULL, array $context = []): mixed {
-    if (!empty($data['third_party_settings']['layout_builder']['sections'])) {
-      $sections = &$data['third_party_settings']['layout_builder']['sections'];
-      $sections = array_map([Section::class, 'fromArray'], $sections);
-    }
-    return parent::denormalize($data, $class, $format, $context);
   }
 
 }

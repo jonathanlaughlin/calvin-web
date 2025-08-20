@@ -1,11 +1,10 @@
 <?php
 
-declare(strict_types = 1);
+declare(strict_types=1);
 
 namespace Drupal\Tests\avif\Kernel;
 
 use Drupal\avif\Plugin\AvifProcessor\ImageMagick;
-use Drupal\Tests\imagemagick\Kernel\ToolkitSetupTrait;
 
 /**
  * Tests the ImageMagickProcessor class.
@@ -15,7 +14,6 @@ use Drupal\Tests\imagemagick\Kernel\ToolkitSetupTrait;
  */
 class ImageMagickProcessorTest extends ProcessorTestBase {
 
-  use ToolkitSetupTrait;
   use AvifFileSystemTrait;
 
   /**
@@ -38,7 +36,7 @@ class ImageMagickProcessorTest extends ProcessorTestBase {
       'binaries' => 'imagemagick',
       'quality' => 100,
       'debug' => TRUE,
-      'locale' => 'en_US.UTF-8 C.UTF-8',
+      'imagemagick_version' => 'v7',
     ]);
     $config = \Drupal::configFactory()->getEditable('imagemagick.settings');
     $formats = $config->get('image_formats');

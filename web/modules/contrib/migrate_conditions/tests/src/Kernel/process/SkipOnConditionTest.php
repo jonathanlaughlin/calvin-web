@@ -75,7 +75,7 @@ class SkipOnConditionTest extends KernelTestBase {
   /**
    * Provides source date for testing mutiples.
    */
-  public function providerTestMultiples() {
+  public static function providerTestMultiples() {
     $tests = [
       'scalar_source' => [
         'source_data' => [

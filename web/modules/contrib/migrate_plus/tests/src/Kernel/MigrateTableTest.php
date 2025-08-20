@@ -1,6 +1,6 @@
 <?php
 
-declare(strict_types = 1);
+declare(strict_types=1);
 
 namespace Drupal\Tests\migrate_plus\Kernel;
 
@@ -111,7 +111,7 @@ class MigrateTableTest extends MigrateTestBase {
    * @return array
    *   The migration definition.
    */
-  public function tableDestinationMigration() {
+  public static function tableDestinationMigration(): array {
     return [
       'dummy table' => [
         [

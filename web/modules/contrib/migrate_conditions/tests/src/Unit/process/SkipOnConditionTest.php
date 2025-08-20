@@ -2,7 +2,6 @@
 
 namespace Drupal\Tests\migrate_conditions\Unit\process;
 
-use Drupal\migrate\MigrateSkipProcessException;
 use Drupal\migrate\MigrateSkipRowException;
 use Drupal\migrate_conditions\Plugin\migrate\process\SkipOnCondition;
 use Drupal\Tests\migrate\Unit\process\MigrateProcessTestCase;
@@ -35,7 +34,7 @@ class SkipOnConditionTest extends MigrateProcessTestCase {
   /**
    * Data provider for ::testConstructorValidation().
    */
-  public function providerTestConstructorValidation() {
+  public static function providerTestConstructorValidation() {
     return [
       'no method' => [
         'configuration' => [
@@ -88,26 +87,30 @@ class SkipOnConditionTest extends MigrateProcessTestCase {
     ];
     if ($will_skip) {
       if ($method === 'process') {
-        $this->expectException(MigrateSkipProcessException::class);
+        $plugin = new SkipOnCondition($configuration, 'skip_on_condition', [], $condition_manager);
+        $transformed = $plugin->transform($value, $this->migrateExecutable, $this->row, 'destination_property');
+        $this->assertNull($transformed);
+        $this->assertTrue($plugin->isPipelineStopped());
       }
       else {
         $this->expectException(MigrateSkipRowException::class);
         $this->expectExceptionMessage($message);
+        (new SkipOnCondition($configuration, 'skip_on_condition', [], $condition_manager))
+          ->transform($value, $this->migrateExecutable, $this->row, 'destination_property');
       }
-      (new SkipOnCondition($configuration, 'skip_on_condition', [], $condition_manager))
-        ->transform($value, $this->migrateExecutable, $this->row, 'destination_property');
     }
     else {
-      $pass_through = (new SkipOnCondition($configuration, 'skip_on_condition', [], $condition_manager))
-        ->transform($value, $this->migrateExecutable, $this->row, 'destination_property');
+      $plugin = new SkipOnCondition($configuration, 'skip_on_condition', [], $condition_manager);
+      $pass_through = $plugin->transform($value, $this->migrateExecutable, $this->row, 'destination_property');
       $this->assertSame($value, $pass_through);
+      $this->assertFalse($plugin->isPipelineStopped());
     }
   }
 
   /**
    * Data provider for ::testSkipOnCondition().
    */
-  public function providerTestSkipOnCondition() {
+  public static function providerTestSkipOnCondition() {
     return [
       'skip row no message' => [
         'will_skip' => TRUE,

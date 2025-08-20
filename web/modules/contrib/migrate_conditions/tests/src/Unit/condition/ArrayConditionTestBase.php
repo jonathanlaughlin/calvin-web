@@ -38,7 +38,7 @@ abstract class ArrayConditionTestBase extends UnitTestCase {
   /**
    * Data provider for ::testConfigurationValidation().
    */
-  public function providerTestConfigurationValidation() {
+  public static function providerTestConfigurationValidation() {
     return [];
   }
 
@@ -84,7 +84,7 @@ abstract class ArrayConditionTestBase extends UnitTestCase {
   /**
    * Data provider for ::testEvaluate().
    */
-  public function providerTestEvaluate() {
+  public static function providerTestEvaluate() {
     return [];
   }
 

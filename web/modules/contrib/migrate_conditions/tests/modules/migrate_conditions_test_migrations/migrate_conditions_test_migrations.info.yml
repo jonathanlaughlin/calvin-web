@@ -6,7 +6,7 @@ package: Testing
 dependencies:
   - migrate_conditions:migrate_conditions
 
-# Information added by Drupal.org packaging script on 2024-02-19
-version: '2.1.1'
+# Information added by Drupal.org packaging script on 2024-06-24
+version: '2.2.0'
 project: 'migrate_conditions'
-datestamp: 1708362922
+datestamp: 1719236632

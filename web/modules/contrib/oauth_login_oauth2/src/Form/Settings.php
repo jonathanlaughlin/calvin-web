@@ -5,6 +5,8 @@ namespace Drupal\oauth_login_oauth2\Form;
 use Drupal\Core\Form\FormStateInterface;
 use Drupal\Core\Form\FormBase;
 use Drupal\oauth_login_oauth2\Utilities;
+use Drupal\Core\Render\Markup;
+use Drupal\Core\Url;
 
 /**
  * Class for handling settings tab of module.
@@ -22,8 +24,8 @@ class Settings extends FormBase {
    * {@inheritDoc}
    */
   public function buildForm(array $form, FormStateInterface $form_state) {
-    global $base_url;
-    $baseUrlValue = \Drupal::config('oauth_login_oauth2.settings')->get('miniorange_oauth_client_base_url');
+    $base_url = \Drupal::request()->getSchemeAndHttpHost().\Drupal::request()->getBasePath();
+    $base_url_value = \Drupal::config('oauth_login_oauth2.settings')->get('miniorange_oauth_client_base_url_checkbox');
     $url_path = $base_url . '/' . \Drupal::service('extension.list.module')->getPath('oauth_login_oauth2') . '/includes/Providers';
 
     $form['markup_library'] = [
@@ -45,15 +47,14 @@ class Settings extends FormBase {
       '#title' => t('SIGN IN SETTINGS'),
     ];
 
-    $form['markup_custom_sign_in']['miniorange_oauth_client_base_url'] = [
-      '#type' => 'textfield',
-      '#title' => t('Base URL: '),
-      '#default_value' => $baseUrlValue,
-      '#attributes' => ['id' => 'mo_oauth_vt_baseurl', 'style' => 'width:73%;', 'placeholder' => 'Enter Base URL'],
-      '#description' => '<b>Note: </b>If your provider only support HTTPS Callback URL and you have HTTP site, please save your base site URL with HTTPS here.',
+    $form['markup_custom_sign_in']['miniorange_oauth_client_base_url_checkbox'] = array(
+      '#type' => 'checkbox',
+      '#title' => t('Enforce <b>HTTPS</b> Callback URL'),
+      '#description' => t('<b>Note:</b> Check this option if the OAuth Provider only support HTTPS Callback URL and you have an HTTP site.'),
+      '#default_value' =>  $base_url_value,
       '#suffix' => '<br>',
       '#prefix' => '<hr>',
-    ];
+    );
 
     $form['markup_custom_sign_in']['miniorange_oauth_client_siginin1'] = [
       '#type' => 'submit',
@@ -64,7 +65,7 @@ class Settings extends FormBase {
 
     $form['markup_top_auto_create'] = array(
       '#type' => 'fieldset',
-      '#title' => t('AUTO CREATE USERS<a href="licensing"><img class="mo_oauth_pro_icon1" src="' . $url_path . '/pro.png" alt="Premium and Enterprise"><span class="mo_pro_tooltip">Available in the Standard, Premium and Enterprise version</span></a>'),
+      '#title' => Markup::create($this->t('AUTO CREATE USERS').'<a href="licensing"><img class="mo_oauth_pro_icon1" src="' . $url_path . '/pro.png" alt="Premium and Enterprise"><span class="mo_pro_tooltip">'.$this->t('Available in the Standard, Premium and Enterprise version').'</span></a>'),
     );
 
     $form['markup_top_auto_create']['miniorange_oauth_enable_autocreate_users'] = array(
@@ -73,7 +74,7 @@ class Settings extends FormBase {
       '#prefix' => '<hr>',
       '#default_value' => false,
       '#title' => t('Enable auto creation of users'),
-      '#description' => t('<b>Note:</b> Users will be automatically created in Drupal upon Single Sign-On login if they do not already exist.'),
+      '#description' => '<b>'.t('Note: ').'</b> '.t('Users will be automatically created in Drupal upon Single Sign-On login if they do not already exist.'),
 
     );
 
@@ -84,7 +85,7 @@ class Settings extends FormBase {
       '#title' => t('Redirect URL for Unregistered Users'),
       '#default_value' =>$base_url.'/user/login',
       '#attributes' => array('style' => 'width:73%','placeholder' => 'Enter complete URL'),
-      '#description' => t('If empty, the Unregistered users will be redirected to the login page (<i>' . $base_url . '/user/login</i>).'),
+      '#description' => t('If empty, the Unregistered users will be redirected to the login page ').'(<i>' .  Url::fromRoute('user.login', [], ['absolute' => TRUE])->toString().'</i>).',
       );
 
     $form['markup_top_auto_create']['miniorange_oauth_autocreate_in_blocked_status'] = array(
@@ -101,12 +102,12 @@ class Settings extends FormBase {
       '#title' => t('Redirect URL for Blocked Users'),
       '#default_value' =>$base_url.'/user/login',
       '#attributes' => array('style' => 'width:73%', 'placeholder' => 'Enter complete URL'),
-      '#description' => t('If empty, the Blocked users will be redirected to the login page (<i>' .$base_url.'/user/login</i>).'),
+      '#description' => t('If empty, the Blocked users will be redirected to the login page ').'(<i>' .  Url::fromRoute('user.login', [], ['absolute' => TRUE])->toString().'</i>).',
     );
 
     $form['markup_custom_sign_in1'] = [
       '#type' => 'fieldset',
-      '#title' => t('ADVANCED SIGN IN SETTINGS <a href="licensing"><img class="mo_oauth_pro_icon1" src="' . $url_path . '/pro.png" alt="Premium and Enterprise"><span class="mo_pro_tooltip">Available in the Premium and Enterprise version</span></a><a class="mo_oauth_client_how_to_setup" href="https://developers.miniorange.com/docs/oauth-drupal/sign-in-settings#sign-in-settings-features" target="_blank">[What are Sign in settings feature]</a>'),
+      '#title' => Markup::create($this->t('ADVANCED SIGN IN SETTINGS').' <a href="licensing"><img class="mo_oauth_pro_icon1" src="' . $url_path . '/pro.png" alt="Premium and Enterprise"><span class="mo_pro_tooltip">'.$this->t('Available in the Premium and Enterprise version').'</span></a><a class="mo_oauth_client_how_to_setup" href="https://developers.miniorange.com/docs/oauth-drupal/sign-in-settings#sign-in-settings-features" target="_blank">'.$this->t('[What are Sign in settings feature]').'</a>'),
     ];
 
     $form['markup_custom_sign_in1']['miniorange_oauth_force_auth'] = [
@@ -114,28 +115,28 @@ class Settings extends FormBase {
       '#title' => t('Protect website against anonymous access'),
       '#disabled' => TRUE,
       '#prefix' => '<hr>',
-      '#description' => t('<b>Note: </b>Users will be redirected to your OAuth server for login in case user is not logged in and tries to access website.<br><br>'),
+      '#description' => '<b>'.t('Note: ').'</b>'.t('Users will be redirected to your OAuth server for login in case user is not logged in and tries to access website.').'<br><br>',
     ];
 
     $form['markup_custom_sign_in1']['miniorange_oauth_auto_redirect'] = [
       '#type' => 'checkbox',
-      '#title' => t('Check this option if you want to <b> Auto-redirect to OAuth Provider/Server </b>'),
+      '#title' => t('Check this option if you want to ').'<b> '.t('Auto-redirect to OAuth Provider/Server ').'</b>',
       '#disabled' => TRUE,
-      '#description' => t('<b>Note: </b>Users will be redirected to your OAuth server for login when the login page is accessed.<br><br>'),
+      '#description' => '<b>'.t('Note: ').'</b>'.t('Users will be redirected to your OAuth server for login when the login page is accessed.').'<br><br>',
     ];
 
     $form['markup_custom_sign_in1']['miniorange_oauth_enable_backdoor'] = [
       '#type' => 'checkbox',
-      '#title' => t('Check this option if you want to enable <b>backdoor login </b>'),
+      '#title' => t('Check this option if you want to enable ').'<b>'.t('backdoor login ').'</b>',
       '#disabled' => TRUE,
-      '#description' => t('<b>Note: </b>Checking this option creates a backdoor to login to your Website using Drupal credentials<br> incase you get locked out of your OAuth server.
-                <br><b>Note down this URL: </b>Available in <a href="' . $base_url . '/admin/config/people/oauth_login_oauth2/licensing"><b>Premium, Enterprise</b></a> versions of the module.'),
+      '#description' => '<b>'.t('Note: ').'</b>'.t('Checking this option creates a backdoor to login to your Website using Drupal credentials').'<br> '.t('incase you get locked out of your OAuth server.').
+                '<br><b>'.t('Note down this URL: ').'</b>'.t('Available in ').'<a href="' . $base_url . '/admin/config/people/oauth_login_oauth2/licensing"><b>Premium, Enterprise</b></a> '.t('versions of the module.'),
     ];
 
 
     $form['redirect_url_login_logout'] = array(
       '#type' => 'fieldset',
-      '#title' => t('REDIRECTION AFTER SSO LOGIN AND LOGOUT<a href="licensing"><img class="mo_oauth_pro_icon1" src="' . $url_path . '/pro.png" alt="Premium and Enterprise"><span class="mo_pro_tooltip">Available in the Standard, Premium and Enterprise version</span></a>'),
+      '#title' => Markup::create($this->t('REDIRECTION AFTER SSO LOGIN AND LOGOUT').'<a href="licensing"><img class="mo_oauth_pro_icon1" src="' . $url_path . '/pro.png" alt="Premium and Enterprise"><span class="mo_pro_tooltip">'.$this->t('Available in the Standard, Premium and Enterprise version').'</span></a>'),
     );
 
 
@@ -175,14 +176,14 @@ class Settings extends FormBase {
 
     $form['markup_custom_sign_in2'] = [
       '#type' => 'fieldset',
-      '#title' => t('DOMAIN & PAGE RESTRICTION <a href="licensing"><img class="mo_oauth_pro_icon1" src="' . $url_path . '/pro.png" alt="Enterprise"><span class="mo_pro_tooltip">Available in the Enterprise version</span></a><a class="mo_oauth_client_how_to_setup" href="https://developers.miniorange.com/docs/oauth-drupal/sign-in-settings#domain-restriction" target="_blank">[What is Domain and Page Restriction]</a>'),
+      '#title' => Markup::create($this->t('DOMAIN & PAGE RESTRICTION').'<a href="licensing"><img class="mo_oauth_pro_icon1" src="' . $url_path . '/pro.png" alt="Enterprise"><span class="mo_pro_tooltip">'.$this->t('Available in the Enterprise version').'</span></a><a class="mo_oauth_client_how_to_setup" href="https://developers.miniorange.com/docs/oauth-drupal/sign-in-settings#domain-restriction" target="_blank">'.$this->t('[What is Domain and Page Restriction]').'</a>'),
     ];
 
     $form['markup_custom_sign_in2']['miniorange_oauth_client_white_list_url'] = [
       '#type' => 'textfield',
       '#title' => t('Allowed Domains'),
-      '#attributes' => [ 'placeholder' => 'Enter semicolon(;) separated domains (Eg. xxxx.com; xxxx.com)'],
-      '#description' => t('<b>Note: </b> Enter <b>semicolon(;) separated</b> domains to allow SSO. Other than these domains will not be allowed to do SSO.'),
+      '#attributes' => [ 'placeholder' => t('Enter semicolon(;) separated domains (Eg. xxxx.com; xxxx.com)')],
+      '#description' => '<b>'.t('Note: ').'</b> '.t('Enter ').'<b>'.t('semicolon(;) separated').'</b> '.t('domains to allow SSO. Other than these domains will not be allowed to do SSO.'),
       '#disabled' => TRUE,
       '#prefix' => '<hr>',
     ];
@@ -190,8 +191,8 @@ class Settings extends FormBase {
     $form['markup_custom_sign_in2']['miniorange_oauth_client_black_list_url'] = [
       '#type' => 'textfield',
       '#title' => t('Restricted Domains'),
-      '#attributes' => [ 'placeholder' => 'Enter semicolon(;) separated domains (Eg. xxxx.com; xxxx.com)'],
-      '#description' => t('<b>Note: </b> Enter <b>semicolon(;) separated</b> domains to restrict SSO. Other than these domains will be allowed to do SSO.'),
+      '#attributes' => [ 'placeholder' => t('Enter semicolon(;) separated domains (Eg. xxxx.com; xxxx.com)')],
+      '#description' => '<b>'.t('Note: ').'</b> '.t('Enter ').'<b>'.t('semicolon(;) separated').'</b> '.t('domains to restrict SSO. Other than these domains will be allowed to do SSO.'),
       '#disabled' => TRUE,
     ];
 
@@ -199,7 +200,7 @@ class Settings extends FormBase {
       '#type' => 'textfield',
       '#title' => t('Page Restriction'),
       '#attributes' => ['placeholder' => 'Enter semicolon(;) separated page URLs (Eg. xxxx.com/yyy; xxxx.com/yyy)'],
-      '#description' => t('<b>Note: </b> Enter <b>semicolon(;) separated</b> URLs to restrict unauthorized access.'),
+      '#description' => '<b>'.t('Note: ').'</b> '.t('Enter ').'<b>'.t('semicolon(;) separated').'</b> '.t('URLs to restrict unauthorized access.'),
       '#disabled' => TRUE,
     ];
 
@@ -224,15 +225,11 @@ class Settings extends FormBase {
    *   The formstate.
    */
   public function submitForm(array &$form, FormStateInterface $form_state) {
-    global $base_url;
-    $baseUrlvalue = trim($form['markup_custom_sign_in']['miniorange_oauth_client_base_url']['#value']);
-    if (!empty($baseUrlvalue) && filter_var($baseUrlvalue, FILTER_VALIDATE_URL) == FALSE) {
-      \Drupal::messenger()->adderror(t('Please enter a valid URL'));
-      return;
-    }
-    \Drupal::configFactory()->getEditable('oauth_login_oauth2.settings')->set('miniorange_oauth_client_base_url', $baseUrlvalue)->save();
-    $miniorange_auth_client_callback_uri = !empty($baseUrlvalue) ? $baseUrlvalue . "/mo_login" : $base_url . "/mo_login";
-    \Drupal::configFactory()->getEditable('oauth_login_oauth2.settings')->set('miniorange_auth_client_callback_uri', $miniorange_auth_client_callback_uri)->save();
+    $base_url = \Drupal::request()->getSchemeAndHttpHost().\Drupal::request()->getBasePath();
+    $base_url_value_checkbox = $form['markup_custom_sign_in']['miniorange_oauth_client_base_url_checkbox']['#value'];
+    \Drupal::configFactory()->getEditable('oauth_login_oauth2.settings')->set('miniorange_oauth_client_base_url_checkbox', $base_url_value_checkbox)->save();
+    $base_url_value = Utilities::getOAuthBaseURL($base_url);
+    \Drupal::configFactory()->getEditable('oauth_login_oauth2.settings')->set('miniorange_auth_client_callback_uri', $base_url_value . "/mo_callback")->save();
     \Drupal::messenger()->addMessage(t('Configurations saved successfully.'));
   }
 

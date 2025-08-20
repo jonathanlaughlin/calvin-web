@@ -70,7 +70,7 @@ function gin_lb_update_8005(): void {
 /**
  * Invalidate service container to make it aware of the new service.
  */
-function gin_lb_update_8006():void {
+function gin_lb_update_8006(): void {
   // @phpstan-ignore-next-line
   if (!\Drupal::getContainer()->has('gin_lb.context_validator')) {
     /** @var \Drupal\Core\DrupalKernelInterface $kernel */

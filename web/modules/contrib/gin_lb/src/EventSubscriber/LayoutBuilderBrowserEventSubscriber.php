@@ -36,7 +36,7 @@ class LayoutBuilderBrowserEventSubscriber implements EventSubscriberInterface {
   /**
    * {@inheritdoc}
    */
-  public static function getSubscribedEvents() {
+  public static function getSubscribedEvents(): array {
     $events = [];
     $events[KernelEvents::VIEW][] = ['onView', static::KERNEL_WEIGHT];
     return $events;

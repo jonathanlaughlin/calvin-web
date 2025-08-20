@@ -50,7 +50,7 @@ class CssAlter implements ContainerInjectionInterface {
    */
   public function __construct(
     ThemeHandlerInterface $themeHandler,
-    ThemeExtensionList $themeExtensionList
+    ThemeExtensionList $themeExtensionList,
   ) {
     $this->themeHandler = $themeHandler;
     $this->themeExtensionList = $themeExtensionList;

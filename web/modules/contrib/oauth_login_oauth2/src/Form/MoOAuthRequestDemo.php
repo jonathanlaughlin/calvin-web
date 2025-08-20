@@ -8,8 +8,8 @@ use Drupal\Core\Ajax\ReplaceCommand;
 use Drupal\Core\Ajax\RedirectCommand;
 use Drupal\Core\Form\FormStateInterface;
 use Drupal\Core\Url;
+use Drupal\user\Entity\User;
 use Drupal\oauth_login_oauth2\MiniorangeOAuthClientSupport;
-use Drupal\oauth_login_oauth2\Utilities;
 
 /**
  * Class for handling request trial form.
@@ -27,7 +27,6 @@ class MoOAuthRequestDemo extends FormBase {
    * {@inheritDoc}
    */
   public function buildForm(array $form, FormStateInterface $form_state, $options = NULL) {
-
     $form['#prefix'] = '<div id="modal_example_form">';
     $form['#suffix'] = '</div>';
     $form['status_messages'] = [
@@ -35,75 +34,27 @@ class MoOAuthRequestDemo extends FormBase {
       '#weight' => -10,
     ];
 
-    $user_email = \Drupal::config('oauth_login_oauth2.settings')->get('miniorange_oauth_client_customer_admin_email');
-
     $form['mo_oauth_trial_email_address'] = [
       '#type' => 'email',
-      '#title' => t('Email'),
-      '#default_value' => $user_email,
-      '#required' => TRUE,
-      '#attributes' => ['placeholder' => t('Enter your email'), 'style' => 'width:99%;margin-bottom:1%;'],
+      '#title' => $this->t('Email'),
+      '#default_value' => self::getEmail(),
     ];
 
-    $form['featurlist_table_title'] = [
-      '#markup' => '<b>Select features you are most interested in</b>'
-    ];
-  
-    $form['select_all_feature'] = [
-      '#type' => 'checkbox',
-      '#title' => t('Select All Features'),
-      '#title' => t('Select All Features'),
-      '#attributes' => [
-        'name' => 'select-all-features',
-      ],
-    ];
-  
-    $form['mo_featurelist_table'] = [
-      '#type' => 'table',
-    ];
-    
-    $feature_list = Utilities::getOAuthFeaturelist();
-    $features = array_chunk($feature_list, 3);
-    $counter = 0;
-    foreach ($features as $chunk) {
-      $row = [];
-      foreach ($chunk as $key => $value) {
-        $row[$value] = [
-          '#type' => 'checkbox',
-          '#title' => $value,
-          '#default_value' => 0,
-          '#states' => [
-            'checked' => [
-                ':input[name="select-all-features"]' => ['checked' => TRUE],
-            ],
-          ],
-        ];
-      }
-      $form['mo_featurelist_table'][$counter++] = $row;
-    }
-
+    // Description textarea.
     $form['mo_oauth_trial_description'] = [
       '#type' => 'textarea',
-      '#rows' => 4,
-      '#required' => TRUE,
-      '#title' => t('Description'),
+      '#title' => $this->t('Use Case Description'),
       '#attributes' => ['placeholder' => t('Describe your use case here!'), 'style' => 'width:99%;'],
     ];
 
-    $form['mo_oauth_trial_no_feature_listed'] = [
-      '#markup' => '<p>If you are not sure which features are suitable for you, please contact us at <a href="mailto:drupalsupport@xecurify.com">drupalsupport@xecurify.com</a> and we will assist you.</p>'
-    ];
-
-    $form['actions'] = ['#type' => 'actions'];
-    $form['actions']['send'] = [
+    $form['submit_button_other_options'] = [
       '#type' => 'submit',
       '#value' => $this->t('Submit'),
       '#attributes' => [
-        'class' => [
-          'use-ajax',
-          'button--primary',
-        ],
+        'class' => ['other-options-submit', 'use-ajax', 'button--primary'],
       ],
+      '#prefix' => '<div class="other-options-submit-wrapper">',
+      '#suffix' => '</div>',
       '#ajax' => [
         'callback' => [$this, 'submitModalFormAjax'],
         'event' => 'click',
@@ -115,6 +66,13 @@ class MoOAuthRequestDemo extends FormBase {
   }
 
   /**
+   * Ajax callback to update the form elements.
+   */
+  public function updateFormElements(array &$form, FormStateInterface $form_state) {
+    return $form['additional_fields_wrapper'];
+  }
+
+ /**
    * Submit handler for trial request query.
    *
    * @param array $form
@@ -128,36 +86,25 @@ class MoOAuthRequestDemo extends FormBase {
   public function submitModalFormAjax(array $form, FormStateInterface $form_state) {
     $response = new AjaxResponse();
     $email = $form['mo_oauth_trial_email_address']['#value'];
+    $use_case = $form['mo_oauth_trial_description']['#value'];
     // If there are any form errors, AJAX replace the form.
-    if ($form_state->hasAnyErrors()) {
+    if($form_state->hasAnyErrors()){
       $response->addCommand(new ReplaceCommand('#modal_example_form', $form));
     }elseif(!filter_var($email, FILTER_VALIDATE_EMAIL)) {
       \Drupal::messenger()->addMessage(t('The email address <b><i>' . $email . '</i></b> is not valid.'), 'error');
       $response->addCommand(new ReplaceCommand('#modal_example_form', $form));
+    }elseif(empty(trim($use_case))){
+      \Drupal::messenger()->addMessage(t('The Use Case Description is required.'), 'error');
+      $response->addCommand(new ReplaceCommand('#modal_example_form', $form));
     }
     else {
       $query_type = 'Trial Request';
-
-      $interested_features = $form_state->getValues()['mo_featurelist_table'];
-      $features = [];
-      foreach($interested_features as $list){
-        foreach($list as $key => $value){
-          if($value == '1'){
-            array_push($features, $key);
-          }
-        }
-      }
-      
-      $selected_features = "<br> <pre style=\"border:1px solid #444;padding:10px;\"><code><br> <b>Interested Features : </b>". implode(', ' , $features);
-      $query = "$selected_features </b><br><br> <b>Usecase : </b>". $form['mo_oauth_trial_description']['#value'].'</code><pre>';
-
+      $query = "</b><br><br> <b>Usecase : </b>".$use_case.'</code><pre>';
       $support = new MiniorangeOAuthClientSupport($email, '', $query, $query_type);
       $support_response = json_decode($support->sendSupportQuery(), TRUE);
-
       if (isset($support_response['status']) && $support_response['status'] == "SUCCESS") {
         \Drupal::messenger()->addStatus(t('Success! Trial query successfully sent. We will send you an email including the steps to activate the trial shortly. Please check your inbox for further instructions.'));
-      }
-      else {
+      }else {
         \Drupal::messenger()->addStatus(t('Error sending Trial request. Please reach out to <a href="mailto:drupalsupport@xecurify.com">drupalsupport@xecurify.com</a>'));
       }
       $response->addCommand(new RedirectCommand(Url::fromRoute('oauth_login_oauth2.config_clc')->toString()));
@@ -168,22 +115,10 @@ class MoOAuthRequestDemo extends FormBase {
   /**
    * {@inheritDoc}
    */
-  public function validateForm(array &$form, FormStateInterface $form_state) {
-    $interested_features = $form_state->getValues()['mo_featurelist_table'];
-    $flag = false;
-    foreach($interested_features as $list){
-      if(in_array(1, $list))
-       $flag = true;
-    }
-    
-    if(!$flag){
-      $form_state->setErrorByName('mo_featurelist_table', t('Features field required. Please select features you are most interested in'));
-    }
-  }
+  public function submitForm(array &$form, FormStateInterface $form_state) { }
 
-  /**
-   * {@inheritDoc}
-   */
-  public function submitForm(array &$form, FormStateInterface $form_state) {}
+  public static function getEmail(){
+    return User::load(\Drupal::currentUser()->id())->getEmail();
+  }
 
 }

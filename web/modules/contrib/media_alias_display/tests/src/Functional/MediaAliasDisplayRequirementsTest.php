@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace Drupal\Tests\media_alias_display\Functional;
 
 use Drupal\Tests\media\Functional\MediaFunctionalTestBase;
@@ -7,14 +9,12 @@ use Drupal\Tests\media\Functional\MediaFunctionalTestBase;
 /**
  * Test the requirements check in media_alias_display requirements hook.
  *
- * @group media_entity_download
+ * @group media_alias_display
  */
 class MediaAliasDisplayRequirementsTest extends MediaFunctionalTestBase {
 
   /**
-   * Modules to install.
-   *
-   * @var array
+   * {@inheritdoc}
    */
   protected static $modules = [
     'media_alias_display',
@@ -44,7 +44,7 @@ class MediaAliasDisplayRequirementsTest extends MediaFunctionalTestBase {
    *
    * @throws \Behat\Mink\Exception\ExpectationException
    */
-  public function testRequirements() {
+  public function testRequirements(): void {
     $assert_session = $this->assertSession();
 
     $this->drupalGet('admin/reports/status');

@@ -4,10 +4,11 @@ namespace Drupal\smart_date_recur\Plugin\Field\FieldFormatter;
 
 use Drupal\Core\Field\FieldItemListInterface;
 use Drupal\Core\Form\FormStateInterface;
+use Drupal\Core\Messenger\MessengerTrait;
 use Drupal\smart_date\Entity\SmartDateFormat;
 use Drupal\smart_date\Plugin\Field\FieldFormatter\SmartDateDefaultFormatter;
 use Drupal\smart_date_recur\Entity\SmartDateRule;
-use Drupal\smart_date_recur\SmartDateRecurTrait;
+use Drupal\smart_date_recur\SmartDateRecurPluginTrait;
 
 /**
  * Plugin for a recurrence-optimized formatter for 'smartdate' fields.
@@ -17,7 +18,7 @@ use Drupal\smart_date_recur\SmartDateRecurTrait;
  *
  * @FieldFormatter(
  *   id = "smartdate_recurring",
- *   label = @Translation("Recurring"),
+ *   label = @Translation("Smart Date | Recurring"),
  *   field_types = {
  *     "smartdate"
  *   }
@@ -25,7 +26,8 @@ use Drupal\smart_date_recur\SmartDateRecurTrait;
  */
 class SmartDateRecurrenceFormatter extends SmartDateDefaultFormatter {
 
-  use SmartDateRecurTrait;
+  use SmartDateRecurPluginTrait;
+  use MessengerTrait;
 
   /**
    * The formatter configuration.
@@ -90,7 +92,7 @@ class SmartDateRecurrenceFormatter extends SmartDateDefaultFormatter {
       '#default_value' => $this->getSetting('current_upcoming'),
     ];
 
-    $form['force_chronological']['#description'] = $this->t('Merge together all recurring rule instances and single events, and sort choronologically before subsetting as a single group.');
+    $form['force_chronological']['#description'] = $this->t('Merge together all recurring rule instances and single events, and sort chronologically before subsetting as a single group.');
 
     return $form;
   }
@@ -131,7 +133,7 @@ class SmartDateRecurrenceFormatter extends SmartDateDefaultFormatter {
    */
   public function viewElements(FieldItemListInterface $items, $langcode, $format = '') {
     $elements = [];
-    // @todo intellident switching between retrieval methods
+    // @todo intelligent switching between retrieval methods
     // Look for a defined format and use it if specified.
     $format_label = $this->getSetting('format');
     if ($format_label) {
@@ -160,6 +162,7 @@ class SmartDateRecurrenceFormatter extends SmartDateDefaultFormatter {
     $settings['current_upcoming'] = $this->getSetting('current_upcoming');
 
     // If an exposed filter is set for the field, use that as the minimum date.
+    // @phpstan-ignore-next-line
     $filter = \Drupal::request()->query->get($items->getName());
     if (is_array($filter) && isset($filter['min']) && strtotime($filter['min']) > 0) {
       $settings['min_date'] = strtotime($filter['min']);
@@ -198,7 +201,7 @@ class SmartDateRecurrenceFormatter extends SmartDateDefaultFormatter {
       else {
         // Uses a rule, so use a placeholder instead.
         if (!isset($rrules[$item->rrule])) {
-          $elements[$delta] = $item->rrule;
+          $elements[$delta]['#rrule'] = $item->rrule;
           $rrules[$item->rrule]['delta'] = $delta;
         }
         // Add this instance to our array of instances for the rule.
@@ -212,14 +215,25 @@ class SmartDateRecurrenceFormatter extends SmartDateDefaultFormatter {
       return [$this->subsetInstances($elements, $next_index, $settings)];
     }
     foreach ($rrules as $rrid => $rrule_collected) {
-      $instances = $rrule_collected['instances'];
-      if (empty($instances)) {
+      if (empty($rrule_collected['instances'])) {
         continue;
       }
+      $instances = $rrule_collected['instances'];
       $delta = $rrule_collected['delta'];
       // Retrieve the text of the rrule.
       $rrule = SmartDateRule::load($rrid);
       if (empty($rrule)) {
+        $this->messenger()->addError($this->t('One or dates reference a missing recurring rule: %rrid', ['%rrid' => $rrid]));
+        // Unable to load the rrule, so render all the date instances directly.
+        // Flag that this is a "pseudo" render for preprocessors to work with.
+        $elements[$delta]['#smart_date_recur_no_rrule'] = TRUE;
+        foreach ($instances as $key => $instance) {
+          $elements[$delta][$key] = [
+            '#prefix' => '<div>',
+            '#suffix' => '</div>',
+            'content' => $this->buildOutput($delta, $instance, $settings),
+          ];
+        }
         continue;
       }
 
@@ -240,7 +254,7 @@ class SmartDateRecurrenceFormatter extends SmartDateDefaultFormatter {
         $comparison_format['date_format'] = 'Ymd';
         // Group instances into days, make array of dates.
         foreach ($instances as $instance) {
-          $this_comparison_date = static::formatSmartDate($instance->value, $instance->end_value, $comparison_format, $timezone, 'string');
+          $this_comparison_date = static::formatSmartDate($instance->value, $instance->end_value, $comparison_format, $instance->timezone ?? NULL, 'string');
           // Keep the dates in a keyed array to match the nested array.
           $instance_dates[$this_comparison_date] = (int) $this_comparison_date;
           // Keep all the instances in a nested array.
@@ -251,6 +265,7 @@ class SmartDateRecurrenceFormatter extends SmartDateDefaultFormatter {
         $instances_nested = array_values($instances_nested);
         $instance_dates = array_values($instance_dates);
         $now = time();
+        $timezone = date_default_timezone_get();
         $today = (int) static::formatSmartDate($now, $now, $comparison_format, $timezone, 'string');
         // The $instance_dates array is used only to find the next index.
         $next_index_nested = $this->findNextInstanceByDay($instance_dates, $today);
@@ -277,6 +292,7 @@ class SmartDateRecurrenceFormatter extends SmartDateDefaultFormatter {
       else {
         $next_instance = $instances[$next_index]->getValue();
       }
+      // @phpstan-ignore-next-line
       $rrule_output['#cache']['max-age'] = $next_instance['value'] - \Drupal::time()->getRequestTime();
 
       $elements[$delta] = $rrule_output;

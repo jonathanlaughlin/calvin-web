@@ -19,7 +19,7 @@
 
     .cke_top {
       border-bottom: 1px solid var(--gin-border-color) !important;
-      border-radius: #{$borderDefault - 1} #{$borderDefault - 1} 0 0!important;
+      border-radius: #{$borderDefault - 1} #{$borderDefault - 1} 0 0 !important;
       background: var(--gin-bg-layer) !important;
 
       .gin--dark-mode & {
@@ -141,13 +141,14 @@
   }
 
   body .cke_notification_info {
-    padding: .5em !important;
+    padding: 0.5em !important;
     opacity: 1 !important;
     border: 0 none !important;
     border-radius: $borderDefault !important;
     background: var(--gin-bg-layer4) !important;
-    box-shadow: 0 1px 2px rgba(0, 0, 0, .15),
-    20px 20px 40px rgba(0, 0, 0, .12) !important;
+    box-shadow:
+      0 1px 2px rgba(0, 0, 0, 0.15),
+      20px 20px 40px rgba(0, 0, 0, 0.12) !important;
 
     .cke_notification_message {
       color: var(--gin-color-text) !important;
@@ -157,7 +158,7 @@
       top: 4px !important;
       right: 4px !important;
       background: var(--gin-color-text) !important;
-      mask-image: icon('close') !important;
+      mask-image: icon("close") !important;
       mask-position: center center !important;
       mask-repeat: no-repeat !important;
       mask-size: 12px 12px !important;
@@ -167,5 +168,4 @@
   .filter-tips {
     color: var(--gin-color-text-light) !important;
   }
-
 }

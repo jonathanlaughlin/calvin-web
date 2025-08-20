@@ -49,7 +49,7 @@ class ThemeSuggestionsFormAlter implements ContainerInjectionInterface {
   public function __construct(
     RouteMatchInterface $currentRouteMatch,
     ModuleHandlerInterface $moduleHandler,
-    ContextValidatorInterface $contextValidator
+    ContextValidatorInterface $contextValidator,
   ) {
     $this->currentRouteMatch = $currentRouteMatch;
     $this->moduleHandler = $moduleHandler;

@@ -1,26 +1,22 @@
 <?php
 
 namespace Drupal\oauth_login_oauth2;
-
 use Drupal\Core\Render\Markup;
 
 /**
  * Handles OAuth Provider specific configurations.
- */
+*/
 class appData {
 
   /**
    * Displays search application form.
-   */
+  */
   public static function app_list($temp) {
-
-    global $base_url;
-
+    $base_url = \Drupal::request()->getSchemeAndHttpHost().\Drupal::request()->getBasePath();
     $url_path = $base_url . '/' . \Drupal::service('extension.list.module')->getPath('oauth_login_oauth2') . '/includes/Providers';
-
     if ($temp == 'oauth_apps') {
       return [
-        Markup::create('<li class="mo-flex-item" id="azure"><a class="mo-apps-table-text"  href="configure_app/azure"><img class="img-mo-logo" src="' . $url_path . '/azure.png">  <br>Azure AD </a>'),
+        Markup::create('<li class="mo-flex-item" id="azure"><a class="mo-apps-table-text"  href="configure_app/azure"><img class="img-mo-logo" src="' . $url_path . '/azure.png">  <br>Microsoft Entra ID (Azure AD) </a>'),
         Markup::create('<li class="mo-flex-item" id="office365"><a class="mo-apps-table-text"  href="configure_app/office365"><img class="img-mo-logo" src="' . $url_path . '/office365.png"> <br> Office 365 </a> '),
         Markup::create('<li class="mo-flex-item" id="google"><a class="mo-apps-table-text"  href="configure_app/google"><img class="img-mo-logo" src="' . $url_path . '/google.png">  <br> Google </a>'),
         Markup::create('<li class="mo-flex-item" id="keycloak"><a class="mo-apps-table-text"  href="configure_app/keycloak"><img class="img-mo-logo" src="' . $url_path . '/keycloak.png"> <br> Keycloak </a>'),
@@ -85,8 +81,8 @@ class appData {
     elseif ($temp == 'oidc_apps') {
 
       return [
+        Markup::create('<a class="mo-apps-table-text" href="configure_app/aws" > <img class="img-mo-logo " alt="AWS Cognito" src="' . $url_path . '/cognito.png"><br> AWS Cognito </a>'),
         Markup::create('<a class="mo-apps-table-text" ><img class="img-mo-logo mo_oauth_list_disabled" alt="Azure AD B2C" src="' . $url_path . '/azure.png"><img class="mo_oauth_pro_icon" alt="premium and Enterprise" src="' . $url_path . '/pro.png"> <br> Azure AD B2C </a>'),
-        Markup::create('<a class="mo-apps-table-text" ><img class="img-mo-logo mo_oauth_list_disabled" alt="AWS Cognito" src="' . $url_path . '/cognito.png"><img class="mo_oauth_pro_icon" alt="premium and Enterprise" src="' . $url_path . '/pro.png"> <br> AWS Cognito </a>'),
         Markup::create('<a class="mo-apps-table-text" ><img class="img-mo-logo mo_oauth_list_disabled" alt="Apple" src="' . $url_path . '/apple.png"><img class="mo_oauth_pro_icon" alt="premium and Enterprise" src="' . $url_path . '/pro.png"> <br> Apple </a>'),
         Markup::create('<a class="mo-apps-table-text" ><img class="img-mo-logo mo_oauth_list_disabled" alt="Auth0" src="' . $url_path . '/auth0.png"><img class="mo_oauth_pro_icon" alt="premium and Enterprise" src="' . $url_path . '/pro.png"> <br> Auth0 </a>'),
         Markup::create('<a class="mo-apps-table-text" ><img class="img-mo-logo mo_oauth_list_disabled" alt="Diaspora" src="' . $url_path . '/diaspora.png"><img class="mo_oauth_pro_icon" alt="premium and Enterprise" src="' . $url_path . '/pro.png"> <br> Diaspora </a>'),
@@ -110,7 +106,6 @@ class appData {
    *   Returns setup guides link array.
    */
   public static function app_guides($app_name) {
-
     $guides = [
       'autodesk' => ['setup' => 'https://www.drupal.org/docs/contributed-modules/drupal-oauth-oidc-login/autodesk-sso-login', 'video' => ''],
       'azure' => ['setup' => 'https://www.drupal.org/docs/contributed-modules/drupal-oauth-oidc-login/microsoft-azure-ad-sso-login', 'video' => 'https://www.youtube.com/watch?v=kwEQWXwOyPI'],
@@ -165,6 +160,7 @@ class appData {
       'zoho' => ['setup' => 'https://www.drupal.org/docs/contributed-modules/drupal-oauth-oidc-login/zoho-sso-login', 'video' => ''],
       'oauth2' => ['setup' => 'https://plugins.miniorange.com/how-to-setup-drupal-oauth-client-sso', 'video' => ''],
       'box' => ['setup' => 'https://plugins.miniorange.com/guide-configure-box-drupal', 'video' => ''],
+      'aws' => ['setup' => 'https://plugins.miniorange.com/setup-guide-to-configure-aws-cognito-with-drupal', 'video' => ''],
     ];
 
     return $guides[$app_name];
@@ -178,7 +174,7 @@ class appData {
    */
   public static function endpoints($app_name) {
     $endpoints = [
-      'autodesk' => ['Scope: ' => 'user:read user-profile:read', 'Authorization Endpoint: ' => 'https://developer.api.autodesk.com/authentication/v1/authorize', 'Access Token Endpoint: ' => 'https://developer.api.autodesk.com/authentication/v1/gettoken', 'Userinfo Endpoint: ' => 'https://developer.api.autodesk.com/userprofile/v1/users/@me'],
+      'autodesk' => ['Scope: ' => 'data:read', 'Authorization Endpoint: ' => 'https://developer.api.autodesk.com/authentication/v2/authorize', 'Access Token Endpoint: ' => 'https://developer.api.autodesk.com/authentication/v2/token', 'Userinfo Endpoint: ' => 'https://developer.api.autodesk.com/userprofile/v1/users/@me'],
       'azure' => ['Scope: ' => 'openid email profile', 'Authorization Endpoint: ' => 'https://login.microsoftonline.com/{tenant-id}/oauth2/v2.0/authorize', 'Access Token Endpoint: ' => 'https://login.microsoftonline.com/{tenant-id}/oauth2/v2.0/token', 'Userinfo Endpoint: ' => 'https://graph.microsoft.com/oidc/userinfo'],
       'bitrix24' => ['Scope: ' => 'user', 'Authorization Endpoint: ' => 'https://[your-id].bitrix24.com/oauth/authorize', 'Access Token Endpoint: ' => 'https://[your-id].bitrix24.com/oauth/token/', 'Userinfo Endpoint: ' => 'https://[your-id].bitrix24.com/rest/user.current.json?auth='],
       'blizzard' => ['Scope: ' => 'openid', 'Authorization Endpoint: ' => 'https://us.battle.net/oauth/authorize', 'Access Token Endpoint: ' => 'https://us.battle.net/oauth/token', 'Userinfo Endpoint: ' => 'https://us.battle.net/oauth/userinfo'],
@@ -203,12 +199,12 @@ class appData {
       'invis' => ['Scope: ' => 'email', 'Authorization Endpoint: ' => 'https://{invision-community-domain}/oauth/authorize/', 'Access Token Endpoint: ' => 'https://{invision-community-domain}/oauth/token/', 'Userinfo Endpoint: ' => 'https://{invision-community-domain}/api/core/me'],
       'keycloak' => ['Scope: ' => 'openid', 'Authorization Endpoint: ' => '{your-domain}/realms/{realm}/protocol/openid-connect/auth', 'Access Token Endpoint: ' => '{your-domain}/realms/{realm}/protocol/openid-connect/token', 'Userinfo Endpoint: ' => '{your-domain}/realms/{realm}/protocol/openid-connect/userinfo'],
       'laravel' => ['Scope: ' => '', 'Authorization Endpoint: ' => 'http://your-laravel-site-url/oauth/authorize', 'Access Token Endpoint: ' => 'http://your-laravel-site-url/oauth/token', 'Userinfo Endpoint: ' => 'http://your-laravel-site-url/api/user/get'],
-      'linkedin' => ['Scope: ' => 'r_liteprofile r_emailaddress', 'Authorization Endpoint: ' => 'https://www.linkedin.com/oauth/v2/authorization', 'Access Token Endpoint: ' => 'https://www.linkedin.com/oauth/v2/accessToken', 'Userinfo Endpoint: ' => 'https://api.linkedin.com/v2/me'],
+      'linkedin' => ['Scope: ' => 'openid profile email', 'Authorization Endpoint: ' => 'https://www.linkedin.com/oauth/v2/authorization', 'Access Token Endpoint: ' => 'https://www.linkedin.com/oauth/v2/accessToken', 'Userinfo Endpoint: ' => 'https://api.linkedin.com/v2/userinfo'],
       'meetup' => ['Scope: ' => 'basic', 'Authorization Endpoint: ' => 'https://secure.meetup.com/oauth2/authorize', 'Access Token Endpoint: ' => 'https://secure.meetup.com/oauth2/access', 'Userinfo Endpoint: ' => 'https://api.meetup.com/members/self'],
       'miniorange' => ['Scope: ' => 'openid', 'Authorization Endpoint: ' => 'https://login.xecurify.com/moas/idp/openidsso', 'Access Token Endpoint: ' => 'https://login.xecurify.com/moas/rest/oauth/token', 'Userinfo Endpoint: ' => 'https://login.xecurify.com/moas/rest/oauth/getuserinfo'],
       'nextcloud' => ['Scope: ' => '', 'Authorization Endpoint: ' => 'https://{your-nextcloud-domain}/index.php/apps/oauth2/authorize', 'Access Token Endpoint: ' => 'https://{your-nextcloud-domain}/index.php/apps/oauth2/api/v1/token', 'Userinfo Endpoint: ' => 'https://{your-nextcloud-domain}/ocs/v2.php/cloud/user?format=json'],
       'office365' => ['Scope: ' => 'openid email profile', 'Authorization Endpoint: ' => 'https://login.microsoftonline.com/{tenant-id}/oauth2/v2.0/authorize', 'Access Token Endpoint: ' => 'https://login.microsoftonline.com/{tenant-id}/oauth2/v2.0/token', 'Userinfo Endpoint: ' => 'https://graph.microsoft.com/beta/me'],
-      'okta' => ['Scope: ' => 'openid email profile', 'Authorization Endpoint: ' => 'https://{yourOktaDomain}.com/oauth2/default/v1/authorize', 'Access Token Endpoint: ' => 'https://{yourOktaDomain}.com/oauth2/default/v1/token', 'Userinfo Endpoint: ' => 'https://{yourOktaDomain}.com/oauth2/default/v1/userinfo'],
+      'okta' => ['Scope: ' => 'openid email profile', 'Authorization Endpoint: ' => 'https://{yourOktaDomain}.com/oauth2/v1/authorize', 'Access Token Endpoint: ' => 'https://{yourOktaDomain}.com/oauth2/v1/token', 'Userinfo Endpoint: ' => 'https://{yourOktaDomain}.com/oauth2/v1/userinfo'],
       'ping' => ['Scope: ' => 'openid', 'Authorization Endpoint: ' => 'https://{yourPingDomain}.com/as/authorization.oauth2', 'Access Token Endpoint: ' => 'https://{yourPingDomain}.com/as/token.oauth2', 'Userinfo Endpoint: ' => 'https://{yourPingDomain}.com/as/userinfo.openid'],
       'pinterest' => ['Scope: ' => 'read_public', 'Authorization Endpoint: ' => 'https://api.pinterest.com/oauth/', 'Access Token Endpoint: ' => 'https://api.pinterest.com/v1/oauth/token', 'Userinfo Endpoint: ' => 'https://api.pinterest.com/v1/me/'],
       'reddit' => ['Scope: ' => 'identity', 'Authorization Endpoint: ' => 'https://www.reddit.com/api/v1/authorize', 'Access Token Endpoint: ' => 'https://www.reddit.com/api/v1/access_token', 'Userinfo Endpoint: ' => 'https://www.reddit.com/api/v1/me'],
@@ -231,7 +227,7 @@ class appData {
       'zoho' => ['Scope: ' => 'AaaServer.profile.Read', 'Authorization Endpoint: ' => 'https://accounts.zoho.in/oauth/v2/auth', 'Access Token Endpoint: ' => 'https://accounts.zoho.in/oauth/v2/token', 'Userinfo Endpoint: ' => 'https://accounts.zoho.in/oauth/user/info'],
       'oauth2' => ['Scope: ' => '', 'Authorization Endpoint: ' => '', 'Access Token Endpoint: ' => '', 'Userinfo Endpoint: ' => ''],
       'box' => ['Scope: ' => 'root_readwrite', 'Authorization Endpoint: ' => 'https://account.box.com/api/oauth2/authorize', 'Access Token Endpoint: ' => 'https://api.box.com/oauth2/token', 'Userinfo Endpoint: ' => 'https://api.box.com/2.0/users/me'],
-
+      'aws' => ['Scope: ' => 'openid', 'Authorization Endpoint: ' => 'https://{cognito-app-domain}/oauth2/authorize', 'Access Token Endpoint: ' => 'https://{cognito-app-domain}/oauth2/token', 'Userinfo Endpoint: ' => 'https://{cognito-app-domain}/oauth2/userInfo'],
     ];
 
     return $endpoints[$app_name];

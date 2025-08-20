@@ -1,5 +1,14 @@
 .glb-region-sticky {
-  font-family: Inter, -apple-system, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  font-family:
+    Inter,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Oxygen-Sans,
+    Ubuntu,
+    Cantarell,
+    "Helvetica Neue",
+    sans-serif;
 
   &__items__inner {
     display: flex;
@@ -20,4 +29,3 @@
     margin: 0 !important;
   }
 }
-

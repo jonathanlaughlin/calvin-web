@@ -1,17 +1,21 @@
 <?php
 
-declare(strict_types = 1);
+declare(strict_types=1);
 
 namespace Drupal\Tests\avif\Kernel;
 
 use Drupal\avif\Plugin\AvifProcessorBase;
+use Drupal\Core\File\FileExists;
 use Drupal\Core\File\FileSystemInterface;
 use Drupal\KernelTests\KernelTestBase;
+use Drupal\Tests\imagemagick\Kernel\ToolkitSetupTrait;
 
 /**
  * Test bases for AvifProcessor plugins.
  */
 abstract class ProcessorTestBase extends KernelTestBase {
+
+  use ToolkitSetupTrait;
 
   /**
    * {@inheritdoc}
@@ -19,13 +23,6 @@ abstract class ProcessorTestBase extends KernelTestBase {
   protected static $modules = [
     'system',
   ];
-
-  /**
-   * The image factory service.
-   *
-   * @var \Drupal\Core\Image\ImageFactory
-   */
-  protected $imageFactory;
 
   /**
    * A directory where test image files can be saved to.
@@ -49,7 +46,7 @@ abstract class ProcessorTestBase extends KernelTestBase {
     $file_system = $this->container->get('file_system');
     $this->directory = 'public://avif';
     $file_system->prepareDirectory($this->directory, FileSystemInterface::CREATE_DIRECTORY);
-    $file_system->copy('core/tests/fixtures/files/image-test.jpg', $this->directory . '/image-test.jpg', FileSystemInterface::EXISTS_REPLACE);
+    $file_system->copy('core/tests/fixtures/files/image-test.jpg', $this->directory . '/image-test.jpg', FileExists::Replace);
   }
 
   /**

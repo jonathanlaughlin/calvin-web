@@ -1,9 +1,10 @@
 <?php
 
-declare(strict_types = 1);
+declare(strict_types=1);
 
 namespace Drupal\Tests\avif\Kernel;
 
+use Drupal\Core\File\FileExists;
 use Drupal\Core\File\FileSystemInterface;
 use Drupal\image\Entity\ImageStyle;
 use Drupal\image\ImageStyleInterface;
@@ -36,7 +37,7 @@ final class ResponsiveImageTest extends KernelTestBase {
   protected string $directory;
 
   /**
-   * The file system servicve.
+   * The file system service.
    */
   protected FileSystemInterface $fileSystem;
 
@@ -61,7 +62,7 @@ final class ResponsiveImageTest extends KernelTestBase {
     $this->directory = 'public://avif';
     $this->fileSystem = $this->container->get('file_system');
     $this->fileSystem->prepareDirectory($this->directory, FileSystemInterface::CREATE_DIRECTORY);
-    $this->fileSystem->copy('core/tests/fixtures/files/image-test.jpg', $this->directory . '/image-test.jpg', FileSystemInterface::EXISTS_REPLACE);
+    $this->fileSystem->copy('core/tests/fixtures/files/image-test.jpg', $this->directory . '/image-test.jpg', FileExists::Replace);
 
     // Set up image styles.
     $this->imageStyle = ImageStyle::create([
@@ -92,8 +93,9 @@ final class ResponsiveImageTest extends KernelTestBase {
       '#responsive_image_style_id' => $this->imageStyle->id(),
     ];
 
+    /** @var \Drupal\Core\Render\RendererInterface $renderer */
     $renderer = $this->container->get('renderer');
-    $output = $renderer->renderPlain($build);
+    $output = $renderer->renderInIsolation($build);
 
     $crawler = (new Crawler((string) $output))->filter('picture');
     $avif = $crawler->filter('source[srcset][type="image/avif"]');

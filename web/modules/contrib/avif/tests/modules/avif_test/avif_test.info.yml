@@ -5,7 +5,7 @@ package: Testing
 dependencies:
    - avif:avif
 
-# Information added by Drupal.org packaging script on 2023-11-11
-version: '1.0.0-rc1'
+# Information added by Drupal.org packaging script on 2025-01-21
+version: '1.1.0-rc1'
 project: 'avif'
-datestamp: 1699678926
+datestamp: 1737424972
