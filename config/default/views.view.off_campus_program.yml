@@ -14,8 +14,6 @@ dependencies:
     - taxonomy.vocabulary.off_campus_program_type
     - taxonomy.vocabulary.program_region
   content:
-    - 'taxonomy_term:off_campus_program_type:096c44bb-8124-4c7c-a2cc-a389af574731'
-    - 'taxonomy_term:off_campus_program_type:1b164c5b-8cbf-46e7-a3e0-b6e41c5feb86'
     - 'taxonomy_term:off_campus_program_type:68bafb1c-d422-46f6-a16f-920a2ea3333b'
     - 'taxonomy_term:off_campus_program_type:990f9332-d5d2-448b-be12-df6ac61c6c69'
   module:
@@ -229,7 +227,6 @@ display:
           title: ''
           default_argument_type: node
           default_argument_options: {  }
-          default_argument_skip_url: false
           summary_options:
             base_path: ''
             count: true
@@ -759,8 +756,10 @@ display:
                   sort_options: false
                   rewrite:
                     filter_rewrite_values: ''
+                    filter_rewrite_values_key: false
                   collapsible: false
                   is_secondary: false
+                  collapsible_disable_automatic_open: false
                 select_all_none: false
       sorts:
         created:
@@ -1004,7 +1003,6 @@ display:
         - 'languages:language_content'
         - 'languages:language_interface'
         - url
-        - user
         - 'user.node_grants:view'
         - user.permissions
       tags:
@@ -1413,7 +1411,6 @@ display:
           title: ''
           default_argument_type: node
           default_argument_options: {  }
-          default_argument_skip_url: false
           summary_options:
             base_path: ''
             count: true
@@ -1586,7 +1583,6 @@ display:
         - 'languages:language_content'
         - 'languages:language_interface'
         - url
-        - user
         - 'user.node_grants:view'
         - user.permissions
       tags:

@@ -6,5 +6,6 @@ dependencies:
     - node
 id: node.card_story
 label: 'Card Story'
+description: ''
 targetEntityType: node
 cache: true

@@ -48,7 +48,7 @@ class InArrayTest extends ConditionTestBase {
   /**
    * Data provider for ::testEvaluate().
    */
-  public function providerTestEvaluate() {
+  public static function providerTestEvaluate() {
     return [
       [
         'source' => 'string',

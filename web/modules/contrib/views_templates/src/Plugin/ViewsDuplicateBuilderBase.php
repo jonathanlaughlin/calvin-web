@@ -12,7 +12,7 @@ use Symfony\Component\DependencyInjection\ContainerInterface;
 use Symfony\Component\HttpFoundation\File\Exception\FileNotFoundException;
 
 /**
- * ViewsDuplicateBuilderBase Class.
+ * Confirms existence of template and handles duplication.
  */
 abstract class ViewsDuplicateBuilderBase extends ViewsBuilderBase implements ViewsDuplicateBuilderPluginInterface, ContainerFactoryPluginInterface {
 
@@ -46,6 +46,7 @@ abstract class ViewsDuplicateBuilderBase extends ViewsBuilderBase implements Vie
 
     if ($logger === NULL) {
       @trigger_error('Calling ' . __METHOD__ . '() without the $logger argument is deprecated in drupal:10.1.0 and it will be required in drupal:11.0.0. See https://www.drupal.org/node/2932520', E_USER_DEPRECATED);
+      // @phpstan-ignore-next-line
       $logger = \Drupal::service('logger.channel.views_templates');
     }
     $this->logger = $logger;

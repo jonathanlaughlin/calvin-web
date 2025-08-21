@@ -188,8 +188,7 @@ class SmartDateRule extends ContentEntityBase {
         $override = $overrides[$index];
         if ($override->entity_id->getString()) {
           // Overridden, retrieve appropriate entity.
-          $override = $entity_storage
-            ->load($override['entity_id']);
+          // @toto retrieve the reference entity from the 'entity_id' property.
           // @todo drill down and retrieve, replace values.
         }
         elseif ($override->value->getString()) {
@@ -295,7 +294,7 @@ class SmartDateRule extends ContentEntityBase {
       return $id;
     }
 
-    $entity_manager = \Drupal::entityTypeManager($entity_type);
+    $entity_manager = \Drupal::entityTypeManager();
     $entity_storage = $entity_manager
       ->getStorage($entity_type);
 
@@ -334,7 +333,7 @@ class SmartDateRule extends ContentEntityBase {
   public function getTextRule() {
     $freq = $this->get('freq')->getString();
     $repeat = $freq;
-    $repeat_separator = NULL;
+    $repeat_separator = '';
     $params = $this->getParametersArray();
     $day_labels = [
       'MO' => $this->t('Monday'),
@@ -347,6 +346,7 @@ class SmartDateRule extends ContentEntityBase {
     ];
     // Convert the stored repeat value to something human-readable.
     if ($params['interval'] && $params['interval'] > 1) {
+      $period = '';
       switch ($repeat) {
         case 'MINUTELY':
           $period = $this->t('minutes');
@@ -627,14 +627,14 @@ class SmartDateRule extends ContentEntityBase {
       '#repeat' => $repeat,
       '#repeat_separator' => $repeat_separator,
       '#day' => $day,
-      '#day_separator' => $day_separator,
+      '#day_separator' => $day_separator ?? '',
       '#days_array' => $days_array,
       '#month' => $month,
-      '#month_separator' => $month_separator,
+      '#month_separator' => $month_separator ?? '',
       '#time' => $time,
-      '#time_separator' => $time_separator,
+      '#time_separator' => $time_separator ?? '',
       '#limit' => $limit,
-      '#limit_separator' => $limit_separator,
+      '#limit_separator' => $limit_separator ?? '',
     ];
   }
 
@@ -644,7 +644,7 @@ class SmartDateRule extends ContentEntityBase {
    * @param array $array
    *   The array to convert.
    * @param int $offset
-   *   The offset to use for comoparison.
+   *   The offset to use for comparison.
    *
    * @return array
    *   An array of ranges.
@@ -713,7 +713,7 @@ class SmartDateRule extends ContentEntityBase {
     ];
     if ($params && $params = explode(';', $params)) {
       foreach ($params as $param) {
-        list($var_name, $var_value) = explode('=', $param);
+        [$var_name, $var_value] = explode('=', $param);
         switch ($var_name) {
           case 'INTERVAL':
             $return_array['interval'] = (int) $var_value;
@@ -773,7 +773,7 @@ class SmartDateRule extends ContentEntityBase {
       $array['limit_val'] = NULL;
     }
     else {
-      list($limit, $limit_val) = explode('=', $end);
+      [$limit, $limit_val] = explode('=', $end);
       if ($limit == 'UNTIL') {
         // Add midnight to specify the end of the last day.
         $limit_val .= 'T235959';
@@ -787,7 +787,7 @@ class SmartDateRule extends ContentEntityBase {
   /**
    * {@inheritdoc}
    */
-  public function preSave(EntityStorageInterface $storage) {
+  public function preSave(EntityStorageInterface $storage) { // phpcs:ignore
     parent::preSave($storage);
   }
 
@@ -918,15 +918,35 @@ class SmartDateRule extends ContentEntityBase {
    */
   public static function validateRecurring(array &$element, FormStateInterface $form_state, array &$complete_form) {
     // Check that the value is set to recur and has a value.
-    if (empty($element['repeat']['#value']) || empty($element['value'])) {
+    if (empty($element['repeat']['#value']) || (empty($element['value']) && empty($element['time_wrapper']['value']))) {
       return;
     }
-    // Only known issues are with DAILY recurring events and BYDAY values set.
+    $start_datetime = $element['time_wrapper']['value']['#value']['object'] ?? $element['value']['#value']['object'] ?? NULL;
+    // Don't allow repeat-end-date to come before start date/time.
+    if ($element['repeat-end']['#value'] === 'UNTIL' && $start_datetime instanceof DrupalDateTime) {
+      if ($element['repeat-end-date']['#value'] instanceof DrupalDateTime) {
+        $stop_date = $element['repeat-end-date']['#value'];
+      }
+      else {
+        $stop_date = new DrupalDateTime($element['repeat-end-date']['#value']);
+      }
+      if ($start_datetime->getTimestamp() !== $stop_date->getTimestamp()) {
+        $interval = $start_datetime->diff($stop_date);
+        if ($interval->invert === 1) {
+          $form_state->setError($element, t('The %stop-title date must come after the %start-title date.', [
+            '%stop-title' => $element['repeat-end-date']['#title'],
+            '%start-title' => $element['time_wrapper']['value']['#title'],
+          ]));
+        }
+      }
+    }
+    // Only remaining known issues are with DAILY recurring events and BYDAY
+    // values set.
     if ($element['repeat']['#value'] != 'DAILY' || empty($element['repeat-advanced']['byday']['#value'])) {
       return;
     }
-    $start_time = $element['value']['#value']['object'];
-    $end_time = $element['end_value']['#value']['object'];
+    $start_time = $element['value']['#value']['object'] ?? NULL;
+    $end_time = $element['end_value']['#value']['object'] ?? NULL;
     if (!($start_time instanceof DrupalDateTime) || !($end_time instanceof DrupalDateTime)) {
       // Unable to process if an invalid start or end.
       return;
@@ -1019,6 +1039,30 @@ class SmartDateRule extends ContentEntityBase {
       $prev_index = $this_index;
     }
     return TRUE;
+  }
+
+  /**
+   * Validate that the rule has a valid entity, bundle and field.
+   */
+  public function validateRule() {
+    // Get entity type,bundle and field name.
+    $entity_type = $this->entity_type->getString();
+    $bundle = $this->bundle->getString();
+    $field_name = $this->field_name->getString();
+
+    // Verify that all three of these are set.
+    // If any of these are empty, the rule is not good.
+    if (!empty($entity_type) && !empty($bundle) && !empty($field_name)) {
+      // Get the list of fields for this type and bundle.
+      $field_list = \Drupal::service('entity_field.manager')->getFieldDefinitions($entity_type, $bundle);
+
+      // If this field exists, return TRUE.
+      if (array_key_exists($field_name, $field_list)) {
+        return TRUE;
+      }
+    }
+
+    return FALSE;
   }
 
 }

@@ -8,5 +8,6 @@ _core:
   default_config_hash: xJW-KpUn4zOIQdRSiYUinORtEsjAWylJEsYy89yQikg
 id: block_content.provus_card_right
 label: 'Card Image Right'
+description: ''
 targetEntityType: block_content
 cache: true

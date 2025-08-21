@@ -4,5 +4,5 @@ status: true
 dependencies: {  }
 id: photo_gallery_item
 label: 'Photo Gallery Item'
-revision: 0
+revision: false
 description: ''

@@ -6,5 +6,6 @@ dependencies:
     - node
 id: node.provus_card_person
 label: Person
+description: ''
 targetEntityType: node
 cache: true

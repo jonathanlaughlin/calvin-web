@@ -1,6 +1,6 @@
 <?php
 
-declare(strict_types = 1);
+declare(strict_types=1);
 
 namespace Drupal\Tests\migrate_plus\Unit\data_fetcher;
 
@@ -77,6 +77,7 @@ final class FileTest extends MigrateTestCase {
    * Set up test environment.
    */
   public function setUp(): void {
+    parent::setUp();
     $this->baseDir = vfsStream::setup(self::BASE_DIRECTORY);
   }
 

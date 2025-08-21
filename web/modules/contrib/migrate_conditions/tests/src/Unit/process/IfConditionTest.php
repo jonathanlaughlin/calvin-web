@@ -65,7 +65,7 @@ class IfConditionTest extends MigrateProcessTestCase {
   /**
    * Data provider for ::testIfCondition().
    */
-  public function providerTestIfCondition() {
+  public static function providerTestIfCondition() {
     return [
       [
         'source' => 123,
@@ -144,7 +144,7 @@ class IfConditionTest extends MigrateProcessTestCase {
   /**
    * Data provider for ::testConstructorValidation().
    */
-  public function providerTestConstructorValidation() {
+  public static function providerTestConstructorValidation() {
     return [
       [
         'configuration' => [

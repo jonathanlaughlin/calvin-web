@@ -48,7 +48,7 @@ class YoutubeEnhancerTest extends KernelTestBase {
    * @return array
    *   An array of test URLs.
    */
-  public function urlProvider() {
+  public static function urlProvider() {
 
     return [
       ['https://www.youtube.com/watch?v=usN-pKfw6Q8'],

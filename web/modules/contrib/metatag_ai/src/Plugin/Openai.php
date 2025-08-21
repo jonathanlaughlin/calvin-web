@@ -153,9 +153,9 @@ class Openai {
     $message[] = [
       'role' => 'system',
       'content' => 'When i ask for help, you will reply the following information:
-        1. title with maximum of 160 characters 
-        2. description with maximimum of 300 characters 
-        3. abstract - a brief and concise summary of the content with maximum of 150 characters
+        1. title with maximum of 60 characters 
+        2. description with maximimum of 160 characters 
+        3. abstract - a brief and concise summary of the content with maximum of 160 characters
         4. maximum of 10 keywords
         Suggest content for SEO ranking. Reply in JSON format of the title, description, abstract and keywords',
     ];

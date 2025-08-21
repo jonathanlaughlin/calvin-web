@@ -2,6 +2,16 @@
   margin-right: 0 !important;
 }
 
+.mo_shortened_image {
+  width: 33px;
+  height: auto;
+}
+
+.mo_shortened_image:hover+.mo_pro_tooltip {
+  visibility: visible;
+  opacity: 1;
+}
+
 .mo_top_guide_button {
   margin-left: 5% !important;
 }
@@ -153,6 +163,7 @@ li.disabled {
   padding: .5%;
   position: absolute;
   margin-left: 1%;
+  z-index: 1;
 }
 
 .mo_oauth_pro_icon1:hover+.mo_pro_tooltip {

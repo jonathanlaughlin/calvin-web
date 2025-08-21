@@ -6,6 +6,7 @@ namespace Drupal\gin_lb\TwigExtension;
 
 use Drupal\Component\Serialization\Json;
 use Drupal\Core\Template\Attribute;
+use Drupal\Core\Template\AttributeArray;
 use Twig\Extension\AbstractExtension;
 use Twig\TwigFunction;
 
@@ -26,7 +27,7 @@ class GinLbExtension extends AbstractExtension {
    */
   public function getFunctions() {
     return [
-      new TwigFunction('glb_classes', [$this, 'ginClasses']),
+      new TwigFunction('glb_classes', $this->ginClasses(...)),
     ];
   }
 
@@ -83,8 +84,11 @@ class GinLbExtension extends AbstractExtension {
 
     /** @var \Drupal\Core\Template\AttributeArray $attribute_classes */
     $attribute_classes = $attribute->getClass();
-    /** @var string $class_string */
+    /** @var string|\Drupal\Core\Template\AttributeArray $class_string */
     foreach ($attribute_classes as $class_string) {
+      if ($class_string instanceof AttributeArray) {
+        $class_string = (string) $class_string;
+      }
       // $attribute->getClass returns multiple classes as one class.
       // To prefix this classes - explode it.
       $classes = \explode(' ', $class_string);

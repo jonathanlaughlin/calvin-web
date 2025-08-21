@@ -11,9 +11,9 @@
 // Tabs
 .tabs-wrapper,
 .horizontal-tabs ul.horizontal-tabs-list {
-  margin-right: -.5em;
-  margin-left: -.5em;
-  padding: 0 .5em;
+  margin-right: -0.5em;
+  margin-left: -0.5em;
+  padding: 0 0.5em;
 
   @include mq($breakpointSmall) {
     padding: 0;
@@ -24,12 +24,12 @@
 .tabs-wrapper:not(.is-horizontal) {
   .tabs {
     .gin--dark-mode & {
-      border-color: #8E929C;
+      border-color: #8e929c;
     }
 
     &__tab {
       .gin--dark-mode & {
-        border-color: #8E929C;
+        border-color: #8e929c;
         background-color: var(--gin-bg-item-hover);
       }
     }
@@ -50,8 +50,7 @@
 
 .tabs__link,
 .claro-details__summary,
-.horizontal-tabs ul.horizontal-tabs-list li.horizontal-tab-button a
-{
+.horizontal-tabs ul.horizontal-tabs-list li.horizontal-tab-button a {
   padding-top: 1.25em;
   padding-bottom: 1.25em;
   color: var(--gin-color-text);
@@ -71,7 +70,7 @@
 }
 
 .tabs__link.is-active,
-.claro-details__summary[aria-expanded=true],
+.claro-details__summary[aria-expanded="true"],
 .horizontal-tabs ul.horizontal-tabs-list li.horizontal-tab-button.selected a {
   font-weight: 700;
 }
@@ -114,7 +113,7 @@
     left: 0;
     display: block;
     width: 100%;
-    max-width: calc(100% + .5em);
+    max-width: calc(100% + 0.5em);
     content: "";
     transition: $transition;
     pointer-events: none;
@@ -122,7 +121,7 @@
 
     @include mq($breakpointSmall) {
       bottom: 1.5em;
-      left: .5em;
+      left: 0.5em;
       max-width: calc(100% - 1em);
     }
   }
@@ -158,10 +157,10 @@
     overflow-x: auto;
     width: 100%;
     margin-bottom: -24px;
-    padding: .3125em .5em 1.5em;
+    padding: 0.3125em 0.5em 1.5em;
 
     .gin--edit-form & {
-      padding-top: .4em;
+      padding-top: 0.4em;
     }
   }
 }
@@ -173,7 +172,7 @@
   }
 
   &::after {
-    left: .5em;
+    left: 0.5em;
     max-width: calc(100% - 1em);
   }
 }
@@ -193,7 +192,6 @@
 }
 
 .is-horizontal .tabs--primary {
-
   .tabs__link {
     height: 100%;
     min-height: 3em;
@@ -215,12 +213,11 @@
 }
 
 .is-horizontal .tabs--secondary {
-
   .tabs__link {
     min-height: 2.5em;
-    padding: .75em 1.5em 1em;
+    padding: 0.75em 1.5em 1em;
     border-radius: $borderDefault $borderDefault 0 0;
-    font-size: .875em;
+    font-size: 0.875em;
   }
   @include mq($breakpointSmall) {
     margin-top: -1em;
@@ -248,7 +245,7 @@
 
     &::after {
       @include mq($breakpointSmall) {
-        left: .5em;
+        left: 0.5em;
         max-width: calc(100% - 1em);
       }
     }
@@ -266,7 +263,7 @@
         &::before {
           position: absolute;
           display: block;
-          content: '';
+          content: "";
         }
       }
 
@@ -312,7 +309,7 @@
 .claro-details__summary::before,
 .claro-details[open] > .claro-details__summary::before {
   background: var(--gin-color-text);
-  mask-image: icon('handle');
+  mask-image: icon("handle");
   mask-repeat: no-repeat;
   mask-position: center center;
   mask-size: 100% 100%;
@@ -373,7 +370,6 @@
     }
   }
 }
-
 
 @media screen and (min-width: 85em) {
   .js .vertical-tabs__item {

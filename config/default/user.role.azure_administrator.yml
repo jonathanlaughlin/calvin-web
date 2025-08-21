@@ -130,6 +130,7 @@ dependencies:
     - geolocation
     - google_cse
     - google_tag
+    - help
     - image
     - layout_builder
     - layout_builder_modal
@@ -153,7 +154,6 @@ dependencies:
     - section_library
     - shortcut
     - simple_sitemap
-    - sitemap
     - slick_ui
     - smart_date
     - smart_date_recur
@@ -182,12 +182,12 @@ permissions:
   - 'access feed overview'
   - 'access files overview'
   - 'access fontawesome additional settings'
+  - 'access help pages'
   - 'access media overview'
   - 'access shortcuts'
   - 'access site in maintenance mode'
   - 'access site reports'
   - 'access site-wide contact form'
-  - 'access sitemap'
   - 'access taxonomy overview'
   - 'access toolbar'
   - 'access tour'
@@ -270,7 +270,6 @@ permissions:
   - 'administer shortcut_set labels'
   - 'administer shortcuts'
   - 'administer site configuration'
-  - 'administer sitemap'
   - 'administer sitemap settings'
   - 'administer slick'
   - 'administer smart date formats'
@@ -764,10 +763,7 @@ permissions:
   - 'search Google CSE'
   - 'search content'
   - 'select account cancellation method'
-  - 'set front page rss link on sitemap'
-  - 'show disabled menu items on sitemap'
   - 'show toastify messages'
-  - 'show unpublished taxonomy terms on sitemap'
   - 'skip comment approval'
   - 'switch shortcut sets'
   - 'synchronize configuration'

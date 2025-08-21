@@ -19,11 +19,6 @@ default_value: {  }
 default_value_callback: ''
 settings:
   available_countries:
-    CA: CA
-    GH: GH
-    KE: KE
-    NG: NG
-    KR: KR
     US: US
   langcode_override: ''
   field_overrides:

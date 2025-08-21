@@ -57,7 +57,7 @@ class Preprocess implements ContainerInjectionInterface {
   public function __construct(
     RequestStack $requestStack,
     ConfigFactoryInterface $configFactory,
-    ContextValidatorInterface $contextValidator
+    ContextValidatorInterface $contextValidator,
   ) {
     $this->requestStack = $requestStack;
     $this->configFactory = $configFactory;

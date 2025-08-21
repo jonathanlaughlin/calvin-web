@@ -6,30 +6,31 @@ use Drupal\Core\Form\FormStateInterface;
 use Drupal\Core\Form\FormBase;
 use Drupal\Core\Url;
 use Drupal\oauth_login_oauth2\appData;
+use Drupal\oauth_login_oauth2\MiniorangeOAuthClientConstants;
 use Drupal\oauth_login_oauth2\Utilities;
-use Symfony\Component\HttpFoundation\RedirectResponse;
 use Drupal\Core\Render\Markup;
 
 /**
  * Class for handling OAuth Client Configuraions.
- */
+*/
+
 class MiniorangeConfigOAuthClient extends FormBase {
 
   /**
    * {@inheritDoc}
-   */
+  */
+
   public function getFormId() {
     return 'miniorange_oauth_client_configure_app';
   }
 
   /**
    * {@inheritDoc}
-   */
+  */
+
   public function buildForm(array $form, FormStateInterface $form_state) {
-    global $base_url;
-
+    $base_url = \Drupal::request()->getSchemeAndHttpHost().\Drupal::request()->getBasePath();
     $baseUrlValue = Utilities::getOAuthBaseURL($base_url);
-
     $form['markup_library'] = [
       '#attached' => [
         'library' => [
@@ -40,7 +41,6 @@ class MiniorangeConfigOAuthClient extends FormBase {
         ],
       ],
     ];
-
     $config = \Drupal::config('oauth_login_oauth2.settings');
     $configFactory = \Drupal::configFactory()->getEditable('oauth_login_oauth2.settings');
 
@@ -62,27 +62,22 @@ class MiniorangeConfigOAuthClient extends FormBase {
     if ($status == 'callback') {
       if (!empty($config->get('miniorange_auth_client_callback_uri')) && (strpos($config->get('miniorange_auth_client_callback_uri'), 'default') === FALSE)) {
         $callbackUrl = $config->get('miniorange_auth_client_callback_uri');
-      }
-      else {
-        $request = \Drupal::request();
-        $base_url = $request->getSchemeAndHttpHost() . $request->getBaseUrl();
-        $callbackUrl = $base_url . "/mo_login";
+      }else {
+        $callbackUrl = $baseUrlValue . "/mo_callback";
         $configFactory->set('miniorange_auth_client_callback_uri', $callbackUrl)->save();
       }
-
       self::guideLinks($form);
-
       $form['markup_top'] = [
         '#markup' => '<div class="mo_oauth_table_layout mo_oauth_container2">',
       ];
 
       $form['markup_callback_markup'] = [
-        '#markup' => '<h2>Step 1/3 - Setting up a Relying Party / OAuth Provider</h2><hr><br>',
+        '#markup' => '<h2>'.t('Step 1/3 - Setting up a Relying Party / OAuth Provider').'</h2><hr><br>',
       ];
 
       $form['markup_top_callback']['miniorange_oauth_client_name_attr_title'] = [
-        '#markup' => 'Copy below-mentioned Callback/Redirect URL and configure it in your OAuth Provider.<br><br>
-                                   <div class="container-inline"><div class="mo_oauth_attr_mapping_label mo-callback"><b>Callback/Redirect URL: </b> </div>',
+        '#markup' => t('Copy below-mentioned Callback/Redirect URL and configure it in your OAuth Provider.').'<br><br>
+                                   <div class="container-inline"><div class="mo_oauth_attr_mapping_label mo-callback"><b>'.t('Callback/Redirect URL: ').'</b> </div>',
       ];
 
       $form['markup_top_callback']['miniorange_oauth_client_callback_url'] = [
@@ -110,7 +105,7 @@ class MiniorangeConfigOAuthClient extends FormBase {
         '#type' => 'submit',
         '#value' => t('&#11164; Change Application'),
         '#button_type' => 'danger',
-        '#submit' => ['::miniorangeOauthResetConfigurations'],
+        '#submit' => ['::miniorangeOauthChangeApp'],
       ];
 
       $form['markup_top_callback']['miniorange_oauth_client_next'] = [
@@ -132,7 +127,7 @@ class MiniorangeConfigOAuthClient extends FormBase {
     elseif ($status == 'select_application') {
 
       $form['markup_top_vt_start1'] = [
-        '#markup' => '<h3>CONFIGURE APPLICATION <a class="button mo_top_guide_button" target="_blank" href="https://www.drupal.org/docs/contributed-modules/drupal-oauth-oidc-login">&#128366; Setup Guides</a><a class="button" target="_blank" href="https://youtube.com/playlist?list=PL2vweZ-PcNpcL0xy5LGD7X8LO2dblwHHl">&#x23E9; Video Guides</a></h3><hr>',
+        '#markup' => '<h3>'.t('CONFIGURE APPLICATION ').'<a class="button mo_top_guide_button" target="_blank" href="https://www.drupal.org/docs/contributed-modules/drupal-oauth-oidc-login">'.t('&#128366; Setup Guides').'</a><a class="button" target="_blank" href="https://youtube.com/playlist?list=PL2vweZ-PcNpcL0xy5LGD7X8LO2dblwHHl">'.t('&#x23E9; Video Guides').'</a></h3><hr>',
       ];
 
       $form['mo_text_search'] = [
@@ -156,7 +151,7 @@ class MiniorangeConfigOAuthClient extends FormBase {
       $oidc_apps = appData::app_list('oidc_apps');
 
       $form['mo_markup_2'] = [
-        '#markup' => '</div><div id="oauth_apps"><h4> OAuth 2.0 supported applications </h4><hr></div>',
+        '#markup' => '</div><div id="oauth_apps"><h4> '.t('OAuth 2.0 supported applications ').'</h4><hr></div>',
       ];
 
       $form['mo_application_list'] = [
@@ -166,17 +161,17 @@ class MiniorangeConfigOAuthClient extends FormBase {
       ];
 
       $form['mo_markup_3'] = [
-        '#markup' => '<div id="oidc_apps"><h4>OpenID Connect supported applications <a href="licensing" class="mo-note-oidc">[Note: We support OpenID protocol in Premium and Enterprise version of the module] </a></h4><hr></div>',
+        '#markup' => '<div id="oidc_apps"><h4>'.t('OpenID Connect supported applications ').'<a href="licensing" class="mo-note-oidc">'.t('[Note: We support OpenID protocol in Premium and Enterprise version of the module] ').'</a></h4><hr></div>',
       ];
 
       $form['mo_application_list_oidc'] = [
-        '#prefix' => '<ul id="mo_search_ul_oidc" class="mo-wrap mo-flex-container"><li class="mo-flex-item disabled">',
+        '#prefix' => '<ul id="mo_search_ul_oidc" class="mo-wrap mo-flex-container"><li class="mo-flex-item">',
         '#markup' => implode('</li><li class="mo-flex-item disabled">', $oidc_apps),
         '#suffix' => '</li></ul> ',
       ];
 
       $form['mo_markup_4'] = [
-        '#markup' => '<h4>Custom OAuth/OIDC applications</h4><hr> <div id="provider_not_present" class="mo-select-app-margin mo_oauth_highlight_background_note_export"><strong>Note: If your provider is not listed, you can select custom provider to configure the module. Please send us a query using miniOrange icon<i> (bottom right corner)</i> if you need any help in the configuration.</strong></div> ',
+        '#markup' => '<h4>'.t('Custom OAuth/OIDC applications').'</h4><hr> <div id="provider_not_present" class="mo-select-app-margin mo_oauth_highlight_background_note_export"><strong>'.t('Note: If your provider is not listed, you can select custom provider to configure the module. Please send us a query using miniOrange icon').'<i> '.t('(bottom right corner)').'</i> '.t('if you need any help in the configuration.').'</strong></div> ',
       ];
 
       $form['mo_custom_application_list'] = [
@@ -200,15 +195,15 @@ class MiniorangeConfigOAuthClient extends FormBase {
       ];
 
       $form['mo_client_credentials'] = [
-        '#markup' => '<h2>Step 2/3 - Client Credentials Setup</h2><hr><br>',
+        '#markup' => '<h2>'.t('Step 2/3 - Client Credentials Setup').'</h2><hr><br>',
       ];
 
       $form['markup_top_client_credentials']['miniorange_oauth_client_display_name'] = [
         '#type' => 'textfield',
-        '#default_value' => !empty($display_link) ? $display_link : 'Login using ' . $name,
+        '#default_value' => !empty($display_link) ? $display_link : 'Log in using ' . $name,
         '#title' => t('Text of the SSO login link on the login page: '),
         '#required' => TRUE,
-        '#description' => t('<b>Note:</b> The login link will appear on the user login page in this manner.'),
+        '#description' => '<b>'.t('Note:').'</b> '.t('The login link will appear on the user login page in this manner.'),
         '#attributes' => ['placeholder' => 'Login using ##app_name##', 'style' => 'width:73%;'],
       ];
 
@@ -218,14 +213,17 @@ class MiniorangeConfigOAuthClient extends FormBase {
         '#title' => t('Client ID: '),
         '#required' => TRUE,
         '#maxlength' => 1048,
-        '#description' => "You will get this value from your OAuth Server",
+        '#description' => t('You will get this value from your OAuth Server'),
         '#attributes' => $attributes_arr,
       ];
-
+      $client_secret = $config->get('miniorange_auth_client_client_secret');
+      if(!empty($client_secret)){
+        $client_secret = Utilities::maskClientSecret($client_secret);
+      }
       $form['markup_top_client_credentials']['miniorange_oauth_client_secret'] = [
         '#type' => 'textfield',
-        '#default_value' => $config->get('miniorange_auth_client_client_secret'),
-        '#description' => "You will get this value from your OAuth Server",
+        '#default_value' => $client_secret,
+        '#description' => t('You will get this value from your OAuth Server'),
         '#title' => t('Client Secret: '),
         '#required' => TRUE,
         '#maxlength' => 1048,
@@ -267,7 +265,7 @@ class MiniorangeConfigOAuthClient extends FormBase {
       $endpoints = appData::endpoints($name);
 
       $form['mo_endpoints'] = [
-        '#markup' => '<h2>Step 3/3 - Scope and Endpoints</h2><hr><br>',
+        '#markup' => '<h2>'.t('Step 3/3 - Scope and Endpoints').'</h2><hr><br>',
       ];
 
       $form['markup_top_endpoints']['markup_top_discovery_url'] = [
@@ -388,7 +386,7 @@ class MiniorangeConfigOAuthClient extends FormBase {
       $endpoints = appData::endpoints($name);
 
       $form['mo_final_summary'] = [
-        '#markup' => '<h2>Summary</h2><hr>',
+        '#markup' => '<h2>'.t('Summary').'</h2><hr>',
       ];
 
       $form['miniorange_oauth_client_summary'] = [
@@ -432,62 +430,9 @@ class MiniorangeConfigOAuthClient extends FormBase {
         '#submit' => ['::miniorangeOauthResetConfigurations'],
       ];
 
-      $form['mo_attribute_mapping'] = [
-        '#markup' => '<br><div id="attribute_mapping"><h2>Attribute Mapping</h2></div><hr><br>',
-      ];
-
-      $form['mo_vt_id_start1'] = [
-        '#markup' => '<div class="mo_oauth_client_highlight_background_note_1">Attributes are the user details that are stored by your OAuth server(s). Attribute Mapping helps you get user attributes/fields from your OAuth server and map them to your Drupal site user attributes.</div>
-                          <br><div id = "mo_oauth_vt_attrn" class="container-inline"> <b>Note: </b>Please select the attribute name with <b>email</b> from the dropdown of <b>OAuth Server Attributes</b> for successful SSO.',
-      ];
-      $config = \Drupal::config('oauth_login_oauth2.settings');
-
-      $email_attr = $config->get('miniorange_oauth_client_email_attr_val');
-
-      $attrs = \Drupal::config('oauth_login_oauth2.settings')->get('miniorange_oauth_client_attr_list_from_server');
-      $attrs = isset($attrs) && !empty($attrs) ? json_decode($attrs, TRUE) : '';
-
-      $options = [];
-      if (is_array($attrs)) {
-        foreach ($attrs as $key => $value) {
-          if (is_array($value)) {
-            foreach ($value as $key1 => $value1) {
-              $options[$key1] = $key1;
-            }
-            continue;
-          }
-          $options[$key] = $key;
-        }
-      }
-
-      $data = ['email_attr' => 'miniorange_oauth_client_email_attr_val'];
-
-      $form['miniorange_oauth_login_mapping'] = [
-        '#type' => 'table',
-        '#responsive' => TRUE,
-        '#header' => [
-          t('Drupal Attributes'),
-          t('OAuth Server Attributes'),
-        ],
-        '#attributes' => ['style' => 'border-collapse: separate;'],
-      ];
-
-      foreach ($data as $key => $value) {
-        $row = self::miniorangeOauthClientTableDataMapping($key, $value, $options, $config);
-        $form['miniorange_oauth_login_mapping'][$key] = $row;
-      }
-
-      $form['miniorange_oauth_client_attr_setup_button_2'] = [
-        '#type' => 'submit',
-        '#value' => t('Save Attribute Mapping'),
-        '#submit' => ['::miniorangeOauthClientAttrSetupSubmit'],
-        '#button_type' => 'primary',
-        '#prefix' => '<br>',
-        '#attributes' => ['style' => 'margin: auto; display:block; '],
-      ];
 
       $form['markup_end1'] = [
-        '#markup' => '</div></div>',
+        '#markup' => '</div>',
       ];
     }
 
@@ -501,11 +446,11 @@ class MiniorangeConfigOAuthClient extends FormBase {
 
       $form['miniorange_oauth_client_msgs'] = [
         '#markup' => "<div class='mo_oauth_highlight_background_note_2'>
-                                         <b class='mo_note_css'>Please Note:</b> Attribute Mapping is mandatory for login. Select the Email Attribute from Test Configuration and click on the <b>Done</b> button.</div><br>",
+                                         <b class='mo_note_css'>".t('Please Note:').'</b> '.t('Attribute Mapping is mandatory for login. Select the Email Attribute from Test Configuration and click on the ').'<b>'.t('Done').'</b> '.t('button.').'</div><br>',
       ];
 
       $form['miniorange_oauth_client'] = [
-        '#markup' => '<a data-dialog-type="modal" href="add_new_provider" class="use-ajax button button--primary add_new_provider">+ Add New Provider</a>',
+        '#markup' => '<a data-dialog-type="modal" href="add_new_provider" class="use-ajax button button--primary add_new_provider">'.t('+ Add New Provider').'</a>',
       ];
 
       $client_app = $config->get('miniorange_oauth_login_config_application');
@@ -514,8 +459,8 @@ class MiniorangeConfigOAuthClient extends FormBase {
 
       $form['mo_oauth_client_idplist_table'] = [
         '#type' => 'table',
-        '#header' => ['Provider Name', 'Client ID', 'Test', 'Action', 'Mapping'],
-        '#empty' => t('<b>You have not configured any provider yet, Please Add provider by clicking above "Add New SP" button</b>'),
+        '#header' => [t('Provider Name'), t('Client ID'), t('Test'), t('Action'), t('Mapping')],
+        '#empty' => '<b>'.t('You have not configured any provider yet, Please Add provider by clicking above \"Add New SP\" button').'</b>',
         '#prefix' => '<br>',
         '#suffix' => '</div>',
         '#attributes' => ['class' => ['tableborder']],
@@ -527,10 +472,6 @@ class MiniorangeConfigOAuthClient extends FormBase {
         '#markup' => '</div></div>',
       ];
     }
-
-    $form['markup_end'] = [
-      '#markup' => '</div></div>',
-    ];
 
     Utilities::moOAuthShowCustomerSupportIcon($form, $form_state);
     return $form;
@@ -564,9 +505,7 @@ class MiniorangeConfigOAuthClient extends FormBase {
    */
   public function fetchOauthEndpoints(array &$form, FormStateInterface $form_state) {
     $configFactory = \Drupal::configFactory()->getEditable('oauth_login_oauth2.settings');
-
     $discovery_url = trim($form['markup_top_endpoints']['markup_top_discovery_url']['miniorange_oauth_discovery_url']['#value']);
-
     if (isset($discovery_url) && !empty($discovery_url)) {
       $endpoints = self::callDiscoveryEndpoint($discovery_url);
       $scope = trim($endpoints['scopes']);
@@ -574,40 +513,14 @@ class MiniorangeConfigOAuthClient extends FormBase {
       $access_token_endpoint = trim($endpoints['token_endpoint']);
       $userinfo_endpoint = trim($endpoints['userinfo_endpoint']);
     }
-
     $configFactory->set('miniorange_auth_client_scope', $scope)->save();
     $configFactory->set('miniorange_oauth_client_discovery_url', $discovery_url)->save();
     $configFactory->set('miniorange_auth_client_authorize_endpoint', $authorize_endpoint)->save();
     $configFactory->set('miniorange_auth_client_access_token_ep', $access_token_endpoint)->save();
     $configFactory->set('miniorange_auth_client_user_info_ep', $userinfo_endpoint)->save();
-    \Drupal::messenger()->addstatus(t('Endpoints fetched successfully. Please click on the <b>All Done!</b> button.'));
+    \Drupal::messenger()->addstatus(t('Endpoints fetched successfully. Please click on the ').'<b>'.t('All Done!').'</b>'.t(' button.'));
 
   }
-
-  /**
-   * Submit Handler for mapping.
-   *
-   * @param array $form
-   *   The form elements array.
-   * @param \Drupal\Core\Form\FormStateInterface $form_state
-   *   The formstate.
-   */
-  public function miniorangeOauthClientAttrSetupSubmit(array &$form, FormStateInterface $form_state) {
-    $configFactory = \Drupal::configFactory()->getEditable('oauth_login_oauth2.settings');
-    $form_values = $form_state->getValues();
-
-    $attrs = $configFactory->get('miniorange_oauth_client_attr_list_from_server');
-
-    if(!empty($attrs)){
-      $email_attr = trim($form_values['miniorange_oauth_login_mapping']['email_attr']['miniorange_oauth_client_email_select']);
-      $configFactory->set('miniorange_oauth_client_email_attr_val', $email_attr)->save();
-      \Drupal::messenger()->addStatus(t('Attribute Mapping saved successfully. Please open an incognito window and go to your Drupal site’s login page, you will automatically find a <b>Login with Your OAuth Provider</b> link there.'));
-
-    }else{
-      \Drupal::messenger()->addError(t("Ensure you test the configuration by clicking the 'Test Configuration' button before proceeding to map the attributes."));
-
-    }
-    }
 
   /**
    * Email and Username mapping configuration.
@@ -625,7 +538,6 @@ class MiniorangeConfigOAuthClient extends FormBase {
    *   Returns array of form elements.
    */
   public function miniorangeOauthClientTableDataMapping($key, $value, $options, $config) {
-
     if ($key == 'email_attr') {
       $row[$key] = [
         '#markup' => '<div class="mo-mapping-floating"><strong>Email: </strong></div>',
@@ -644,12 +556,9 @@ class MiniorangeConfigOAuthClient extends FormBase {
   /**
    * Changes config status.
    */
-  public function miniorangeOauthChangeApp() {
-
+  public function miniorangeOauthChangeApp(array &$form, FormStateInterface $form_state) {
     \Drupal::configFactory()->getEditable('oauth_login_oauth2.settings')->set('miniorange_oauth_login_config_status', 'select_application')->save();
-    $path = Url::fromRoute('oauth_login_oauth2.config_clc')->toString();
-    $response = new RedirectResponse($path);
-    $response->send();
+    $form_state->setRedirect('oauth_login_oauth2.config_clc');
   }
 
   /**
@@ -661,31 +570,32 @@ class MiniorangeConfigOAuthClient extends FormBase {
 
   /**
    * Changes config status.
-   */
+  */
+
   public function miniorangeOauthBackToClientCredentials() {
-    $configFactory = \Drupal::configFactory()->getEditable('oauth_login_oauth2.settings');
-    $configFactory->set('miniorange_oauth_login_config_status', 'client_credentials')->save();
+    \Drupal::configFactory()->getEditable('oauth_login_oauth2.settings')->set('miniorange_oauth_login_config_status', 'client_credentials')->save();
   }
 
   /**
    * Changes config status.
-   */
+  */
+
   public function miniorangeOauthClientCredentials() {
     \Drupal::configFactory()->getEditable('oauth_login_oauth2.settings')->set('miniorange_oauth_login_config_status', 'client_credentials')->save();
   }
 
   /**
    * Resets configurations.
-   */
-  public function miniorangeOauthResetConfigurations() {
-    $path = Url::fromRoute('oauth_login_oauth2.resetConfig')->toString();
-    $response = new RedirectResponse($path);
-    $response->send();
+  */
+
+  public function miniorangeOauthResetConfigurations(array &$form, FormStateInterface $form_state) {
+    $form_state->setRedirect('oauth_login_oauth2.confirm_delete', [], ['query' => ['action' => 'reset']]);
   }
 
   /**
    * OAuth Client configurations summary table.
-   */
+  */
+
   public function miniOauthLoginFinalTable($client_app, $client_id, $base_url) {
     $row['server_name'] = [
       '#markup' => Markup::create($this->t(ucfirst($client_app))),
@@ -712,18 +622,18 @@ class MiniorangeConfigOAuthClient extends FormBase {
       '#links' => [
         'edit' => [
           'title' => $this->t('Edit'),
-          'url' => Url::fromUri($base_url . '/admin/config/people/oauth_login_oauth2/config_clc?action=update&app=' . $client_app),
+          'url' => Url::fromRoute('oauth_login_oauth2.config_clc')->setOption('query', ['action' => 'update', 'app' => $client_app]),
         ],
 
         'delete' => [
           'title' => $this->t('Delete'),
-          'url' => Url::fromUri($base_url . '/admin/config/people/oauth_login_oauth2/reset_config'),
+          'url' => Url::fromRoute('oauth_login_oauth2.confirm_delete')->setOption('query', ['action' => 'delete', 'app' => $client_app]),
         ],
       ],
     ];
 
     $row['mapping'] = [
-      '#markup' => Markup::create($this->t('<a class="button button--small" href="config_clc?action=update&app=' . $client_app . '#attribute_mapping">Configure</a>')),
+      '#markup' => Markup::create('<a class="button button--small" href="config_clc?action=update&app=' . $client_app . '#attribute_mapping">'.$this->t('Configure').'</a>'),
     ];
 
     return $row;
@@ -741,13 +651,17 @@ class MiniorangeConfigOAuthClient extends FormBase {
    *
    * @return array
    *   Returns form elements array.
-   */
-  public function miniorangeOauthClientTableData($key, $value, $endpoints) {
+  */
 
-    global $base_url;
+  public function miniorangeOauthClientTableData($key, $value, $endpoints) {
+    $base_url = \Drupal::request()->getSchemeAndHttpHost().\Drupal::request()->getBasePath();
     $config = \Drupal::config('oauth_login_oauth2.settings');
+    if ($key == 'Grant Types') {
+      $url_path = $base_url . '/' . \Drupal::service('extension.list.module')->getPath('oauth_login_oauth2') . '/includes/Providers';
+      $icon = '<a href="licensing"><img src="' . $url_path . '/pro.png" alt="ENTERPRISE" class="mo_shortened_image"><span class="mo_pro_tooltip">Available in the Standard, Premium and Enterprise version</span></a>';
+    }
     $row[$key . $key] = [
-      '#markup' => '<div class="container-inline mo-table_app1"><strong>' . $key . '</strong>',
+      '#markup' => '<div class="container-inline mo-table_app1"><strong>' . $key . '</strong>'.($icon ?? ''),
     ];
 
     if ($key == 'Callback URL: ') {
@@ -760,28 +674,48 @@ class MiniorangeConfigOAuthClient extends FormBase {
       $row[$value] = [
         '#type' => 'checkbox',
         '#default_value' => $config->get($value),
-        '#title' => t('<i>( Note: Check this option to show SSO link on the Login page) </i>'),
+        '#title' =>'<i>'. t(' Note: Check this option to show SSO link on the Login page').' </i>',
       ];
     }
     elseif ($key == 'Client Credentials in Header: ') {
       $row[$value] = [
         '#type' => 'checkbox',
         '#default_value' => $config->get($value),
-        '#title' => t('<i>( Note: Check this option if you want to send Client ID and Secret in Headers) </i>'),
+        '#title' => '<i>'.t('Note: Check this option if you want to send Client ID and Secret in Headers').' </i>',
       ];
     }
     elseif ($key == 'Client Credentials in Body: ') {
       $row[$value] = [
         '#type' => 'checkbox',
         '#default_value' => $config->get($value),
-        '#title' => t('<i>( Note: Check this option if you want to send Client ID and Secret in Body) </i>'),
+        '#title' => '<i>'.t('Note: Check this option if you want to send Client ID and Secret in Body').' </i>',
       ];
     }
-    elseif ($key == 'Enable PKCE Flow: ') {
+    else if ($key == 'Grant Types') {
       $row[$value] = [
-        '#type' => 'checkbox',
+        '#type' => 'radios',
+        '#options' => [
+          'authorization_code' => self::grantTypeWithDescription(
+            MiniorangeOAuthClientConstants::AUTH_CODE_GRANT, MiniorangeOAuthClientConstants::AUTH_CODE_GRANT_GUIDE
+          ),
+          'authorization_code_with_pkce' => self::grantTypeWithDescription(
+            MiniorangeOAuthClientConstants::AUTH_CODE_PKCE_GRANT, MiniorangeOAuthClientConstants::AUTH_CODE_PKCE_GRANT_GUIDE
+          ),
+          'password' => self::grantTypeWithDescription(
+            MiniorangeOAuthClientConstants::PASS_GRANT, MiniorangeOAuthClientConstants::PASS_GRANT_GUIDE
+          ),
+          'implicit' => self::grantTypeWithDescription(
+            MiniorangeOAuthClientConstants::IMPLICIT_GRANT,
+            MiniorangeOAuthClientConstants::IMPLICIT_GRANT_GUIDE
+          ),
+        ],
+        '#default_value' => 'authorization_code',
         '#disabled' => TRUE,
-        '#title' => t(' &nbsp;&nbsp;&nbsp;<a href="' . $base_url . '/admin/config/people/oauth_login_oauth2/licensing"> [Available in the Enterprise version]</a>'),
+        '#prefix' => '<span class="container-inline client_cred">',
+        '#suffix' => '</span>',
+        '#attributes' => [
+          'class' => ['container-inline'],
+        ],
       ];
     }
     elseif ($key == 'Authorization Endpoint: ' || $key == 'Access Token Endpoint: ' || $key == 'Userinfo Endpoint: ') {
@@ -810,7 +744,7 @@ class MiniorangeConfigOAuthClient extends FormBase {
       $row[$value] = [
         '#type' => 'textfield',
         '#required' => TRUE,
-        '#default_value' => $config->get($value),
+        '#default_value' => $value == 'miniorange_auth_client_client_secret' ? Utilities::maskClientSecret($config->get($value)) : $config->get($value),
         '#maxlength' => 1048,
         '#suffix' => '</div>',
       ];
@@ -826,14 +760,20 @@ class MiniorangeConfigOAuthClient extends FormBase {
    *   The form elements array.
    * @param \Drupal\Core\Form\FormStateInterface $form_state
    *   The formstate.
-   */
+  */
+
   public function miniorangeOauthEndpoints(array &$form, FormStateInterface $form_state) {
     $configFactory = \Drupal::configFactory()->getEditable('oauth_login_oauth2.settings');
     $form_values = $form_state->getValues();
     $display_link = trim($form_values['miniorange_oauth_client_display_name']);
     $client_id = trim($form_values['miniorange_oauth_client_id']);
     $client_secret = trim($form_values['miniorange_oauth_client_secret']);
-
+    if(!empty($client_secret)){
+      $client_secret = preg_match('/\*\*\*\*\*\*\*\*\*\*/', $client_secret) ?
+          $configFactory->get('miniorange_auth_client_client_secret') :
+          Utilities::encrypt($client_secret)
+      ;
+    }
     $configFactory->set('miniorange_auth_client_display_link', $display_link)->save();
     $configFactory->set('miniorange_auth_client_client_id', $client_id)->save();
     $configFactory->set('miniorange_auth_client_client_secret', $client_secret)->save();
@@ -847,24 +787,22 @@ class MiniorangeConfigOAuthClient extends FormBase {
    *   The form elements array.
    * @param \Drupal\Core\Form\FormStateInterface $form_state
    *   The formstate.
-   */
+  */
+
   public function miniorangeOauthFinalSummary(array &$form, FormStateInterface $form_state) {
     $configFactory = \Drupal::configFactory()->getEditable('oauth_login_oauth2.settings');
     $form_values = $form_state->getValues();
-
     $scope = trim($form_values['miniorange_oauth_scope']);
     $authorize_endpoint = trim($form_values['miniorange_oauth_authorize_endpoint']);
     $access_token_endpoint = trim($form_values['miniorange_oauth_access_token_endpoint']);
     $userinfo_endpoint = trim($form_values['miniorange_oauth_userinfo_endpoint']);
-
     $configFactory->set('miniorange_auth_client_scope', $scope)->save();
     $configFactory->set('miniorange_auth_client_authorize_endpoint', $authorize_endpoint)->save();
     $configFactory->set('miniorange_auth_client_access_token_ep', $access_token_endpoint)->save();
     $configFactory->set('miniorange_auth_client_user_info_ep', $userinfo_endpoint)->save();
-    // $configFactory->set('miniorange_oauth_login_config_status','final_summary')->save();
     $configFactory->set('miniorange_oauth_login_config_status', 'final')->save();
-
-    \Drupal::messenger()->addstatus(t('Configurations saved successfully. Please click on the <b>Perform Test Configuration</b> button to test the connection.'));
+    \Drupal::messenger()->addstatus(t('Configurations saved successfully. Please click on the ').'<b>'.t('Perform Test Configuration').'</b> '.t('button to test the connection.'));
+    $form_state->setRedirect('oauth_login_oauth2.config_clc');
   }
 
   /**
@@ -874,22 +812,26 @@ class MiniorangeConfigOAuthClient extends FormBase {
    *   The form elements array.
    * @param \Drupal\Core\Form\FormStateInterface $form_state
    *   The formstate.
-   */
+  */
+
   public function miniorangeOauthCompleteConfiguration(array &$form, FormStateInterface $form_state) {
     $configFactory = \Drupal::configFactory()->getEditable('oauth_login_oauth2.settings');
     $form_values = ($form_state->getValues())['miniorange_oauth_client_summary'];
-
     $data = self::moDataConfigurations();
-
+    unset($data['Grant Types']);
     foreach ($data as $key => $value) {
-      $configFactory->set($value, $form_values[$key][$value])->save();
+      $field_data = $form_values[$key][$value];
+      if ($value == 'miniorange_auth_client_client_secret') {
+        if(!empty($field_data)){
+            $field_data = preg_match('/\*\*\*\*\*\*\*\*\*\*/', $field_data) ?
+                $configFactory->get('miniorange_auth_client_client_secret') :
+                Utilities::encrypt($field_data);
+        }
+      }
+      $configFactory->set($value, $field_data)->save();
     }
-
     \Drupal::messenger()->addstatus(t('Configurations saved successfully. Please click on the <b>Perform Test Configuration</b> button to test the connection.'));
-
-    $path = Url::fromRoute('oauth_login_oauth2.config_clc')->toString();
-    $response = new RedirectResponse($path);
-    $response->send();
+    $form_state->setRedirect('oauth_login_oauth2.config_clc');
   }
 
   /**
@@ -899,7 +841,8 @@ class MiniorangeConfigOAuthClient extends FormBase {
    *   The form elements array.
    * @param \Drupal\Core\Form\FormStateInterface $form_state
    *   The formstate.
-   */
+  */
+
   public static function setup_call(array &$form, FormStateInterface $form_state) {
     Utilities::scheduleCall($form, $form_state);
   }
@@ -909,18 +852,16 @@ class MiniorangeConfigOAuthClient extends FormBase {
    *
    * @return array
    *   Return endpoints array.
-   */
-  public static function callDiscoveryEndpoint($discovery_url) {
+  */
 
+  public static function callDiscoveryEndpoint($discovery_url) {
     $endpoints = [];
     $response = Utilities::callService($discovery_url, NULL, [], 'GET');
-
     $content = json_decode($response, TRUE);
     $endpoints['authorization_endpoint'] = isset($content['authorization_endpoint']) && !empty($content['authorization_endpoint']) ? $content['authorization_endpoint'] : '';
     $endpoints['token_endpoint'] = isset($content['token_endpoint']) && !empty($content['token_endpoint']) ? $content['token_endpoint'] : '';
     $endpoints['userinfo_endpoint'] = isset($content['userinfo_endpoint']) && !empty($content['userinfo_endpoint']) ? $content['userinfo_endpoint'] : '';
     $endpoints['scopes'] = isset($content['scopes_supported']) && !empty($content['scopes_supported']) ? implode(' ', $content['scopes_supported']) : '';
-
     return $endpoints;
   }
 
@@ -929,46 +870,44 @@ class MiniorangeConfigOAuthClient extends FormBase {
    *
    * @return array
    *   Returns array of form elements.
-   */
+  */
+
   public function moDataConfigurations() {
-    global $base_url;
+    $base_url = \Drupal::request()->getSchemeAndHttpHost().\Drupal::request()->getBasePath();
     $baseUrlValue = Utilities::getOAuthBaseURL($base_url);
     $config = \Drupal::config('oauth_login_oauth2.settings');
     $configFactory = \Drupal::configFactory()->getEditable('oauth_login_oauth2.settings');
     if (!empty($config->get('miniorange_auth_client_callback_uri'))) {
       $callbackUrl = $config->get('miniorange_auth_client_callback_uri');
-    }
-    else {
-      $callbackUrl = $baseUrlValue . "/mo_login";
+    }else {
+      $callbackUrl = $baseUrlValue . "/mo_callback";
       $configFactory->set('miniorange_auth_client_callback_uri', $callbackUrl)->save();
     }
-
     $data = [
       'Display link on the login page: ' => 'miniorange_auth_client_display_link',
       'Callback URL: ' => $callbackUrl,
       'Client ID: ' => 'miniorange_auth_client_client_id',
       'Client Secret: ' => 'miniorange_auth_client_client_secret',
       'Scope: ' => 'miniorange_auth_client_scope',
+      'Grant Types' => 'miniorange_oauth_grant_type',
       'Authorization Endpoint: ' => 'miniorange_auth_client_authorize_endpoint',
       'Access Token Endpoint: ' => 'miniorange_auth_client_access_token_ep',
       'Userinfo Endpoint: ' => 'miniorange_auth_client_user_info_ep',
       'Enable OAuth SSO login: ' => 'miniorange_oauth_enable_login_with_oauth',
       'Client credentials in Header: ' => 'miniorange_oauth_send_with_header_oauth',
       'Client credentials in Body: ' => 'miniorange_oauth_send_with_body_oauth',
-      'Enable PKCE Flow: ' => '',
     ];
     return $data;
   }
 
   /**
    * Displays guide links.
-   */
+  */
+
   public function guideLinks(&$form) {
     $name = \Drupal::request()->query->get('app_name') !== NULL ? \Drupal::request()->query->get('app_name') : \Drupal::config('oauth_login_oauth2.settings')->get('miniorange_oauth_login_config_application');
     $guides = appData::app_guides($name);
-
     $appname = strtoupper(substr($name, 0, 1)) . substr($name, 1);
-
     if ($name == 'oauth2') {
       $appname = 'Custom';
     };
@@ -991,5 +930,14 @@ class MiniorangeConfigOAuthClient extends FormBase {
       '#markup' => '</div>',
     ];
   }
+
+  /**
+   * @param $grant_type  : Name of the grant type
+   *
+   */
+  public static function grantTypeWithDescription($grant_type, $guide, $suffix = ''){
+    return Markup::create('<a href="'.$guide.'" target="_blank">'.$grant_type.'</a>'.$suffix);
+  }
+
 
 }

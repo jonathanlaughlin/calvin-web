@@ -1,6 +1,6 @@
 <?php
 
-declare(strict_types = 1);
+declare(strict_types=1);
 
 namespace Drupal\Tests\multivalue_form_element\FunctionalJavascript;
 
@@ -78,7 +78,7 @@ class AjaxAddMoreTest extends WebDriverTestBase {
     $this->assertGreaterThan($field_weight_1->getValue(), $field_weight_2->getValue());
 
     // Drag the first row after the third row.
-    $dragged = $field_foo_0->find('xpath', 'ancestor::tr[contains(@class, "draggable")]//a[@class="tabledrag-handle"]');
+    $dragged = $field_foo_0->find('xpath', 'ancestor::tr[contains(@class, "draggable")]//a[contains(@class, "tabledrag-handle")]');
     $target = $field_foo_2->find('xpath', 'ancestor::tr[contains(@class, "draggable")]');
     $dragged->dragTo($target);
 

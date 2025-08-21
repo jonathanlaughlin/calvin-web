@@ -4,5 +4,5 @@ status: true
 dependencies: {  }
 id: image_compare_item
 label: 'Image Compare Item'
-revision: 0
+revision: false
 description: ''

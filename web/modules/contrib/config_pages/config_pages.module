@@ -162,6 +162,7 @@ function config_pages_menu_links_discovered_alter(&$links) {
       'route_name' => 'config_pages.' . $bundle,
       'enabled' => TRUE,
       'weight' => $weight,
+      'provider' => 'config_pages',
     ];
   }
 }

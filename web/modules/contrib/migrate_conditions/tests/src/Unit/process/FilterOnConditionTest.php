@@ -43,7 +43,7 @@ class FilterOnConditionTest extends MigrateProcessTestCase {
   /**
    * Data provider for ::testFilterOnCondition().
    */
-  public function providerTestFilterOnCondition() {
+  public static function providerTestFilterOnCondition() {
     return [
       [
         'value' => ['one', 'two', 'three'],

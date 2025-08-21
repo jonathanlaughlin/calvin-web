@@ -2,10 +2,11 @@ name: Migrate Source Directory
 type: module
 description: 'Directory source migration.'
 package: Migration
-core_version_requirement: ^8 || ^9 || ^10
+core_version_requirement: ^9 || ^10 || ^11
 dependencies:
-  - drupal:migrate (>= 8.1)
-# Information added by Drupal.org packaging script on 2023-06-15
-version: '2.1.0'
+  - drupal:migrate
+
+# Information added by Drupal.org packaging script on 2024-07-08
+version: '2.2.0'
 project: 'migrate_source_directory'
-datestamp: 1686852148
+datestamp: 1720463904

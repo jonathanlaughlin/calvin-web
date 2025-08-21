@@ -50,7 +50,7 @@ abstract class ConditionTestBase extends UnitTestCase {
   /**
    * Data provider for ::testEvaluate().
    */
-  public function providerTestEvaluate() {
+  public static function providerTestEvaluate() {
     return [];
   }
 

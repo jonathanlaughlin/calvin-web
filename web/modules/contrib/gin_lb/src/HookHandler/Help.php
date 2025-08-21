@@ -61,7 +61,7 @@ class Help implements ContainerInjectionInterface {
     ModuleHandlerInterface $moduleHandler,
     ConfigFactoryInterface $configFactory,
     ModuleExtensionList $moduleExtensionList,
-    ?FilterPluginManager $filterPluginManager
+    ?FilterPluginManager $filterPluginManager,
   ) {
     $this->moduleHandler = $moduleHandler;
     $this->configFactory = $configFactory;

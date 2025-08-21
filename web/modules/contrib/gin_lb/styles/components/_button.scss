@@ -1,4 +1,3 @@
-
 .glb-button {
   display: inline-block !important;
   margin: 1em 0.75em 1em 0 !important;
@@ -12,7 +11,16 @@
   // color: var(--gin-color-primary-active);
   background-color: transparent !important;
   box-shadow: none !important;
-  font-family: Inter, -apple-system, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif !important;
+  font-family:
+    Inter,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Oxygen-Sans,
+    Ubuntu,
+    Cantarell,
+    "Helvetica Neue",
+    sans-serif !important;
   font-size: 1em !important;
   font-weight: 700 !important;
   line-height: 1em !important;
@@ -23,7 +31,9 @@
     background-color: var(--gin-color-primary-hover) !important;
   }
 
-  &:hover, &:active, &:focus {
+  &:hover,
+  &:active,
+  &:focus {
     color: var(--gin-color-button-text);
   }
 }
@@ -49,41 +59,50 @@
     background-color: var(--gin-color-primary-hover) !important;
   }
 
-  &:active, &:focus {
+  &:active,
+  &:focus {
     border-color: var(--gin-color-primary-active) !important;
     background-color: var(--gin-color-primary-active) !important;
   }
 
-  &:hover, &:active, &:focus, &:hover:focus {
+  &:hover,
+  &:active,
+  &:focus,
+  &:hover:focus {
     color: var(--gin-color-button-text) !important;
   }
 }
 
 .glb-button.button--small {
-  padding: .5em 1em !important;
+  padding: 0.5em 1em !important;
 }
 
 .glb-button.button--extrasmall {
-  padding: .25em .75em !important;
+  padding: 0.25em 0.75em !important;
 }
 
 .glb-button--primary,
 .glb-button--primary:not(:focus) {
   filter: drop-shadow(0 6px 10px var(--gin-color-primary-light)) !important;
   background: var(--gin-color-primary) !important;
-  box-shadow: 0 .125em .25em var(--gin-color-primary-light-active),
-              .1em .25em .5em var(--gin-color-primary-light),
-              -.25em -.5em 1em var(--gin-bg-app) !important;
+  box-shadow:
+    0 0.125em 0.25em var(--gin-color-primary-light-active),
+    0.1em 0.25em 0.5em var(--gin-color-primary-light),
+    -0.25em -0.5em 1em var(--gin-bg-app) !important;
 
   &:hover {
     background-color: var(--gin-color-primary-hover) !important;
   }
 
-  &:active, &:focus {
+  &:active,
+  &:focus {
     background-color: var(--gin-color-primary-active) !important;
   }
 
-  &, &:hover, &:active, &:focus {
+  &,
+  &:hover,
+  &:active,
+  &:focus {
     color: var(--gin-color-button-text) !important;
   }
 }
@@ -102,8 +121,12 @@ a.glb-button--primary:focus:hover {
   }
 }
 
-.glb-button.glb-button:disabled, .glb-button.glb-button.is-disabled {
-  &, &:hover, &:active, &:focus {
+.glb-button.glb-button:disabled,
+.glb-button.glb-button.is-disabled {
+  &,
+  &:hover,
+  &:active,
+  &:focus {
     border: 2px solid var(--gin-color-disabled) !important;
   }
 
@@ -116,9 +139,13 @@ a.glb-button--primary:focus:hover {
 .glb-action-link.glb-action-link--icon-trash {
   box-sizing: border-box !important;
   min-height: 48px !important;
-  padding: calc(.75em - 1px) calc(1.5em - 2px) !important;
+  padding: calc(0.75em - 1px) calc(1.5em - 2px) !important;
 
-  &, &:hover, &:active, &:focus, &:focus:hover {
+  &,
+  &:hover,
+  &:active,
+  &:focus,
+  &:focus:hover {
     border: 2px solid var(--gin-color-danger) !important;
     // border: 2px solid transparent !important;
   }

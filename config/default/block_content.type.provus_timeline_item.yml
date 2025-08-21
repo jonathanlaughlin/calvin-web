@@ -4,5 +4,5 @@ status: true
 dependencies: {  }
 id: provus_timeline_item
 label: 'Timeline Item'
-revision: 0
+revision: false
 description: ''

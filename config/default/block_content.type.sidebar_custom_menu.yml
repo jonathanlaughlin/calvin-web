@@ -4,5 +4,5 @@ status: true
 dependencies: {  }
 id: sidebar_custom_menu
 label: 'Sidebar Custom Menu'
-revision: 0
+revision: false
 description: ''

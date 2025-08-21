@@ -11,6 +11,7 @@ use Drupal\Core\Config\ImmutableConfig;
 use Drupal\Core\Form\FormBase;
 use Drupal\Core\Form\FormStateInterface;
 use Drupal\Core\Url;
+use Drupal\user\Entity\User;
 use Drupal\oauth_login_oauth2\MiniorangeOAuthClientSupport;
 
 /**
@@ -58,7 +59,7 @@ class MoOAuthCustomerRequest extends FormBase {
       '#weight' => -10,
     ];
 
-    $user_email = $this->config->get('miniorange_oauth_client_customer_admin_email');
+    $user_email = User::load(\Drupal::currentUser()->id())->getEmail();
     $form['mo_oauth_login_customer_support_email_address'] = [
       '#type' => 'email',
       '#title' => t('Email'),

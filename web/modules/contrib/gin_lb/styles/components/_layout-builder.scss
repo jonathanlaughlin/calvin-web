@@ -10,8 +10,6 @@
   text-align: center;
 }
 
-
-
 .layout-builder__link--add {
   @extend .glb-button;
 }
@@ -29,9 +27,9 @@
   line-height: 19px;
   &:hover::after {
     z-index: -1;
-    content: '';
+    content: "";
     background-color: var(--gin-color-primary) !important;
-    background-image: icon('edit-section');
+    background-image: icon("edit-section");
     background-repeat: no-repeat;
     background-position: center;
     background-size: 17px 17px;
@@ -42,12 +40,12 @@
     left: 0;
     width: 17px;
     height: 17px;
-    content: '&amp;';
+    content: "&amp;";
     background-color: var(--gin-border-color-form-element);
     mask-size: 17px 17px;
     mask-position: center;
     mask-repeat: no-repeat;
-    mask-image: icon('edit-section');
+    mask-image: icon("edit-section");
   }
 
   &:hover {
@@ -58,7 +56,16 @@
 
 .layout-builder__link {
   text-decoration: none;
-  font-family: Inter, -apple-system, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  font-family:
+    Inter,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Oxygen-Sans,
+    Ubuntu,
+    Cantarell,
+    "Helvetica Neue",
+    sans-serif;
 }
 
 .layout-builder__link--remove {
@@ -79,7 +86,7 @@
   mask-size: 17px 17px;
   mask-position: center;
   mask-repeat: no-repeat;
-  mask-image: icon('remove-section');
+  mask-image: icon("remove-section");
   &:hover {
     mask-image: none;
     background-color: var(--gin-color-primary) !important;
@@ -92,8 +99,8 @@
     width: 100%;
     height: 100%;
     padding: 6px;
-    content: '';
-    background-image: icon('remove-section');
+    content: "";
+    background-image: icon("remove-section");
     background-repeat: no-repeat;
     background-position: center;
     background-size: 17px 17px;
@@ -112,7 +119,7 @@
     left: 0;
     width: 100%;
     height: 100%;
-    content: '';
+    content: "";
     pointer-events: none;
     border: 1px solid var(--gin-color-primary) !important;
   }
@@ -138,7 +145,7 @@
   position: absolute;
   z-index: 10;
   top: 0;
-  left:0;
+  left: 0;
 }
 .layout-builder__section .ui-state-drop {
   margin: 20px;
@@ -165,7 +172,16 @@
   margin: 0;
   padding: 1em;
   text-align: center;
-  font-family: Inter, -apple-system, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  font-family:
+    Inter,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Oxygen-Sans,
+    Ubuntu,
+    Cantarell,
+    "Helvetica Neue",
+    sans-serif;
   font-size: 1em;
   line-height: 1.4;
 }
@@ -199,12 +215,12 @@
     width: calc(100% + 4rem);
     height: 1px;
     content: "";
-    opacity: .75;
+    opacity: 0.75;
     border-bottom: 1px solid var(--gin-border-color-table);
   }
   & .layout-selection li a svg {
     display: inline-block;
-    margin-right: .5em;
+    margin-right: 0.5em;
     vertical-align: middle;
   }
 
@@ -218,7 +234,8 @@
     padding-left: 44px;
     color: #eee;
     border-bottom: 1px solid #333;
-    background: url('/core/misc/icons/bebebe/plus.svg') transparent 16px no-repeat;
+    background: url("/core/misc/icons/bebebe/plus.svg") transparent 16px
+      no-repeat;
     font-size: 16px;
   }
 }
@@ -237,9 +254,18 @@
 }
 
 .layout__region-info {
-  padding: .5em;
+  padding: 0.5em;
   text-align: left;
-  font-family: BlinkMacSystemFont, -apple-system, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  font-family:
+    BlinkMacSystemFont,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Oxygen-Sans,
+    Ubuntu,
+    Cantarell,
+    "Helvetica Neue",
+    sans-serif;
 }
 
 /* Highlight the name of each layout. */
@@ -252,10 +278,9 @@
   z-index: 11;
   top: 0;
   right: 0;
-  padding: .5em 1.5em;
+  padding: 0.5em 1.5em;
   content: attr(data-layout-label);
   color: #fff;
   background-color: #13589a;
   box-shadow: 0 0.125em 0.125em -0.125em #111;
 }
-

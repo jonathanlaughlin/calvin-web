@@ -4,5 +4,6 @@ status: true
 dependencies: {  }
 name: 'Delivery Mode'
 vid: delivery_mode
-description: ''
+description: null
 weight: 0
+new_revision: false

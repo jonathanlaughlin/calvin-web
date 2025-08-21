@@ -1,6 +1,8 @@
 media_alias_display.settings:
   type: config_object
   label: 'Media Alias Display settings'
+  constraints:
+    FullyValidatable: ~
   mapping:
     kill_switch:
       type: boolean
@@ -9,5 +11,8 @@ media_alias_display.settings:
       type: sequence
       label: 'Media Bundles allowed to use media_alias_download'
       sequence:
-        type: string
-        label: 'Media Bundle'
+        type: machine_name
+        label: 'Media Bundle ID'
+        constraints:
+          NotBlank:
+            allowNull: false

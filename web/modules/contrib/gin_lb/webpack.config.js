@@ -4,7 +4,7 @@ const glbClassesGenerator = require('./postcss-glb-classes-generator')({targetPa
 const CleanWebpackPlugin = require('clean-webpack-plugin');
 const MiniCssExtractPlugin = require('mini-css-extract-plugin');
 const FriendlyErrorsWebpackPlugin = require('friendly-errors-webpack-plugin');
-const globImporter = require('node-sass-glob-importer');
+const globImporter = require('sass-glob-importer');
 const FixStyleOnlyEntriesPlugin = require('webpack-fix-style-only-entries');
 const autoprefixer = require('autoprefixer');
 

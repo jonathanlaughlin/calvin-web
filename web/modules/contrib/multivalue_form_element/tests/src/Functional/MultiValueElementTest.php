@@ -1,13 +1,13 @@
 <?php
 
-declare(strict_types = 1);
+declare(strict_types=1);
 
 namespace Drupal\Tests\multivalue_form_element\Functional;
 
 use Drupal\Tests\BrowserTestBase;
 
 /**
- * Tests the multi-value form element behaviour.
+ * Tests the multi-value form element behavior.
  *
  * @group multivalue_form_element
  */
@@ -79,7 +79,7 @@ class MultiValueElementTest extends BrowserTestBase {
     $this->assertEquals('d', $assert_session->fieldExists('foo[1][text]')->getValue());
     $assert_session->elementNotExists('css', 'input[name^="foo[5]"]');
 
-    // Test behaviour for elements with multiple children.
+    // Test behavior for elements with multiple children.
     $this->setFormDefaultValues([
       'complex' => [
         [

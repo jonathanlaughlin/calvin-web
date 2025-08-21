@@ -98,6 +98,17 @@ class MigrateConditionsPipelineTest extends KernelTestBase {
             'else_get' => 'simple_array/1',
           ],
         ],
+        'sixth' => [
+          [
+            'plugin' => 'stop_on_condition',
+            'source' => 'simple_array',
+            'condition' => 'contains(alpha)',
+          ],
+          [
+            'plugin' => 'get',
+            'source' => 'simple_value',
+          ],
+        ],
       ],
       'destination' => [
         'plugin' => 'config',
@@ -135,7 +146,7 @@ class MigrateConditionsPipelineTest extends KernelTestBase {
   /**
    * Provides multiple source data for "extract" process plugin test.
    */
-  public function migrateConditionsProviderSource() {
+  public static function migrateConditionsProviderSource() {
     $tests = [
       [
         'source_data' => [
@@ -148,6 +159,7 @@ class MigrateConditionsPipelineTest extends KernelTestBase {
           'third' => TRUE,
           'fourth' => 'beta',
           'fifth' => 'alpha',
+          'sixth' => ['alpha', 'beta', NULL],
         ],
       ],
       [
@@ -162,6 +174,7 @@ class MigrateConditionsPipelineTest extends KernelTestBase {
           'third' => FALSE,
           'fourth' => 'gamma',
           'fifth' => 'alice',
+          'sixth' => 'gamma',
         ],
       ],
       [
@@ -174,6 +187,7 @@ class MigrateConditionsPipelineTest extends KernelTestBase {
           'second' => [],
           'third' => TRUE,
           'fourth' => 'My default',
+          'sixth' => 'My default',
         ],
       ],
     ];

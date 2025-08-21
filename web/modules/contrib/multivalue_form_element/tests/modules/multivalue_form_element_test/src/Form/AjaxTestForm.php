@@ -1,6 +1,6 @@
 <?php
 
-declare(strict_types = 1);
+declare(strict_types=1);
 
 namespace Drupal\multivalue_form_element_test\Form;
 
@@ -40,7 +40,7 @@ class AjaxTestForm extends FormBase {
       '#title' => $this->t('Multiple two'),
       'textfield' => [
         '#type' => 'textfield',
-        '#title' => $this->t('Texfield two'),
+        '#title' => $this->t('Textfield two'),
       ],
     ];
 

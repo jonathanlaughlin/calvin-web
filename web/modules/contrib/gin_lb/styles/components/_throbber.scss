@@ -7,7 +7,8 @@
   }
 }
 
-.ajax-progress-throbber,  .ajax-progress-throbber .throbber {
+.ajax-progress-throbber,
+.ajax-progress-throbber .throbber {
   position: relative;
   border: none !important;
   background: none !important;
@@ -16,8 +17,8 @@
 
 .layout-builder .ajax-progress-throbber::before {
   position: absolute;
-  top: .5em;
-  left: .5em;
+  top: 0.5em;
+  left: 0.5em;
   display: block;
   width: 1.125em;
   height: 1.125em;

@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace Drupal\Tests\media_alias_display\Functional;
 
 use Drupal\Tests\media\Functional\MediaFunctionalTestBase;
@@ -7,14 +9,12 @@ use Drupal\Tests\media\Functional\MediaFunctionalTestBase;
 /**
  * Simple test to ensure that main page loads with module enabled.
  *
- * @group media_entity_download
+ * @group media_alias_display
  */
 class MediaAliasDisplayFormTest extends MediaFunctionalTestBase {
 
   /**
-   * Modules to install.
-   *
-   * @var array
+   * {@inheritdoc}
    */
   protected static $modules = [
     'media_alias_display',
@@ -43,7 +43,7 @@ class MediaAliasDisplayFormTest extends MediaFunctionalTestBase {
    *
    * @throws \Behat\Mink\Exception\ExpectationException
    */
-  public function testSettingsFormPage() {
+  public function testSettingsFormPage(): void {
     $assert_session = $this->assertSession();
     $page = $this->getSession()->getPage();
 

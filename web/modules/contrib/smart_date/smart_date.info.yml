@@ -2,12 +2,12 @@ name: 'Smart Date'
 type: module
 description: 'Provides the ability to store start and end times, with duration. Also provides an intelligent admin UI, and a variety of formatting options.'
 package: Field types
-core_version_requirement: ^9 || ^10
+core_version_requirement: ^9 || ^10 || ^11
 dependencies:
   - drupal:datetime
   - drupal:options
 
-# Information added by Drupal.org packaging script on 2023-12-02
-version: '4.1.0-rc4'
+# Information added by Drupal.org packaging script on 2025-06-28
+version: '4.2.4'
 project: 'smart_date'
-datestamp: 1701546568
+datestamp: 1751143245

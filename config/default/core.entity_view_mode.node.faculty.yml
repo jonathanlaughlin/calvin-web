@@ -6,5 +6,6 @@ dependencies:
     - node
 id: node.faculty
 label: Faculty
+description: ''
 targetEntityType: node
 cache: true

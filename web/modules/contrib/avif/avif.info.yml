@@ -1,13 +1,13 @@
 name: Avif
 type: module
 description: Generates Avif copies of image style derivatives.
-core_version_requirement: ^8 || ^9 || ^10
+core_version_requirement: ^10.3 || ^11
 package: Other
 configure: avif.settings_form
 dependencies:
   - drupal:image
 
-# Information added by Drupal.org packaging script on 2023-11-11
-version: '1.0.0-rc1'
+# Information added by Drupal.org packaging script on 2025-01-21
+version: '1.1.0-rc1'
 project: 'avif'
-datestamp: 1699678926
+datestamp: 1737424972

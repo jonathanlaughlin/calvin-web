@@ -6,5 +6,6 @@ dependencies:
     - node
 id: node.provus_card_news
 label: 'Card News'
+description: ''
 targetEntityType: node
 cache: true

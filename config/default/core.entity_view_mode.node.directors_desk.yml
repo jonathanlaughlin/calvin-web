@@ -6,5 +6,6 @@ dependencies:
     - node
 id: node.directors_desk
 label: 'Directors Desk'
+description: ''
 targetEntityType: node
 cache: true

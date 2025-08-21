@@ -6,8 +6,6 @@ use Drupal\feeds\Result\RawFetcherResult;
 use Drupal\feeds_ex\Feeds\Parser\JsonPathParser;
 use Drupal\feeds_ex\Messenger\TestMessenger;
 use Drupal\feeds_ex\Utility\JsonUtility;
-use Exception;
-use RuntimeException;
 
 /**
  * @coversDefaultClass \Drupal\feeds_ex\Feeds\Parser\JsonPathParser
@@ -23,7 +21,6 @@ class JsonPathParserTest extends ParserTestBase {
 
     $configuration = ['feed_type' => $this->feedType];
     $utility = new JsonUtility();
-    $utility->setStringTranslation($this->getStringTranslationStub());
     $this->parser = new JsonPathParser($configuration, 'jsonpath', [], $utility);
     $this->parser->setStringTranslation($this->getStringTranslationStub());
     $this->parser->setFeedsExMessenger(new TestMessenger());
@@ -44,7 +41,7 @@ class JsonPathParserTest extends ParserTestBase {
 
     $this->feedType->expects($this->any())
       ->method('getCustomSources')
-      ->will($this->returnValue([
+      ->willReturn([
         'title' => [
           'label' => 'Title',
           'value' => 'title',
@@ -53,7 +50,7 @@ class JsonPathParserTest extends ParserTestBase {
           'label' => 'Description',
           'value' => 'description',
         ],
-      ]));
+      ]);
 
     $result = $this->parser->parse($this->feed, $fetcher_result, $this->state);
     $this->assertCount(3, $result);
@@ -91,7 +88,7 @@ class JsonPathParserTest extends ParserTestBase {
 
     $this->feedType->expects($this->any())
       ->method('getCustomSources')
-      ->will($this->returnValue([
+      ->willReturn([
         'title' => [
           'label' => 'Title',
           'value' => 'title',
@@ -100,7 +97,7 @@ class JsonPathParserTest extends ParserTestBase {
           'label' => 'Description',
           'value' => 'description',
         ],
-      ]));
+      ]);
 
     foreach (range(0, 2) as $delta) {
       $result = $this->parser->parse($this->feed, $fetcher_result, $this->state);
@@ -129,12 +126,12 @@ class JsonPathParserTest extends ParserTestBase {
 
     $this->feedType->expects($this->any())
       ->method('getCustomSources')
-      ->will($this->returnValue([
+      ->willReturn([
         'title' => [
           'label' => 'Title',
           'value' => 'items[0].title',
         ],
-      ]));
+      ]);
 
     $result = $this->parser->parse($this->feed, $fetcher_result, $this->state);
     $this->assertCount(1, $result);
@@ -157,6 +154,8 @@ class JsonPathParserTest extends ParserTestBase {
    * Tests parsing invalid JSON.
    */
   public function testInvalidJson() {
+    $invalid_json = '{ "invalid_json": "has_ending_comma", }';
+
     $config = [
       'context' => [
         'value' => '$.items[asdfasdf]',
@@ -166,11 +165,11 @@ class JsonPathParserTest extends ParserTestBase {
 
     $this->feedType->expects($this->any())
       ->method('getCustomSources')
-      ->will($this->returnValue([]));
+      ->willReturn([]);
 
-    $this->expectException(RuntimeException::class);
-    $this->expectExceptionMessage('The JSON is invalid.');
-    $this->parser->parse($this->feed, new RawFetcherResult('invalid json', $this->fileSystem), $this->state);
+    $this->expectException(\RuntimeException::class);
+    $this->expectExceptionMessage("Invalid JSON: $invalid_json");
+    $this->parser->parse($this->feed, new RawFetcherResult($invalid_json, $this->fileSystem), $this->state);
   }
 
   /**
@@ -178,7 +177,7 @@ class JsonPathParserTest extends ParserTestBase {
    *
    * @todo Feeds log is gone.
    */
-  public function _testInvalidJsonLogMessages() {
+  public function testInvalidJsonLogMessages() {
     $config = [
       'context' => [
         'value' => '$.items[asdfasdf]',
@@ -188,15 +187,16 @@ class JsonPathParserTest extends ParserTestBase {
 
     $this->feedType->expects($this->any())
       ->method('getCustomSources')
-      ->will($this->returnValue([]));
+      ->willReturn([]);
 
     try {
       $this->parser->parse($this->feed, new RawFetcherResult('invalid json', $this->fileSystem), $this->state);
     }
-    catch (Exception $e) {
+    catch (\Exception $e) {
       // Ignore any exceptions.
     }
 
+    $this->markTestIncomplete();
     $log_messages = $this->feed->getLogMessages();
     $this->assertCount(1, $log_messages);
     $this->assertSame($log_messages[0]['message'], 'Syntax error');
@@ -210,7 +210,7 @@ class JsonPathParserTest extends ParserTestBase {
   public function testEmptyFeed() {
     $this->feedType->expects($this->any())
       ->method('getCustomSources')
-      ->will($this->returnValue([]));
+      ->willReturn([]);
     $this->parser->parse($this->feed, new RawFetcherResult(' ', $this->fileSystem), $this->state);
     $this->assertEmptyFeedMessage($this->parser->getMessenger()->getMessages());
   }

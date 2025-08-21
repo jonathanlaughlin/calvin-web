@@ -19,7 +19,7 @@ class SamlSPSettings extends Settings {
   /**
    * {@inheritdoc}
    */
-  public function getSPMetadata($alwaysPublishEncryptionCert = FALSE, $validUntil = NULL, $cacheDuration = NULL) {
+	public function getSPMetadata($alwaysPublishEncryptionCert = FALSE, $validUntil = NULL, $cacheDuration = NULL, $ignoreValidUntil = FALSE) {
     $cert = $this->getSPcert();
     $certNew = $this->getSPcertNew();
     $sp_data = $this->getSPData();
@@ -47,7 +47,7 @@ class SamlSPSettings extends Settings {
       }
     }
 
-    $metadata = SamlSPMetadata::builder($sp_data, $this->getSecurityData()['authnRequestsSigned'], $this->getSecurityData()['wantAssertionsSigned'], $validUntil, $cacheDuration, $this->getContacts(), $this->getOrganization());
+		$metadata = SamlSPMetadata::builder($sp_data, $this->getSecurityData()['authnRequestsSigned'], $this->getSecurityData()['wantAssertionsSigned'], $validUntil, $cacheDuration, $this->getContacts(), $this->getOrganization(), $ignoreValidUntil);
 
     if (!empty($certNew)) {
       $metadata = Metadata::addX509KeyDescriptors(

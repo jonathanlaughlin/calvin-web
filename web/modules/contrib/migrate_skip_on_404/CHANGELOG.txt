@@ -1,3 +1,11 @@
+Migate: Skip on 404: 1.1.2, 2025-05-02
+--------------------------------------
+#3433440 by Project Update Bot, damienmckenna: Automated Drupal 11 compatibility
+  fixes.
+#3478315 by ananya.k, fengtan, damienmckenna: Replace deprecated
+  MigrateSkipProcessException.
+
+
 Migate: Skip on 404: 1.1.1, 2022-09-22
 --------------------------------------
 #3311131 by DamienMcKenna: Fixed syntax bug in info file.

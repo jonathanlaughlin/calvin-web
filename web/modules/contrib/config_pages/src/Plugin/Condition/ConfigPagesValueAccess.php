@@ -214,7 +214,10 @@ class ConfigPagesValueAccess extends ConditionPluginBase implements ContainerFac
     $operator = $this->configuration['operator'];
     $operators_list = $this->getOperandOptions();
 
-    [$cp_type, $field, $data_type] = explode('|', $config_page_field);
+    $field = '';
+    if (!empty($config_page_field)) {
+      [$cp_type, $field, $data_type] = explode('|', $config_page_field);
+    }
     $summary = $this->t('Allow if field @field @op @value', [
       '@field' => $field,
       '@op' => strtolower($operators_list[$operator]),
@@ -232,6 +235,9 @@ class ConfigPagesValueAccess extends ConditionPluginBase implements ContainerFac
 
     if (isset($config['config_page_field'], $config['operator'], $config['condition_value'])) {
       $config_page_field = $config['config_page_field'];
+      if (empty($config_page_field)) {
+        return TRUE;
+      }
       $operator = $config['operator'];
       $condition_value = $config['condition_value'];
       [$cp_type, $field, $data_type] = explode('|', $config_page_field);

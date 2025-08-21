@@ -7,4 +7,4 @@ services:
     parent: default_plugin_manager
   views_templates.loader:
     class: Drupal\views_templates\ViewsTemplateLoader
-    arguments: []
+    arguments: ['@extension.list.module']

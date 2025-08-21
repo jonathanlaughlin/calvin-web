@@ -34,7 +34,7 @@ class ProcessPluginWithConditionBaseTest extends MigrateProcessTestCase {
   /**
    * Data provider for ::testConstructorValidation().
    */
-  public function providerTestConstructorValidation() {
+  public static function providerTestConstructorValidation() {
     return [
       [
         'configuration' => [],

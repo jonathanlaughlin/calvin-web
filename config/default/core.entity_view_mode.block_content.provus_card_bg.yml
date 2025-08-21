@@ -8,5 +8,6 @@ _core:
   default_config_hash: zM0dJAGcigC1cHT91CQAyxYlRmPSWktr8oJTq-BRBfE
 id: block_content.provus_card_bg
 label: 'Card Image Background'
+description: ''
 targetEntityType: block_content
 cache: true

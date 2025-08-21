@@ -1,11 +1,12 @@
 <?php
 
-declare(strict_types = 1);
+declare(strict_types=1);
 
 namespace Drupal\Tests\avif\Kernel;
 
 use Drupal\avif\Avif;
 use Drupal\Component\Utility\Crypt;
+use Drupal\Core\File\FileExists;
 use Drupal\Core\File\FileSystemInterface;
 use Drupal\Core\Lock\DatabaseLockBackend;
 use Drupal\Core\Logger\RfcLoggerTrait;
@@ -56,7 +57,7 @@ class AvifTest extends KernelTestBase implements LoggerInterface {
     $directory = 'public://avif';
     $this->fileSystem = $this->container->get('file_system');
     $this->fileSystem->prepareDirectory($directory, FileSystemInterface::CREATE_DIRECTORY);
-    $this->fileSystem->copy('core/tests/fixtures/files/image-test.jpg', $directory . '/image-test.jpg', FileSystemInterface::EXISTS_REPLACE);
+    $this->fileSystem->copy('core/tests/fixtures/files/image-test.jpg', $directory . '/image-test.jpg', FileExists::Replace);
 
     // Set processor.
     $avifConfig = \Drupal::configFactory()->getEditable('avif.settings');

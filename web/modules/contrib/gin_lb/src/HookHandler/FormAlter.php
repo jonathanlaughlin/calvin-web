@@ -53,7 +53,7 @@ class FormAlter implements ContainerInjectionInterface {
    */
   public function __construct(
     ConfigFactoryInterface $configFactory,
-    ContextValidatorInterface $contextValidator
+    ContextValidatorInterface $contextValidator,
   ) {
     $this->configFactory = $configFactory;
     $this->contextValidator = $contextValidator;

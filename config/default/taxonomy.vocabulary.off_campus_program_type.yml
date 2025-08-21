@@ -4,5 +4,6 @@ status: true
 dependencies: {  }
 name: 'Off campus program type'
 vid: off_campus_program_type
-description: ''
+description: null
 weight: 0
+new_revision: false

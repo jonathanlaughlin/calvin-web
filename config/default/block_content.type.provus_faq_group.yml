@@ -6,5 +6,5 @@ _core:
   default_config_hash: hMJoIqw3auGX5Wy1a-7KITpzINE5g-ILuXBOVdtXbWo
 id: provus_faq_group
 label: 'FAQ Group'
-revision: 0
+revision: false
 description: ''

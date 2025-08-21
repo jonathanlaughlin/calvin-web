@@ -1,6 +1,6 @@
 <?php
 
-declare(strict_types = 1);
+declare(strict_types=1);
 
 namespace Drupal\Tests\multivalue_form_element\Unit;
 
@@ -40,7 +40,7 @@ class MultiValueElementTest extends UnitTestCase {
    * @return array
    *   An array of scenarios.
    */
-  public function valueCallbackDataProvider(): array {
+  public static function valueCallbackDataProvider(): array {
     $data = [];
 
     // When input is present, it's directly returned.

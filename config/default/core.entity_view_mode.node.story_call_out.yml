@@ -6,5 +6,6 @@ dependencies:
     - node
 id: node.story_call_out
 label: 'Story Call-out'
+description: ''
 targetEntityType: node
 cache: true

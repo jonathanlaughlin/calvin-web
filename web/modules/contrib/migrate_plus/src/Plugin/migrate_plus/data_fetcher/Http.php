@@ -1,9 +1,11 @@
 <?php
 
-declare(strict_types = 1);
+declare(strict_types=1);
 
 namespace Drupal\migrate_plus\Plugin\migrate_plus\data_fetcher;
 
+use Drupal\Component\Utility\NestedArray;
+use Drupal\migrate_plus\AuthenticationPluginManager;
 use GuzzleHttp\Client;
 use Drupal\migrate_plus\AuthenticationPluginInterface;
 use Psr\Http\Message\ResponseInterface;
@@ -11,6 +13,7 @@ use Drupal\Core\Plugin\ContainerFactoryPluginInterface;
 use Drupal\migrate\MigrateException;
 use Drupal\migrate_plus\DataFetcherPluginBase;
 use GuzzleHttp\Exception\RequestException;
+use Symfony\Component\DependencyInjection\ContainerInterface;
 
 /**
  * Retrieve data over an HTTP connection for migration.
@@ -25,7 +28,12 @@ use GuzzleHttp\Exception\RequestException;
  *     Accept: application/json
  *     User-Agent: Internet Explorer 6
  *     Authorization-Key: secret
- *     Arbitrary-Header: foobarbaz
+ *     Arbitrary-Header: fooBarBaz
+ *   # Guzzle request options can be added.
+ *   # See https://docs.guzzlephp.org/en/stable/request-options.html
+ *   request_options:
+ *     timeout: 300
+ *     allow_redirects: false
  * @endcode
  *
  * @DataFetcher(
@@ -46,20 +54,39 @@ class Http extends DataFetcherPluginBase implements ContainerFactoryPluginInterf
   protected array $headers = [];
 
   /**
+   * The authentication plugin manager.
+   */
+  protected AuthenticationPluginManager $authenticationPluginManager;
+
+  /**
    * The data retrieval client.
    */
   protected AuthenticationPluginInterface $authenticationPlugin;
 
-  /**
-   * {@inheritdoc}
-   */
-  public function __construct(array $configuration, $plugin_id, $plugin_definition) {
+  public function __construct(array $configuration, $plugin_id, $plugin_definition, Client $client, AuthenticationPluginManager $auth_plugin_manager) {
     parent::__construct($configuration, $plugin_id, $plugin_definition);
-    $this->httpClient = \Drupal::httpClient();
+    $this->httpClient = $client;
+    $this->authenticationPluginManager = $auth_plugin_manager;
 
     // Ensure there is a 'headers' key in the configuration.
     $configuration += ['headers' => []];
     $this->setRequestHeaders($configuration['headers']);
+    // Set GET request-method by default.
+    $configuration += ['method' => 'GET'];
+    $this->configuration['method'] = $configuration['method'];
+  }
+
+  /**
+   * {@inheritdoc}
+   */
+  public static function create(ContainerInterface $container, array $configuration, $plugin_id, $plugin_definition): self {
+    return new static(
+      $configuration,
+      $plugin_id,
+      $plugin_definition,
+      $container->get('http_client'),
+      $container->get('plugin.manager.migrate_plus.authentication',)
+    );
   }
 
   /**
@@ -69,7 +96,7 @@ class Http extends DataFetcherPluginBase implements ContainerFactoryPluginInterf
    */
   public function getAuthenticationPlugin(): AuthenticationPluginInterface {
     if (!isset($this->authenticationPlugin)) {
-      $this->authenticationPlugin = \Drupal::service('plugin.manager.migrate_plus.authentication')->createInstance($this->configuration['authentication']['plugin'], $this->configuration['authentication']);
+      $this->authenticationPlugin = $this->authenticationPluginManager->createInstance($this->configuration['authentication']['plugin'], $this->configuration['authentication']);
     }
     return $this->authenticationPlugin;
   }
@@ -95,12 +122,13 @@ class Http extends DataFetcherPluginBase implements ContainerFactoryPluginInterf
     try {
       $options = ['headers' => $this->getRequestHeaders()];
       if (!empty($this->configuration['authentication'])) {
-        $options = array_merge($options, $this->getAuthenticationPlugin()->getAuthenticationOptions());
+        $options = NestedArray::mergeDeep($options, $this->getAuthenticationPlugin()->getAuthenticationOptions($url));
       }
       if (!empty($this->configuration['request_options'])) {
-        $options = array_merge($options, $this->configuration['request_options']);
+        $options = NestedArray::mergeDeep($options, $this->configuration['request_options']);
       }
-      $response = $this->httpClient->get($url, $options);
+      $method = $this->configuration['method'] ?? 'GET';
+      $response = $this->httpClient->request($method, $url, $options);
       if (empty($response)) {
         throw new MigrateException('No response at ' . $url . '.');
       }
@@ -116,6 +144,27 @@ class Http extends DataFetcherPluginBase implements ContainerFactoryPluginInterf
    */
   public function getResponseContent(string $url): string {
     return (string) $this->getResponse($url)->getBody();
+  }
+
+  /**
+   * {@inheritdoc}
+   */
+  public function getNextUrls(string $url): array {
+    $next_urls = [];
+
+    $headers = $this->getResponse($url)->getHeader('Link');
+    if (!empty($headers)) {
+      $headers = explode(',', $headers[0]);
+      foreach ($headers as $header) {
+        $matches = [];
+        preg_match('/^<(.*)>; rel="next"$/', trim($header), $matches);
+        if (!empty($matches) && !empty($matches[1])) {
+          $next_urls[] = $matches[1];
+        }
+      }
+    }
+
+    return array_merge(parent::getNextUrls($url), $next_urls);
   }
 
 }

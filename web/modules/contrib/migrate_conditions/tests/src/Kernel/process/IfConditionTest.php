@@ -182,7 +182,7 @@ class IfConditionTest extends KernelTestBase {
   /**
    * Provides multiple source data for "extract" process plugin test.
    */
-  public function migrateConditionsProviderSource() {
+  public static function migrateConditionsProviderSource() {
     $tests = [
       [
         'source_data' => [
@@ -273,7 +273,7 @@ class IfConditionTest extends KernelTestBase {
   /**
    * Provides source date for testing mutiples.
    */
-  public function providerTestMultiples() {
+  public static function providerTestMultiples() {
     $tests = [
       'scalar' => [
         'source_data' => [

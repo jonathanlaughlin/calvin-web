@@ -172,6 +172,7 @@ function saml_sp__get_settings($idp = NULL) {
     'wantMessagesSigned'    => (bool) $config->get('security.wantMessagesSigned'),
     'wantAssertionsSigned'  => (bool) $config->get('security.wantAssertionsSigned'),
     'wantNameIdEncrypted'   => (bool) $config->get('security.wantNameIdEncrypted'),
+    'wantAssertionsEncrypted' => (bool) $config->get('security.wantAssertionsEncrypted'),
     'signatureAlgorithm'    => $config->get('security.signatureAlgorithm'),
     'lowercaseUrlencoding'  => (bool) $config->get('security.lowercaseUrlencoding'),
     'requestedAuthnContext' => empty($authnContexts) ? FALSE : $authnContexts,

@@ -24,8 +24,7 @@ class MiniorangeLicensing extends FormBase {
    * {@inheritDoc}
    */
   public function buildForm(array $form, FormStateInterface $form_state) {
-    global $base_url;
-
+    $base_url = \Drupal::request()->getSchemeAndHttpHost().\Drupal::request()->getBasePath();
     $form['markup_library'] = [
       '#attached' => [
         'library' => [
@@ -62,12 +61,12 @@ class MiniorangeLicensing extends FormBase {
     ];
 
     $form['markup_1'] = [
-      '#markup' => '<br><br><h3>&nbsp; UPGRADE PLANS </h3><hr><br>',
+      '#markup' => '<br><br><h3>&nbsp; '.t('UPGRADE PLANS').' </h3><hr><br>',
     ];
 
     $features = [
-          [Markup::create(t('<h3>FEATURES / PLANS</h3>')), Markup::create(t('<br><h2>FREE</h2> <p class="mo_oauth_pricing-rate"><sup>$</sup> 0</p>')), Markup::create(t('<br><h2>STANDARD</h2><p class="mo_oauth_pricing-rate"><sup>$</sup> 249 <sup>*</sup></p>')), Markup::create(t('<br><h2>PREMIUM</h2><p class="mo_oauth_pricing-rate"><sup>$</sup> 399 <sup>*</sup></p>')), Markup::create(t('<br><h2>ENTERPRISE</h2><p class="mo_oauth_pricing-rate"><sup>$</sup> 449 <sup>*</sup></p>'))],
-          ['', Markup::create(t('<a class="button" disabled>You are on this Plan</a>')), Markup::create(t('<a class="button button--primary" target="' . $targetBlank . '" href="' . $URL_Redirect_std . '">Upgrade Now</a>')), Markup::create(t('<a class="button button--primary" target="' . $targetBlank . '" href="' . $URL_Redirect_pre . '">Upgrade Now</a>')), Markup::create(t('<a class="button button--primary" target="' . $targetBlank . '" href="' . $URL_Redirect_ent . '">Upgrade Now</a>'))],
+          [Markup::create('<h3>'.t('FEATURES / PLANS').'</h3>'), Markup::create('<br><h2>'.t('FREE').'</h2> <p class="mo_oauth_pricing-rate"><sup>$</sup> 0</p>'), Markup::create('<br><h2>'.t('STANDARD').'</h2><p class="mo_oauth_pricing-rate"><sup>$</sup> 249 <sup>*</sup></p>'), Markup::create('<br><h2>'.t('PREMIUM').'</h2><p class="mo_oauth_pricing-rate"><sup>$</sup> 399 <sup>*</sup></p>'), Markup::create('<br><h2>'.t('ENTERPRISE').'</h2><p class="mo_oauth_pricing-rate"><sup>$</sup> 449 <sup>*</sup></p>')],
+          ['', Markup::create('<a class="button" disabled>'.t('You are on this Plan').'</a>'), Markup::create('<a class="button button--primary" target="' . $targetBlank . '" href="' . $URL_Redirect_std . '">'.t('Upgrade Now').'</a>'), Markup::create('<a class="button button--primary" target="' . $targetBlank . '" href="' . $URL_Redirect_pre . '">'.t('Upgrade Now').'</a>'), Markup::create('<a class="button button--primary" target="' . $targetBlank . '" href="' . $URL_Redirect_ent . '">'.t('Upgrade Now').'</a>')],
           [Markup::create(t('OAuth Provider Support')), Markup::create(t('1')), Markup::create(t('1')), Markup::create(t('1')), Markup::create(t('Multiple **'))],
           [Markup::create(t('Autofill OAuth servers configuration')), Markup::create(t('&#x2714;')), Markup::create(t('&#x2714;')), Markup::create(t('&#x2714;')), Markup::create(t('&#x2714;'))],
           [Markup::create(t('Basic Attribute Mapping (Email)')), Markup::create(t('&#x2714;')), Markup::create(t('&#x2714;')), Markup::create(t('&#x2714;')), Markup::create(t('&#x2714;'))],
@@ -98,16 +97,16 @@ class MiniorangeLicensing extends FormBase {
     ];
 
     $form['miniorage_oauth_client_instance_based'] = [
-      '#markup' => t('<br><div class="mo_instance_note"><b>*</b> This module follows an <b>Instance Based</b> licensing structure. The listed prices are for purchase of a single instance. If you are planning to use the module on multiple instances, you can check out the bulk purchase discount on our <a href="https://plugins.miniorange.com/drupal-sso-oauth-openid-single-sign-on" target="_blank">website</a>.</div><br>
-                        <div class="mo_oauth_client_highlight_background_note_3"><b><u>What is an Instance:</u></b> A Drupal instance refers to a single installation of a Drupal site. It refers to each individual website where the module is active. In the case of multisite/subsite Drupal setup, each site with a separate database will be counted as a single instance. For eg. If you have the dev-staging-prod type of environment then you will require 3 licenses of the module (with additional discounts applicable on pre-production environments).</div><br>
-                        <div class="mo_instance_note"> <b>**</b> There is an additional cost for the OAuth Providers if the number of OAuth Provider is more than 1.</div>'),
+      '#markup' => '<br><div class="mo_instance_note"><b>*</b> '.t('This module follows an ').'<b>'.t('Instance Based').'</b> '.t('licensing structure. The listed prices are for purchase of a single instance. If you are planning to use the module on multiple instances, you can check out the bulk purchase discount on our ').'<a href="https://plugins.miniorange.com/drupal-sso-oauth-openid-single-sign-on" target="_blank">'.t('website').'</a>.</div><br>
+                        <div class="mo_oauth_client_highlight_background_note_3"><b><u>'.t('What is an Instance:').'</u></b> '.t('A Drupal instance refers to a single installation of a Drupal site. It refers to each individual website where the module is active. In the case of multisite/subsite Drupal setup, each site with a separate database will be counted as a single instance. For eg. If you have the dev-staging-prod type of environment then you will require 3 licenses of the module (with additional discounts applicable on pre-production environments).').'</div><br>
+                        <div class="mo_instance_note"> <b>**</b> '.t('There is an additional cost for the OAuth Providers if the number of OAuth Provider is more than 1.').'</div>',
     ];
 
     $rows = [
-          [Markup::create(t('<b>1.</b> Click on Upgrade Now button for required licensed plan and you will be redirected to miniOrange login console.</li>')), Markup::create(t('<b>5.</b> Uninstall and then delete the free version of the module from your Drupal site.'))],
-          [Markup::create(t('<b>2.</b> Enter your username and password with which you have created an account with us. After that you will be redirected to payment page.')), Markup::create(t('<b>6.</b> Now install the downloaded licensed version of the module.'))],
-          [Markup::create(t('<b>3.</b> Enter your card details and proceed for payment. On successful payment completion, the Licensed version module(s) will be available to download.')), Markup::create(t('<b>7.</b> Clear Drupal Cache from <a href="' . $base_url . '/admin/config/development/performance" >here</a>.'))],
-          [Markup::create(t('<b>4.</b> Download the licensed module(s) from Module Releases and Downloads section.')), Markup::create(t('<b>8.</b> After enabling the licensed version of the module, login using the account you have registered with us.'))],
+          [Markup::create('<b>1.</b> '.t('Click on Upgrade Now button for required licensed plan and you will be redirected to miniOrange login console.').'</li>'), Markup::create('<b>5.</b> '.t('Uninstall and then delete the free version of the module from your Drupal site.'))],
+          [Markup::create('<b>2.</b> '.t('Enter your username and password with which you have created an account with us. After that you will be redirected to payment page.')), Markup::create('<b>6.</b> '.t('Now install the downloaded licensed version of the module.'))],
+          [Markup::create('<b>3.</b> '.t('Enter your card details and proceed for payment. On successful payment completion, the Licensed version module(s) will be available to download.')), Markup::create('<b>7.</b> '.t('Clear Drupal Cache from ').'<a href="' . $base_url . '/admin/config/development/performance" >'.t('here').'</a>.')],
+          [Markup::create('<b>4.</b> '.t('Download the licensed module(s) from Module Releases and Downloads section.')), Markup::create('<b>8.</b> '.t('After enabling the licensed version of the module, login using the account you have registered with us.'))],
     ];
 
     $form['miniorange_oauth_login_how_to_upgrade'] = [
@@ -119,7 +118,7 @@ class MiniorangeLicensing extends FormBase {
       '#responsive' => TRUE,
       '#header' => [
         'how_to_upgrade' => [
-          'data' => 'HOW TO UPGRADE TO LICENSED VERSION MODULE',
+          'data' => t('HOW TO UPGRADE TO LICENSED VERSION MODULE'),
           'colspan' => 2,
         ],
       ],
@@ -128,8 +127,8 @@ class MiniorangeLicensing extends FormBase {
     ];
 
     $form['markup_7'] = [
-      '#markup' => "<br><div class='mo_instance_note'><b>Return Policy - </b><br><br>
-        At miniOrange, we want to ensure you are 100% happy with your purchase. If the module you purchased is not working as advertised and you've attempted to resolve any issues with our support team, which couldn't get resolved, we will refund the whole amount given that you have a raised a refund request within the first 10 days of the purchase. Please email us at <a href='mailto:drupalsupport@xecurify.com'>drupalsupport@xecurify.com</a> for any queries regarding the return policy.</div>",
+      '#markup' => "<br><div class='mo_instance_note'><b>".t('Return Policy - ').'</b><br><br>'.
+        t("At miniOrange, we want to ensure you are 100% happy with your purchase. If the module you purchased is not working as advertised and you've attempted to resolve any issues with our support team, which couldn't get resolved, we will refund the whole amount given that you have a raised a refund request within the first 10 days of the purchase. Please email us at ")."<a href='mailto:drupalsupport@xecurify.com'>drupalsupport@xecurify.com</a> ".t('for any queries regarding the return policy.').'</div>',
     ];
     Utilities::moOAuthShowCustomerSupportIcon($form, $form_state);
     return $form;

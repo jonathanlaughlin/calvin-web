@@ -140,7 +140,7 @@ class SwitchOnConditionTest extends KernelTestBase {
   /**
    * Provides source data for "switch_on_condition" process plugin test.
    */
-  public function migrateConditionsProviderSource() {
+  public static function migrateConditionsProviderSource() {
     $tests = [
       [
         'source_data' => [

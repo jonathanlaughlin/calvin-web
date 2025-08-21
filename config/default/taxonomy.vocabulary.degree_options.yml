@@ -4,5 +4,6 @@ status: true
 dependencies: {  }
 name: 'Degree Options'
 vid: degree_options
-description: ''
+description: null
 weight: 0
+new_revision: false

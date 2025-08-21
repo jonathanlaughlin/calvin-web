@@ -2,25 +2,44 @@
 
 namespace Drupal\sitemap\Plugin\Sitemap;
 
+use Drupal\Core\Config\ConfigFactoryInterface;
 use Drupal\Core\Form\FormStateInterface;
+use Drupal\Core\StringTranslation\TranslatableMarkup;
 use Drupal\Core\Url;
+use Drupal\sitemap\Attribute\Sitemap;
 use Drupal\sitemap\SitemapBase;
+use Symfony\Component\DependencyInjection\ContainerInterface;
 
 /**
  * Provides a link to the front page for the sitemap.
- *
- * @Sitemap(
- *   id = "frontpage",
- *   title = @Translation("Site front page"),
- *   description = @Translation("Displays a sitemap link for the site front page."),
- *   settings = {
- *     "title" = @Translation("Front page"),
- *     "rss" = "/rss.xml",
- *   },
- *   enabled = TRUE,
- * )
  */
+#[Sitemap(
+  id: 'frontpage',
+  title: new TranslatableMarkup('Site front page'),
+  description: new TranslatableMarkup('Displays a sitemap link for the site front page.'),
+  enabled: TRUE,
+  settings: [
+    'title' => new TranslatableMarkup('Front page'),
+    'rss' => '/rss.xml',
+  ],
+)]
 class Frontpage extends SitemapBase {
+
+  /**
+   * A configuration factory.
+   *
+   * @var \Drupal\Core\Config\ConfigFactoryInterface
+   */
+  protected ConfigFactoryInterface $configFactory;
+
+  /**
+   * {@inheritdoc}
+   */
+  public static function create(ContainerInterface $container, array $configuration, $plugin_id, $plugin_definition) {
+    $instance = parent::create($container, $configuration, $plugin_id, $plugin_definition);
+    $instance->configFactory = $container->get('config.factory');
+    return $instance;
+  }
 
   /**
    * {@inheritdoc}
@@ -48,7 +67,9 @@ class Frontpage extends SitemapBase {
 
     $content[] = [
       '#theme' => 'sitemap_frontpage_item',
-      '#text' => $this->t('Front page of %sn', ['%sn' => \Drupal::config('system.site')->get('name')]),
+      '#text' => $this->t('Front page of %sn', [
+        '%sn' => $this->configFactory->get('system.site')->get('name'),
+      ]),
       '#url' => Url::fromRoute('<front>', [], ['html' => TRUE])->toString(),
       '#feed' => $this->settings['rss'],
     ];

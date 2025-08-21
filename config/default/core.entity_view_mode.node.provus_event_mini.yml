@@ -8,5 +8,6 @@ _core:
   default_config_hash: tL5d7bsW91Ab6c-W53E4wPq6uhW1KV9mVKdFw4HHOs8
 id: node.provus_event_mini
 label: 'Event Mini'
+description: ''
 targetEntityType: node
 cache: true

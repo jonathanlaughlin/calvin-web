@@ -5,6 +5,7 @@ namespace Drupal\oauth_login_oauth2\Form;
 use Drupal\Core\Form\FormStateInterface;
 use Drupal\Core\Form\FormBase;
 use Drupal\oauth_login_oauth2\Utilities;
+use Drupal\Core\Url;
 
 /**
  * Class for handling login reports tab.
@@ -22,7 +23,7 @@ class MiniorangeLoginReports extends FormBase {
    * {@inheritDoc}
    */
   public function buildForm(array $form, FormStateInterface $form_state) {
-    global $base_url;
+    $base_url = \Drupal::request()->getSchemeAndHttpHost().\Drupal::request()->getBasePath();
     $url_path = $base_url . '/' . \Drupal::service('extension.list.module')->getPath('oauth_login_oauth2') . '/includes/Providers';
 
     $form['markup_library'] = [
@@ -39,13 +40,13 @@ class MiniorangeLoginReports extends FormBase {
 
     $form['markup_login_reports'] = [
       '#type' => 'fieldset',
-      '#title' => t('LOGIN REPORTS <a href="licensing"><img class="mo_oauth_pro_icon1" src="' . $url_path . '/pro.png" alt="Enterprise"><span class="mo_pro_tooltip">Available in the Enterprise version</span></a>'),
+      '#title' => t('LOGIN REPORTS ').'<a href="licensing"><img class="mo_oauth_pro_icon1" src="' . $url_path . '/pro.png" alt="Enterprise"><span class="mo_pro_tooltip">'.t('Available in the Enterprise version').'</span></a>',
     ];
 
     $form['markup_login_reports']['miniorange_oauth_client_report'] = [
       '#type' => 'table',
-      '#header' => ['Username', 'Status', 'Application', 'Date and Time', 'Email', 'IP Address', 'Navigation URL'],
-      '#empty' => t('This feature is available in the <a href="' . $base_url . '/admin/config/people/oauth_login_oauth2/licensing">Enterprise</a> version.'),
+      '#header' => [t('Username'), t('Status'), t('Application'), t('Date and Time'), t('Email'), t('IP Address'), t('Navigation URL')],
+      '#empty' => t(t('This feature is available in the ').'<a href="' . Url::fromRoute('oauth_login_oauth2.licensing')->toString().'">'.t('Enterprise').'</a> '.t('version.')),
       '#prefix' => '<hr>',
       '#suffix' => '</div>',
     ];

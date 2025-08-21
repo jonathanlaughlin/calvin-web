@@ -4,6 +4,7 @@ namespace Drupal\saml_sp\Form;
 
 use Drupal\Core\Entity\EntityForm;
 use Drupal\Core\Form\FormStateInterface;
+use Drupal\Core\Messenger\MessengerInterface;
 use Drupal\saml_sp\IdpInterface;
 use OneLogin\Saml2\Constants;
 use OneLogin\Saml2\Utils;
@@ -348,6 +349,7 @@ class IdpForm extends EntityForm {
   public function exist($id) {
     $entity = $this->entityTypeManager->getStorage('idp')->getQuery()
       ->condition('id', $id)
+      ->accessCheck(FALSE)
       ->execute();
     return (bool) $entity;
   }

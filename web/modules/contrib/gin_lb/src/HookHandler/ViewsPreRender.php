@@ -28,7 +28,7 @@ class ViewsPreRender implements ContainerInjectionInterface {
    *   The context validator.
    */
   public function __construct(
-    ContextValidatorInterface $contextValidator
+    ContextValidatorInterface $contextValidator,
   ) {
     $this->contextValidator = $contextValidator;
   }

@@ -1,10 +1,11 @@
 <?php
 
-declare(strict_types = 1);
+declare(strict_types=1);
 
 namespace Drupal\Tests\avif\Kernel;
 
 use Drupal\avif\Controller\ImageStyleDownloadController;
+use Drupal\Core\File\FileExists;
 use Drupal\Core\File\FileSystemInterface;
 use Drupal\image\Entity\ImageStyle;
 use Drupal\image\ImageStyleInterface;
@@ -57,7 +58,7 @@ final class ImageStyleDownloadControllerTest extends KernelTestBase {
     $directory = 'public://avif';
     $this->fileSystem = $this->container->get('file_system');
     $this->fileSystem->prepareDirectory($directory, FileSystemInterface::CREATE_DIRECTORY);
-    $this->fileSystem->copy('core/tests/fixtures/files/image-test.jpg', $directory . '/image-test.jpg', FileSystemInterface::EXISTS_REPLACE);
+    $this->fileSystem->copy('core/tests/fixtures/files/image-test.jpg', $directory . '/image-test.jpg', FileExists::Replace);
 
     // Set up image styles.
     $this->imageStyle = ImageStyle::create(['name' => 'avif']);
@@ -83,7 +84,7 @@ final class ImageStyleDownloadControllerTest extends KernelTestBase {
       ],
     );
     $controller = ImageStyleDownloadController::create(\Drupal::getContainer());
-    $response = $controller->deliver($request, 'public', $this->imageStyle);
+    $response = $controller->deliver($request, 'public', $this->imageStyle, 'public');
     $this->assertInstanceOf($responseClass, $response);
     $this->assertSame('public://styles/avif/public/' . $destination, $response->getFile()->getPathname());
     $file = $response->getFile();
@@ -111,7 +112,7 @@ final class ImageStyleDownloadControllerTest extends KernelTestBase {
     );
 
     $controller = ImageStyleDownloadController::create(\Drupal::getContainer());
-    $response = $controller->deliver($request, 'public', $this->imageStyle);
+    $response = $controller->deliver($request, 'public', $this->imageStyle, 'public');
     $this->assertNotInstanceOf(BinaryFileResponse::class, $response);
     $this->assertSame('Error generating image, unable to generate avif derivative.', $response->getContent());
     $this->assertSame(500, $response->getStatusCode());
@@ -120,7 +121,7 @@ final class ImageStyleDownloadControllerTest extends KernelTestBase {
   /**
    * Data provider for ::testDeliver.
    */
-  public function providerDeliver(): array {
+  public static function providerDeliver(): array {
     return [
       'avif' => [
         'avif/image-test.jpg',

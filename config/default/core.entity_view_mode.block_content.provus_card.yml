@@ -8,5 +8,6 @@ _core:
   default_config_hash: VffugNASmkEZlnXP9csKb183zvxKJSIirDmikHx6xzY
 id: block_content.provus_card
 label: Card
+description: ''
 targetEntityType: block_content
 cache: true

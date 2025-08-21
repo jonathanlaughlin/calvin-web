@@ -4,5 +4,6 @@ status: true
 dependencies: {  }
 name: 'Event series'
 vid: event_series
-description: ''
+description: null
 weight: 0
+new_revision: false

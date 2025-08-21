@@ -1,10 +1,11 @@
 <?php
 
-declare(strict_types = 1);
+declare(strict_types=1);
 
 namespace Drupal\avif_test\Plugin\AvifProcessor;
 
 use Drupal\avif\Plugin\AvifProcessorBase;
+use Drupal\Core\File\FileExists;
 use Drupal\Core\File\FileSystemInterface;
 use Drupal\Core\Plugin\ContainerFactoryPluginInterface;
 use Symfony\Component\DependencyInjection\ContainerInterface;
@@ -42,7 +43,7 @@ class AvifZeroByteProcessor extends AvifProcessorBase implements ContainerFactor
    * {@inheritdoc}
    */
   public function convert($image_uri, $quality, $destination): bool {
-    $this->fileSystem->saveData('', $destination, FileSystemInterface::EXISTS_REPLACE);
+    $this->fileSystem->saveData('', $destination, FileExists::Replace);
     return TRUE;
   }
 

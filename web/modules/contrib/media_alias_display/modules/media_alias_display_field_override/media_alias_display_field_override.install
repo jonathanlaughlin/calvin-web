@@ -13,7 +13,7 @@ use Drupal\field\Entity\FieldStorageConfig;
  *
  * Add override field to media bundles.
  */
-function media_alias_display_field_override_install() {
+function media_alias_display_field_override_install(): void {
 
   $types = \Drupal::entityTypeManager()
     ->getStorage('media_type')

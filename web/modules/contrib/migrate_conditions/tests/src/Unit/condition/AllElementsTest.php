@@ -23,7 +23,7 @@ class AllElementsTest extends ArrayConditionTestBase {
   /**
    * Data provider for ::testConfigurationValidation().
    */
-  public function providerTestConfigurationValidation() {
+  public static function providerTestConfigurationValidation() {
     return [
       [
         'configuration' => [],
@@ -50,7 +50,7 @@ class AllElementsTest extends ArrayConditionTestBase {
   /**
    * Data provider for ::testEvaluate().
    */
-  public function providerTestEvaluate() {
+  public static function providerTestEvaluate() {
     return [
       [
         'source' => 1,

@@ -27,6 +27,24 @@ use OneLogin\Saml2\Utils;
 /**
  * Implements hook_form_FORM_ID_alter().
  */
+function saml_sp_drupal_login_form_user_pass_alter(&$form, $form_state, $form_id) {
+  $config = \Drupal::config('saml_sp_drupal_login.config');
+  $user = \Drupal::currentUser();
+
+  if ($config->get('force_saml_only') && !$user->hasPermission('administer users')) {
+    // Disable the submit button to make user understand that submission is not
+    // available.
+    $form['actions']['submit']['#attributes']['disabled'] = 'disabled';
+    // The submit button is blocked client side, we also need to remove the
+    // textfield so that there is really nothing in the form.
+    $form['name']['#access'] = FALSE;
+    \Drupal::messenger()->addWarning(t('You are not allowed to log in or reset password with Drupal. Please use the SAML login.'));
+  }
+}
+
+/**
+ * Implements hook_form_FORM_ID_alter().
+ */
 function saml_sp_drupal_login_form_user_form_alter(&$form, $form_state, $form_id) {
   $config = \Drupal::config('saml_sp_drupal_login.config');
   $user = \Drupal::currentUser();
@@ -88,7 +106,7 @@ function saml_sp_drupal_login_form_user_login_form_alter(&$form, $form_state, $f
     if (empty($idps[$value])) {
       continue;
     }
-    $links[] = Link::createFromRoute(t('Login to @site_name using %idp.', [
+    $links[] = Link::createFromRoute(t('Log in to @site_name using %idp.', [
       '@site_name' => \Drupal::config('system.site')->get('name'),
       '%idp' => $idps[$value]->label(),
     ]), 'saml_sp_drupal_login.login', ['idp' => $value], $url_options);
@@ -171,7 +189,7 @@ function saml_sp_drupal_login__saml_authenticate($is_valid, Response $saml_respo
     $user = User::create();
 
     // Mandatory:
-    $user->setPassword(random_bytes(64));
+    $user->setPassword(bin2hex(random_bytes(64)));
     $user->enforceIsNew();
     $user->setEmail($emails[0]);
     $user->setUsername($emails[0]);
@@ -245,7 +263,7 @@ function saml_sp_drupal_login__saml_authenticate($is_valid, Response $saml_respo
       $redirect_url = Url::fromRoute($registration_route, [], ['query' => ['email' => $emails[0]]])->toString();
     }
 
-    \Drupal::logger('saml_sp')->warning("User attempting to login through %idp_label with %mail which doesn't match any accounts.", $tokens);
+    \Drupal::logger('saml_sp')->warning("User attempting to log in through %idp_label with %mail which doesn't match any accounts.", $tokens);
   }
 
   if ($success) {
