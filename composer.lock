@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ac193d2839fcd01bae50ed529726a39b",
+    "content-hash": "3af402ecf4d36da49a4194db3f276e92",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -2923,31 +2923,32 @@
         },
         {
             "name": "drupal/calendar",
-            "version": "1.0.0-beta3",
+            "version": "dev-1.x",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/calendar.git",
-                "reference": "8.x-1.0-beta3"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/calendar-8.x-1.0-beta3.zip",
-                "reference": "8.x-1.0-beta3",
-                "shasum": "1f4bfbdba148fd01650c866a4c8204ac8093c091"
+                "reference": "c3ef83000da5aec5dc0d18679447177509c6f41d"
             },
             "require": {
                 "drupal/calendar_datetime": "*",
                 "drupal/core": "^10 || ^11",
                 "drupal/views_templates": "^1.2"
             },
+            "require-dev": {
+                "drupal/coder": "^8.3.16",
+                "drush/drush": "^12 || ^13"
+            },
             "type": "drupal-module",
             "extra": {
+                "branch-alias": {
+                    "dev-1.x": "1.x-dev"
+                },
                 "drupal": {
-                    "version": "8.x-1.0-beta3",
-                    "datestamp": "1733781151",
+                    "version": "8.x-1.0-beta3+17-dev",
+                    "datestamp": "1753298516",
                     "security-coverage": {
                         "status": "not-covered",
-                        "message": "Beta releases are not covered by Drupal security advisories."
+                        "message": "Dev releases are not covered by Drupal security advisories."
                     }
                 }
             },
@@ -21080,7 +21081,7 @@
     "minimum-stability": "dev",
     "stability-flags": {
         "drupal/avif": 5,
-        "drupal/calendar": 10,
+        "drupal/calendar": 20,
         "drupal/conditional_fields": 15,
         "drupal/feeds": 10,
         "drupal/feeds_ex": 10,

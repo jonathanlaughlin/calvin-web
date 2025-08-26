@@ -144,6 +144,7 @@
         display: flex;
         margin: 0;
         justify-content: center;
+        align-items: center;
 
         li {
           padding-left: 0 !important;
@@ -167,7 +168,7 @@
             margin: 0 rem-calc(25);
           }
 
-          &.pager__item--previous {
+          &.calendar-pager__item--previous {
             a {
               &::before {
                 content: '\f060';
@@ -182,7 +183,7 @@
             }
           }
 
-          &.pager__item--next {
+          &.calendar-pager__item--next {
             a {
               &::before {
                 content: '\f061';
@@ -347,6 +348,7 @@
       display: flex;
       margin: 0;
       justify-content: space-between;
+      align-items: center;
       flex-grow: 1;
       padding-left: 0 !important;
 
@@ -704,4 +706,8 @@
       }
     }
   }
+}
+
+.calendar-pager {
+  justify-content: center;
 }
