@@ -92,7 +92,7 @@
     }
 
     &__title {
-      * {
+      span, div {
         @include heading-large;
         margin: 0 0 rem-calc(20);
       }

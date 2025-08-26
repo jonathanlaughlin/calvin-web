@@ -113,7 +113,7 @@
         }
 
         &-title {
-          * {
+          div, span, a {
             color: $black;
             font-size: rem-calc(17);
             line-height: rem-calc(27);
@@ -147,7 +147,7 @@
             }
           }
 
-          * {
+          div, span {
             @include heading-xxs;
             margin-bottom: rem-calc(16);
             max-width: rem-calc(356);

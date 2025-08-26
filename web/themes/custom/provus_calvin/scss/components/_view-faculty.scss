@@ -29,7 +29,7 @@
     }
 
     &-title {
-      * {
+      div, span {
         @include heading-xs;
         font-weight: 600;
         line-height: rem-calc(28);

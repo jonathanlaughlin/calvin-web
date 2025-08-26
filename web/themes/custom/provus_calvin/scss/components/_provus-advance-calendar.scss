@@ -347,6 +347,8 @@
       display: flex;
       margin: 0;
       justify-content: space-between;
+      flex-grow: 1;
+      padding-left: 0 !important;
 
       li {
         padding-left: 0 !important;
@@ -360,7 +362,7 @@
           color: $black;
         }
 
-        &.pager__item--previous {
+        &.calendar-pager__item--previous {
           a {
             &::before {
               content: '\f060';
@@ -375,7 +377,7 @@
           }
         }
 
-        &.pager__item--next {
+        &.calendar-pager__item--next {
           a {
             &::before {
               content: '\f061';

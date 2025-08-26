@@ -30,7 +30,8 @@
       padding: 0;
     }
 
-    *,
+    div,
+    span,
     h1 {
       @include heading-xl;
       color: $white;
