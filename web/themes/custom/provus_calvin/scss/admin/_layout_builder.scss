@@ -1405,3 +1405,7 @@ body.js-off-canvas-dialog-open::after {
 .ck-source-editing-area textarea {
   height: 100% !important;
 }
+
+.ck-editor__main > :is(.ck-editor__editable, .ck-source-editing-area) {
+  text-wrap: balance;
+}
