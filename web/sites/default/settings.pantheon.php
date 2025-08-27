@@ -1,7 +1,5 @@
 <?php
 
-// phpcs:ignoreFile
-
 /**
  * @file
  * Pantheon configuration file.
@@ -65,12 +63,11 @@ $is_installer_url = (strpos($_SERVER['SCRIPT_NAME'], '/core/install.php') === 0)
  * at https://www.drupal.org/node/2431247
  *
  */
-if (empty($settings['config_sync_directory'])) {
-  if ($is_installer_url) {
-    $settings['config_sync_directory'] = 'sites/default/files';
-  } else {
-    $settings['config_sync_directory'] = getenv('DOCROOT') ? '../config' : 'sites/default/config';
-  }
+if ($is_installer_url) {
+  $settings['config_sync_directory'] = 'sites/default/files';
+}
+else {
+  $settings['config_sync_directory'] = getenv('DOCROOT') ? '../config' : 'sites/default/config';
 }
 
 
@@ -87,9 +84,7 @@ if (
   !$is_installer_url &&
   (isset($_SERVER['PANTHEON_DATABASE_STATE']) && ($_SERVER['PANTHEON_DATABASE_STATE'] == 'empty')) &&
   (empty($GLOBALS['install_state'])) &&
-  (php_sapi_name() != "cli") &&
-  ($_ENV['PANTHEON_ENVIRONMENT'] !== "test") &&
-  ($_ENV['PANTHEON_ENVIRONMENT'] !== "live")
+  (php_sapi_name() != "cli")
 ) {
   include_once __DIR__ . '/../../core/includes/install.core.inc';
   include_once __DIR__ . '/../../core/includes/install.inc';
@@ -130,10 +125,7 @@ if (isset($_SERVER['PRESSFLOW_SETTINGS'])) {
 /**
  * Handle Hash Salt Value from Drupal
  *
- * Changing these will invalidate all one-time login links.
- * Pantheon sets this values for you. If you want to shuffle it you could
- * use terminus env:rotate-random-seed command:
- * https://docs.pantheon.io/terminus/commands/env-rotate-random-seed
+ * Issue: https://github.com/pantheon-systems/drops-8/issues/10
  *
  */
 if (isset($_ENV['PANTHEON_ENVIRONMENT'])) {
