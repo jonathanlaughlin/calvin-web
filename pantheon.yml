@@ -7,6 +7,8 @@ enforce_https: transitional
 php_version: 8.2
 database:
   version: 10.4
+search:
+  version: 8
 drush_version: 10
 build_step: true
 protected_web_paths:
