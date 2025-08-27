@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3af402ecf4d36da49a4194db3f276e92",
+    "content-hash": "8a85bd63f02fb96dbd486564b5dc2360",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -5173,26 +5173,26 @@
         },
         {
             "name": "drupal/google_cse",
-            "version": "4.0.0",
+            "version": "5.0.2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/google_cse.git",
-                "reference": "4.0.0"
+                "reference": "5.0.2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/google_cse-4.0.0.zip",
-                "reference": "4.0.0",
-                "shasum": "eaabef6ba4178a762d3e2f63b1afe40a8c555e81"
+                "url": "https://ftp.drupal.org/files/projects/google_cse-5.0.2.zip",
+                "reference": "5.0.2",
+                "shasum": "e1d7f7ff8fe2b9824a6bdd551c8d26f612dc0849"
             },
             "require": {
-                "drupal/core": "^9 || ^10"
+                "drupal/core": "^10|| ^11"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "4.0.0",
-                    "datestamp": "1712180473",
+                    "version": "5.0.2",
+                    "datestamp": "1750433183",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -21078,7 +21078,6 @@
         "drupal/gin": 5,
         "drupal/gin_lb": 5,
         "drupal/gin_toolbar": 5,
-        "drupal/google_cse": 15,
         "drupal/media_library_theme_reset": 10,
         "drupal/multivalue_form_element": 10,
         "drupal/name": 5,

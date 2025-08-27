@@ -565,15 +565,15 @@ display:
                     filter_rewrite_values: '- Any -|Type'
                     filter_rewrite_values_key: false
                   collapsible: false
-                  is_secondary: false
                   collapsible_disable_automatic_open: false
+                  is_secondary: false
               title:
                 plugin_id: default
                 advanced:
                   placeholder_text: 'Search for...'
                   collapsible: false
-                  is_secondary: false
                   collapsible_disable_automatic_open: false
+                  is_secondary: false
       access:
         type: perm
         options:

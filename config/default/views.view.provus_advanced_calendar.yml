@@ -757,7 +757,7 @@ display:
       pager:
         type: calendar
         options:
-          exclude_display: 1
+          exclude_display: true
       exposed_form:
         type: bef
         options:
@@ -787,8 +787,8 @@ display:
                 advanced:
                   placeholder_text: 'Search calendar'
                   collapsible: false
-                  is_secondary: false
                   collapsible_disable_automatic_open: false
+                  is_secondary: false
               field_event_type_target_id:
                 plugin_id: default
                 advanced:
@@ -797,8 +797,8 @@ display:
                     filter_rewrite_values: '- Any -|Event Type'
                     filter_rewrite_values_key: false
                   collapsible: false
-                  is_secondary: false
                   collapsible_disable_automatic_open: false
+                  is_secondary: false
       empty: {  }
       sorts:
         field_provus_smartdate_value:
@@ -950,7 +950,7 @@ display:
       pager:
         type: calendar
         options:
-          exclude_display: 1
+          exclude_display: true
       arguments:
         field_provus_smartdate_value_year_month:
           id: field_provus_smartdate_value_year_month
@@ -988,18 +988,18 @@ display:
         options:
           uses_fields: true
           calendar_type: month
-          mini: '1'
-          link_to_date: '1'
-          month_name_size: '99'
-          name_size: '1'
-          with_weekno: '0'
-          max_items: '0'
+          mini: 1
+          link_to_date: true
+          month_name_size: 99
+          name_size: 1
+          with_weekno: false
+          max_items: 0
           max_items_behavior: hide
           groupby_times: hour
           groupby_times_custom: null
-          theme_style: '1'
+          theme_style: 1
           groupby_field: ''
-          multiday_theme: '1'
+          multiday_theme: 1
           multiday_hidden: {  }
           granularity_links:
             day: view.provus_advanced_calendar.events_day
@@ -1038,9 +1038,9 @@ display:
           admin_label: ''
           plugin_id: calendar_header
           empty: true
-          tokenize: 1
           content: '{{ arguments.field_provus_smartdate_value_year_month }}'
-          pager_embed: 1
+          pager_embed: true
+          tokenize: true
       footer:
         area_text_custom:
           id: area_text_custom
@@ -1549,7 +1549,7 @@ display:
       pager:
         type: calendar
         options:
-          exclude_display: 1
+          exclude_display: false
       exposed_form:
         type: bef
         options:
@@ -1579,8 +1579,8 @@ display:
                 advanced:
                   placeholder_text: 'Search calendar'
                   collapsible: false
-                  is_secondary: false
                   collapsible_disable_automatic_open: false
+                  is_secondary: false
               field_event_type_target_id:
                 plugin_id: default
                 advanced:
@@ -1589,8 +1589,8 @@ display:
                     filter_rewrite_values: '- Any -|Event Type'
                     filter_rewrite_values_key: false
                   collapsible: false
-                  is_secondary: false
                   collapsible_disable_automatic_open: false
+                  is_secondary: false
       empty:
         area:
           id: area
@@ -1879,9 +1879,9 @@ display:
           admin_label: ''
           plugin_id: calendar_header
           empty: true
-          tokenize: 1
           content: '{{ arguments.field_provus_smartdate_value_fulldate|date("D, M j, Y") }}'
-          pager_embed: 1
+          pager_embed: true
+          tokenize: true
       exposed_block: true
       display_extenders: {  }
       path: events/day
@@ -2440,7 +2440,7 @@ display:
       pager:
         type: calendar
         options:
-          exclude_display: 1
+          exclude_display: true
       exposed_form:
         type: bef
         options:
@@ -2470,8 +2470,8 @@ display:
                 advanced:
                   placeholder_text: 'Search calendar'
                   collapsible: false
-                  is_secondary: false
                   collapsible_disable_automatic_open: false
+                  is_secondary: false
               field_event_type_target_id:
                 plugin_id: default
                 advanced:
@@ -2480,8 +2480,8 @@ display:
                     filter_rewrite_values: '- Any -|Event Type'
                     filter_rewrite_values_key: false
                   collapsible: false
-                  is_secondary: false
                   collapsible_disable_automatic_open: false
+                  is_secondary: false
       empty: {  }
       sorts:
         field_provus_smartdate_value:
@@ -3203,6 +3203,7 @@ display:
         type: full
         options:
           offset: 0
+          pagination_heading_level: h4
           items_per_page: 10
           total_pages: null
           id: 0
@@ -3220,7 +3221,6 @@ display:
             offset: false
             offset_label: Offset
           quantity: 9
-          pagination_heading_level: h4
       exposed_form:
         type: bef
         options:
@@ -3250,8 +3250,8 @@ display:
                 advanced:
                   placeholder_text: ''
                   collapsible: false
-                  is_secondary: false
                   collapsible_disable_automatic_open: false
+                  is_secondary: false
       empty:
         area:
           id: area

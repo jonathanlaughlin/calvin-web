@@ -105,7 +105,7 @@
         "drupal/gin_lb": "^1.0@RC",
         "drupal/gin_login": "2.0.2",
         "drupal/gin_toolbar": "^1.0@RC",
-        "drupal/google_cse": "^4.0@alpha",
+        "drupal/google_cse": "^5.0",
         "drupal/google_tag": "^2.0",
         "drupal/inline_entity_form": "1.0.0-rc15",
         "drupal/layout_builder_browser": "1.5",

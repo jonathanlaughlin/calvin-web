@@ -83,6 +83,7 @@ display:
         type: mini
         options:
           offset: 0
+          pagination_heading_level: h4
           items_per_page: 10
           total_pages: null
           id: 0
@@ -97,7 +98,6 @@ display:
             items_per_page_options_all_label: '- All -'
             offset: false
             offset_label: Offset
-          pagination_heading_level: h4
       exposed_form:
         type: bef
         options:
@@ -787,6 +787,7 @@ display:
         type: full
         options:
           offset: 0
+          pagination_heading_level: h4
           items_per_page: 12
           total_pages: null
           id: 0
@@ -804,7 +805,6 @@ display:
             offset: false
             offset_label: Offset
           quantity: 9
-          pagination_heading_level: h4
       exposed_form:
         type: bef
         options:
@@ -834,8 +834,8 @@ display:
                 advanced:
                   placeholder_text: 'Search People'
                   collapsible: false
-                  is_secondary: false
                   collapsible_disable_automatic_open: false
+                  is_secondary: false
               field_job_function_value:
                 plugin_id: default
                 advanced:
@@ -844,8 +844,8 @@ display:
                     filter_rewrite_values: '- Any -|Select a Job function'
                     filter_rewrite_values_key: false
                   collapsible: false
-                  is_secondary: false
                   collapsible_disable_automatic_open: false
+                  is_secondary: false
               field_type_of_profile_target_id_verf:
                 plugin_id: default
                 advanced:
@@ -854,8 +854,8 @@ display:
                     filter_rewrite_values: '- Any -|Select a Profile'
                     filter_rewrite_values_key: false
                   collapsible: false
-                  is_secondary: false
                   collapsible_disable_automatic_open: false
+                  is_secondary: false
       sorts:
         field_name_given:
           id: field_name_given
