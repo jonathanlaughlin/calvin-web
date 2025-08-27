@@ -1,8 +1,0 @@
-/**
- * Olivero specific fixes.
- */
-
-/* Add spacing between items in exposed filters form. */
-.media-library--views-exposed-form > .form-item {
-  margin-right: var(--sp0-5);
-}

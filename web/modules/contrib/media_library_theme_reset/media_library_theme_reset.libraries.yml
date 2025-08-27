@@ -1,9 +1,0 @@
-media_library:
-  css:
-    theme:
-      css/media-library-fixes.css: {}
-
-olivero_fixes:
-  css:
-    theme:
-      css/olivero-fixes.css: {}
