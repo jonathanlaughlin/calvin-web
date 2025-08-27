@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "8a85bd63f02fb96dbd486564b5dc2360",
+    "content-hash": "32d3d2eddbc5e823368d6a182bb667c6",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -2923,7 +2923,7 @@
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/calendar.git",
-                "reference": "c3ef83000da5aec5dc0d18679447177509c6f41d"
+                "reference": "3d1c9268e098426d2a68cd51a81c9859c4809de1"
             },
             "require": {
                 "drupal/calendar_datetime": "*",
@@ -2940,8 +2940,8 @@
                     "dev-1.x": "1.x-dev"
                 },
                 "drupal": {
-                    "version": "8.x-1.0-beta3+17-dev",
-                    "datestamp": "1753298516",
+                    "version": "8.x-1.0-beta3+21-dev",
+                    "datestamp": "1756316625",
                     "security-coverage": {
                         "status": "not-covered",
                         "message": "Dev releases are not covered by Drupal security advisories."
@@ -2962,7 +2962,7 @@
                     "homepage": "https://www.drupal.org/user/160302"
                 },
                 {
-                    "name": "KarenS",
+                    "name": "karens",
                     "homepage": "https://www.drupal.org/user/45874"
                 },
                 {
@@ -3013,7 +3013,7 @@
                     "homepage": "https://www.drupal.org/user/160302"
                 },
                 {
-                    "name": "KarenS",
+                    "name": "karens",
                     "homepage": "https://www.drupal.org/user/45874"
                 },
                 {
@@ -8302,74 +8302,6 @@
             "support": {
                 "source": "https://cgit.drupalcode.org/simple_sitemap",
                 "issues": "https://drupal.org/project/issues/simple_sitemap"
-            }
-        },
-        {
-            "name": "drupal/sitemap",
-            "version": "dev-2.x",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/sitemap.git",
-                "reference": "c8546ed64b0d598f737cdf3d6ef417a9b0f2ed10"
-            },
-            "require": {
-                "drupal/core": "^10.2 || ^11",
-                "php": ">=8.1"
-            },
-            "require-dev": {
-                "drupal/book": "^1 || ^2",
-                "drupal/metatag": "^2",
-                "drush/drush": "*"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "branch-alias": {
-                    "dev-2.x": "2.x-dev"
-                },
-                "drupal": {
-                    "version": "8.x-2.2+2-dev",
-                    "datestamp": "1755878048",
-                    "security-coverage": {
-                        "status": "not-covered",
-                        "message": "Dev releases are not covered by Drupal security advisories."
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "akalata",
-                    "homepage": "https://www.drupal.org/user/498926"
-                },
-                {
-                    "name": "colan",
-                    "homepage": "https://www.drupal.org/user/58704"
-                },
-                {
-                    "name": "killes@www.drop.org",
-                    "homepage": "https://www.drupal.org/user/227"
-                },
-                {
-                    "name": "mparker17",
-                    "homepage": "https://www.drupal.org/user/536298"
-                },
-                {
-                    "name": "Nafes",
-                    "homepage": "https://www.drupal.org/user/2489926"
-                },
-                {
-                    "name": "ridefree",
-                    "homepage": "https://www.drupal.org/user/49148"
-                }
-            ],
-            "description": "A way for visitors to navigate your website using an overview of notable pages on the site, by displaying one or more human-readable lists of links on a page. Useful for sites with lots of lightly-organized content.",
-            "homepage": "https://www.drupal.org/project/sitemap",
-            "support": {
-                "source": "https://git.drupalcode.org/project/sitemap",
-                "issues": "http://drupal.org/project/issues/sitemap"
             }
         },
         {
@@ -21082,7 +21014,6 @@
         "drupal/multivalue_form_element": 10,
         "drupal/name": 5,
         "drupal/phone_number": 15,
-        "drupal/sitemap": 20,
         "drupal/smart_date": 5,
         "drupal/summary_only": 5,
         "drupal/tb_megamenu": 15,
