@@ -525,7 +525,11 @@ function provus_calvin_preprocess_form(&$variables) {
         $variables['caption'] = $term->getName() . ' Academic Year';
       }
     } else {
-      $variables['caption'] = '2024-2025 Academic Year';
+      // second element in this array is the default year to show
+      // when there is no year-id passed in the query string
+      $default_year = array_slice($variables['element']['field_school_year_target_id']['#options'], 1, 1);
+      $value = $default_year[0];
+      $variables['caption'] = $value . ' Academic Year';      
     }
 
     if (!empty($course_type_id)) {

@@ -31,6 +31,7 @@ dependencies:
     - taxonomy.vocabulary.event_school_year
     - taxonomy.vocabulary.event_type
   content:
+    - 'taxonomy_term:event_school_year:8044451b-07ba-4bb2-8f9b-51b9b9a40917'
     - 'taxonomy_term:event_type:c80c284d-d75a-4b8c-a568-bdda0c22981f'
     - 'taxonomy_term:level_of_study:f2b3cc5b-1491-45e0-a7fe-503ef53c4e2d'
   module:
@@ -612,7 +613,7 @@ display:
               allow_secondary: false
               secondary_label: 'Advanced options'
               secondary_open: false
-              reset_button_always_show: true
+              reset_button_always_show: false
             filter:
               field_school_year_target_id:
                 plugin_id: bef_links
@@ -740,7 +741,8 @@ display:
           admin_label: ''
           plugin_id: taxonomy_index_tid
           operator: or
-          value: {  }
+          value:
+            266: 266
           group: 1
           exposed: true
           expose:
