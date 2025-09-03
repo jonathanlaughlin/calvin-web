@@ -2996,14 +2996,18 @@ display:
           limit: true
           error_message: true
       filter_groups:
-        operator: OR
+        operator: AND
         groups:
           1: AND
-          2: OR
+          2: AND
       defaults:
+        use_ajax: false
         filters: false
         filter_groups: false
+        header: false
+      use_ajax: false
       display_description: ''
+      header: {  }
       display_extenders: {  }
       path: majors-programs
     cache_metadata:
