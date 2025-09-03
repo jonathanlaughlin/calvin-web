@@ -225,13 +225,13 @@
       .form-radios {
         display: flex;
 
-        > .js-form-item {
+        .js-form-item {
           display: flex;
           align-items: center;
           padding-left: rem-calc(10);
           min-width: rem-calc(130);
-          &:first-child() {
-            display: none;
+          &:first-child {
+            display: none !important;
           }
 
           input {
