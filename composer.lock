@@ -2923,7 +2923,7 @@
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/calendar.git",
-                "reference": "e67e226e576d3221b9c4666b7dec11e24d2a5594"
+                "reference": "3d1c9268e098426d2a68cd51a81c9859c4809de1"
             },
             "require": {
                 "drupal/calendar_datetime": "*",
