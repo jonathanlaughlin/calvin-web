@@ -2940,8 +2940,8 @@
                     "dev-1.x": "1.x-dev"
                 },
                 "drupal": {
-                    "version": "8.x-1.0-beta3+24-dev",
-                    "datestamp": "1756948660",
+                    "version": "8.x-1.0-beta3+21-dev",
+                    "datestamp": "1756316625",
                     "security-coverage": {
                         "status": "not-covered",
                         "message": "Dev releases are not covered by Drupal security advisories."
