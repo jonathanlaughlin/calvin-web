@@ -107,9 +107,9 @@
         "drupal/gin_toolbar": "^2.1",
         "drupal/google_cse": "^5.0",
         "drupal/google_tag": "^2.0",
-        "drupal/inline_entity_form": "1.0.0-rc15",
-        "drupal/layout_builder_browser": "1.5",
-        "drupal/layout_builder_modal": "1.2",
+        "drupal/inline_entity_form": "^3.0@RC",
+        "drupal/layout_builder_browser": "^1.8",
+        "drupal/layout_builder_modal": "^2.0",
         "drupal/layout_builder_restrictions": "2.19",
         "drupal/layout_builder_styles": "^2.0",
         "drupal/link_description": "^1.0",
@@ -222,7 +222,9 @@
             "drupal/bootstrap_site_alert": {
                 "3281928: HTML markup shown as encoded characters": "https://git.drupalcode.org/project/bootstrap_site_alert/-/merge_requests/5.diff"
             },
-
+            "drupal/core": {
+                "#3062742 Fixes for layout builder d10 drag and drop": "https://www.drupal.org/files/issues/2023-10-18/3062742-44.patch"
+            },
             "drupal/default_content_deploy": {
                 "3376835: Fix layout builder references to inline blocks": "https://www.drupal.org/files/issues/2023-07-25/default_content_deploy-layout-builder-inline-blocks-reference-3376835-2.patch"
             },
@@ -237,6 +239,9 @@
             },
             "drupal/focal_point": {
                 "2906631: Focal point caching issue.": "https://www.drupal.org/files/issues/2023-08-08/focal_point_2906631.patch"
+            },
+            "drupal/inline_entity_form": {
+                "#3033241: Fix re-order issues": "https://www.drupal.org/files/issues/2021-02-15/cannot-update-weight-order-complex-widget-3033241-4.patch"
             }
         }
     },
