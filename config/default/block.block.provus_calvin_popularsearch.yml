@@ -21,11 +21,14 @@ settings:
   provider: menu_block
   follow: false
   follow_parent: child
+  display_empty: false
   label_link: false
   label_type: block
   level: 1
   depth: 0
   expand_all_items: false
   parent: 'popular-search:'
+  render_parent: false
   suggestion: popular_search
+  hide_on_nonactive: false
 visibility: {  }
