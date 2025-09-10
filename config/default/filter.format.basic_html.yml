@@ -5,6 +5,7 @@ dependencies:
   module:
     - blazy
     - editor
+    - linkit
     - media
     - slick
 _core:
@@ -61,6 +62,13 @@ filters:
     status: true
     weight: 9
     settings: {  }
+  linkit:
+    id: linkit
+    provider: linkit
+    status: true
+    weight: 0
+    settings:
+      title: true
   media_embed:
     id: media_embed
     provider: media

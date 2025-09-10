@@ -1,3 +1,4 @@
+
 uuid: 70ecf5a3-15b7-454a-8f05-c9becd712a49
 langcode: en
 status: true
@@ -5,6 +6,7 @@ dependencies:
   module:
     - blazy
     - editor
+    - linkit
     - media
     - slick
 _core:
@@ -61,6 +63,13 @@ filters:
     status: true
     weight: 10
     settings: {  }
+  linkit:
+    id: linkit
+    provider: linkit
+    status: true
+    weight: 0
+    settings:
+      title: true
   media_embed:
     id: media_embed
     provider: media
