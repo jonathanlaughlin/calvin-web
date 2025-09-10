@@ -2,6 +2,13 @@ uuid: a02bf217-4847-45a2-bedc-863cef1467d0
 langcode: en
 status: true
 dependencies:
+  config:
+    - core.entity_view_mode.media.call_out
+    - core.entity_view_mode.media.card
+    - core.entity_view_mode.media.card_event_first
+    - core.entity_view_mode.media.card_news_first
+    - core.entity_view_mode.media.card_person
+    - core.entity_view_mode.media.featured_news
   module:
     - blazy
     - editor
@@ -18,7 +25,7 @@ filters:
     id: blazy_filter
     provider: blazy
     status: false
-    weight: 3
+    weight: -40
     settings:
       media_switch: ''
       hybrid_style: ''
@@ -33,58 +40,95 @@ filters:
     id: editor_file_reference
     provider: editor
     status: true
-    weight: 11
+    weight: -47
     settings: {  }
   filter_align:
     id: filter_align
     provider: filter
     status: true
-    weight: 7
+    weight: -46
+    settings: {  }
+  filter_autop:
+    id: filter_autop
+    provider: filter
+    status: false
+    weight: -43
     settings: {  }
   filter_caption:
     id: filter_caption
     provider: filter
     status: true
-    weight: 8
+    weight: -49
     settings: {  }
   filter_html:
     id: filter_html
     provider: filter
     status: true
-    weight: -10
+    weight: -50
     settings:
-      allowed_html: '<br> <p class="text-align-left text-align-center text-align-right text-align-justify"> <h2 class="text-align-left text-align-center text-align-right text-align-justify"> <h3 class="text-align-left text-align-center text-align-right text-align-justify"> <h4 class="text-align-left text-align-center text-align-right text-align-justify"> <h5 class="text-align-left text-align-center text-align-right text-align-justify"> <h6 class="text-align-left text-align-center text-align-right text-align-justify"> <a class="btn btn-primary btn-secondary btn-tertiary cta-link" href data-entity-type data-entity-uuid data-entity-substitution> <ol class="styled" reversed start> <ul class="styled"> <strong> <em> <blockquote> <li> <drupal-media data-entity-type data-entity-uuid alt data-caption data-align>'
+      allowed_html: '<br> <p class="text-align-left text-align-center text-align-right text-align-justify"> <h2 class="text-align-left text-align-center text-align-right text-align-justify"> <h3 class="text-align-left text-align-center text-align-right text-align-justify"> <h4 class="text-align-left text-align-center text-align-right text-align-justify"> <h5 class="text-align-left text-align-center text-align-right text-align-justify"> <h6 class="text-align-left text-align-center text-align-right text-align-justify"> <a class="btn btn-primary btn-secondary btn-tertiary cta-link" href data-entity-type data-entity-uuid data-entity-substitution> <ol class="styled" reversed start> <ul class="styled"> <strong> <em> <blockquote> <li> <drupal-media data-entity-type data-entity-uuid alt data-view-mode data-caption data-align>'
       filter_html_help: false
       filter_html_nofollow: false
+  filter_html_escape:
+    id: filter_html_escape
+    provider: filter
+    status: false
+    weight: -44
+    settings: {  }
   filter_html_image_secure:
     id: filter_html_image_secure
     provider: filter
     status: true
-    weight: 9
+    weight: -48
     settings: {  }
+  filter_htmlcorrector:
+    id: filter_htmlcorrector
+    provider: filter
+    status: false
+    weight: -38
+    settings: {  }
+  filter_image_lazy_load:
+    id: filter_image_lazy_load
+    provider: filter
+    status: false
+    weight: -37
+    settings: {  }
+  filter_url:
+    id: filter_url
+    provider: filter
+    status: false
+    weight: -42
+    settings:
+      filter_url_length: 72
   linkit:
     id: linkit
     provider: linkit
     status: true
-    weight: 0
+    weight: -41
     settings:
       title: true
   media_embed:
     id: media_embed
     provider: media
     status: true
-    weight: 100
+    weight: -45
     settings:
       default_view_mode: default
       allowed_view_modes:
         default: default
+        call_out: call_out
+        card: card
+        card_event_first: card_event_first
+        card_news_first: card_news_first
+        card_person: card_person
+        featured_news: featured_news
       allowed_media_types:
         image: image
   slick_filter:
     id: slick_filter
     provider: slick
     status: false
-    weight: 4
+    weight: -39
     settings:
       caption:
         alt: '0'
