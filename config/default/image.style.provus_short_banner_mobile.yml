@@ -12,8 +12,8 @@ effects:
     id: focal_point_scale_and_crop
     weight: 1
     data:
-      width: 420
-      height: 365
+      width: 840
+      height: 730
       crop_type: focal_point
   43ddd555-af2d-4ee2-8ae5-096fb2c3bbad:
     uuid: 43ddd555-af2d-4ee2-8ae5-096fb2c3bbad
