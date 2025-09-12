@@ -3842,7 +3842,7 @@ display:
           click_sort_column: value
           type: string
           settings:
-            link_to_entity: true
+            link_to_entity: false
           group_column: value
           group_columns: {  }
           group_rows: true
@@ -3865,7 +3865,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<div class=\"event__date-time\">\r\n{% if field_event_type == \"January Series\" %}\r\n    <div class=\"item-list event__january-series-logo\">\r\n      <img src=\"/themes/custom/provus_calvin/images/january-series-logo.svg\"/>\r\n   </div>\r\n{% endif %}\r\n{{ field_provus_smartdate }}\r\n{{ field_provus_smartdate_1 }}\r\n{{ field_price }}\r\n<div class=\"event__off-campus\"><i class=\"fas fa-map-marker-alt\"></i><p>\r\n  {% if field_places %}\r\n    {{ field_places }}\r\n  {% else %}\r\n    {{ field_on_campus_location__value }}\r\n  {% endif %}\r\n</p></div>\r\n\r\n</div>"
+            text: "<div class=\"event__date-time\">\r\n{% if field_event_type == \"January Series\" %}\r\n    <div class=\"item-list event__january-series-logo\">\r\n      <img src=\"/themes/custom/provus_calvin/images/january-series-logo.svg\"/>\r\n   </div>\r\n{% endif %}\r\n{{ field_provus_smartdate }}\r\n{{ field_provus_smartdate_1 }}\r\n{{ field_price }}\r\n<div class=\"event__off-campus\"><i class=\"fas fa-map-marker-alt\"></i><p>\r\n  {% if field_places %}\r\n    {{ field_places }}\r\n  {% else %}\r\n    {{ field_on_campus_location }}\r\n  {% endif %}\r\n</p></div>\r\n\r\n</div>"
             make_link: false
             path: ''
             absolute: false
