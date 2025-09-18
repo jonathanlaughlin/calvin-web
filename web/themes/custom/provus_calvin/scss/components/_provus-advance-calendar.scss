@@ -711,3 +711,12 @@
 .calendar-pager {
   justify-content: center;
 }
+
+.region-featured-top {
+  form#views-exposed-form-provus-advanced-calendar-page-1 .form-type-select,
+  form#views-exposed-form-provus-advanced-calendar-events-day .js-form-type-textfield,
+  form#views-exposed-form-provus-advanced-calendar-events-week .js-form-type-textfield {
+    display: none;
+  }
+}
+

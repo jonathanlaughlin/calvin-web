@@ -10,7 +10,7 @@ dependencies:
 id: provus_calvin_calvincalendarbuttons
 theme: provus_calvin
 region: featured_top
-weight: 0
+weight: -25
 provider: null
 plugin: calvin_calendar_buttons
 settings:

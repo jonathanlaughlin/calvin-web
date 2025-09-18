@@ -12,7 +12,7 @@ dependencies:
 id: provus_calvin_exposedformprovus_advanced_calendarevents_day
 theme: provus_calvin
 region: featured_top
-weight: -14
+weight: -27
 provider: null
 plugin: 'views_exposed_filter_block:provus_advanced_calendar-events_day'
 settings:
