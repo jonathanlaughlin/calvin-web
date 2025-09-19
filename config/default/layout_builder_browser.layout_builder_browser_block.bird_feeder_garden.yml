@@ -1,0 +1,11 @@
+uuid: f57e1df3-1dfc-48cb-ba6d-ac131a36f283
+langcode: en
+status: true
+dependencies: {  }
+id: bird_feeder_garden
+block_id: 'views_block:campus_plants_and_gardens-block_2'
+category: provus_views
+label: 'Bird Feeder garden'
+image_path: ''
+image_alt: ''
+weight: null

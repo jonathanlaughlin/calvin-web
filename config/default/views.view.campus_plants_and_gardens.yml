@@ -8,6 +8,7 @@ dependencies:
     - taxonomy.vocabulary.campus_gardens
     - taxonomy.vocabulary.collection_type
   content:
+    - 'taxonomy_term:campus_gardens:7e19fae1-b33d-4e13-b6bf-664d916dc4f8'
     - 'taxonomy_term:collection_type:ba823560-5c3a-4693-b496-f1489eebf9b5'
   module:
     - better_exposed_filters
@@ -238,9 +239,8 @@ display:
           group: 1
           exposed: true
           expose:
-            operator_id: field_gardens_target_id_op
             label: 'Gardens (field_gardens)'
-            description: ''
+            description: null
             use_operator: false
             operator: field_gardens_target_id_op
             operator_limit_selection: false
@@ -249,15 +249,6 @@ display:
             required: false
             remember: false
             multiple: false
-            remember_roles:
-              authenticated: authenticated
-              anonymous: '0'
-              administrator: '0'
-              event_editor: '0'
-              news_author: '0'
-              contributor: '0'
-              manager: '0'
-              azure_administrator: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -321,12 +312,136 @@ display:
         - 'user.node_grants:view'
         - user.permissions
       tags: {  }
-  campus_plants_and_gardens:
-    id: campus_plants_and_gardens
-    display_title: Page
-    display_plugin: page
-    position: 1
+  block_2:
+    id: block_2
+    display_title: 'Bird Feeder'
+    display_plugin: block
+    position: 3
     display_options:
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            collection: collection
+        field_collection_type_target_id:
+          id: field_collection_type_target_id
+          table: node__field_collection_type
+          field: field_collection_type_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: taxonomy_index_tid
+          operator: or
+          value:
+            596: 596
+          group: 1
+          exposed: false
+          expose:
+            operator_id: ''
+            label: ''
+            description: ''
+            use_operator: false
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: ''
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+          vid: collection_type
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: true
+        field_gardens_target_id:
+          id: field_gardens_target_id
+          table: node__field_gardens
+          field: field_gardens_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: taxonomy_index_tid
+          operator: or
+          value:
+            632: 632
+          group: 1
+          exposed: false
+          expose:
+            operator_id: field_gardens_target_id_op
+            label: 'Gardens (field_gardens)'
+            description: ''
+            use_operator: false
+            operator: field_gardens_target_id_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: field_gardens_target_id
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              event_editor: '0'
+              news_author: '0'
+              contributor: '0'
+              manager: '0'
+              azure_administrator: '0'
+            reduce: false
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+          vid: campus_gardens
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: true
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
       style:
         type: views_bootstrap_grid
         options:
@@ -346,6 +461,169 @@ display:
       defaults:
         style: false
         row: false
+        filters: false
+        filter_groups: false
+      display_description: ''
+      display_extenders: {  }
+      block_description: 'Bird Feeder'
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }
+  campus_plants_and_gardens:
+    id: campus_plants_and_gardens
+    display_title: Page
+    display_plugin: page
+    position: 1
+    display_options:
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            collection: collection
+        field_collection_type_target_id:
+          id: field_collection_type_target_id
+          table: node__field_collection_type
+          field: field_collection_type_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: taxonomy_index_tid
+          operator: or
+          value:
+            596: 596
+          group: 1
+          exposed: false
+          expose:
+            operator_id: ''
+            label: ''
+            description: ''
+            use_operator: false
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: ''
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+          vid: collection_type
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: true
+        field_gardens_target_id:
+          id: field_gardens_target_id
+          table: node__field_gardens
+          field: field_gardens_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: taxonomy_index_tid
+          operator: or
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_gardens_target_id_op
+            label: 'Gardens (field_gardens)'
+            description: ''
+            use_operator: false
+            operator: field_gardens_target_id_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: field_gardens_target_id
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              event_editor: '0'
+              news_author: '0'
+              contributor: '0'
+              manager: '0'
+              azure_administrator: '0'
+            reduce: false
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+          vid: campus_gardens
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: true
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      style:
+        type: views_bootstrap_grid
+        options:
+          row_class: ''
+          default_row_class: true
+          uses_fields: true
+          col_xs: col-12
+          col_sm: none
+          col_md: col-md-4
+          col_lg: none
+          col_xl: none
+      row:
+        type: 'entity:node'
+        options:
+          relationship: none
+          view_mode: provus_card_news
+      defaults:
+        style: false
+        row: false
+        filters: false
+        filter_groups: false
       display_extenders: {  }
       path: campus-plants-and-gardens
     cache_metadata:
@@ -357,4 +635,3 @@ display:
         - 'user.node_grants:view'
         - user.permissions
       tags: {  }
-
