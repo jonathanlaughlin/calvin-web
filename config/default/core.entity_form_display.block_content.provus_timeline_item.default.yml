@@ -12,7 +12,7 @@ bundle: provus_timeline_item
 mode: default
 content:
   field_provus_description:
-    type: string_textarea
+    type: text_textarea_with_summary
     weight: 1
     region: content
     settings:
