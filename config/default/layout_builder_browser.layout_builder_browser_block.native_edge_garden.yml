@@ -1,6 +1,6 @@
 uuid: 5f59c490-d196-4503-905b-52c7f56ca42d
 langcode: en
-status: true
+status: false
 dependencies: {  }
 id: native_edge_garden
 block_id: 'views_block:campus_plants_and_gardens-block_12'

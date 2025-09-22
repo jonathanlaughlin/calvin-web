@@ -1,6 +1,6 @@
 uuid: f3b224f5-0378-4c5f-9ea2-6f7bdc13787c
 langcode: en
-status: true
+status: false
 dependencies: {  }
 id: cottage_shade_garden
 block_id: 'views_block:campus_plants_and_gardens-block_4'

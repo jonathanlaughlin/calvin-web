@@ -1,6 +1,6 @@
 uuid: ecb6cdd3-0f57-449d-8f3c-938a7bdada64
 langcode: en
-status: true
+status: false
 dependencies: {  }
 id: shortgrass_prairie_garden
 block_id: 'views_block:campus_plants_and_gardens-block_19'
