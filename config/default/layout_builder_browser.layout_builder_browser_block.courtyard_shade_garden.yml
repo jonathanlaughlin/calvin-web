@@ -1,0 +1,11 @@
+uuid: 8bcfe887-a45b-4506-83ae-0eafc435928b
+langcode: en
+status: true
+dependencies: {  }
+id: courtyard_shade_garden
+block_id: 'views_block:campus_plants_and_gardens-block_6'
+category: provus_views
+label: 'Courtyard Shade garden'
+image_path: ''
+image_alt: ''
+weight: -100

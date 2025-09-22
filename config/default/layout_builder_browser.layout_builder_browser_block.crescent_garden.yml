@@ -1,0 +1,11 @@
+uuid: 30ed1c1d-9ed8-4c27-a8e8-52e2c08d7b8b
+langcode: en
+status: true
+dependencies: {  }
+id: crescent_garden
+block_id: 'views_block:campus_plants_and_gardens-block_8'
+category: provus_views
+label: 'Crescent garden'
+image_path: ''
+image_alt: ''
+weight: -100

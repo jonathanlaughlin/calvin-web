@@ -1,0 +1,11 @@
+uuid: f090d77e-127a-421b-8dca-3017a000a9c6
+langcode: en
+status: true
+dependencies: {  }
+id: hummingbird_garden
+block_id: 'views_block:campus_plants_and_gardens-block_10'
+category: provus_views
+label: 'Hummingbird garden'
+image_path: ''
+image_alt: ''
+weight: -100

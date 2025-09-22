@@ -1,0 +1,11 @@
+uuid: c372fee9-c85c-40b7-8d50-b6182f562e6f
+langcode: en
+status: true
+dependencies: {  }
+id: oak_savannah_garden
+block_id: 'views_block:campus_plants_and_gardens-block_14'
+category: provus_views
+label: 'Oak Savannah garden'
+image_path: ''
+image_alt: ''
+weight: -100

@@ -1,0 +1,11 @@
+uuid: 5f59c490-d196-4503-905b-52c7f56ca42d
+langcode: en
+status: true
+dependencies: {  }
+id: native_edge_garden
+block_id: 'views_block:campus_plants_and_gardens-block_12'
+category: provus_views
+label: 'Native Edge garden'
+image_path: ''
+image_alt: ''
+weight: -100

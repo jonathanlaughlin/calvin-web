@@ -1,0 +1,11 @@
+uuid: c2bf1f27-a792-4b41-9694-9e85d49d7e79
+langcode: en
+status: true
+dependencies: {  }
+id: sand_pollinator_garden
+block_id: 'views_block:campus_plants_and_gardens-block_16'
+category: provus_views
+label: 'Sand Pollinator garden'
+image_path: ''
+image_alt: ''
+weight: -100

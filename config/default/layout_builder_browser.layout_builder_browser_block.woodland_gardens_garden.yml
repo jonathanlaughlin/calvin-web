@@ -1,0 +1,11 @@
+uuid: 737b4c0f-a04a-4ab8-9c02-541c2584efe6
+langcode: en
+status: true
+dependencies: {  }
+id: woodland_gardens_garden
+block_id: 'views_block:campus_plants_and_gardens-block_22'
+category: provus_views
+label: 'Woodland Gardens garden'
+image_path: ''
+image_alt: ''
+weight: -100

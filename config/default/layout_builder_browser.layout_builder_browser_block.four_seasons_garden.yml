@@ -1,0 +1,11 @@
+uuid: 5b7a4cd4-d796-424b-aadc-069446a0f068
+langcode: en
+status: true
+dependencies: {  }
+id: four_seasons_garden
+block_id: 'views_block:campus_plants_and_gardens-block_9'
+category: provus_views
+label: 'Four Seasons garden'
+image_path: ''
+image_alt: ''
+weight: -100

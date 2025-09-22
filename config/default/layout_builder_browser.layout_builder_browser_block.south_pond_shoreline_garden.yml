@@ -1,0 +1,11 @@
+uuid: 3e609663-60bd-4019-b719-736b6f8a782c
+langcode: en
+status: true
+dependencies: {  }
+id: south_pond_shoreline_garden
+block_id: 'views_block:campus_plants_and_gardens-block_21'
+category: provus_views
+label: 'South Pond Shoreline garden'
+image_path: ''
+image_alt: ''
+weight: -100

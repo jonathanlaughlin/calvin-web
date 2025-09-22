@@ -1,0 +1,11 @@
+uuid: 19453214-fe28-4cfd-a8a3-cac641f0dba8
+langcode: en
+status: true
+dependencies: {  }
+id: bird_shrub
+block_id: 'views_block:campus_plants_and_gardens-block_3'
+category: provus_views
+label: 'Bird Shrub garden'
+image_path: ''
+image_alt: ''
+weight: -100

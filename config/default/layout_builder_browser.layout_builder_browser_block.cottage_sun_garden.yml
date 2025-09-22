@@ -1,0 +1,11 @@
+uuid: 68cb5175-53fa-4141-912c-77c7776ede7d
+langcode: en
+status: true
+dependencies: {  }
+id: cottage_sun_garden
+block_id: 'views_block:campus_plants_and_gardens-block_5'
+category: provus_views
+label: 'Cottage Sun garden'
+image_path: ''
+image_alt: ''
+weight: -100

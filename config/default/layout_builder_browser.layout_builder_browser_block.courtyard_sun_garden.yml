@@ -1,0 +1,11 @@
+uuid: fd3ee306-0ab7-4ff6-a7a1-233137d6347d
+langcode: en
+status: true
+dependencies: {  }
+id: courtyard_sun_garden
+block_id: 'views_block:campus_plants_and_gardens-block_7'
+category: provus_views
+label: 'Courtyard Sun garden'
+image_path: ''
+image_alt: ''
+weight: -100

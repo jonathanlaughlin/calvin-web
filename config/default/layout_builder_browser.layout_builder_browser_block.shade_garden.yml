@@ -1,0 +1,11 @@
+uuid: 31e9e594-fe08-49c8-b8eb-874bf1eb3a43
+langcode: en
+status: true
+dependencies: {  }
+id: shade_garden
+block_id: 'views_block:campus_plants_and_gardens-block_18'
+category: provus_views
+label: 'Shade garden'
+image_path: ''
+image_alt: ''
+weight: -100

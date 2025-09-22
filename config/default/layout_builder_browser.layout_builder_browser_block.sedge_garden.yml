@@ -1,0 +1,11 @@
+uuid: d5101c3d-7796-4dd7-8e98-99e741f379f3
+langcode: en
+status: true
+dependencies: {  }
+id: sedge_garden
+block_id: 'views_block:campus_plants_and_gardens-block_17'
+category: provus_views
+label: 'Sedge garden'
+image_path: ''
+image_alt: ''
+weight: -100
