@@ -99,12 +99,12 @@
               {% endif %}
               {% if content.field_short_description|render %}
                 <div class="short-description">
-                  {{ content.field_short_description[0]['#text']|raw }}
+                  {{ content.field_short_description }}
                 </div>
               {% endif %}
               {% if content.body|render %}
                 <div class="description">
-                  <div>{{ content.body[0]['#text']|raw }}</div>
+                  <div>{{ content.body }}</div>
                 </div>
               {% endif %}
               {% if content.field_geolocation|render or content.field_address|render %}
