@@ -1,6 +1,6 @@
 uuid: 773e03af-3c38-4b27-849a-cda6137a2fff
 langcode: en
-status: true
+status: false
 dependencies: {  }
 id: loam_pollinator_garden
 block_id: 'views_block:campus_plants_and_gardens-block_11'

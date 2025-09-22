@@ -1,6 +1,6 @@
 uuid: 0eb76b40-0a80-46b0-8b3f-93e5323e744f
 langcode: en
-status: true
+status: false
 dependencies: {  }
 id: native_groundcover_garden
 block_id: 'views_block:campus_plants_and_gardens-block_13'
