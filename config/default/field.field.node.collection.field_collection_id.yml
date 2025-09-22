@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - field.storage.node.field_collection_id
+    - filter.format.basic_html
     - filter.format.full_html
     - node.type.collection
   module:
@@ -21,4 +22,5 @@ default_value_callback: ''
 settings:
   allowed_formats:
     - full_html
+    - basic_html
 field_type: text_long
