@@ -22,4 +22,4 @@ visibility:
   request_path:
     id: request_path
     negate: true
-    pages: "/kuyers-institute\r\n/kuyers-institute/*\r\n/de-vries-institute\r\n/de-vries-institute/*\r\n/van-lunen-center\r\n/van-lunen-center/*\r\n/150\r\n/150/*\r\n/everyday-christian-teaching\r\n/everyday-christian-teaching/*\r\n/acsd2026\r\n/acsd2026/*"
+    pages: "/kuyers-institute\r\n/kuyers-institute/*\r\n/de-vries-institute\r\n/de-vries-institute/*\r\n/van-lunen-center\r\n/van-lunen-center/*\r\n/150\r\n/150/*\r\n/everyday-christian-teaching\r\n/everyday-christian-teaching/*\r\n/acsd2026\r\n/acsd2026/*\r\n/prince-conference-center-and-hotel\r\n/prince-conference-center-and-hotel/*"

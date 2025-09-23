@@ -1,0 +1,25 @@
+uuid: ac42f2f9-0c45-44f3-96f5-b49a403da280
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+    - tb_megamenu
+  theme:
+    - provus_calvin
+id: provus_calvin_princeconferencecentermainmenu
+theme: provus_calvin
+region: primary_menu
+weight: 0
+provider: null
+plugin: 'tb_megamenu_menu_block:prince-conference-center-main-me'
+settings:
+  id: 'tb_megamenu_menu_block:prince-conference-center-main-me'
+  label: 'Prince Conference Center Main Menu'
+  label_display: '0'
+  provider: tb_megamenu
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/prince-conference-center-and-hotel\r\n/prince-conference-center-and-hotel/*"

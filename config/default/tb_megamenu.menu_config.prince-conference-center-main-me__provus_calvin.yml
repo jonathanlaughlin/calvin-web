@@ -1,0 +1,13 @@
+uuid: 9e57d71d-dd7a-4eb2-b026-a0c21373b1b6
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.prince-conference-center-main-me
+  theme:
+    - provus_calvin
+id: prince-conference-center-main-me__provus_calvin
+menu: prince-conference-center-main-me
+theme: provus_calvin
+block_config: '[]'
+menu_config: '[]'
