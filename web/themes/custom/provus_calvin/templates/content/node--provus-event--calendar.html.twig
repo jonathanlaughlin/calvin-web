@@ -96,15 +96,17 @@
 {% set calendar_date = "" %}
 {% if start_date == end_date %} 
   {% set calendar_date = start_date %}
+    {% set dayClasses = 'single-day-event' %}
 {% else %}
   {% set start_date = 
     (content.field_provus_smartdate.0['#value'] is not empty) ? 
     content.field_provus_smartdate.0['#value']|date('M d') : '' 
   %}
+    {% set dayClasses = 'multi-day-event' %}
   {% set calendar_date = start_date ~ "&#8211;" ~ end_date %}
 {% endif %}
 
-<div{{ attributes.addClass(classes) }}>
+<div{{ attributes.addClass(classes).addClass(dayClasses) }}>
   {% block content %}
     {% if content.field_banner_image|render %}
     <div class="event-calendar__right">

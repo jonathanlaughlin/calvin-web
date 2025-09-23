@@ -720,3 +720,10 @@
   }
 }
 
+.node--type-provus-event.event-calendar {
+  margin-bottom: 1.875rem;
+
+  &.multi-day-event {
+    order: 100;
+  }
+}
