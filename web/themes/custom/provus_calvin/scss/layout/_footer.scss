@@ -144,11 +144,12 @@ footer.site-footer {
             row-gap: rem-calc(24);
             grid-auto-flow: column;
             grid-template-columns: repeat(2, 1fr);
-            grid-template-rows: repeat(9, auto);
+            /*grid-template-rows: repeat(9, auto);*/
+            grid-template-rows: repeat(5, auto);
 
             @include media-breakpoint-up(xl) {
               grid-template-columns: repeat(3, 1fr);
-              grid-template-rows: repeat(6, auto);
+              /* grid-template-rows: repeat(6, auto); */
             }
 
             li {
@@ -164,11 +165,12 @@ footer.site-footer {
                 color: $footer-link;
                 padding: 0;
                 font-size: rem-calc(13);
-                line-height: rem-calc(10);
+                /* line-height: rem-calc(10); */
+                line-height: rem-calc(21);
 
                 @include media-breakpoint-up(lg) {
                   font-size: rem-calc(14);
-                  line-height: rem-calc(21);
+                  /* line-height: rem-calc(21); */
                 }
 
                 &:hover {
