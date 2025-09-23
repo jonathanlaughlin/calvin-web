@@ -147,10 +147,12 @@ footer.site-footer {
             /*grid-template-rows: repeat(9, auto);*/
             grid-template-rows: repeat(5, auto);
 
+            /* Three columns on XL is not requied at this time. Prefer 2 columns of 5 rows on small and up.
             @include media-breakpoint-up(xl) {
               grid-template-columns: repeat(3, 1fr);
-              /* grid-template-rows: repeat(6, auto); */
+              grid-template-rows: repeat(6, auto);
             }
+            */ 
 
             li {
               font-size: rem-calc(14);
