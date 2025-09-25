@@ -171,3 +171,11 @@ blockquote,
     line-height: rem-calc(31);
   }
 }
+
+.align-right {
+  margin-left: rem-calc(15);
+}
+
+.align-left {
+  margin-right: rem-calc(15);
+}
