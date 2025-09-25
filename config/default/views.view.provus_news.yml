@@ -1203,18 +1203,7 @@ display:
         arguments: false
         header: false
       display_description: ''
-      header:
-        area_text_custom:
-          id: area_text_custom
-          table: views
-          field: area_text_custom
-          relationship: none
-          group_type: group
-          admin_label: ''
-          plugin_id: text_custom
-          empty: false
-          content: '<h2 class="card-title text-center mb-5">Related News</h2>'
-          tokenize: false
+      header: {  }
       display_extenders: {  }
       block_description: 'Department Related News'
     cache_metadata:
