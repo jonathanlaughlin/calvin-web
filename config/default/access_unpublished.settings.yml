@@ -1,0 +1,5 @@
+hash_key: auHash
+duration: 86400
+cleanup_expired_tokens: true
+cleanup_expired_tokens_period: '-90 days'
+modify_http_headers: 0|0|
