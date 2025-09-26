@@ -94,7 +94,7 @@
           </div>
         {% endif %}
         <div class="card-body">
-          <h3 class="card-title">{{ label }}</h3>
+          <h3 class="card-title">{{ label }} {% if content.field_current['#items'].value == 1 %} (in bloom) {% endif %}</h3>
           {% if content.field_collection_id|render %} 
             <i>{{ content.field_collection_id }}</i>
           {% endif %}
