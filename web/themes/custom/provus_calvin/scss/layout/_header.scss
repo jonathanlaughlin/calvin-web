@@ -1050,10 +1050,8 @@ body.node--type-provus-page {
     }
   }
 
-  .banner_image_visible {
-    .page-title-block,
-    .block-field-blocknodeprovus-pagetitle {
-      display: none;
-    }
+  .page-title-block,
+  .block-field-blocknodeprovus-pagetitle {
+    display: none;
   }
 }
