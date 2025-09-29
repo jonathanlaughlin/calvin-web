@@ -10,7 +10,7 @@ dependencies:
 id: provus_calvin_majors_programs_banner
 theme: provus_calvin
 region: title
-weight: -20
+weight: -24
 provider: null
 plugin: calvin_custom_banner
 settings:

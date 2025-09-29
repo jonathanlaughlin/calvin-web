@@ -777,6 +777,13 @@ function provus_calvin_preprocess_page(&$variables) {
               $node->get('field_banner_image')->target_id
             );
             $variables['banner_image'] = $media_builder->view($media, 'banner_image');
+            $variables['attributes']['class'][] = 'banner_image_visible';
+            $variables['banner_image_empty'] = 'banner_image_visible';
+            unset($variables['page']['title']['provus_calvin_page_title']);
+          }
+          elseif ($node->get('field_banner_image')->isEmpty()) {
+              $variables['attributes']['class'][] = 'banner_image_empty';
+              $variables['banner_image_empty'] = 'banner_image_empty';
           }
           break;
       }

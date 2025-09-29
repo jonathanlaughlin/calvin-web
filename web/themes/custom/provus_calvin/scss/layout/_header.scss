@@ -1031,7 +1031,6 @@ body[class*="layout"] {
 }
 
 // Header change on certain node types.
-body.node--type-provus-page,
 body.node--type-policies,
 body.node--type-research-scholarship,
 body.node--type-issue,
@@ -1048,6 +1047,12 @@ body.node--type-provus-page {
     #navbar-main {
       position: absolute;
       background: transparent;
+    }
+  }
+
+  .banner_image_visible {
+    .page-title-block {
+      display: none;
     }
   }
 }

@@ -84,7 +84,7 @@
           include '@provus_calvin/templates/block/block--provus-large-banner.html.twig' with {
             content: {
               field_eyebrow: '',
-              field_provus_title: '',
+              field_provus_title: node.title.value,
               field_provus_media_image: [
                 banner_image
               ],
@@ -117,7 +117,7 @@
         </div>
       {% endblock %}
     {% endif %}
-    <div id="main-wrapper" class="layout-main-wrapper clearfix {{ calvin_section }}">
+    <div id="main-wrapper" class="layout-main-wrapper clearfix {{ calvin_section }} {{ banner_image_empty }}">
       {% block content %}
         <div id="main" class="{{ container }}">
           <div class="row row-offcanvas row-offcanvas-left clearfix">
