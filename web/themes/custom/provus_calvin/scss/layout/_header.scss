@@ -1050,8 +1050,10 @@ body.node--type-provus-page {
     }
   }
 
-  .page-title-block,
-  .block-field-blocknodeprovus-pagetitle {
-    display: none;
+  . node--type-provus-page {
+    .page-title-block,
+    .block-field-blocknodeprovus-pagetitle {
+      display: none;
+    }
   }
 }
