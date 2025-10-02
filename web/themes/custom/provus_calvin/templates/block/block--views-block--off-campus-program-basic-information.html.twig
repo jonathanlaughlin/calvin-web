@@ -43,6 +43,10 @@
 ]
 %}
 <div{{ attributes.addClass(classes) }}>
+    <header>
+        {{ title_prefix }}
+        {{ title_suffix }}
+    </header>
   {{ title_prefix }}
   {% if label %}
     <h2{{ title_attributes }}>{{ label }}</h2>
