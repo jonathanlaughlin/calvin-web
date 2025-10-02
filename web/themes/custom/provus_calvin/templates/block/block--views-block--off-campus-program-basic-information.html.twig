@@ -42,37 +42,39 @@
   content.field_stat_columns.0['#markup']|default('column_3'),
 ]
 %}
+
 <div{{ attributes.addClass(classes) }}>
-    <header>
-        {{ title_prefix }}
-        {{ title_suffix }}
-    </header>
-  {{ title_prefix }}
-  {% if label %}
-    <h2{{ title_attributes }}>{{ label }}</h2>
-  {% endif %}
-  {{ title_suffix }}
-  <div{{ content_attributes.addClass(rowclass) }}>
-    {% for item in content.items %}
-      <div class="col">
-        <div class="stat-group-item">
-          {% if item.svg is not empty %}
-            <div class="stat-group-icon">
-              {% include '@provus_calvin/images/' ~ item.svg %}
+    {{ title_prefix }}
+    {% if label %}
+        <h2{{ title_attributes }}>{{ label }}</h2>
+    {% endif %}
+    {% if content.field_provus_description|render %}
+        <div class="description">{{ content.field_provus_description.0 }}</div>
+    {% endif %}
+    {{ title_suffix }}
+    {% block content %}
+      <div{{ content_attributes.addClass(rowclass) }}>
+        {% for item in content.items %}
+          <div class="col">
+            <div class="stat-group-item">
+              {% if item.svg is not empty %}
+                <div class="stat-group-icon">
+                  {% include '@provus_calvin/images/' ~ item.svg %}
+                </div>
+              {% endif %}
+              {% if item.title is not empty %}
+                <div class="stat-group-title">
+                  <h4>{{ item.title }}</h4>
+                </div>
+              {% endif %}
+              {% if item.description is not empty %}
+                <div class="stat-group-text">
+                  {{ item.description }}
+                </div>
+              {% endif %}
             </div>
-          {% endif %}
-          {% if item.title is not empty %}
-            <div class="stat-group-title">
-              <h4>{{ item.title }}</h4>
-            </div>
-          {% endif %}
-          {% if item.description is not empty %}
-            <div class="stat-group-text">
-              {{ item.description }}
-            </div>
-          {% endif %}
-        </div>
+          </div>
+        {% endfor %}
       </div>
-    {% endfor %}
-  </div>
+    {% endblock %}
 </div>
