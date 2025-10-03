@@ -103,7 +103,7 @@ class AdvancedLinkAttributesFieldWidget extends LinkWidget implements ContainerF
               '#title' => $this->t('Select a target'),
               '#options' => ['' => $this->t('- None -')] + $targets_available,
               '#default_value' => $default_value,
-              '#description' => $this->t('Select a link behavior. <em>_self</em> will open the link in the current window. <em>_blank</em> will open the link in a new window or tab. <em>_parent</em> and <em>_top</em> will generally open in the same window or tab, but in some cases will open in a different window.'),
+              '#description' => $this->t('Select a link behavior. <em>_self</em>, <em>_blank</em>, <em>_parent</em> or <em>_top</em>.'),
             ];
         }
         if (($this->getSetting('ala_link_icon'))) {
@@ -291,10 +291,7 @@ class AdvancedLinkAttributesFieldWidget extends LinkWidget implements ContainerF
     protected function selectClassDescription()
     {
         return $this->t(
-            '<p>The possible classes this link can have. Enter one value per line, in the format key|label.
-    <br/>The key is the string which will be used as a class on a link. The label will be used on edit forms.
-    <br/>If the key contains several classes, each class must be separated by a <strong>space</strong>.
-    <br/>The label is optional: if a line contains a single string, it will be used as key and label.</p>'
+            '<p>Enter one value per line, in the format key|label.</p>'
         );
     }
 
