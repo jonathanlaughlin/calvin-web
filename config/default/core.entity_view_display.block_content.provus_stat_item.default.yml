@@ -10,8 +10,8 @@ dependencies:
     - field.field.block_content.provus_stat_item.field_provus_sub_title
     - field.field.block_content.provus_stat_item.field_provus_title
   module:
+    - ala
     - fontawesome
-    - link
 _core:
   default_config_hash: M-XxHbpqTcLpfCwbkViHtDi3GK5DTNLIW9LT2bVVYXM
 id: block_content.provus_stat_item.default
@@ -20,7 +20,7 @@ bundle: provus_stat_item
 mode: default
 content:
   field_link:
-    type: link
+    type: ala
     label: hidden
     settings:
       trim_length: null
@@ -28,6 +28,10 @@ content:
       url_plain: false
       rel: '0'
       target: '0'
+      ala_link_view_class: element
+      ala_link_view_icon: inside
+      ala_link_view_icon_position: left
+      ala_link_view_roles: hide
     third_party_settings: {  }
     weight: 4
     region: content

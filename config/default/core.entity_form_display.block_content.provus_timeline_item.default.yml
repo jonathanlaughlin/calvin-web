@@ -8,23 +8,29 @@ dependencies:
     - field.field.block_content.provus_timeline_item.field_provus_description
     - field.field.block_content.provus_timeline_item.field_provus_title
   module:
-    - link
-    - text
+    - ala
 id: block_content.provus_timeline_item.default
 targetEntityType: block_content
 bundle: provus_timeline_item
 mode: default
 content:
   field_link:
-    type: link_default
+    type: ala_field_widget
     weight: 26
     region: content
     settings:
       placeholder_url: ''
       placeholder_title: ''
+      ala_link_class_settings: ''
+      ala_link_class: ''
+      ala_link_icon: false
+      ala_link_roles: true
+      ala_link_color: false
+      ala_link_extra: false
+      ala_link_target: 1
     third_party_settings: {  }
   field_provus_description:
-    type: text_textarea_with_summary
+    type: string_textarea
     weight: 1
     region: content
     settings:
