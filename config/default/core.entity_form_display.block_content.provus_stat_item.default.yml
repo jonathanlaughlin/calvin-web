@@ -4,12 +4,14 @@ status: true
 dependencies:
   config:
     - block_content.type.provus_stat_item
+    - field.field.block_content.provus_stat_item.field_link
     - field.field.block_content.provus_stat_item.field_provus_description
     - field.field.block_content.provus_stat_item.field_provus_icon
     - field.field.block_content.provus_stat_item.field_provus_sub_title
     - field.field.block_content.provus_stat_item.field_provus_title
   module:
     - fontawesome_iconpicker_widget
+    - link
 _core:
   default_config_hash: NcnT8T29gHhtdiYZTJeY6qNqjwAKEiMuQ6MljzpiJhQ
 id: block_content.provus_stat_item.default
@@ -17,6 +19,14 @@ targetEntityType: block_content
 bundle: provus_stat_item
 mode: default
 content:
+  field_link:
+    type: link_default
+    weight: 26
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
   field_provus_description:
     type: string_textarea
     weight: 3

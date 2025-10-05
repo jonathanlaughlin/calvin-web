@@ -20,7 +20,12 @@
                 <div class="timeline-item__title">{{ item.title.0 }}</div>
                 {% if item.description %}
                   <p class="timeline-item__description">{{ item.description.0 }}</p>
-                {% endif %}       
+                {% endif %}
+                {% if item.field_link %}
+                  <div class="timeline-item__link">
+                  {{ item.field_link }}
+                  </div>
+                {% endif %}
               </li>
             {% endfor %}
           {% endif %}       

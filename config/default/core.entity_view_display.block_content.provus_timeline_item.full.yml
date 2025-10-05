@@ -5,6 +5,7 @@ dependencies:
   config:
     - block_content.type.provus_timeline_item
     - core.entity_view_mode.block_content.full
+    - field.field.block_content.provus_timeline_item.field_link
     - field.field.block_content.provus_timeline_item.field_provus_description
     - field.field.block_content.provus_timeline_item.field_provus_title
 id: block_content.provus_timeline_item.full
@@ -21,5 +22,6 @@ content:
     weight: 2
     region: content
 hidden:
+  field_link: true
   field_provus_description: true
   search_api_excerpt: true
