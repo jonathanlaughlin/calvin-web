@@ -146,3 +146,8 @@ a > .layout-builder__link-wrapped {
 .glb-table .tabledrag-handle::after {
   display: none !important;
 }
+
+
+.row.row-cols-md-3 {
+  --bs-gutter-y: 1.5rem;
+}
