@@ -16,6 +16,7 @@ dependencies:
     - field.field.node.provus_page.field_provus_media_files
     - field.field.node.provus_page.field_provus_tags
     - field.field.node.provus_page.field_questions_contact
+    - field.field.node.provus_page.field_unit
     - field.field.node.provus_page.layout_builder__layout
     - node.type.provus_page
     - system.menu.basic-page-menu
@@ -102,7 +103,7 @@ third_party_settings:
           remove_gutters: '0'
           context_mapping: {  }
         components:
-          -
+          198f9d89-139f-4ee2-88b0-7e11bc4d5429:
             uuid: 198f9d89-139f-4ee2-88b0-7e11bc4d5429
             region: blb_region_col_1
             configuration:
@@ -120,7 +121,7 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 5
             additional: {  }
-          -
+          71e659e3-43b9-4188-8008-77d90c7268a3:
             uuid: 71e659e3-43b9-4188-8008-77d90c7268a3
             region: blb_region_col_2
             configuration:
@@ -142,7 +143,7 @@ third_party_settings:
             additional:
               layout_builder_styles_style:
                 summary: 0
-          -
+          1f5597a5-740e-4115-83d0-a5d2a304fcbc:
             uuid: 1f5597a5-740e-4115-83d0-a5d2a304fcbc
             region: blb_region_col_1
             configuration:
@@ -163,7 +164,7 @@ third_party_settings:
             additional:
               layout_builder_styles_style:
                 summary: 0
-          -
+          054f3c32-e3c3-49a1-b9ff-63ef2a5cd21d:
             uuid: 054f3c32-e3c3-49a1-b9ff-63ef2a5cd21d
             region: content
             configuration:
@@ -180,7 +181,7 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 0
             additional: {  }
-          -
+          e6b801ab-0a96-4df2-8eeb-067e062d32bc:
             uuid: e6b801ab-0a96-4df2-8eeb-067e062d32bc
             region: blb_region_col_1
             configuration:
@@ -190,7 +191,7 @@ third_party_settings:
                 entity: layout_builder.entity
             weight: 6
             additional: {  }
-          -
+          aa0a12ca-c1f3-469d-afe3-559a8cab57dd:
             uuid: aa0a12ca-c1f3-469d-afe3-559a8cab57dd
             region: blb_region_col_1
             configuration:
@@ -206,7 +207,7 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 7
             additional: {  }
-          -
+          4386e28e-c80c-4b21-abf2-a5099e173257:
             uuid: 4386e28e-c80c-4b21-abf2-a5099e173257
             region: content
             configuration:
@@ -222,7 +223,7 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 1
             additional: {  }
-          -
+          d4056312-9e83-415b-8172-9cc31caef083:
             uuid: d4056312-9e83-415b-8172-9cc31caef083
             region: content
             configuration:
@@ -238,7 +239,7 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 2
             additional: {  }
-          -
+          318d8959-37be-456e-baaa-ad800d222639:
             uuid: 318d8959-37be-456e-baaa-ad800d222639
             region: content
             configuration:
@@ -252,6 +253,22 @@ third_party_settings:
                 settings: {  }
                 third_party_settings: {  }
             weight: 3
+            additional: {  }
+          05000952-f4fb-4717-8a37-db00f6fcfe7b:
+            uuid: 05000952-f4fb-4717-8a37-db00f6fcfe7b
+            region: blb_region_col_1
+            configuration:
+              id: 'field_block:node:provus_page:field_unit'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_label
+                label: above
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 9
             additional: {  }
         third_party_settings: {  }
       -
@@ -310,7 +327,7 @@ third_party_settings:
           remove_gutters: '1'
           context_mapping: {  }
         components:
-          -
+          7d73b5cd-2f25-4d7b-97b8-cc1d87f1b87d:
             uuid: 7d73b5cd-2f25-4d7b-97b8-cc1d87f1b87d
             region: blb_region_col_1
             configuration:
@@ -392,6 +409,14 @@ content:
     third_party_settings: {  }
     weight: 5
     region: content
+  field_unit:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 147
+    region: blb_region_col_1
   links:
     settings: {  }
     third_party_settings: {  }

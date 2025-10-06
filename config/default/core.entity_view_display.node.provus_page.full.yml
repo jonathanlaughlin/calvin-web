@@ -17,6 +17,7 @@ dependencies:
     - field.field.node.provus_page.field_provus_media_files
     - field.field.node.provus_page.field_provus_tags
     - field.field.node.provus_page.field_questions_contact
+    - field.field.node.provus_page.field_unit
     - field.field.node.provus_page.layout_builder__layout
     - node.type.provus_page
     - system.menu.basic-page-menu
@@ -323,5 +324,6 @@ hidden:
   field_location: true
   field_provus_media_files: true
   field_questions_contact: true
+  field_unit: true
   layout_builder__layout: true
   search_api_excerpt: true
