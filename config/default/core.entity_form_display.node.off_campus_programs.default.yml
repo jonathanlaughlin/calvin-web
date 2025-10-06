@@ -36,7 +36,6 @@ dependencies:
   module:
     - content_moderation
     - field_group
-    - inline_entity_form
     - linkit
     - media_library
     - path
@@ -49,7 +48,7 @@ third_party_settings:
       label: Profile
       region: content
       parent_name: ''
-      weight: 24
+      weight: 23
       format_type: details
       format_settings:
         classes: ''
@@ -59,22 +58,6 @@ third_party_settings:
         description: ''
         required_fields: true
         effect: none
-    group_program_details:
-      children:
-        - field_program_details_header
-        - field_program_details_descriptio
-        - field_program_details_accordion
-      label: 'Program Details'
-      region: content
-      parent_name: ''
-      weight: 26
-      format_type: fieldset
-      format_settings:
-        classes: ''
-        show_empty_fields: false
-        id: ''
-        description: ''
-        required_fields: true
 id: node.off_campus_programs.default
 targetEntityType: node
 bundle: off_campus_programs
@@ -177,40 +160,6 @@ content:
       rows: 5
       placeholder: ''
     third_party_settings: {  }
-  field_program_details_accordion:
-    type: inline_entity_form_complex
-    weight: 37
-    region: content
-    settings:
-      form_mode: default
-      override_labels: false
-      label_singular: ''
-      label_plural: ''
-      allow_new: true
-      allow_existing: false
-      match_operator: CONTAINS
-      allow_duplicate: false
-      collapsible: false
-      collapsed: false
-      revision: false
-      removed_reference: optional
-    third_party_settings: {  }
-  field_program_details_descriptio:
-    type: string_textarea
-    weight: 36
-    region: content
-    settings:
-      rows: 5
-      placeholder: ''
-    third_party_settings: {  }
-  field_program_details_header:
-    type: string_textfield
-    weight: 33
-    region: content
-    settings:
-      size: 60
-      placeholder: ''
-    third_party_settings: {  }
   field_program_directors:
     type: entity_reference_autocomplete
     weight: 10
@@ -245,19 +194,19 @@ content:
     third_party_settings: {  }
   moderation_state:
     type: moderation_state_default
-    weight: 22
+    weight: 21
     region: content
     settings: {  }
     third_party_settings: {  }
   path:
     type: path
-    weight: 21
+    weight: 20
     region: content
     settings: {  }
     third_party_settings: {  }
   promote:
     type: boolean_checkbox
-    weight: 19
+    weight: 18
     region: content
     settings:
       display_label: true
@@ -269,14 +218,14 @@ content:
     third_party_settings: {  }
   status:
     type: boolean_checkbox
-    weight: 23
+    weight: 22
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   sticky:
     type: boolean_checkbox
-    weight: 20
+    weight: 19
     region: content
     settings:
       display_label: true
@@ -300,7 +249,7 @@ content:
       placeholder: ''
     third_party_settings: {  }
   url_redirects:
-    weight: 25
+    weight: 24
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -313,5 +262,8 @@ hidden:
   field_gpa: true
   field_identifier: true
   field_min_gpa_requirement: true
+  field_program_details_accordion: true
+  field_program_details_descriptio: true
+  field_program_details_header: true
   field_provus_tags: true
   layout_builder__layout: true

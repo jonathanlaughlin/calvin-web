@@ -109,7 +109,7 @@ third_party_settings:
           remove_gutters: '1'
           context_mapping: {  }
         components:
-          -
+          ed0d7080-fab7-4965-9dd6-3b2887304a2e:
             uuid: ed0d7080-fab7-4965-9dd6-3b2887304a2e
             region: blb_region_col_1
             configuration:
@@ -124,7 +124,7 @@ third_party_settings:
             additional:
               layout_builder_styles_style:
                 summary_only: 0
-          -
+          98d2e0ac-99a1-4e03-9f2e-efa2a8d9083b:
             uuid: 98d2e0ac-99a1-4e03-9f2e-efa2a8d9083b
             region: blb_region_col_1
             configuration:
@@ -137,7 +137,7 @@ third_party_settings:
             additional:
               layout_builder_styles_style:
                 summary_only: 0
-          -
+          43ddeb80-aeec-48bc-b087-ddfeaefe7f39:
             uuid: 43ddeb80-aeec-48bc-b087-ddfeaefe7f39
             region: blb_region_col_1
             configuration:
@@ -147,7 +147,7 @@ third_party_settings:
                 entity: layout_builder.entity
             weight: 2
             additional: {  }
-          -
+          a5b20b6d-5575-45ad-a671-b1aa51f8d730:
             uuid: a5b20b6d-5575-45ad-a671-b1aa51f8d730
             region: blb_region_col_1
             configuration:
@@ -233,7 +233,7 @@ third_party_settings:
           remove_gutters: '0'
           context_mapping: {  }
         components:
-          -
+          3aca7adc-06b3-4ea0-a46b-ba5da32d3b34:
             uuid: 3aca7adc-06b3-4ea0-a46b-ba5da32d3b34
             region: blb_region_col_1
             configuration:
@@ -253,7 +253,7 @@ third_party_settings:
             additional:
               layout_builder_styles_style:
                 summary_only: 0
-          -
+          ef4e399d-f9f5-46f6-a8b5-c79941bb5e79:
             uuid: ef4e399d-f9f5-46f6-a8b5-c79941bb5e79
             region: blb_region_col_1
             configuration:
@@ -268,7 +268,7 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 3
             additional: {  }
-          -
+          15dd72a6-3fb1-4c0a-a238-ec63a93f534d:
             uuid: 15dd72a6-3fb1-4c0a-a238-ec63a93f534d
             region: blb_region_col_1
             configuration:
@@ -290,7 +290,7 @@ third_party_settings:
             additional:
               layout_builder_styles_style:
                 summary: summary
-          -
+          7486a0cb-738f-4213-af30-7a178b57df36:
             uuid: 7486a0cb-738f-4213-af30-7a178b57df36
             region: blb_region_col_1
             configuration:
@@ -305,7 +305,7 @@ third_party_settings:
             additional:
               layout_builder_styles_style:
                 summary: 0
-          -
+          9aafbd24-5631-4d7d-acf1-6c92ebc7e761:
             uuid: 9aafbd24-5631-4d7d-acf1-6c92ebc7e761
             region: blb_region_col_2
             configuration:
@@ -326,7 +326,7 @@ third_party_settings:
             additional:
               layout_builder_styles_style:
                 summary: 0
-          -
+          cfa265e7-f5e7-4658-937c-f38d39c50fe2:
             uuid: cfa265e7-f5e7-4658-937c-f38d39c50fe2
             region: blb_region_col_2
             configuration:
@@ -405,7 +405,7 @@ third_party_settings:
           remove_gutters: '0'
           context_mapping: {  }
         components:
-          -
+          f0f8fa28-fdc8-41a6-a6e7-a59453af6c09:
             uuid: f0f8fa28-fdc8-41a6-a6e7-a59453af6c09
             region: blb_region_col_1
             configuration:
@@ -486,28 +486,7 @@ third_party_settings:
           remove_gutters: '0'
           context_mapping: {  }
         components:
-          -
-            uuid: 5780b51f-bbbf-4a12-9014-40df382fd74e
-            region: blb_region_col_1
-            configuration:
-              id: 'field_block:node:off_campus_programs:field_program_details_accordion'
-              label: Accordion
-              label_display: '0'
-              provider: layout_builder
-              context_mapping:
-                entity: layout_builder.entity
-                view_mode: view_mode
-              formatter:
-                type: entity_reference_entity_view
-                label: hidden
-                settings:
-                  view_mode: default
-                third_party_settings: {  }
-            weight: 2
-            additional:
-              layout_builder_styles_style:
-                summary: 0
-          -
+          a778ce56-d3a7-4279-9d4f-5fbf9448f748:
             uuid: a778ce56-d3a7-4279-9d4f-5fbf9448f748
             region: blb_region_col_1
             configuration:
@@ -527,7 +506,7 @@ third_party_settings:
             additional:
               layout_builder_styles_style:
                 summary: 0
-          -
+          c52adecc-d34a-4d98-8f75-6de2738249cf:
             uuid: c52adecc-d34a-4d98-8f75-6de2738249cf
             region: blb_region_col_1
             configuration:
@@ -544,78 +523,6 @@ third_party_settings:
                 settings:
                   link_to_entity: false
                 third_party_settings: {  }
-            weight: 0
-            additional:
-              layout_builder_styles_style:
-                summary: 0
-        third_party_settings: {  }
-      -
-        layout_id: 'bootstrap_layout_builder:blb_col_1'
-        layout_settings:
-          label: ''
-          container_wrapper_classes: ''
-          container_wrapper_attributes: null
-          container_wrapper:
-            bootstrap_styles:
-              background:
-                background_type: video
-              background_color:
-                class: null
-              background_media:
-                image:
-                  media_id: ''
-                video:
-                  media_id: ''
-                background_options:
-                  background_position: center
-                  background_repeat: no-repeat
-                  background_attachment: not_fixed
-                  background_size: cover
-              padding:
-                class: _none
-              padding_left:
-                class: _none
-              padding_top:
-                class: _none
-              padding_right:
-                class: _none
-              padding_bottom:
-                class: _none
-              margin:
-                class: _none
-              margin_left:
-                class: _none
-              margin_top:
-                class: _none
-              margin_right:
-                class: _none
-              margin_bottom:
-                class: _none
-          container_wrapper_bg_color_class: ''
-          container_wrapper_bg_media: null
-          container: container
-          section_classes: ''
-          section_attributes: null
-          regions_classes:
-            blb_region_col_1: related-programs
-          regions_attributes:
-            blb_region_col_1: null
-          breakpoints: {  }
-          layout_regions_classes: {  }
-          remove_gutters: '0'
-          context_mapping: {  }
-        components:
-          -
-            uuid: 24f384d8-323d-4869-9fb0-5029205196cf
-            region: blb_region_col_1
-            configuration:
-              id: 'views_block:off_campus_program-related_off_campus_programs'
-              label: 'You May Also Like'
-              label_display: visible
-              provider: views
-              context_mapping: {  }
-              views_label: 'You May Also Like'
-              items_per_page: none
             weight: 0
             additional:
               layout_builder_styles_style:
