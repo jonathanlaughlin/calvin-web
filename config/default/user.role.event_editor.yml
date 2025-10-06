@@ -15,6 +15,7 @@ dependencies:
     - filter
     - media
     - node
+    - quick_node_clone
     - system
     - toolbar
     - tour
@@ -29,6 +30,7 @@ permissions:
   - 'access media overview'
   - 'access toolbar'
   - 'access tour'
+  - 'clone provus_event content'
   - 'create image media'
   - 'create provus_event content'
   - 'create remote_video media'

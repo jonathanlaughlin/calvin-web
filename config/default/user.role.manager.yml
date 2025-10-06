@@ -59,6 +59,7 @@ dependencies:
     - filter.format.full_html
     - media.type.image
     - media.type.remote_video
+    - node.type.bootstrap_site_alert
     - node.type.collection
     - node.type.department
     - node.type.issue
@@ -83,6 +84,7 @@ dependencies:
     - layout_builder
     - media
     - node
+    - quick_node_clone
     - system
     - toolbar
 id: manager
@@ -96,6 +98,7 @@ permissions:
   - 'access media overview'
   - 'access toolbar'
   - 'administer nodes'
+  - 'clone provus_event content'
   - 'configure all department node layout overrides'
   - 'configure all majors_and_programs node layout overrides'
   - 'configure all off_campus_programs node layout overrides'
@@ -117,6 +120,7 @@ permissions:
   - 'configure editable student_organization node layout overrides'
   - 'create and edit custom blocks'
   - 'create body_with_sidebar_menu block content'
+  - 'create bootstrap_site_alert content'
   - 'create call_out block content'
   - 'create collection content'
   - 'create image media'
@@ -162,6 +166,7 @@ permissions:
   - 'delete any collection content'
   - 'delete any provus_person content'
   - 'delete collection revisions'
+  - 'delete own bootstrap_site_alert content'
   - 'delete own collection content'
   - 'delete own provus_person content'
   - 'edit any app_checklist_item block content'
@@ -223,6 +228,7 @@ permissions:
   - 'edit any this_or_that block content'
   - 'edit any this_or_that_item block content'
   - 'edit any video block content'
+  - 'edit own bootstrap_site_alert content'
   - 'edit own collection content'
   - 'edit own department content'
   - 'edit own image media'
