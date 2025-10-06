@@ -29,13 +29,16 @@
     padding-left: 0 !important;
     > a {
       @include heading-small;
-      color: $primary;
-      margin: 0 !important;
-      display: block !important;
-      border-radius: 0;
-      border-bottom: rem-calc(1) solid $hr-color;
-      padding: rem-calc(15) rem-calc(45) rem-calc(15) rem-calc(20);
-      position: relative;
+
+      & {
+        border-radius: 0;
+        display: block !important;
+        margin: 0 !important;
+        position: relative;
+        padding: rem-calc(15) rem-calc(45) rem-calc(15) rem-calc(20);
+        color: $primary;
+        border-bottom: rem-calc(1) solid $hr-color;
+      }
       &::after {
         content: ' Courses';
       }

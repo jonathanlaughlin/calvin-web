@@ -91,11 +91,14 @@ nav.tabs ul {
   }
 }
 
-> h2 {
-  margin: 0 auto rem-calc(11) auto;
-  text-align: center;
-  max-width: rem-calc(750);
+nav.tabs {
+  h2 {
+    margin: 0 auto rem-calc(11) auto;
+    text-align: center;
+    max-width: rem-calc(750);
+  }
 }
+
 
 .btn {
   &-secondary {
