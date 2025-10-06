@@ -785,6 +785,11 @@ function provus_calvin_preprocess_page(&$variables) {
               $variables['attributes']['class'][] = 'banner_image_empty';
               $variables['banner_image_empty'] = 'banner_image_empty';
           }
+
+
+          if($node->hasField('field_unit') && !$node->get('field_unit')->isEmpty()) {
+              $variables['eyebrow'] = $node->get('field_unit')->entity->getTitle();
+          }
           break;
       }
     }

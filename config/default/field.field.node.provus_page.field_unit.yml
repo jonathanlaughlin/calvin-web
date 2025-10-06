@@ -1,0 +1,29 @@
+uuid: 26102e66-c6e1-4b00-9971-4d978c349795
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_unit
+    - node.type.department
+    - node.type.provus_page
+id: node.provus_page.field_unit
+field_name: field_unit
+entity_type: node
+bundle: provus_page
+label: Unit
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      department: department
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference
