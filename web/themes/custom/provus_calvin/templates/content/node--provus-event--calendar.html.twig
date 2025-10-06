@@ -114,6 +114,22 @@
         {{ content.field_banner_image }}
       </div>
     </div>
+    {% else %}
+      <div class="event-calendar__right">
+        <div class="event-calendar__image">
+          {% if content.field_event_type[0]['#title'] == 'Faith & Worship' %}
+            <img loading="lazy" src="//calvin.edu/sites/default/files/2025-10/faith-worship.png" width="480" height="330" alt="5 first gen students" class="image-style-large" />
+          {% elseif content.field_event_type[0]['#title'] == 'Arts & Culture' %}
+            <img loading="lazy" src="//calvin.edu/sites/default/files/2025-10/arts-culture.png" width="480" height="330" alt="5 first gen students" class="image-style-large" />
+          {% elseif content.field_event_type[0]['#title'] == 'Learning' %}
+            <img loading="lazy" src="//calvin.edu/sites/default/files/2025-10/learning-academics.png" width="480" height="330" alt="5 first gen students" class="image-style-large" />
+          {% elseif content.field_event_type[0]['#title'] == 'Athletics' %}
+            <img loading="lazy" src="//calvin.edu/sites/default/files/2025-10/athletics.png" width="480" height="330" alt="5 first gen students" class="image-style-large" />
+          {% elseif content.field_event_type[0]['#title'] == 'Campus Life' %}
+            <img loading="lazy" src="//calvin.edu/sites/default/files/2025-10/campus-life.png" width="480" height="330" alt="5 first gen students" class="image-style-large" />
+          {% endif %}
+        </div>
+      </div>
     {% endif %}
     <div class="event-calendar__left">
       <div class="event-calendar__date">
