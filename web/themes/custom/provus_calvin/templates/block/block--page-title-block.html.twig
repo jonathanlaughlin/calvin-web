@@ -40,6 +40,11 @@
 <div{{ attributes.addClass(classes) }}>
   <div class="container">
     {{ title_prefix }}
+      {% if eyebrow %}
+          <div class="large-banner-eyebrow">
+              {{ eyebrow }}
+          </div>
+      {% endif %}
     {% if label %}
       <h1{{ title_attributes }}>{{ label }}</h1>
     {% endif %}

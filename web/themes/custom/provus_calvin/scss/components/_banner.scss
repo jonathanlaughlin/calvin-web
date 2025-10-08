@@ -1,4 +1,13 @@
 /* Banner */
+.large-banner-eyebrow {
+  font-family: $font-heading !important;
+  font-size: rem-calc(18) !important;
+  line-height: normal !important;;
+  color: $white;
+  text-transform: uppercase;
+  margin-bottom: rem-calc(15) !important;
+}
+
 .short-banner {
   @include breakout;
   &#short-banner-style-light {
@@ -144,9 +153,9 @@
    &-content {
     max-width: rem-calc(455);
     .large-banner-eyebrow {
-      font-family: $font-heading;
-      font-size: rem-calc(18);
-      line-height: normal;
+      font-family: $font-heading !important;
+      font-size: rem-calc(18) !important;
+      line-height: normal !important;;
       color: $white;
       text-transform: uppercase;
     }
@@ -323,3 +332,4 @@
     margin-bottom: 0;
   }
 }
+

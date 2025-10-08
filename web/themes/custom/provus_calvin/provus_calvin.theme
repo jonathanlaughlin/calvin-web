@@ -473,6 +473,11 @@ function provus_calvin_preprocess_block__page_title_block(&$variables) {
     case 'provus_event':
       $variables['content']['#title'] = t('Events Calendar');
       break;
+    case 'provus_page':
+      if($node->hasField('field_unit') && !$node->get('field_unit')->isEmpty()) {
+        $variables['eyebrow'] = $node->get('field_unit')->entity->getTitle();
+      }
+      break;
   }
   $variables['type'] = $node->bundle();
 }
