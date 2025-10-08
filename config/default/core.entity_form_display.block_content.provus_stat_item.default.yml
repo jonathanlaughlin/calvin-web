@@ -29,10 +29,10 @@ content:
       ala_link_class_settings: ''
       ala_link_class: ''
       ala_link_icon: false
-      ala_link_roles: true
+      ala_link_roles: false
       ala_link_color: false
       ala_link_extra: false
-      ala_link_target: 1
+      ala_link_target: '1'
     third_party_settings: {  }
   field_provus_description:
     type: string_textarea
