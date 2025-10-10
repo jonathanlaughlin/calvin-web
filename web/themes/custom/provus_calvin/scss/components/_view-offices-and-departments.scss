@@ -1,11 +1,9 @@
 .view-id-offices_and_departments {
-  &.view-display-id-page_1 {
-    /* Bring exposed view filters flush with the header's .page-title-block */
-    margin-top: rem-calc(-60);      
-    .view-content {
+  &.view-content {
       overflow-x: auto;
       margin: rem-calc(0 15);
       display: block;
+      }
       @include media-breakpoint-up(xl) {
         margin: 0;
       }
@@ -15,5 +13,7 @@
         }
       }
     }
-  }
+.view-offices-and-departments {
+    /* Bring exposed view filters flush with the header .page-title-block */
+    margin-top: rem-calc(-60);      
 }
