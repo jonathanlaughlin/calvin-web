@@ -147,7 +147,7 @@
             }
           }
 
-          div, span {
+          div, span, p {
             @include heading-xxs;
             margin-bottom: rem-calc(16);
             max-width: rem-calc(356);
@@ -156,6 +156,7 @@
             @include media-breakpoint-up(lg) {
               color: $white;
               font-weight: 400;
+              text-shadow: 0 1px 1px black;
             }
           }
         }
