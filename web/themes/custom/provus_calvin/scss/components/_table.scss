@@ -4,7 +4,9 @@ table {
     background: #fff;
     border: solid 1px #ddd;
     margin-bottom: 1.25rem;
-    table-layout: auto
+    /* table-layout: auto; Make all tables 100% width by default. */
+    table-layout: fixed;
+    width: 100%;
 }
 
 table caption {
