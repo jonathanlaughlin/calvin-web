@@ -60,7 +60,7 @@
 
       &-icon {
         font-size: rem-calc(60);
-        opacity: .75;
+        /* opacity: .75; Removed from stat icon per design feedback */
         color: $primary;
       }
 
