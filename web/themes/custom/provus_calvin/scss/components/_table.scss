@@ -4,9 +4,15 @@ table {
     background: #fff;
     border: solid 1px #ddd;
     margin-bottom: 1.25rem;
-    /* table-layout: auto; Make all tables 100% width by default. */
-    table-layout: fixed;
+    table-layout: auto;
+    /* Make all tables 100% width by default. */
     width: 100%;
+}
+
+.table {
+    /* Allow Bootstrap .table to wrap any long text within a cell with word-break */
+    table-layout: fixed;
+    overflow-wrap: break-word;
 }
 
 table caption {
