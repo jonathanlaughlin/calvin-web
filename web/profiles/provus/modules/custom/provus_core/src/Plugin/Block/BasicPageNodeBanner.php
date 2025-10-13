@@ -27,6 +27,7 @@ class MajorsAndProgramsNodeBanner extends BlockBase implements ContainerFactoryP
    */
   protected $configFactory;
 
+  
   /**
    * Entity Type Manager.
    *
