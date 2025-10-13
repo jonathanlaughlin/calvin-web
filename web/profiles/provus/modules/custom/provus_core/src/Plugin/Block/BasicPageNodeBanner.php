@@ -15,7 +15,7 @@ use Symfony\Component\HttpFoundation\RequestStack;
  *
  * @Block(
  *   id = "basic_calvin_majors_and_programs_node_banner",
- *   admin_label = @Translation("Majors and Programs Node Banner"),
+ *   admin_label = @Translation("DO NOT USE - Majors and Programs Node Banner"),
  * )
  */
 class BasicPageNodeBanner extends BlockBase implements ContainerFactoryPluginInterface {
