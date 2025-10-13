@@ -14,11 +14,11 @@ use Symfony\Component\HttpFoundation\RequestStack;
  * Provides a 'Majors and Programs Node Banner' block.
  *
  * @Block(
- *   id = "calvin_majors_and_programs_node_banner",
+ *   id = "basic_calvin_majors_and_programs_node_banner",
  *   admin_label = @Translation("Majors and Programs Node Banner"),
  * )
  */
-class MajorsAndProgramsNodeBanner extends BlockBase implements ContainerFactoryPluginInterface {
+class BasicPageNodeBanner extends BlockBase implements ContainerFactoryPluginInterface {
 
   /**
    * Stores the configuration factory.
