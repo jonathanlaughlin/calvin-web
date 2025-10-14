@@ -1218,6 +1218,7 @@ display:
     display_plugin: page
     position: 4
     display_options:
+      enabled: false
       fields:
         node_bulk_form:
           id: node_bulk_form
