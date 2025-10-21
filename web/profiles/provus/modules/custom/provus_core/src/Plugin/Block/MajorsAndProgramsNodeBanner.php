@@ -123,13 +123,21 @@ class MajorsAndProgramsNodeBanner extends BlockBase implements ContainerFactoryP
       $program = (string) $this->t('@level Program', ['@level' => $level_of_study->name->value]);
     }
 
-    // Location.
-    $location = '';
-    if (!empty($node->field_delivery_mode->target_id)) {
-      $delivery_mode_id = $node->field_delivery_mode->target_id;
-      $delivery_mode = $this->entityTypeManager->getStorage('taxonomy_term')->load($delivery_mode_id);
-      $location = $delivery_mode->name->value;
+    // Location. AKA Delivery mode.
+    $locations = [];
+    $locations_string = '';
+    if (!empty($node->field_delivery_mode)) {
+        foreach ($node->field_delivery_mode as $item) {
+            if (!empty($item->target_id)) {
+                $delivery_mode = $this->entityTypeManager->getStorage('taxonomy_term')->load($item->target_id);
+                if ($delivery_mode) {
+                    $locations[] = $delivery_mode->name->value;
+                    //$locations_string .= $delivery_mode->name->value . ',';
+                }
+            }
+        }
     }
+    $location = implode(', ', $locations);
 
     // Links.
     $links = [];
