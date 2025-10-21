@@ -3738,10 +3738,10 @@ display:
           label: ''
           exclude: true
           alter:
-            alter_text: false
+            alter_text: true
             text: ''
-            make_link: false
-            path: ''
+            make_link: true
+            path: '{{ field_places__target_id }}'
             absolute: false
             external: false
             replace_spaces: false
@@ -3760,7 +3760,7 @@ display:
             more_link: false
             more_link_text: ''
             more_link_path: ''
-            strip_tags: false
+            strip_tags: true
             trim: false
             preserve_tags: ''
             html: false
@@ -3779,7 +3779,7 @@ display:
           click_sort_column: target_id
           type: entity_reference_label
           settings:
-            link: true
+            link: false
           group_column: target_id
           group_columns: {  }
           group_rows: true
@@ -3865,7 +3865,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<div class=\"event__date-time\">\r\n{% if field_event_type == \"January Series\" %}\r\n    <div class=\"item-list event__january-series-logo\">\r\n      <img src=\"/themes/custom/provus_calvin/images/january-series-logo.svg\"/>\r\n   </div>\r\n{% endif %}\r\n{{ field_provus_smartdate }}\r\n{{ field_provus_smartdate_1 }}\r\n{{ field_price }}\r\n<div class=\"event__off-campus\"><i class=\"fas fa-map-marker-alt\"></i><p>\r\n  {% if field_places %}\r\n    {{ field_places }}\r\n  {% else %}\r\n    {{ field_on_campus_location }}\r\n  {% endif %}\r\n</p></div>\r\n\r\n</div>"
+            text: "<div class=\"event__date-time\">\r\n{% if field_event_type == \"January Series\" %}\r\n    <div class=\"item-list event__january-series-logo\">\r\n      <img src=\"/themes/custom/provus_calvin/images/january-series-logo.svg\"/>\r\n   </div>\r\n{% endif %}\r\n{{ field_provus_smartdate }}\r\n{{ field_provus_smartdate_1 }}\r\n{{ field_price }}\r\n<div class=\"event__off-campus\"><i class=\"fas fa-map-marker-alt\"></i><p>\r\n{#\r\n{% if field_places and field_on_campus_location %}\r\n     <a href='{{ field_places }}'>{{ field_on_campus_location }}</a>    \r\n  {% else %}\r\n#}\r\n{% if field_on_campus_location %}\r\n    {{ field_on_campus_location }}\r\n  {% endif %}\r\n</p></div>\r\n\r\n</div>"
             make_link: false
             path: ''
             absolute: false
