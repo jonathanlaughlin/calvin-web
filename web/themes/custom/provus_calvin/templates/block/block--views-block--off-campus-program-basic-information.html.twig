@@ -45,36 +45,16 @@
 
 <div{{ attributes.addClass(classes) }}>
     {{ title_prefix }}
-    {% if label %}
-        <h2{{ title_attributes }}>{{ label }}</h2>
-    {% endif %}
+
+        <h2{{ title_attributes }}>Basic Information</h2>
+
     {% if content.field_provus_description|render %}
         <div class="description">{{ content.field_provus_description.0 }}</div>
     {% endif %}
     {{ title_suffix }}
     {% block content %}
       <div{{ content_attributes.addClass(rowclass) }}>
-        {% for item in content.items %}
-          <div class="col">
-            <div class="stat-group-item">
-              {% if item.svg is not empty %}
-                <div class="stat-group-icon">
-                  {% include '@provus_calvin/images/' ~ item.svg %}
-                </div>
-              {% endif %}
-              {% if item.title is not empty %}
-                <div class="stat-group-title">
-                  <h4>{{ item.title }}</h4>
-                </div>
-              {% endif %}
-              {% if item.description is not empty %}
-                <div class="stat-group-text">
-                  {{ item.description }}
-                </div>
-              {% endif %}
-            </div>
-          </div>
-        {% endfor %}
+        {{ content }}
       </div>
     {% endblock %}
 </div>
