@@ -2,14 +2,13 @@
 
 table {
     background: #fff;
-    border: solid 1px #ddd;
+    /* border: solid 1px #ddd; Relocate border to <tbody> */
     margin-bottom: 1.25rem;
-    display: block;
     table-layout: auto;
     /* Make all tables 100% width by default and mobile-friendly. */
-    width: 100%;
-    max-width: 100%;
+    width: auto;
     overflow-x: auto;
+    display: block;;
 }
 
 .table {
@@ -26,7 +25,8 @@ table caption {
 }
 
 table thead {
-    background: #eee
+    background: #eee;
+    border: 1px solid #ddd;
 }
 
 table thead tr th,table thead tr td {
@@ -64,6 +64,9 @@ table thead tr th,table tfoot tr th,table tfoot tr td,table tbody tr th,table tb
 }
 
 table {
+    tbody {
+        border: solid 1px #ddd;
+    }
     tr.row_select a, tr.row_hover a {
         color: $primary !important;
         outline: none;
