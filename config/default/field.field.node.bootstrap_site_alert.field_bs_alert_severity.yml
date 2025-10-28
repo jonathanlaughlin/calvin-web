@@ -17,7 +17,9 @@ label: Severity
 description: ''
 required: true
 translatable: false
-default_value: {  }
+default_value:
+  -
+    value: alert-light
 default_value_callback: ''
 settings: {  }
 field_type: list_string

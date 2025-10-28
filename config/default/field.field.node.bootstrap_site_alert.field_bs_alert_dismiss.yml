@@ -11,7 +11,7 @@ id: node.bootstrap_site_alert.field_bs_alert_dismiss
 field_name: field_bs_alert_dismiss
 entity_type: node
 bundle: bootstrap_site_alert
-label: 'Make this alert dismissable?'
+label: 'Make this alert dismissible?'
 description: ''
 required: false
 translatable: false
