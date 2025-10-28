@@ -4,9 +4,12 @@ table {
     background: #fff;
     border: solid 1px #ddd;
     margin-bottom: 1.25rem;
+    display: block;
     table-layout: auto;
-    /* Make all tables 100% width by default. */
+    /* Make all tables 100% width by default and mobile-friendly. */
     width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
 }
 
 .table {
