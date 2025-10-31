@@ -1,6 +1,6 @@
 uuid: 7397b3c1-a7eb-45c1-bd40-d44838f995e1
 langcode: en
-status: false
+status: true
 dependencies: {  }
 id: songbird_garden
 block_id: 'views_block:campus_plants_and_gardens-block_20'
