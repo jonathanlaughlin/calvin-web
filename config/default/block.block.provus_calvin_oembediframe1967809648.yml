@@ -28,7 +28,7 @@ visibility:
   request_path:
     id: request_path
     negate: true
-    pages: "/kuyers-institute\r\n/kuyers-institute/*\r\n/de-vries-institute\r\n/de-vries-institute/*\r\n/van-lunen-center\r\n/van-lunen-center/*\r\n/150\r\n/150/*\r\n/everyday-christian-teaching\r\n/everyday-christian-teaching/*\r\n/admissions/contact/request\r\n/admissions/contact/request/*\r\n/acsd2026\r\n/acsd2026/*\r\n/prince-conference-center-and-hotel\r\n/prince-conference-center-and-hotel/*\r\n/stadium\r\n/stadium/*"
+    pages: "/kuyers-institute\r\n/kuyers-institute/*\r\n/de-vries-institute\r\n/de-vries-institute/*\r\n/van-lunen-center\r\n/van-lunen-center/*\r\n/150\r\n/150/*\r\n/everyday-christian-teaching\r\n/everyday-christian-teaching/*\r\n/admissions/contact/request\r\n/trinity-christian-college\r\n/admissions/contact/request/*\r\n/acsd2026\r\n/acsd2026/*\r\n/prince-conference-center-and-hotel\r\n/prince-conference-center-and-hotel/*\r\n/stadium\r\n/stadium/*"
   'entity_bundle:node':
     id: 'entity_bundle:node'
     negate: false
@@ -46,4 +46,3 @@ visibility:
       provus_page: provus_page
       provus_person: provus_person
       research_scholarship: research_scholarship
-
