@@ -1,0 +1,11 @@
+uuid: cd3c9c2f-c561-495f-b9ac-0def064f79cd
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.background_video
+label: 'Background Video'
+description: ''
+targetEntityType: media
+cache: true

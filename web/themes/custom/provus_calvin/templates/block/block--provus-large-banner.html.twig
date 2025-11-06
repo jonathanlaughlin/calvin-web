@@ -64,6 +64,11 @@
       no-repeat center right;">
     </div>
   {% endif %}
+    {% if content.field_video %}
+        <div class="large-banner-video">
+            {{ content.field_video }}
+        </div>
+    {% endif %}
   {{ title_prefix }}
   {% if label %}
     <h2{{ title_attributes }}>{{ label }}</h2>

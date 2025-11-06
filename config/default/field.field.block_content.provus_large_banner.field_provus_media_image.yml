@@ -14,7 +14,7 @@ entity_type: block_content
 bundle: provus_large_banner
 label: 'Media Image'
 description: ''
-required: true
+required: false
 translatable: true
 default_value: {  }
 default_value_callback: ''
