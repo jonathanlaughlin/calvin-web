@@ -1,0 +1,19 @@
+uuid: a0f2d5e0-ad22-4438-886e-03da13611109
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+    - link
+id: block_content.field_main_video
+field_name: field_main_video
+entity_type: block_content
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

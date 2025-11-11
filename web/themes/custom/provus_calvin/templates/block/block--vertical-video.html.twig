@@ -1,0 +1,46 @@
+{{ attach_library('provus_calvin/vertical-video') }}
+<div class="container">
+    <div {{ attributes.addClass(classes) }}>
+      {{ title_prefix }}
+      {% if label %}
+        <h2{{ title_attributes }}>{{ label }}</h2>
+      {% endif %}
+      {{ title_suffix }}
+      {% block content %}
+      <div class="vertical-video--wrapper">
+        <div class="vertical-video--items">
+          {% if content.field_video_cards %}
+            {% for item in content.field_video_cards %}
+                {% if item.field_video_image is not empty or item.field_video_preview is not empty or item.field_main_video is not empty or item.body is not empty %}
+                    <div class="vertical-video--item-wrapper">
+                        <div class="vertical-video--inner-wrapper">
+                            {% if item.field_video_image %}
+                                <div class="vertical-video--image">
+                                    {{ item.field_video_image }}
+                                </div>
+                            {% endif %}
+                            {% if item.field_video_preview %}
+                                <div class="vertical-video--overlay">
+                                    {{ item.field_video_preview }}
+                                </div>
+                            {% endif %}
+                            <div class="vertical-video--textlink">
+                                <button type="button" class="btn btn-primary video-btn" data-bs-toggle="modal" data-bs-target="#vertical-video-{{ loop.index }}" aria-label="{{ 'Watch video for'|t }} {{ item.title }}">
+                                    {{ 'Watch video'|t }}
+                                </button>
+
+                                <div class="vertical-video--text">
+                                    {{ item.body }}
+                                </div>
+                            </div>
+                            <div class="vertical-video--iframe loaded-media" video-url="{{ item.field_main_video.0['#url'] }}"></div>
+                        </div>
+                    </div>
+                {% endif %}
+            {% endfor %}
+          {% endif %}
+        </div>
+      </div>
+      {% endblock %}
+    </div>
+</div>

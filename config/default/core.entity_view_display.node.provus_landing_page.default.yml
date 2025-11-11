@@ -81,7 +81,7 @@ third_party_settings:
           remove_gutters: '0'
           context_mapping: {  }
         components:
-          -
+          540c7ce4-1661-47d1-ab08-0c6c5ea2227e:
             uuid: 540c7ce4-1661-47d1-ab08-0c6c5ea2227e
             region: blb_region_col_1
             configuration:
@@ -99,7 +99,7 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 0
             additional: {  }
-          -
+          9f40291a-ec92-4683-84e5-56516e587b3a:
             uuid: 9f40291a-ec92-4683-84e5-56516e587b3a
             region: content
             configuration:
@@ -114,7 +114,7 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 0
             additional: {  }
-          -
+          0b68644a-fc8b-4d6a-b811-ec15b77cd30a:
             uuid: 0b68644a-fc8b-4d6a-b811-ec15b77cd30a
             region: blb_region_col_1
             configuration:
@@ -124,7 +124,7 @@ third_party_settings:
                 entity: layout_builder.entity
             weight: 1
             additional: {  }
-          -
+          45bd784b-4b7b-48f5-8b69-7b5489c52d72:
             uuid: 45bd784b-4b7b-48f5-8b69-7b5489c52d72
             region: blb_region_col_1
             configuration:
@@ -140,7 +140,7 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 2
             additional: {  }
-          -
+          734ca4d9-20d5-40b8-a0b9-e3403db34529:
             uuid: 734ca4d9-20d5-40b8-a0b9-e3403db34529
             region: content
             configuration:
@@ -156,7 +156,7 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 2
             additional: {  }
-          -
+          5c117ecf-5378-4fca-bd99-744c5a10456b:
             uuid: 5c117ecf-5378-4fca-bd99-744c5a10456b
             region: content
             configuration:
@@ -172,7 +172,7 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 3
             additional: {  }
-          -
+          4f4908b9-fc63-4fcc-8c58-9d1508d2e7ed:
             uuid: 4f4908b9-fc63-4fcc-8c58-9d1508d2e7ed
             region: content
             configuration:
@@ -188,7 +188,7 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 4
             additional: {  }
-          -
+          dc40e3af-c398-4c99-bd2b-bd30e1d8d23a:
             uuid: dc40e3af-c398-4c99-bd2b-bd30e1d8d23a
             region: content
             configuration:
@@ -204,7 +204,7 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 5
             additional: {  }
-          -
+          7fe2cb99-d75b-4ca7-b20f-d7f9ff4e49bb:
             uuid: 7fe2cb99-d75b-4ca7-b20f-d7f9ff4e49bb
             region: content
             configuration:
@@ -251,6 +251,7 @@ third_party_settings:
           - provus_large_banner
           - provus_list
           - provus_media
+          - provus_multi_image
           - provus_person_list
           - provus_photo_gallery
           - provus_short_banner
@@ -263,6 +264,7 @@ third_party_settings:
           - sidebar_custom_menu
           - this_or_that
           - timeline_of_events
+          - vertical_video
           - video
         'Inline blocks':
           - 'inline_block:provus_accordion'
@@ -297,6 +299,7 @@ third_party_settings:
           - 'inline_block:this_or_that'
           - 'inline_block:provus_timeline'
           - 'inline_block:timeline_of_events'
+          - 'inline_block:vertical_video'
           - 'inline_block:video'
       restricted_categories:
         - 'Content fields'

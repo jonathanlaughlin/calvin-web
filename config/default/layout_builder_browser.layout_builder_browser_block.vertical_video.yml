@@ -1,0 +1,11 @@
+uuid: a55b11f6-50fd-49f6-8d90-8eefc4e294a8
+langcode: en
+status: true
+dependencies: {  }
+id: vertical_video
+block_id: 'inline_block:vertical_video'
+category: provus_complex_content
+label: 'Vertical Video'
+image_path: ''
+image_alt: ''
+weight: null

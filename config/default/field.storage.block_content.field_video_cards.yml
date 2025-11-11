@@ -1,0 +1,19 @@
+uuid: 7c94bd7c-fe66-48f8-ba7e-34d027fed045
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+id: block_content.field_video_cards
+field_name: field_video_cards
+entity_type: block_content
+type: entity_reference
+settings:
+  target_type: block_content
+module: core
+locked: false
+cardinality: 3
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

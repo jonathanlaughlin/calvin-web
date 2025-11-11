@@ -1,0 +1,8 @@
+uuid: 441f7e3f-9902-4853-aba2-453b0c3283a6
+langcode: en
+status: true
+dependencies: {  }
+id: vertical_video
+label: 'Vertical Video'
+revision: false
+description: null

@@ -1,0 +1,29 @@
+uuid: 6111cfb6-1e6f-4697-afd2-5a2969954328
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.vertical_video
+    - block_content.type.vertical_video_cards
+    - field.storage.block_content.field_video_cards
+id: block_content.vertical_video.field_video_cards
+field_name: field_video_cards
+entity_type: block_content
+bundle: vertical_video
+label: 'Video Cards'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      vertical_video_cards: vertical_video_cards
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

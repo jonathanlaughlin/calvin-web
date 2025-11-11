@@ -1,0 +1,89 @@
+.vertical-video--items {
+  display: flex;
+  margin: 30px 0;
+}
+
+.vertical-video--items .vertical-video--item-wrapper {
+  width: 33.33%;
+  padding: 1rem;
+  position: relative;
+
+  .vertical-video--inner-wrapper {
+    position: relative;
+
+    &::after {
+      background: linear-gradient(to top, #000000 7%, #000000 0.01%, rgba(0, 0, 0, 0.2) 32%);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      content: "";
+      z-index: 12;
+    }
+  }
+
+  .vertical-video--image {
+    position: relative;
+    z-index: 10;
+  }
+
+  .vertical-video--overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 9;
+    width: 100%;
+
+    video {
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  .vertical-video--textlink {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    bottom: 0;
+    z-index: 13;
+  }
+
+  .vertical-video--text {
+    color: $white;
+    margin-top: 30px;
+
+    p {
+      color: $white;
+    }
+  }
+
+  .vertical-video--iframe.loaded-media {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: 1;
+    height: 100%;
+    width: 100%;
+
+    iframe {
+      width: 100%;
+      height: 100%;
+    }
+
+    &.loaded {
+      z-index: 999;
+    }
+  }
+
+  &:hover {
+    .vertical-video--overlay {
+      z-index: 11;
+    }
+  }
+}
+
+.modal-backdrop.fade.show {
+  display: none;
+}

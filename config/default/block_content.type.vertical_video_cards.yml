@@ -1,0 +1,8 @@
+uuid: eaed0ac0-108e-4d77-a566-94b104ea9a11
+langcode: en
+status: true
+dependencies: {  }
+id: vertical_video_cards
+label: 'Vertical Video Cards'
+revision: false
+description: null

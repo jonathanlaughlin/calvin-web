@@ -1,0 +1,29 @@
+uuid: 51fe0637-bb9a-472e-ba26-ae5ccfbc4cb8
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.vertical_video_cards
+    - field.storage.block_content.field_video_preview
+    - media.type.local_video
+id: block_content.vertical_video_cards.field_video_preview
+field_name: field_video_preview
+entity_type: block_content
+bundle: vertical_video_cards
+label: 'Video Preview'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      local_video: local_video
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference
