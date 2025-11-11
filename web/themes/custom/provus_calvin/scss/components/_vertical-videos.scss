@@ -1,12 +1,23 @@
 .vertical-video--items {
   display: flex;
   margin: 30px 0;
+  flex-direction: column;
+  gap: 30px;
+
+  @include media-breakpoint-up(md) {
+    flex-direction: row;
+  }
 }
 
 .vertical-video--items .vertical-video--item-wrapper {
-  width: 33.33%;
-  padding: 1rem;
+  width: 100%;
   position: relative;
+  text-align: center;
+
+  @include media-breakpoint-up(md) {
+    width: 33.33%;
+  }
+
 
   .vertical-video--inner-wrapper {
     position: relative;
@@ -26,6 +37,11 @@
   .vertical-video--image {
     position: relative;
     z-index: 10;
+
+    img {
+      width: 100%;
+      height: auto;
+    }
   }
 
   .vertical-video--overlay {
