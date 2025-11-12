@@ -11,7 +11,7 @@ id: node.provus_person.field_twitter_link
 field_name: field_twitter_link
 entity_type: node
 bundle: provus_person
-label: 'Twitter Link'
+label: 'X (Twitter) Link'
 description: ''
 required: false
 translatable: false

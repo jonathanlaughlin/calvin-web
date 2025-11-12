@@ -7,10 +7,15 @@ dependencies:
     - field.storage.node.field_faculty
     - node.type.majors_and_programs
     - node.type.provus_person
+    - taxonomy.vocabulary.profile_type
+  content:
+    - 'taxonomy_term:profile_type:44cb3394-0437-442d-921a-b4cdfe08162d'
+    - 'taxonomy_term:profile_type:d08f4195-4e57-4f90-8629-a4b21c5be51e'
   module:
     - better_exposed_filters
     - node
     - options
+    - taxonomy
     - user
     - verf
     - views_bootstrap
@@ -449,21 +454,18 @@ display:
           expose:
             operator_limit_selection: false
             operator_list: {  }
-        field_job_function_value:
-          id: field_job_function_value
-          table: node__field_job_function
-          field: field_job_function_value
+        field_type_of_profile_target_id:
+          id: field_type_of_profile_target_id
+          table: node__field_type_of_profile
+          field: field_type_of_profile_target_id
           relationship: none
           group_type: group
           admin_label: ''
-          plugin_id: list_field
+          plugin_id: taxonomy_index_tid
           operator: or
           value:
-            Academic: Academic
-            'Admissions Counselor': 'Admissions Counselor'
-            'Central Office': 'Central Office'
-            'Continuing Education': 'Continuing Education'
-            Program: Program
+            403: 403
+            404: 404
           group: 1
           exposed: false
           expose:
@@ -493,7 +495,12 @@ display:
             default_group: All
             default_group_multiple: {  }
             group_items: {  }
-          reduce_duplicates: true
+          reduce_duplicates: false
+          vid: profile_type
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: true
       filter_groups:
         operator: AND
         groups:
