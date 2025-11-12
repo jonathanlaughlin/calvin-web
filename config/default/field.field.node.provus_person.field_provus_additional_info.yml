@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - field.storage.node.field_provus_additional_info
+    - filter.format.basic_html
     - filter.format.full_html
     - node.type.provus_person
   module:
@@ -13,7 +14,7 @@ field_name: field_provus_additional_info
 entity_type: node
 bundle: provus_person
 label: 'Additional Information'
-description: ''
+description: 'To format a heading, highlight the text and select “Heading 2” from the paragraph dropdown in the textbox toolbar.'
 required: false
 translatable: false
 default_value: {  }
@@ -21,4 +22,5 @@ default_value_callback: ''
 settings:
   allowed_formats:
     - full_html
+    - basic_html
 field_type: text_long
