@@ -2,13 +2,14 @@
 
 table {
     background: #fff;
-    /* border: solid 1px #ddd; Relocate border to <tbody> */
-    margin-bottom: 1.25rem;
-    table-layout: auto;
-    /* Make all tables 100% width by default and mobile-friendly. */
+    border: solid 1px #ddd;
+    /* margin-bottom: 1.25rem; Add by Luke 
+    table-layout: auto; */
+    /* Make tables full width by default. */
     width: auto;
     overflow-x: auto;
-    display: block;;
+    /* display: block; 
+    Wreaks havoc on event calendar month view */
 }
 
 .table {
@@ -78,3 +79,19 @@ table {
         }
     }
 }
+
+/* Do not overide Events Calendar (day, week, full calendar) and Academic Calendar views when making table mobile-friendly by default 
+.fc .fc-scrollgrid,.fc .fc-scrollgrid table {
+    width: 100%;
+    table-layout: fixed;
+}
+
+div#block-provus-calvin-fullcalendarblock:has(table) {
+    background: #fff;
+    width: 100%;
+    table-layout: fixed;
+    margin-bottom: 0;
+    table-layout: fixed;
+    overflow-x: none;
+}
+*/
