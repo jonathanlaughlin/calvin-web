@@ -138,6 +138,27 @@
         $(".search-bar-popup").hide();
       });
 
+        $(document).on('click', '.large-banner-video-button.pause', function (e) {
+            e.preventDefault();
+            const $btn = $(this);
+            const vid = $('.large-banner-video video').get(0);
+            console.log(vid);
+            if (vid) {
+                vid.pause();
+            }
+            $btn.removeClass('pause').addClass('play');
+        });
+
+        $(document).on('click', '.large-banner-video-button.play', function (e) {
+            e.preventDefault();
+            const $btn = $(this);
+            const vid = $('.large-banner-video video').get(0);
+            if (vid) {
+                vid.play();
+            }
+            $btn.removeClass('play').addClass('pause');
+        });
+
       // Navbar toggle.
       $('.navbar-toggler').click(function () {
         $(this).parent().toggleClass('burger-menu--expanded');

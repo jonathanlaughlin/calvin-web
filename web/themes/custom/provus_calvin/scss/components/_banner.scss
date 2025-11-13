@@ -352,4 +352,28 @@
       min-height: 100%;
     }
   }
+
+  .large-banner-video-button {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+    z-index: 99;
+    border-radius: 50%;
+    border: none;
+
+    &.pause {
+      background: url(../images/pause.svg) no-repeat center center;
+      background-size: cover;
+      filter: brightness(100);
+    }
+
+    &.play {
+      background: url(../images/play.svg) no-repeat center center;
+      background-size: cover;
+      filter: brightness(100);
+    }
+  }
 }
+
