@@ -3,22 +3,13 @@
  * Styles for Bootstrap Barrio's tables.
  */
 
- $table-border-width: 1px;
-
 .sticky-header thead th {
     vertical-align: bottom;
-    /* border-bottom: (2 * $table-border-width) solid $table-border-color;
-    SCSS cannot perform arithmetic operations (like 2 *) on CSS variables (var(...)) 
-    because their values are unknown at compile time. SCSS needs 
-    concrete values (like 1px, 2em, etc.) to do math.
-    https://git.drupalcode.org/project/bootstrap_barrio/-/blob/5.5.x/scss/components/table.scss
-    */
-    border-bottom: calc(2 * var(--bs-border-width)) solid var(--bs-border-color);
+    border-bottom: (2 * $table-border-width) solid $table-border-color;
 }
 
 .sticky-header th {
     padding: $table-cell-padding-x $table-cell-padding-y;
     vertical-align: top;
-    /* border-top: $table-border-width solid $table-border-color; */
-    border-bottom: var(--bs-border-width) solid var(--bs-border-color);
+    border-top: $table-border-width solid $table-border-color;
 }
