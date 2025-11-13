@@ -50,6 +50,11 @@
     top: 0;
     z-index: 9;
     width: 100%;
+    display: none;
+
+    @include media-breakpoint-up(md) {
+      display: block;
+    }
 
     video {
       width: 100%;
