@@ -14,10 +14,8 @@ dependencies:
   module:
     - better_exposed_filters
     - node
-    - options
     - taxonomy
     - user
-    - verf
     - views_bootstrap
 _core:
   default_config_hash: gppa2Vx3fgJrLJPCXsM-r1_U9Ffm0TsxdVELt0bCeSY
@@ -142,7 +140,20 @@ display:
       cache:
         type: tag
         options: {  }
-      empty: {  }
+      empty:
+        area:
+          id: area
+          table: views
+          field: area
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text
+          empty: true
+          content:
+            value: '<p>No results found based on your search criteria. Click Reset to try again.</p>'
+            format: full_html
+          tokenize: false
       sorts:
         field_provus_lname_value:
           id: field_provus_lname_value
@@ -223,7 +234,20 @@ display:
           query_tags: {  }
       relationships: {  }
       header: {  }
-      footer: {  }
+      footer:
+        area:
+          id: area
+          table: views
+          field: area
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text
+          empty: false
+          content:
+            value: "<script>\r\nconsole.log('foobar');\r\n</script>"
+            format: full_html
+          tokenize: false
       display_extenders: {  }
     cache_metadata:
       max-age: -1
@@ -779,6 +803,7 @@ display:
     display_plugin: page
     position: 1
     display_options:
+      title: 'Faculty and Staff Directory'
       pager:
         type: full
         options:
@@ -805,7 +830,7 @@ display:
         type: bef
         options:
           submit_button: Apply
-          reset_button: false
+          reset_button: true
           reset_button_label: Reset
           exposed_sorts_label: 'Sort by'
           expose_sort_order: true
@@ -823,7 +848,7 @@ display:
               allow_secondary: false
               secondary_label: 'Advanced options'
               secondary_open: false
-              reset_button_always_show: false
+              reset_button_always_show: true
             filter:
               title:
                 plugin_id: default
@@ -832,22 +857,12 @@ display:
                   collapsible: false
                   collapsible_disable_automatic_open: false
                   is_secondary: false
-              field_job_function_value:
+              field_type_of_profile_target_id:
                 plugin_id: default
                 advanced:
                   sort_options: false
                   rewrite:
-                    filter_rewrite_values: '- Any -|Select a Job function'
-                    filter_rewrite_values_key: false
-                  collapsible: false
-                  collapsible_disable_automatic_open: false
-                  is_secondary: false
-              field_type_of_profile_target_id_verf:
-                plugin_id: default
-                advanced:
-                  sort_options: false
-                  rewrite:
-                    filter_rewrite_values: '- Any -|Select a Profile'
+                    filter_rewrite_values: '- Any -|Employee Type'
                     filter_rewrite_values_key: false
                   collapsible: false
                   collapsible_disable_automatic_open: false
@@ -1016,27 +1031,27 @@ display:
             default_group_multiple: {  }
             group_items: {  }
           reduce_duplicates: false
-        field_type_of_profile_target_id_verf:
-          id: field_type_of_profile_target_id_verf
+        field_type_of_profile_target_id:
+          id: field_type_of_profile_target_id
           table: node__field_type_of_profile
-          field: field_type_of_profile_target_id_verf
+          field: field_type_of_profile_target_id
           relationship: none
           group_type: group
           admin_label: ''
-          plugin_id: verf
-          operator: in
+          plugin_id: taxonomy_index_tid
+          operator: or
           value: {  }
           group: 1
           exposed: true
           expose:
-            operator_id: field_type_of_profile_target_id_verf_op
-            label: 'Type of Profile (VERF selector)'
+            operator_id: field_type_of_profile_target_id_op
+            label: 'Type of Profile (field_type_of_profile)'
             description: ''
             use_operator: false
-            operator: field_type_of_profile_target_id_verf_op
+            operator: field_type_of_profile_target_id_op
             operator_limit_selection: false
             operator_list: {  }
-            identifier: field_type_of_profile_target_id_verf
+            identifier: field_type_of_profile_target_id
             required: false
             remember: false
             multiple: false
@@ -1049,7 +1064,7 @@ display:
               contributor: '0'
               manager: '0'
               azure_administrator: '0'
-            reduce: 0
+            reduce: false
           is_grouped: false
           group_info:
             label: ''
@@ -1062,47 +1077,40 @@ display:
             default_group: All
             default_group_multiple: {  }
             group_items: {  }
-          verf_target_bundles:
-            profile_type: profile_type
-            academic_department: '0'
-            academic_division: '0'
-            academic_subjects: '0'
-            audience: '0'
-            basic_page_type: '0'
-            degree_options: '0'
-            delivery_mode: '0'
-            department: '0'
-            event_course_type: '0'
-            event_news_category: '0'
-            event_school_year: '0'
-            event_semester: '0'
-            event_series: '0'
-            event_type: '0'
-            issue_source: '0'
-            level_of_study: '0'
-            location: '0'
-            news_type: '0'
-            off_campus_program_type: '0'
-            place_type: '0'
-            primary_function: '0'
-            program: '0'
-            program_region: '0'
-            provus_category_person: '0'
-            provus_tags: '0'
-            spark_sub_type: '0'
-          show_unpublished: 0
+          reduce_duplicates: false
+          vid: profile_type
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: true
       filter_groups:
         operator: AND
         groups:
           1: AND
       defaults:
+        title: false
         use_ajax: false
         pager: false
         exposed_form: false
         sorts: false
         filters: false
         filter_groups: false
+        footer: false
       use_ajax: false
+      footer:
+        area:
+          id: area
+          table: views
+          field: area
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text
+          empty: false
+          content:
+            value: "<script>\r\ndocument.addEventListener('DOMContentLoaded', function() {\r\n  const selectElement = document.getElementById('edit-field-type-of-profile-target-id');\r\n  selectElement.remove(1);\r\n});\r\n</script>"
+            format: full_html
+          tokenize: false
       exposed_block: false
       display_extenders: {  }
       path: people
@@ -1115,9 +1123,7 @@ display:
         - url.query_args
         - 'user.node_grants:view'
         - user.permissions
-      tags:
-        - 'config:views.view.provus_people'
-        - taxonomy_term_list
+      tags: {  }
   published_people:
     id: published_people
     display_title: 'Published People'
