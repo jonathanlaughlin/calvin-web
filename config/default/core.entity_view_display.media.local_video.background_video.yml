@@ -30,8 +30,9 @@ content:
       loop: true
       multiple_file_display_type: tags
       muted: true
-      width: null
-      height: null
+      playsinline: '1'
+      width: ''
+      height: ''
     third_party_settings:
       blazy:
         blazy: false
