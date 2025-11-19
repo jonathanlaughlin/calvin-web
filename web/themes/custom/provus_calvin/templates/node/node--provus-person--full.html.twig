@@ -120,6 +120,13 @@
                   {{ content.field_biography[0]['#text']|raw }}
                 </div>
               {% endif %}
+
+              {% if content.field_link_to_cv|render %}
+              <div class="biography">
+                <a target="_blank" class="cta-link" href="{{ content.field_link_to_cv[0]['#url'] }}" aria-label="{{ 'View full curriculum vitae'|t }}">View full curriculum vitae</a>
+              </div>
+              {% endif %}
+
               {% if content.field_education|render %}
                 <div class="departments">
                   <h2>{{ 'Education'|t }}</h2>
@@ -164,7 +171,7 @@
 
               {% if content.field_performances_or_exhibition|render %}
                 <div class="Research">
-                  <h2>{{ 'Performances or exhibitions'|t }}</h2>
+                  <h2>{{ 'Performances or Exhibitions'|t }}</h2>
                   <div>{{ content.field_performances_or_exhibition[0]['#text']|raw }}</div>
                 </div>
               {% endif %}

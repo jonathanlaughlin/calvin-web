@@ -6,6 +6,7 @@ dependencies:
     - field.field.media.local_video.field_media_video_file
     - media.type.local_video
   module:
+    - blazy
     - file
 _core:
   default_config_hash: KzzXsgceiUrUPc2tVmys4xa6MG-ywsv9taDEgZPtgRg
@@ -22,14 +23,17 @@ content:
       autoplay: false
       loop: false
       multiple_file_display_type: tags
-      muted: false
+      muted: true
       width: 640
       height: 480
-    third_party_settings: {  }
+    third_party_settings:
+      blazy:
+        blazy: false
     weight: 0
     region: content
 hidden:
   created: true
   name: true
+  search_api_excerpt: true
   thumbnail: true
   uid: true

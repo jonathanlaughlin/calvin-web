@@ -1,16 +1,16 @@
-uuid: 9bb351bb-b762-4938-8848-4f6432457f98
+uuid: bfcc33ce-96f7-49fe-9d0e-7117da868e98
 langcode: en
 status: true
 dependencies:
   module:
+    - link
     - node
-id: node.field_pedagogy
-field_name: field_pedagogy
+id: node.field_link_to_cv
+field_name: field_link_to_cv
 entity_type: node
-type: string_long
-settings:
-  case_sensitive: false
-module: core
+type: link
+settings: {  }
+module: link
 locked: false
 cardinality: 1
 translatable: true

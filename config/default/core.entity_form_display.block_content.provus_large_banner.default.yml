@@ -13,6 +13,7 @@ dependencies:
     - field.field.block_content.provus_large_banner.field_provus_links
     - field.field.block_content.provus_large_banner.field_provus_media_image
     - field.field.block_content.provus_large_banner.field_provus_title
+    - field.field.block_content.provus_large_banner.field_video
   module:
     - ala
     - media_library
@@ -26,14 +27,14 @@ mode: default
 content:
   field_badge_image:
     type: media_library_widget
-    weight: 5
+    weight: 4
     region: content
     settings:
       media_types: {  }
     third_party_settings: {  }
   field_eyebrow:
     type: string_textfield
-    weight: 29
+    weight: 10
     region: content
     settings:
       size: 60
@@ -41,13 +42,13 @@ content:
     third_party_settings: {  }
   field_location:
     type: options_select
-    weight: 28
+    weight: 9
     region: content
     settings: {  }
     third_party_settings: {  }
   field_program:
     type: options_select
-    weight: 27
+    weight: 8
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -70,7 +71,7 @@ content:
     third_party_settings: {  }
   field_provus_links:
     type: ala_field_widget
-    weight: 26
+    weight: 7
     region: content
     settings:
       placeholder_url: ''
@@ -85,7 +86,7 @@ content:
     third_party_settings: {  }
   field_provus_media_image:
     type: media_library_widget
-    weight: 4
+    weight: 3
     region: content
     settings:
       media_types: {  }
@@ -97,6 +98,13 @@ content:
     settings:
       size: 60
       placeholder: ''
+    third_party_settings: {  }
+  field_video:
+    type: media_library_widget
+    weight: 5
+    region: content
+    settings:
+      media_types: {  }
     third_party_settings: {  }
   info:
     type: string_textfield

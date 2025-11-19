@@ -97,6 +97,29 @@
       })
       // End: LB Region Display
 
+        function getId(url) {
+            const regExp = /^.*(youtu.be\/|v\/|u\/\w\/|embed\/|shorts\/|watch\?v=|&v=)([^#&?]*).*/;
+            const match = url.match(regExp);
+
+            return (match && match[2].length === 11)
+                ? match[2]
+                : null;
+        }
+
+        $('.video-btn').on('click', function(e) {
+            e.preventDefault();
+
+            const videos = $(this).closest('.vertical-video--inner-wrapper').find('.vertical-video--iframe');
+            const videoId = getId(videos.attr('video-url'));
+            if (!videoId) {
+                return;
+            }
+
+            videos.addClass('loaded');
+            const iframeMarkup = `<iframe class="video_item_iframe js-video-item-iframe js-video-item-youtube" width="440" height="780" src="//www.youtube.com/embed/${videoId}?rel=0&amp;controls=1&amp;showinfo=0&amp;autoplay=1&amp;playsinline=1&amp;enablejsapi=1" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>`;
+            videos.append(iframeMarkup);
+        });
+
       // Custom code here
       $('#searchCollapse').on('shown.bs.collapse', function () {
         $('#searchCollapse .form-search').focus()
@@ -114,6 +137,27 @@
       $("#search-bar-close").click(function() {
         $(".search-bar-popup").hide();
       });
+
+        $(document).on('click', '.large-banner-video-button.pause', function (e) {
+            e.preventDefault();
+            const $btn = $(this);
+            const vid = $('.large-banner-video video').get(0);
+            console.log(vid);
+            if (vid) {
+                vid.pause();
+            }
+            $btn.removeClass('pause').addClass('play');
+        });
+
+        $(document).on('click', '.large-banner-video-button.play', function (e) {
+            e.preventDefault();
+            const $btn = $(this);
+            const vid = $('.large-banner-video video').get(0);
+            if (vid) {
+                vid.play();
+            }
+            $btn.removeClass('play').addClass('pause');
+        });
 
       // Navbar toggle.
       $('.navbar-toggler').click(function () {
@@ -397,3 +441,5 @@
   }
 
 })(jQuery, Drupal);
+
+

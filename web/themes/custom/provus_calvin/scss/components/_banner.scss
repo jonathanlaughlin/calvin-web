@@ -333,3 +333,47 @@
   }
 }
 
+
+.large-banner-video {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  div {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    video {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      min-width: 100%;
+      min-height: 100%;
+    }
+  }
+
+  .large-banner-video-button {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+    z-index: 99;
+    border-radius: 50%;
+    border: none;
+
+    &.pause {
+      background: url(../images/pause.svg) no-repeat center center;
+      background-size: cover;
+      filter: brightness(100);
+    }
+
+    &.play {
+      background: url(../images/play.svg) no-repeat center center;
+      background-size: cover;
+      filter: brightness(100);
+    }
+  }
+}
+

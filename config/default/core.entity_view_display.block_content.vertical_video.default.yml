@@ -1,0 +1,23 @@
+uuid: cf8949f2-e4b3-4905-85bf-063f6a7c5a19
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.vertical_video
+    - field.field.block_content.vertical_video.field_video_cards
+id: block_content.vertical_video.default
+targetEntityType: block_content
+bundle: vertical_video
+mode: default
+content:
+  field_video_cards:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: full
+      link: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  search_api_excerpt: true

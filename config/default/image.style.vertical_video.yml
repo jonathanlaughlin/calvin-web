@@ -1,0 +1,17 @@
+uuid: 5b77a0b5-8408-4c06-8ca4-f9cd3f6fbd90
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: vertical_video
+label: 'Vertical Video'
+effects:
+  d82e0d4f-909f-44d8-91ae-4c72a32b3a94:
+    uuid: d82e0d4f-909f-44d8-91ae-4c72a32b3a94
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 440
+      height: 780
+      crop_type: focal_point

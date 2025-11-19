@@ -1,0 +1,11 @@
+uuid: 2618034b-5695-4a9e-9547-731d7d829300
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.vertical_video
+label: 'Vertical Video'
+description: ''
+targetEntityType: media
+cache: true

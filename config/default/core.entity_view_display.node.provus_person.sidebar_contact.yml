@@ -9,18 +9,15 @@ dependencies:
     - field.field.node.provus_person.field_awards
     - field.field.node.provus_person.field_biography
     - field.field.node.provus_person.field_building
-    - field.field.node.provus_person.field_content_manager
     - field.field.node.provus_person.field_departments
     - field.field.node.provus_person.field_education
     - field.field.node.provus_person.field_facebook_link
-    - field.field.node.provus_person.field_id
     - field.field.node.provus_person.field_identifier
     - field.field.node.provus_person.field_instagram_link
-    - field.field.node.provus_person.field_job_function
+    - field.field.node.provus_person.field_link_to_cv
     - field.field.node.provus_person.field_linkedin_link
     - field.field.node.provus_person.field_metatag
     - field.field.node.provus_person.field_name
-    - field.field.node.provus_person.field_pedagogy
     - field.field.node.provus_person.field_performances_or_exhibition
     - field.field.node.provus_person.field_person_publications
     - field.field.node.provus_person.field_personal_website
@@ -34,7 +31,6 @@ dependencies:
     - field.field.node.provus_person.field_research_and_scholarship
     - field.field.node.provus_person.field_room
     - field.field.node.provus_person.field_short_description
-    - field.field.node.provus_person.field_student_organization
     - field.field.node.provus_person.field_telephone
     - field.field.node.provus_person.field_twitter_link
     - field.field.node.provus_person.field_type_of_profile
@@ -46,7 +42,6 @@ dependencies:
     - media
     - metatag
     - name
-    - options
     - user
 third_party_settings:
   layout_builder:
@@ -120,14 +115,6 @@ content:
     third_party_settings: {  }
     weight: 103
     region: content
-  field_id:
-    type: string
-    label: hidden
-    settings:
-      link_to_entity: false
-    third_party_settings: {  }
-    weight: 130
-    region: content
   field_identifier:
     type: string
     label: hidden
@@ -147,13 +134,6 @@ content:
       target: ''
     third_party_settings: {  }
     weight: 105
-    region: content
-  field_job_function:
-    type: list_default
-    label: hidden
-    settings: {  }
-    third_party_settings: {  }
-    weight: 111
     region: content
   field_metatag:
     type: metatag_empty_formatter
@@ -176,13 +156,6 @@ content:
       alternative_field_reference_separator: ', '
     third_party_settings: {  }
     weight: 109
-    region: content
-  field_pedagogy:
-    type: basic_string
-    label: hidden
-    settings: {  }
-    third_party_settings: {  }
-    weight: 128
     region: content
   field_performances_or_exhibition:
     type: basic_string
@@ -301,10 +274,9 @@ content:
 hidden:
   addtoany: true
   field_building: true
-  field_content_manager: true
+  field_link_to_cv: true
   field_linkedin_link: true
   field_person_publications: true
   field_provus_additional_info: true
   field_short_description: true
-  field_student_organization: true
   search_api_excerpt: true

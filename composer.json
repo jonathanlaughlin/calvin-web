@@ -221,7 +221,8 @@
             },
             "drupal/core": {
                 "#3062742: Fixes for layout builder d10 drag and drop": "https://www.drupal.org/files/issues/2023-10-18/3062742-44.patch",
-                "#3163197: Allow hide/show blocks in layout builder": "https://www.drupal.org/files/issues/2025-03-12/hide-lb-blocks-3163197-46.patch"
+                "#3163197: Allow hide/show blocks in layout builder": "https://www.drupal.org/files/issues/2025-03-12/hide-lb-blocks-3163197-46.patch",
+                "#3046152: Addes playsinline":  "https://www.drupal.org/files/issues/2025-10-08/3046152-85-D10.5-add-playsinline-option-video.patch"
             },
             "drupal/default_content_deploy": {
                 "3376835: Fix layout builder references to inline blocks": "https://www.drupal.org/files/issues/2023-07-25/default_content_deploy-layout-builder-inline-blocks-reference-3376835-2.patch"

@@ -1,0 +1,29 @@
+uuid: d34be745-742e-461c-adda-521ccc4f5cd9
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.provus_large_banner
+    - field.storage.block_content.field_video
+    - media.type.local_video
+id: block_content.provus_large_banner.field_video
+field_name: field_video
+entity_type: block_content
+bundle: provus_large_banner
+label: Video
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      local_video: local_video
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference
