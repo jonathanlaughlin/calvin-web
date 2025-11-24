@@ -137,27 +137,103 @@
       $("#search-bar-close").click(function() {
         $(".search-bar-popup").hide();
       });
+      
+        // Toggle the search bar via keyboard shortcut CMD+K or CTRL+K. ~lrobinson
+        document.addEventListener('keydown', function(event) {
+          const popup = document.querySelector('.search-bar-popup');
+          const searchbox = document.getElementById("search-box");
+        // Cmd+K or Ctrl+K toggles popup
+        if ((event.ctrlKey && event.key === "k") || (event.metaKey && event.key === "k")) {
+          event.preventDefault(); // Prevent default browser behavior
+          const isHidden = window.getComputedStyle(popup).display === 'none';
+          // Toggle visibility
+          popup.style.display = isHidden ? 'block' : 'none';
+          // Focus search box when showing
+          if (isHidden && searchbox) {
+            searchbox.focus();
+          }
+        }
+          // Escape key hides popup
+          if (event.key === "Escape") {
+            if (popup && window.getComputedStyle(popup).display !== 'none') {
+              popup.style.display = 'none';
+            }
+          }
+        });
 
-        $(document).on('click', '.large-banner-video-button.pause', function (e) {
-            e.preventDefault();
-            const $btn = $(this);
-            const vid = $('.large-banner-video video').get(0);
-            console.log(vid);
-            if (vid) {
+// Large banner video play/pause with session storage.
+// Merge of the original jQuery toggle and the JavaScript session storage script.
+// The new file honors the original jQuery varibles and patterns set in Drupal.
+
+$(document).ready(function () {
+    const $video = $('.large-banner-video video');
+    const $btn = $('.large-banner-video-button');
+    const SESSION_KEY_PAUSED_PREF = 'videoUserPaused';
+
+    // --- Helper: update button classes + aria to match video state ---
+    function updateButtonClass() {
+        const vid = $video.get(0);
+        if (!vid) return;
+
+        const isPaused = vid.paused;
+        $btn.toggleClass('play', isPaused);
+        $btn.toggleClass('pause', !isPaused);
+
+        // Accessibility: label reflects next action
+        $btn.attr('aria-label', isPaused ? 'Play video' : 'Pause video');
+        $btn.attr('aria-pressed', String(!isPaused));
+    }
+
+    // --- Calvin.edu component library click handlers (take precedence) ---
+    $(document).on('click', '.large-banner-video-button.pause', function (e) {
+        e.preventDefault();
+        const vid = $video.get(0);
+        if (vid) {
+            vid.pause();
+            sessionStorage.setItem(SESSION_KEY_PAUSED_PREF, 'true'); // Save preference
+        }
+        $(this).removeClass('pause').addClass('play');
+        updateButtonClass();
+    });
+
+    $(document).on('click', '.large-banner-video-button.play', function (e) {
+        e.preventDefault();
+        const vid = $video.get(0);
+        if (vid) {
+            const playPromise = vid.play();
+            if (playPromise && typeof playPromise.then === 'function') {
+                playPromise.catch(err => console.debug('Video play() failed:', err));
+            }
+            sessionStorage.removeItem(SESSION_KEY_PAUSED_PREF); // Clear preference
+        }
+        $(this).removeClass('play').addClass('pause');
+        updateButtonClass();
+    });
+
+    // --- Apply stored preference after metadata loads ---
+    const vid = $video.get(0);
+    if (vid) {
+        const userPreference = sessionStorage.getItem(SESSION_KEY_PAUSED_PREF);
+
+        $video.on('loadedmetadata', function () {
+            if (userPreference === 'true') {
                 vid.pause();
             }
-            $btn.removeClass('pause').addClass('play');
+            updateButtonClass();
         });
 
-        $(document).on('click', '.large-banner-video-button.play', function (e) {
-            e.preventDefault();
-            const $btn = $(this);
-            const vid = $('.large-banner-video video').get(0);
-            if (vid) {
-                vid.play();
+        // Sync button state on video events
+        $video.on('play pause ended', function (e) {
+            if (e.type === 'ended') {
+                sessionStorage.removeItem(SESSION_KEY_PAUSED_PREF);
             }
-            $btn.removeClass('play').addClass('pause');
+            updateButtonClass();
         });
+
+        // Defensive initial sync
+        updateButtonClass();
+    }
+});
 
       // Navbar toggle.
       $('.navbar-toggler').click(function () {

@@ -344,10 +344,14 @@
     width: 100%;
     height: 100%;
     margin: 0;
+    /* Give nested divs a position of relative */
+    position: relative;
     video {
       position: absolute;
-      left: 0;
-      bottom: 0;
+      /* Center and top align background video with a relative positioned parent */
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
       min-width: 100%;
       min-height: 100%;
     }
