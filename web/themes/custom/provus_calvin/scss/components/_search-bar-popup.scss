@@ -11,6 +11,7 @@
   outline: 0;
   background-color: $primary;
   display: none;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
 
   @include media-breakpoint-up(lg) {
     bottom:auto;
@@ -36,7 +37,7 @@
   }
 
   &__body {
-    padding-top: rem-calc(70);
+    padding: rem-calc(70) 0;
 
     .container {
       max-width: calc(100% - 56px);

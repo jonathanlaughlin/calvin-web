@@ -13,6 +13,8 @@
   width: 100%;
   position: relative;
   text-align: center;
+  /* Isolate the z-index of the text and buttons from other elements (i.e. search dropdown and mobile nav) */
+  isolation: isolate;
 
   @include media-breakpoint-up(md) {
     width: 33.33%;
