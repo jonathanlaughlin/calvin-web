@@ -151,7 +151,7 @@ display:
           plugin_id: text
           empty: true
           content:
-            value: '<p>No results found based on your search criteria. Click Reset to try again.</p>'
+            value: ''
             format: full_html
           tokenize: false
       sorts:
@@ -1088,6 +1088,7 @@ display:
         groups:
           1: AND
       defaults:
+        empty: true
         title: false
         use_ajax: false
         pager: false
