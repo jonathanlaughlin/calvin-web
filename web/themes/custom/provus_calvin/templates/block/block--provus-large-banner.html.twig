@@ -50,6 +50,17 @@
   %}
 {% endif %}
 <div{{ attributes.addClass(classes) }}>
+<!-- 
+    Relocated the content.field_video block to the top of the template in hope of hiding play/pause button with no video loaded.
+    Added render to the if statement to prevent empty div from rendering.
+ -->
+    {% if content.field_video|render %}
+        <div class="large-banner-video">
+            {{ content.field_video }}
+            <a href="#" class="large-banner-video-button pause" aria-label="Pause/Play video"></a>
+        </div>
+    {% endif %}
+
   {% if content.field_provus_media_image|render %}
     <div class="
       component__large-banner-bg 
@@ -64,12 +75,8 @@
       no-repeat center right;">
     </div>
   {% endif %}
-    {% if content.field_video %}
-        <div class="large-banner-video">
-            {{ content.field_video }}
-            <a href="#" class="large-banner-video-button pause" aria-label="Pause/Play video"></a>
-        </div>
-    {% endif %}
+<!-- Original location of the content.field_video block -->
+    
   {{ title_prefix }}
   {% if label %}
     <h2{{ title_attributes }}>{{ label }}</h2>
@@ -124,4 +131,5 @@
       </div>
     {% endif %}
   {% endblock %}
+
 </div>
