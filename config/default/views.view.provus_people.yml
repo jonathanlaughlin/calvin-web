@@ -333,6 +333,7 @@ display:
         options:
           offset: 0
           items_per_page: 5
+      empty: {  }
       sorts:
         field_name_family:
           id: field_name_family
@@ -365,6 +366,7 @@ display:
       row:
         type: fields
       defaults:
+        empty: false
         pager: false
         style: false
         row: false
@@ -390,6 +392,7 @@ display:
         type: none
         options:
           offset: 0
+      empty: {  }
       sorts:
         field_name_family:
           id: field_name_family
@@ -546,6 +549,7 @@ display:
           relationship: none
           view_mode: provus_card_tall
       defaults:
+        empty: false
         title: false
         pager: false
         style: false
@@ -644,6 +648,7 @@ display:
         type: none
         options:
           offset: 0
+      empty: {  }
       sorts:
         title:
           id: title
@@ -770,6 +775,7 @@ display:
           separator: ''
           hide_empty: false
       defaults:
+        empty: false
         title: false
         pager: false
         style: false
@@ -867,6 +873,20 @@ display:
                   collapsible: false
                   collapsible_disable_automatic_open: false
                   is_secondary: false
+      empty:
+        area:
+          id: area
+          table: views
+          field: area
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text
+          empty: true
+          content:
+            value: '<p>No results found based on your search criteria. Click Reset to try again.</p>'
+            format: full_html
+          tokenize: false
       sorts:
         field_name_given:
           id: field_name_given
@@ -1088,7 +1108,7 @@ display:
         groups:
           1: AND
       defaults:
-        empty: true
+        empty: false
         title: false
         use_ajax: false
         pager: false
@@ -1131,6 +1151,7 @@ display:
     display_plugin: entity_reference
     position: 5
     display_options:
+      empty: {  }
       sorts:
         field_name_family:
           id: field_name_family
@@ -1221,6 +1242,7 @@ display:
           search_fields:
             title: title
       defaults:
+        empty: false
         sorts: false
         filters: false
         filter_groups: false
