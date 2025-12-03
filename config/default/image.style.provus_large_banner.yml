@@ -9,16 +9,16 @@ _core:
 name: provus_large_banner
 label: 'Large Banner'
 effects:
-  8e510469-f876-4de7-b6cc-70bf6adffb50:
-    uuid: 8e510469-f876-4de7-b6cc-70bf6adffb50
+  0bab3a47-ee89-4dd3-873b-75f3cbe4bbc4:
+    uuid: 0bab3a47-ee89-4dd3-873b-75f3cbe4bbc4
     id: focal_point_scale_and_crop
-    weight: 1
+    weight: 2
     data:
-      width: 1440
-      height: 680
+      width: 2000
+      height: 743
       crop_type: focal_point
-  070fed21-cfb4-4ade-a305-f8ee8de28730:
-    uuid: 070fed21-cfb4-4ade-a305-f8ee8de28730
+  249a749d-4510-46e8-9c9d-204831dbcc79:
+    uuid: 249a749d-4510-46e8-9c9d-204831dbcc79
     id: image_convert
     weight: 2
     data:

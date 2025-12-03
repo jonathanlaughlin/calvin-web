@@ -7,17 +7,17 @@ dependencies:
 name: provus_short_banner
 label: 'Short Banner'
 effects:
-  2f3649fb-00e6-4c0e-8ed5-e4adfd52162d:
-    uuid: 2f3649fb-00e6-4c0e-8ed5-e4adfd52162d
+  6c5065f7-349a-4587-91c1-024073e0fe6d:
+    uuid: 6c5065f7-349a-4587-91c1-024073e0fe6d
     id: focal_point_scale_and_crop
-    weight: 1
-    data:
-      width: 1440
-      height: 535
-      crop_type: focal_point
-  68b48ca6-b970-4fb0-a994-3c134a412854:
-    uuid: 68b48ca6-b970-4fb0-a994-3c134a412854
-    id: image_convert
     weight: 2
+    data:
+      width: 2000
+      height: 743
+      crop_type: focal_point
+  ba79aed9-122d-472b-aea5-80f7ff6d0a27:
+    uuid: ba79aed9-122d-472b-aea5-80f7ff6d0a27
+    id: image_convert
+    weight: 3
     data:
       extension: webp
