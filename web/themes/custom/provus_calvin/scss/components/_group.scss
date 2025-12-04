@@ -1,7 +1,8 @@
 // Group styles.
 .block-provus-stat-group {
   max-width: rem-calc(1220);
-  margin: 0 auto rem-calc(60) auto;
+  // Removed bottom margin of rem-calc(60) per design feedback.
+  margin: 0 auto;
   padding: 0;
 
   @include media-breakpoint-up(lg) {
