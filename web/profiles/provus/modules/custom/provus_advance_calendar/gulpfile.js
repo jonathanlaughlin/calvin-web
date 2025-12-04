@@ -1,5 +1,5 @@
 let gulp = require('gulp'),
-  sass = require('gulp-sass'),
+  sass = require('gulp-sass')(require('sass')),
   sassGlob = require('gulp-sass-glob'),
   sourcemaps = require('gulp-sourcemaps'),
   $ = require('gulp-load-plugins')(),

@@ -134,6 +134,8 @@
   }
   .calendar-calendar {
     thead {
+      /* Remove default border around days of the week in the mini date picker */
+      border: none;
       tr th.days {
         background: transparent;
         border: none;
@@ -143,10 +145,11 @@
         padding-bottom: 10px;
         border-bottom: 1px solid #ccc;
       }
+      /* Purpose unknown for an @ symbol creating a gap in the header of the date picker. */
       &::after {
-        content: "@";
+        content: "";
         display: block;
-        line-height: 10px;
+        line-height: 0; /* From 10px to 0 */
         text-indent: -99999px;
       }
     }

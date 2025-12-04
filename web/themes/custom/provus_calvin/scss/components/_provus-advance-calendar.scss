@@ -403,7 +403,7 @@
       padding: 0 0 rem-calc(20) 0;
       thead {
         tr {
-          position: relative;
+          // position: relative;
           &::after {
             content: '';
             position: absolute;
@@ -501,7 +501,7 @@
       thead {
         th {
           border: 0;
-          padding-bottom: rem-calc(5);
+          margin-bottom: rem-calc(5); /* Hide a gap in header row by switching from padding-bottom to margin-bottom */
           a {
             color: $gray-time;
             font-size: rem-calc(16);
