@@ -888,10 +888,10 @@ display:
             format: full_html
           tokenize: false
       sorts:
-        field_name_given:
-          id: field_name_given
+        field_name_family:
+          id: field_name_family
           table: node__field_name
-          field: field_name_given
+          field: field_name_family
           relationship: none
           group_type: group
           admin_label: ''
@@ -901,10 +901,10 @@ display:
             label: ''
             field_identifier: ''
           exposed: false
-        field_name_family:
-          id: field_name_family
+        field_name_given:
+          id: field_name_given
           table: node__field_name
-          field: field_name_family
+          field: field_name_given
           relationship: none
           group_type: group
           admin_label: ''
