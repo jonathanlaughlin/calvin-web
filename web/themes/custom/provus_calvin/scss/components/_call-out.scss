@@ -117,7 +117,8 @@
       }
 
       .image-overlay {
-        clip-path: polygon(0 0, 0 80%, 80% 0);
+        // clip-path: polygon(0 0, 0 80%, 80% 0); Old left variant from the top.
+        clip-path: polygon(0 20%, 80% 100%, 0 100%);
       }
     }
 
