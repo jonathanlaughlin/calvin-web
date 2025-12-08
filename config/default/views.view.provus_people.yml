@@ -809,7 +809,7 @@ display:
     display_plugin: page
     position: 1
     display_options:
-      title: 'Faculty and Staff Directory'
+      title: 'Faculty and Staff Directory '
       pager:
         type: full
         options:
