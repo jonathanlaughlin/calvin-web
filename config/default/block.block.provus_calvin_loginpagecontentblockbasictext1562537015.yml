@@ -1,0 +1,30 @@
+uuid: ec677cf2-5775-443c-9968-bf04b9490d7f
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:provus_basic_text:6596fa9c-30f1-40f0-be4a-a2e68235c8ad'
+  module:
+    - block_content
+    - system
+  theme:
+    - provus_calvin
+id: provus_calvin_loginpagecontentblockbasictext1562537015
+theme: provus_calvin
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:6596fa9c-30f1-40f0-be4a-a2e68235c8ad'
+settings:
+  id: 'block_content:6596fa9c-30f1-40f0-be4a-a2e68235c8ad'
+  label: 'Login page content block (Basic Text) - 1562537015'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/user\r\n/user/*"
