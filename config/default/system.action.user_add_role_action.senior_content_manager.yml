@@ -1,0 +1,14 @@
+uuid: 24212370-3a9b-4f3a-bb5e-53628b34a15e
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.senior_content_manager
+  module:
+    - user
+id: user_add_role_action.senior_content_manager
+label: 'Add the Senior Content Manager role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: senior_content_manager
