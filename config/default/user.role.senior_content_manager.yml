@@ -121,17 +121,21 @@ dependencies:
     - workflows.workflow.basic
   module:
     - access_unpublished
+    - auto_entitylabel
     - block
     - block_content
+    - config_pages
     - content_moderation
     - contextual
     - exclude_node_title
     - feeds
+    - field_ui
     - file
     - filter
-    - image
     - layout_builder
     - media
+    - menu_link_content
+    - moderated_content_bulk_publish
     - node
     - path
     - quick_node_clone
@@ -145,6 +149,7 @@ weight: 10
 is_admin: null
 permissions:
   - 'Administer Quick Node Clone Settings'
+  - 'access administration pages'
   - 'access content'
   - 'access content overview'
   - 'access contextual links'
@@ -154,6 +159,7 @@ permissions:
   - 'access taxonomy overview'
   - 'access tokens overview'
   - 'access toolbar'
+  - 'access user profiles'
   - 'access_unpublished block_content app_checklist_item'
   - 'access_unpublished block_content app_checklist_other_info_item'
   - 'access_unpublished block_content app_checklist_step_item'
@@ -284,13 +290,32 @@ permissions:
   - 'access_unpublished taxonomy_term provus_tags'
   - 'access_unpublished taxonomy_term spark_sub_type'
   - 'access_unpublished taxonomy_term unit_type'
+  - 'administer block_content fields'
+  - 'administer block_content form display'
   - 'administer blocks'
-  - 'administer image styles'
+  - 'administer config_pages display'
+  - 'administer config_pages fields'
+  - 'administer config_pages form display'
   - 'administer media'
+  - 'administer media display'
+  - 'administer media form display'
   - 'administer media types'
+  - 'administer menu'
+  - 'administer menu_link_content display'
+  - 'administer menu_link_content form display'
+  - 'administer node display'
+  - 'administer node form display'
   - 'administer redirects'
   - 'administer taxonomy'
+  - 'administer taxonomy_term display'
+  - 'administer taxonomy_term fields'
+  - 'administer taxonomy_term form display'
+  - 'administer taxonomy_vocabulary labels'
   - 'administer url aliases'
+  - 'administer user display'
+  - 'administer user fields'
+  - 'administer user form display'
+  - 'administer users'
   - 'clear own slate_events feeds'
   - 'clear slate_events feeds'
   - 'clone bootstrap_site_alert content'
@@ -813,6 +838,11 @@ permissions:
   - 'exclude any node title'
   - 'import own slate_events feeds'
   - 'import slate_events feeds'
+  - 'moderated content bulk archive'
+  - 'moderated content bulk pin content'
+  - 'moderated content bulk publish'
+  - 'moderated content bulk unpin content'
+  - 'moderated content bulk unpublish'
   - 'renew token'
   - 'revert all taxonomy revisions'
   - 'revert any app_checklist_item block content revisions'
@@ -1049,4 +1079,5 @@ permissions:
   - 'view term revisions in spark_sub_type'
   - 'view term revisions in unit_type'
   - 'view the administration theme'
+  - 'view user email addresses'
   - 'view vocabulary labels'
