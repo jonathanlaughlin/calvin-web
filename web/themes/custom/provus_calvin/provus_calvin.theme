@@ -12,6 +12,21 @@ use Drupal\Core\Render\Markup;
 use Drupal\Core\Url;
 
 /**
+ * Implements hook__preprocess_node() for node detail page.
+ *
+ * Provide node id and title on node page as usable variables for twig.
+ */
+function provus_calvin_preprocess_node(&$variables) {
+  $node = $variables['node'];
+  if ($node) {
+    $nid = $node->id();
+    $title = $node->getTitle(); 
+    $variables['custom_node_id'] = $nid;
+    $variables['custom_node_title'] = $title;
+  }
+}
+
+/**
  * Implements hook_form_system_theme_settings_alter() for settings form.
  *
  * Replace Barrio setting options with subtheme ones.
