@@ -1,0 +1,60 @@
+name: Pantheon Multidev Deploy
+ 
+on:
+  pull_request:
+    branches: [ master ]
+  push:
+    branches: [ master ]
+ 
+env:
+  TERMINUS_TOKEN: ${{ secrets.TERMINUS_TOKEN }}
+  TERMINUS_SITE: ${{ secrets.TERMINUS_SITE }}
+  SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+  GH_TOKEN: ${{ secrets.GH_TOKEN }}
+  DEFAULT_BRANCH: "master"
+ 
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+ 
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+ 
+      - name: Install Terminus
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y wget unzip
+          wget https://github.com/pantheon-systems/terminus/releases/latest/download/terminus.phar
+          chmod +x terminus.phar
+          sudo mv terminus.phar /usr/local/bin/terminus
+ 
+      - name: Authenticate with Pantheon
+        run: terminus auth:login --machine-token="$TERMINUS_TOKEN"
+ 
+      - name: Determine PR or main branch environment
+        run: |
+          if [[ "${{ github.event_name }}" == "pull_request" ]]; then
+            echo "PR_NUMBER=${{ github.event.pull_request.number }}" >> $GITHUB_ENV
+            echo "CI_BRANCH=${{ github.head_ref }}" >> $GITHUB_ENV
+            echo "TERMINUS_ENV=pr-${{ github.event.pull_request.number }}" >> $GITHUB_ENV
+          else
+            echo "PR_NUMBER=" >> $GITHUB_ENV
+            echo "CI_BRANCH=master" >> $GITHUB_ENV
+            echo "TERMINUS_ENV=dev" >> $GITHUB_ENV
+          fi
+ 
+      - name: Load SSH key for Pantheon Git operations
+        run: |
+          echo "$SSH_PRIVATE_KEY" > /tmp/private.key
+          chmod 600 /tmp/private.key
+          eval "$(ssh-agent -s)"
+          ssh-add /tmp/private.key
+ 
+      - name: Deploy to Pantheon
+        run: |
+          chmod +x .ci/deploy/pantheon/dev-multidev.sh
+          .ci/deploy/pantheon/dev-multidev.sh
+ 
