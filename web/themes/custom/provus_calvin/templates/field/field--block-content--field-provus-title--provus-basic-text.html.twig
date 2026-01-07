@@ -51,7 +51,17 @@
     label_display == 'visually_hidden' ? 'visually-hidden',
   ]
 %}
-
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  var fields = [];
+  fields = document.getElementsByClassName("field--name-field-provus-title");
+  for (let item of fields) {
+    if (item.innerHTML == "Van Lunen Center footer") {
+      item.style.display = 'none';
+    }
+  }
+});
+</script>
 {% set current_path = path('<current>') %}
 {% if '/user/' not in current_path %}
 {% if label_hidden %}
